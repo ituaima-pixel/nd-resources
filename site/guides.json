@@ -960,5 +960,94 @@
         "url": "https://www.hogrefe.com/uk/shop/autism-diagnostic-observation-schedule-2nd-edition.html"
       }
     ]
+  },
+  {
+    "id": "emotions-autism-adhd",
+    "parent": "families",
+    "group": "emotions",
+    "label": "Guide for individuals and families",
+    "title": "Understanding emotions in autism and ADHD",
+    "metaTitle": "Do autistic people feel emotions and empathy? Emotions in autism and ADHD | ND Resources",
+    "description": "A plain-language guide for autistic people, people with ADHD and their families: how emotions are felt, noticed and shown, why the myth that autistic people lack empathy is wrong, and practical ways to understand feelings.",
+    "lede": "Autistic people and people with ADHD feel emotions fully, often intensely. This guide explains why feelings can be hard to notice, name or show, and what helps.",
+    "checked": "28 November 2026",
+    "go": "Read the guide",
+    "summary": [
+      "Autistic people do feel emotions and do care about others. The idea that they lack empathy is a myth that research no longer supports.",
+      "About half of autistic people have alexithymia: difficulty noticing and naming their own feelings. This is about labelling emotions, not about having them.",
+      "Misunderstandings go both ways. Non-autistic people often find it just as hard to read autistic people (the double empathy problem).",
+      "With ADHD, emotions often arrive fast and feel big. This is common and is part of how ADHD affects self-regulation."
+    ],
+    "books": [
+      "exploring-feelings",
+      "interoception",
+      "connecting-and-communicating-with-your-autistic-child",
+      "helping-autistic-teens-to-manage-their-anxiety"
+    ],
+    "booksHeading": "Books that can help",
+    "sections": [
+      {
+        "id": "myths",
+        "heading": "Myths and facts",
+        "html": "<p>Some people still believe that autistic people have no feelings, or that they cannot care about others. This belief is wrong, and it can hurt. It can lead to autistic children being misunderstood at school, and autistic adults being left out or not believed when they are struggling.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Myths and facts about emotions\"><table class=\"wide\"><thead><tr><th scope=\"col\">Myth</th><th scope=\"col\">What the research shows</th></tr></thead><tbody><tr><th scope=\"row\">Autistic people don’t have feelings.</th><td>Autistic people feel the full range of emotions, often very strongly. What can differ is noticing, naming or showing those feelings.</td></tr><tr><th scope=\"row\">Autistic people lack empathy.</th><td>Many autistic people care deeply and can feel others’ emotions intensely. Difficulties tend to be in reading unfamiliar signals or knowing what to say, not in caring.</td></tr><tr><th scope=\"row\">If someone looks calm, they are fine.</th><td>A neutral face or flat voice does not mean no feeling. Many people mask distress, or show it later, at home.</td></tr><tr><th scope=\"row\">People with ADHD overreact on purpose.</th><td>Emotions can rise fast and feel huge with ADHD. This is linked to how the brain regulates emotion, not to choice or poor parenting.</td></tr><tr><th scope=\"row\">Meltdowns are tantrums.</th><td>A meltdown is an overwhelmed nervous system, not a way to get something. It needs calm and safety, not consequences.</td></tr></tbody></table></div>"
+      },
+      {
+        "id": "alexithymia",
+        "heading": "When feelings are hard to name",
+        "html": "<p><strong>Alexithymia</strong> means finding it hard to notice, identify and describe your own emotions. It is not a diagnosis, and it does not mean you have no feelings. You might feel “bad” or “wrong” but not know whether it is sadness, worry, anger or hunger.</p><p>A 2019 review of the research (Kinnaird and colleagues) found that about <strong>half of autistic people</strong> have alexithymia, compared with about 1 in 20 people in the general population. So it is common in autism, but not universal. Researchers think many of the emotional difficulties once blamed on autism are actually linked to alexithymia, which non-autistic people can have too.</p><p>Alexithymia can make it harder to:</p><ul><li>ask for help before things become overwhelming</li><li>explain to a doctor, teacher or partner how you feel</li><li>tell the difference between emotions and body states, such as anxiety and hunger</li></ul>"
+      },
+      {
+        "id": "interoception",
+        "heading": "Body signals and feelings",
+        "html": "<p><strong>Interoception</strong> is the sense that tells you what is happening inside your body: a racing heart, a tight stomach, feeling hot, hungry, tired or needing the toilet. Emotions show up in the body first, so if these signals are hard to notice, emotions can be hard to notice too.</p><p>Many autistic people and people with ADHD notice body signals differently. Some notice them very little until they are strong; others notice them so much that they are overwhelming. Learning to notice body signals, one at a time and with curiosity, can make it easier to understand feelings.</p>"
+      },
+      {
+        "id": "empathy",
+        "heading": "Empathy: what is really going on",
+        "html": "<p>Empathy is not one thing. Researchers Sue Fletcher-Watson and Geoff Bird describe it as a set of steps. They argue that autistic people are not different at the step of actually <strong>feeling</strong> for someone else. Differences tend to show up in reading signals and in how care is shown.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Four steps of empathy\"><table class=\"wide\"><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">What it means</th><th scope=\"col\">How it can differ for autistic people</th></tr></thead><tbody><tr><th scope=\"row\">1. Noticing</th><td>Spotting that someone has a feeling.</td><td>Faces and tone may be harder to read, especially from non-autistic people.</td></tr><tr><th scope=\"row\">2. Understanding</th><td>Working out what the feeling is and why.</td><td>Can be harder if the other person communicates very differently, or if alexithymia makes feelings hard to name.</td></tr><tr><th scope=\"row\">3. Feeling</th><td>Being moved by the other person’s feeling.</td><td>Research suggests this is <strong>not</strong> different. Some autistic people feel others’ emotions so strongly that it is overwhelming.</td></tr><tr><th scope=\"row\">4. Responding</th><td>Showing care in words or actions.</td><td>May look different: practical help, sharing a similar experience, or giving space, instead of a hug or expected words.</td></tr></tbody></table></div><p>Many autistic people describe feeling other people’s emotions very strongly, sometimes so strongly that they need to step away. Stepping away can look like not caring, when it is the opposite.</p>"
+      },
+      {
+        "id": "double-empathy",
+        "heading": "Misunderstanding goes both ways",
+        "html": "<p>The <strong>double empathy problem</strong>, first described by autistic researcher Damian Milton in 2012, is the idea that communication problems between autistic and non-autistic people come from both sides. Non-autistic people often misread autistic people’s feelings too.</p><p>Research supports this. In a 2020 study led by Catherine Crompton, information was passed along chains of people. Autistic people shared information with other autistic people as well as non-autistic people did with each other. Much less information got through in mixed groups. Autistic people also said they felt more comfortable with other autistic people.</p><p>This means the goal is not to “fix” autistic people, but for everyone to learn each other’s ways of communicating.</p>"
+      },
+      {
+        "id": "adhd",
+        "heading": "Emotions and ADHD",
+        "html": "<p>ADHD is about more than attention. It also affects how the brain manages emotions. A major 2014 review (Shaw and colleagues) found that emotional dysregulation affects about <strong>25% to 45% of children</strong> and <strong>30% to 70% of adults</strong> with ADHD.</p><p>This can look like:</p><ul><li>emotions that rise very quickly and feel huge</li><li>finding it hard to calm down once upset</li><li>strong reactions to criticism or feeling rejected</li><li>frustration when things go wrong or take too long</li><li>big joy and enthusiasm too: strong emotions are not only negative</li></ul><p>These reactions are real and are not a sign of bad behaviour or weak character. Many people with ADHD are also very warm, caring and quick to notice injustice.</p>"
+      },
+      {
+        "id": "tips",
+        "heading": "What helps",
+        "html": "<h3>For you</h3><ul><li><strong>Start with the body.</strong> Ask “what do I notice in my body right now?” before “what am I feeling?”.</li><li><strong>Use a scale.</strong> Rate how you feel from 1 to 5 instead of finding the exact word.</li><li><strong>Try an emotions list or colour chart.</strong> Picking from options is easier than naming from nothing.</li><li><strong>Notice patterns.</strong> A simple diary of what happened, what your body did and what helped can show your own signs over time.</li><li><strong>Plan for big feelings.</strong> Know your early warning signs and have a calming plan ready, such as a quiet place, movement, music or a sensory item.</li></ul><h3>For families and friends</h3><ul><li><strong>Don’t judge feelings by the face.</strong> Ask, and accept the answer, even if it does not match what you expected.</li><li><strong>Name what you see, gently.</strong> “Your fists are tight. I wonder if you’re frustrated?” gives words without pressure.</li><li><strong>Give time.</strong> Many people can talk about feelings later, once calm, or in writing or text instead of face to face.</li><li><strong>Accept different ways of caring.</strong> Practical help, sharing information or sitting nearby in silence can all be empathy.</li><li><strong>Stay calm in a meltdown.</strong> Reduce noise and demands, keep everyone safe, and talk about it later if helpful.</li><li><strong>Look after yourself too.</strong> Supporting big feelings is tiring, and it is fine to ask for help.</li></ul><p class=\"notice\">If feelings become unmanageable or you are worried about someone’s safety, talk to your GP. In an emergency call 999, or call Samaritans free on 116 123.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kinnaird, Stewart and Tchanturia (2019). Investigating alexithymia in autism: a systematic review and meta-analysis. European Psychiatry, 55, 80–89",
+        "url": "https://doi.org/10.1016/j.eurpsy.2018.09.004"
+      },
+      {
+        "title": "Fletcher-Watson and Bird. Autism and empathy: what are the real links? Autism (editorial)",
+        "url": "https://ora.ox.ac.uk/objects/uuid:0c3b8997-4cf5-4cbe-bf22-2342224ad339"
+      },
+      {
+        "title": "Crompton et al. (2020). Autistic peer-to-peer information transfer is highly effective. Autism, 24(7), 1704–1712",
+        "url": "https://doi.org/10.1177/1362361320919286"
+      },
+      {
+        "title": "Crompton and Fletcher-Watson (2021). Autistic communication and peer engagement. Salvesen Mindroom Research Centre briefing",
+        "url": "https://salvesen-research.ed.ac.uk/sites/default/files/2022-10/Briefing%206%20-%20Autism%20and%20peer%20learning.pdf"
+      },
+      {
+        "title": "Milton (2012). On the ontological status of autistic people: the ‘double empathy problem’. Disability & Society, 27(6), 883–887",
+        "url": "https://doi.org/10.1080/09687599.2012.710008"
+      },
+      {
+        "title": "Shaw, Stringaris, Nigg and Leibenluft (2014). Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 171(3), 276–293",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/"
+      }
+    ],
+    "checkedNote": "Based on published research, summarised in plain language."
   }
 ]
