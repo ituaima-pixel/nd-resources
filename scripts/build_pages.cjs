@@ -28,6 +28,8 @@ try { ({ chromium } = require("playwright-core")); } catch (e) { ({ chromium } =
 const readJson = (f) => JSON.parse(fs.readFileSync(path.join(SRC, f), "utf8"));
 const products = readJson("products.json");
 const guides = fs.existsSync(path.join(SRC, "guides.json")) ? readJson("guides.json") : [];
+const dirData = fs.existsSync(path.join(SRC, "clinicians.json")) ? readJson("clinicians.json") : { listings: [] };
+const listings = (dirData.listings || []).filter((l) => !l.sample || dirData.showSamples);
 const template = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -126,6 +128,30 @@ const pages = [
     ld: [],
   },
   {
+    url: "/find-a-clinician/", title: "Find an autism or ADHD clinician in the UK | ND Resources",
+    description: "Find UK autism and ADHD assessors, psychiatrists, psychologists, nurse prescribers, OTs, speech and language therapists, therapists and tutors. Every clinician's registration is checked.",
+    ld: [crumbs([["Home", "/"], ["Find a clinician", "/find-a-clinician/"]])],
+  },
+  {
+    url: "/find-a-clinician/list-your-practice/", title: "List your practice: clinician directory | ND Resources",
+    description: "List your autism or ADHD practice on ND Resources. Free Basic listings, Standard from £15 a month and Featured from £35 a month. Open to every discipline; registration checked.",
+    ld: [crumbs([["Home", "/"], ["Find a clinician", "/find-a-clinician/"], ["List your practice", "/find-a-clinician/list-your-practice/"]])],
+  },
+  {
+    url: "/find-a-clinician/terms/", title: "Directory terms for clinicians | ND Resources",
+    description: "The terms for clinicians listed in the ND Resources Find a clinician directory: checks, labels, payment, cancellation and removal.",
+    ld: [crumbs([["Home", "/"], ["Find a clinician", "/find-a-clinician/"], ["Directory terms", "/find-a-clinician/terms/"]])],
+  },
+  ...listings.map((l) => {
+    const url = `/find-a-clinician/${encodeURIComponent(l.id)}/`;
+    const where = (l.locations || []).map((x) => x.town).concat(l.online ? ["online"] : []).join(", ");
+    return {
+      url, noindex: !!l.sample, title: fitTitle([`${l.name}, ${l.title} | ${SITE_NAME}`, `${l.name} | ${SITE_NAME}`]),
+      description: clip(`${l.name}, ${l.title}${where ? " (" + where + ")" : ""}. ${l.register.body} registration checked ${l.checked}. Listing in the ND Resources Find a clinician directory.`),
+      ld: [crumbs([["Home", "/"], ["Find a clinician", "/find-a-clinician/"], [l.name, url]])],
+    };
+  }),
+  {
     url: "/about/", title: "About ND Resources: who we are and how to contact us",
     description: "ND Resources is run by One Medic Ltd in the UK. Who we are, how we write our guides, how the site is paid for, and how to contact us.",
     ld: [crumbs([["Home", "/"], ["About", "/about/"]]), { "@context": "https://schema.org", "@graph": [ORG, { "@type": "AboutPage", "@id": ORIGIN + "/about/#page", url: ORIGIN + "/about/", name: "About ND Resources", inLanguage: "en-GB", about: { "@id": ORIGIN + "/#org" }, publisher: { "@id": ORIGIN + "/#org" } }] }],
@@ -182,8 +208,8 @@ for (const pg of pages) {
   const firstArt = g ? ((g.sections || []).map((x) => x.html).join(" ").match(/\/images\/illustrations\/([a-z0-9-]+)\.svg/) || [])[1] : null;
   pg.shareImage = `/images/share/${slugOf(pg.url)}.jpg`;
   pg.shareHeading = g ? g.title : pg.title.replace(/ \| ND Resources$/, "");
-  pg.shareLabel = g ? g.label : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : "ND Resources";
-  pg.shareArt = firstArt || (pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : null);
+  pg.shareLabel = g ? g.label : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : pg.url.startsWith("/find-a-clinician") ? "Clinician directory" : "ND Resources";
+  pg.shareArt = firstArt || (pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : pg.url.startsWith("/find-a-clinician") ? "clinic" : null);
   pg.shareAlt = `${pg.shareHeading}, from ND Resources`;
   if (!pg.shareArt && pg.url.startsWith("/shop/")) {
     const cid = pg.url.split("/")[2];
