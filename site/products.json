@@ -7832,7 +7832,8 @@
         "url": "https://www.amazon.co.uk/dp/B0CHWFP571?tag=ndresources-21"
       }
     ],
-    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want."
+    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want.",
+    "photo": true
   },
   {
     "id": "olupp-sensory-spinning-chair",
@@ -7859,12 +7860,14 @@
         "url": "https://www.amazon.co.uk/dp/B0FNWLX41L?tag=ndresources-21"
       }
     ],
-    "note": "Safety: supervise, let the child control the spinning, and stop if they look pale, sweaty or sick. Spinning is very strong input, so a little goes a long way."
+    "note": "Safety: supervise, let the child control the spinning, and stop if they look pale, sweaty or sick. Spinning is very strong input, so a little goes a long way.",
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "ohuhu-portable-indoor-swing-chair",
     "kind": "product",
-    "title": "Ohuhu Portable Indoor Swing Chair (hammock pod)",
+    "title": "Ohuhu Hanging Hammock Swing Chair (XL, with cushions)",
     "subtitle": "Ohuhu",
     "brand": "Ohuhu",
     "type": "Sensory and calm tool",
@@ -7879,14 +7882,15 @@
     ],
     "coverColor": "teal",
     "tile": "swing",
-    "summary": "A cosy hanging hammock chair with cushions and a hanging kit. Gentle swinging and a snug, enclosed seat in one.",
+    "summary": "A roomy hanging hammock chair with two cushions and a hanging kit. Gentle swinging plus a snug, cosy seat.",
     "buy": [
       {
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B08JGWTMRK?tag=ndresources-21"
       }
     ],
-    "note": "Safety: must be hung from a beam or frame rated for the weight, by a competent adult. Check fixings often and supervise children."
+    "note": "Safety: must be hung from a beam or frame rated for the weight, by a competent adult. Check fixings often and supervise children.",
+    "photo": true
   },
   {
     "id": "national-geographic-stepping-stones",
@@ -7913,7 +7917,8 @@
         "url": "https://www.amazon.co.uk/dp/B0C95JJC33?tag=ndresources-21"
       }
     ],
-    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want."
+    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want.",
+    "photo": true
   },
   {
     "id": "sensory-scooter-board-floor-surfer",
@@ -7940,7 +7945,8 @@
         "url": "https://www.amazon.co.uk/dp/B0CKTQQ5L8?tag=ndresources-21"
       }
     ],
-    "note": "Safety: use sitting, kneeling or lying on the tummy on a flat floor, never standing. Keep fingers and hair away from the wheels."
+    "note": "Safety: use sitting, kneeling or lying on the tummy on a flat floor, never standing. Keep fingers and hair away from the wheels.",
+    "photo": true
   },
   {
     "id": "slim-panda-peanut-ball-100cm",
@@ -7994,7 +8000,8 @@
         "url": "https://www.amazon.co.uk/dp/B0CS612G2Y?tag=ndresources-21"
       }
     ],
-    "note": "Safety: one child at a time, always supervised, on a flat floor with space all round. Check the weight limit."
+    "note": "Safety: one child at a time, always supervised, on a flat floor with space all round. Check the weight limit.",
+    "photo": true
   },
   {
     "id": "toyrific-space-hopper-20-inch",
@@ -8021,7 +8028,8 @@
         "url": "https://www.amazon.co.uk/dp/B0711RV2VD?tag=ndresources-21"
       }
     ],
-    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want."
+    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want.",
+    "photo": true
   },
   {
     "id": "odoxia-sensory-crash-pad",
@@ -8102,7 +8110,8 @@
         "url": "https://www.amazon.co.uk/dp/B08PDK7FFQ?tag=ndresources-21"
       }
     ],
-    "note": "Not for children who put things in their mouth. Keep off fabrics and carpets."
+    "note": "Not for children who put things in their mouth. Keep off fabrics and carpets.",
+    "photo": true
   },
   {
     "id": "gritin-resistance-bands-set-of-5",
@@ -8129,7 +8138,8 @@
         "url": "https://www.amazon.co.uk/dp/B07L9WLKZQ?tag=ndresources-21"
       }
     ],
-    "note": "Made of natural latex: do not use if anyone has a latex allergy."
+    "note": "Made of natural latex: do not use if anyone has a latex allergy.",
+    "photo": true
   },
   {
     "id": "odoxia-lycra-sensory-compression-sheet",
@@ -8210,7 +8220,8 @@
         "url": "https://www.amazon.co.uk/dp/B08R5HH816?tag=ndresources-21"
       }
     ],
-    "note": "Safety: weighted products are not suitable for babies or children under 3. The person must be able to take it off easily and must never be made to wear it. Ask an occupational therapist about the right weight and how long to use it."
+    "note": "Safety: weighted products are not suitable for babies or children under 3. The person must be able to take it off easily and must never be made to wear it. Ask an occupational therapist about the right weight and how long to use it.",
+    "photo": true
   },
   {
     "id": "sentire-sensory-freddie-frog-weighted-shoulder-wrap",
@@ -8237,7 +8248,8 @@
         "url": "https://www.amazon.co.uk/dp/B08ZNFDCVN?tag=ndresources-21"
       }
     ],
-    "note": "Safety: weighted products are not suitable for babies or children under 3. The person must be able to take it off easily and must never be made to wear it. Ask an occupational therapist about the right weight and how long to use it."
+    "note": "Safety: weighted products are not suitable for babies or children under 3. The person must be able to take it off easily and must never be made to wear it. Ask an occupational therapist about the right weight and how long to use it.",
+    "photo": true
   },
   {
     "id": "sleepymoon-weighted-shoulder-wrap-1-35kg",
@@ -8316,7 +8328,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0FNWKXFWQ?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "e-vibra-potty-training-reminder-watch",
@@ -8342,7 +8355,9 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B095X58XP8?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "tabtime-vibrating-reminder-watch",
@@ -8368,7 +8383,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B08S3LJHCM?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "kids-travel-sickness-wristbands",
@@ -8395,7 +8411,8 @@
         "url": "https://www.amazon.co.uk/dp/B09926SBMQ?tag=ndresources-21"
       }
     ],
-    "note": "Research on acupressure bands is mixed. Speak to a pharmacist about travel sickness medicines too."
+    "note": "Research on acupressure bands is mixed. Speak to a pharmacist about travel sickness medicines too.",
+    "photo": true
   },
   {
     "id": "sensory-sid-sensory-diet-activity-cards",
@@ -8421,7 +8438,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B08J8H5Q5Q?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "yoga-pretzels-cards",
@@ -8447,7 +8465,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/1905236042?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "listening-to-my-body",
