@@ -8302,7 +8302,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0BTLYGVFF?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "waterh-boost-kids-smart-water-bottle",
@@ -8796,7 +8797,8 @@
         "url": "https://www.amazon.co.uk/dp/B09JWVGP5G?tag=ndresources-21"
       }
     ],
-    "note": "Calmer does not reduce volume much, so it is not hearing protection for very loud places."
+    "note": "Calmer does not reduce volume much, so it is not hearing protection for very loud places.",
+    "photo": true
   },
   {
     "id": "rivbos-kids-polarised-sunglasses-with-strap",
@@ -8822,7 +8824,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B09SG7SZY1?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "bloomoak-rose-tinted-light-sensitivity-glasses",
@@ -8849,7 +8852,9 @@
         "url": "https://www.amazon.co.uk/dp/B0FB8X2L9Z?tag=ndresources-21"
       }
     ],
-    "note": "Research on tinted lenses is limited and mostly about migraine. If light sensitivity is new or severe, see an optician or GP."
+    "note": "Research on tinted lenses is limited and mostly about migraine. If light sensitivity is new or severe, see an optician or GP.",
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "cnsj-magnetic-fluorescent-light-covers-4-pack",
@@ -8902,7 +8907,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B083DC9J5M?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "lava-lite-original-lava-lamp",
@@ -8955,7 +8961,9 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B097PL5PTW?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "tangle-teezer-original-mini-kids",
@@ -8981,7 +8989,9 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07VB9J4HS?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "kinetic-sand-original-906g",
@@ -9008,7 +9018,8 @@
         "url": "https://www.amazon.co.uk/dp/B07VLBWKWQ?tag=ndresources-21"
       }
     ],
-    "note": "Supervise young children and keep away from mouths."
+    "note": "Supervise young children and keep away from mouths.",
+    "photo": true
   },
   {
     "id": "learning-resources-playfoam-starter-4-pack",
@@ -9035,7 +9046,9 @@
         "url": "https://www.amazon.co.uk/dp/B00486Y5XA?tag=ndresources-21"
       }
     ],
-    "note": "Contains small beads: not for children who put things in their mouth."
+    "note": "Contains small beads: not for children who put things in their mouth.",
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "childs-farm-baby-wash-fragrance-free",
@@ -9087,7 +9100,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0CP2V569Y?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "pandaear-divided-suction-plates-3-pack",
@@ -9113,7 +9127,9 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B09MZ25XXW?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "yumbox-original-bento-lunch-box",
@@ -9165,7 +9181,9 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0D62ZDW98?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "oranurse-unflavoured-toothpaste-1450ppm",
@@ -9192,7 +9210,8 @@
         "url": "https://www.amazon.co.uk/dp/B0085AOSU0?tag=ndresources-21"
       }
     ],
-    "note": "Use a smear for under 3s and a pea-sized amount from age 3, as for any fluoride toothpaste. Ask your dentist if unsure."
+    "note": "Use a smear for under 3s and a pea-sized amount from age 3, as for any fluoride toothpaste. Ask your dentist if unsure.",
+    "photo": true
   },
   {
     "id": "why-does-izzy-cover-her-ears",
