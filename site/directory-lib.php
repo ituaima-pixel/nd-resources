@@ -11,6 +11,7 @@ const DIR_SITE = 'https://www.neurodivergentresources.co.uk';
 // months: how long the free plan lasts from approval (0 = no end). once: one use per clinician.
 const DIR_CODES = [
     'OWNER-V3Y3VAPZ' => ['label' => 'Featured free with no end date (owner listing)', 'tier' => 'Featured', 'months' => 0, 'once' => true, 'owner' => true],
+    'FREE-CXMZ8442' => ['label' => 'Featured free with no end date', 'tier' => 'Featured', 'months' => 0, 'once' => true],
     'FEATURED-ZJ6H85' => ['label' => '3 months of Featured free (one-time sign-up offer)', 'tier' => 'Featured', 'months' => 3, 'once' => true],
 ];
 
