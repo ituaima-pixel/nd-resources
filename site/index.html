@@ -210,6 +210,7 @@ section + section { margin-top: 3.5rem; }
 .comm-steps li { counter-increment: st; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem .9rem; font-size: .95rem; display: grid; gap: .2rem; align-content: start; }
 .comm-steps li::before { content: counter(st); font-family: var(--font-display); font-weight: 600; width: 1.7rem; height: 1.7rem; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-size: .9rem; margin-bottom: .25rem; }
 .comm-steps strong { font-family: var(--font-display); font-weight: 500; }
+.comm-uses { margin: 0; padding-left: 1.2rem; display: grid; gap: .3rem; }
 .comm-cta { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; }
 .hero-comm { display: inline-flex; gap: .5rem; align-items: center; font-size: .95rem; text-decoration: none; background: var(--tint-teal); border-radius: 999px; padding: .4rem .9rem; color: var(--ink); justify-self: start; }
 .hero-comm strong { font-family: var(--font-display); font-weight: 500; color: var(--accent); }
@@ -613,8 +614,9 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       var comm = site.community || {};
       var commOpen = !!(comm.forumUrl && comm.open);
       var commSec = '<section class="home-comm" id="community-forum" aria-labelledby="comm-h"><figure><img src="/images/illustrations/home-community-chat.svg" alt="" loading="lazy" width="480" height="360"></figure>' +
-        '<div class="comm-text"><span class="label">Community forum</span><h2 id="comm-h">You don’t have to work it out alone</h2>' +
-        '<p>Join our free, private forum for autistic, ADHD and other neurodivergent adults. Share what works, ask questions, or just read until you feel ready. Parents and carers have their own space.</p>' +
+        '<div class="comm-text"><span class="label">Community</span><h2 id="comm-h">Our free community forum</h2>' +
+        '<p><strong>What is it?</strong> A private online forum, like a message board, where autistic, ADHD and other neurodivergent adults talk to each other. Parents and carers of neurodivergent children have their own area.</p>' +
+        '<ul class="comm-uses"><li>Ask questions and get answers from people who understand</li><li>Share what helps with work, home, sleep or school</li><li>Support others, or just read until you feel ready</li></ul>' +
         '<ul class="comm-facts"><li>Free</li><li>Adults 18+</li><li>Nicknames welcome</li><li>No proof of diagnosis</li><li>Moderated</li><li>Not on Google</li></ul>' +
         '<ol class="comm-steps" aria-label="How joining works"><li><strong>Pick a nickname</strong><span class="muted">No real name needed.</span></li><li><strong>Confirm you are 18+</strong><span class="muted">And agree to the community rules.</span></li><li><strong>Say hello</strong><span class="muted">A moderator welcomes you in.</span></li></ol>' +
         '<div class="comm-cta">' + (commOpen ? '<a class="btn" href="' + esc(comm.forumUrl) + '" rel="noopener">Join the forum</a>' : '<span class="btn" aria-disabled="true">Forum opening soon</span>') + '<a href="/community/">How the forum works</a></div></div></section>';
@@ -622,7 +624,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<section class="home-hero" aria-labelledby="hero-h"><div class="hero-text"><span class="label">Autism, ADHD and neurodivergence</span>' +
           '<h1 id="hero-h">Clear, calm help for neurodivergent people, families and professionals</h1>' +
           '<p class="lede">Plain-language guides, free trusted links and recommended books, all in one place.</p>' +
-          searchBox("home", "", true) + (commOpen ? '<a class="hero-comm" href="#community-forum"><strong>New</strong><span>Join our free community forum</span> &rarr;</a>' : '') + '</div>' +
+          searchBox("home", "", true) + (commOpen ? '<a class="hero-comm" href="#community-forum"><strong>New</strong><span>Our free forum: talk to people who get it</span> &rarr;</a>' : '') + '</div>' +
           '<figure class="hero-art"><img src="/images/illustrations/home-signpost.svg" alt="" width="480" height="360"></figure></section>' +
         '<section aria-labelledby="routes-h"><div class="sec-head"><h2 id="routes-h">Where would you like to start?</h2></div><div class="routes">' +
           '<div class="route"><div class="route-top"><span class="route-icon">' + ICON.family + '</span><h3><a href="/families/">For you and your family</a></h3></div>' +
