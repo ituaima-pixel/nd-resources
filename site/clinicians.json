@@ -1,5 +1,5 @@
 {
-  "showSamples": true,
+  "showSamples": false,
   "applyUrl": "",
   "applyEmail": "hello@neurodivergentresources.co.uk",
   "launchOffer": { "on": true, "places": 25, "text": "Founding offer: the first 25 clinicians we approve get Featured free for 3 months, then choose any tier or stay on Basic for free." },
