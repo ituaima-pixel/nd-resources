@@ -19,7 +19,7 @@ const http = require("http");
 const ROOT = path.resolve(__dirname, "..");
 const SRC = path.join(ROOT, "site");
 const OUT = path.join(ROOT, "public");
-const ORIGIN = "https://neurodivergentresources.co.uk";
+const ORIGIN = "https://www.neurodivergentresources.co.uk";
 const SITE_NAME = "ND Resources";
 
 let chromium;
