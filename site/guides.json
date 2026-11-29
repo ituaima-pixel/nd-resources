@@ -1063,6 +1063,179 @@
     ]
   },
   {
+    "id": "waiting-for-an-assessment",
+    "parent": "families",
+    "group": "assessment",
+    "label": "Guide for individuals and families",
+    "title": "Waiting for an autism or ADHD assessment: what you can do now",
+    "metaTitle": "Waiting for an autism or ADHD assessment? What to do now | ND Resources",
+    "description": "A plain-language UK guide for families and adults waiting for an NHS autism or ADHD assessment: how long waits are, NHS Right to Choose in England, school support and EHC needs assessments without a diagnosis, benefits, work adjustments, and how to prepare.",
+    "lede": "Waits for an NHS autism or ADHD assessment are often more than a year. The good news is that a lot of help does not depend on a diagnosis. This guide explains what you can do while you wait, and how to get ready for the assessment.",
+    "checked": "29 November 2026",
+    "checkedNote": "Based on NICE guidance, NHS information, the SEND Code of Practice, the Equality Act 2010 and advice from UK charities, summarised in plain language. Rules differ in Scotland, Wales and Northern Ireland. Not legal or medical advice.",
+    "go": "Read the guide",
+    "summary": [
+      "In England about 270,000 people had an open referral for an autism assessment in March 2026, and about nine in ten had waited longer than the 13 weeks NICE recommends.",
+      "In England you may be able to use NHS Right to Choose to be assessed by a different NHS-funded provider. Ask your GP.",
+      "Children can get SEN support at school, and you can ask the council for an EHC needs assessment, without a diagnosis.",
+      "Disability Living Allowance, PIP, Access to Work and reasonable adjustments are based on needs, not on a diagnosis.",
+      "Use the wait to keep notes, gather reports and learn what helps. That makes the assessment easier and support starts sooner."
+    ],
+    "books": [],
+    "booksHeading": "Books that can help while you wait",
+    "booksIntro": "Books from the shop for families and adults. Open a book to see details and buy it on Amazon UK.",
+    "carousel": true,
+    "bookGroups": [
+      {
+        "heading": "For parents and carers",
+        "note": "Understanding and supporting your child now, with or without a diagnosis.",
+        "ids": [
+          "uniquely-human",
+          "your-child-is-not-broken",
+          "the-explosive-child",
+          "taking-charge-of-adhd",
+          "smart-but-scattered"
+        ]
+      },
+      {
+        "heading": "For adults",
+        "note": "For adults who think they may be autistic or have ADHD.",
+        "ids": [
+          "unmasking-autism",
+          "taking-charge-of-adult-adhd",
+          "adhd-2-0",
+          "girl-unmasked",
+          "adhd-girls-to-women"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-long",
+        "heading": "How long are the waits?",
+        "html": "<p>Waiting lists for NHS autism and ADHD assessments are very long in most of the UK. In England, about <strong>270,700 people</strong> had an open referral for suspected autism in March 2026, and around <strong>nine in ten</strong> had been waiting longer than 13 weeks. NICE guidance says an autism assessment should start within 3 months of referral. Waits for ADHD assessment are often as long or longer, especially for adults.</p><p>Waits vary a lot between areas. Your GP, the service you were referred to, or your local Integrated Care Board (ICB) website can usually tell you the current wait. It is fine to ask.</p><figure class=\"illus\"><img src=\"/images/illustrations/waiting-help-now.svg\" alt=\"A long path leads to a door marked Assessment. Before the door are signs for school support, benefits, work and college adjustments, and strategies at home, all available now.\" width=\"480\" height=\"300\" loading=\"lazy\"><figcaption>Much of the help that matters does not need a diagnosis first.</figcaption></figure><p>A long wait is frustrating, but it does not mean you have to wait for help. Most support in the UK is based on <strong>needs</strong>, not on a diagnosis.</p>"
+      },
+      {
+        "id": "right-to-choose",
+        "heading": "NHS Right to Choose (England)",
+        "html": "<p>In England, NHS patients have a legal right to choose which provider they see for their first outpatient appointment. This includes autism and ADHD assessments. Some NHS-funded providers have much shorter waits than local services, and many assess online.</p><ul><li><strong>How to ask:</strong> see your GP and say you would like to use Right to Choose for the assessment. The GP needs to agree that the referral is clinically appropriate. For a child, talk to the school or another professional who knows them first, as their information often helps.</li><li><strong>Ages:</strong> autism referrals can be made at any age. ADHD assessments are usually from about age 5.</li><li><strong>Check before you choose:</strong> the provider must have an NHS contract in England. Ask whether they offer follow-up and medication, or whether that comes back to your local services. Some only assess online.</li><li><strong>If you are already on a list:</strong> you cannot usually be referred twice for the same condition at the same time. Ask your GP how a switch would work in your area.</li></ul><p>Right to Choose does not apply in Scotland, Wales or Northern Ireland. There, ask your GP or local service about waiting times and any other options.</p>"
+      },
+      {
+        "id": "school",
+        "heading": "Support at school without a diagnosis",
+        "html": "<p>Schools must support children's needs whether or not they have a diagnosis. Under the SEND Code of Practice (England), a child who needs more help than most children of the same age can get <strong>SEN support</strong>, with a plan that is reviewed regularly.</p><ul><li>Ask to meet the class teacher and the SENCO (special educational needs coordinator). Describe what you see at home and ask what they see at school.</li><li>Ask what can be put in place now: a quiet space, movement breaks, visual timetables, help with organising, changes to uniform or seating, or extra time.</li><li>Ask for a written SEN support plan with targets and a review date.</li></ul><p>If your child's needs are greater, you can ask the local council for an <strong>Education, Health and Care (EHC) needs assessment</strong>. You do not need a diagnosis or the school's permission. Parents, schools and professionals can ask, and young people aged 16 to 25 can ask themselves. The council must decide within 6 weeks whether to assess, and the whole process to a final plan should take no more than 20 weeks. The charity IPSEA has free template letters.</p><p>In Wales the system uses Individual Development Plans (IDPs), in Scotland Additional Support for Learning, and in Northern Ireland the SEN Code of Practice. The same idea applies: support should follow the child's needs.</p>"
+      },
+      {
+        "id": "money",
+        "heading": "Benefits and money",
+        "html": "<p>You do not need a diagnosis to claim disability benefits. What matters is the extra help a person needs because of their difficulties.</p><ul><li><strong>Disability Living Allowance (DLA) for children under 16:</strong> based on whether your child needs much more care or supervision than other children of the same age. It is not means-tested. Many families of autistic children and children with ADHD qualify. Keep a diary of a typical day and night before you fill in the form.</li><li><strong>Personal Independence Payment (PIP):</strong> for ages 16 and over, based on how your difficulties affect daily living and getting around.</li><li><strong>Carer's Allowance:</strong> may be possible if you care for someone who gets the middle or higher rate of DLA care, or the daily living part of PIP.</li></ul><p>Charities such as Contact and Citizens Advice give free help with forms. In Scotland, Child Disability Payment and Adult Disability Payment replace DLA and PIP.</p>"
+      },
+      {
+        "id": "work-college",
+        "heading": "At work, college and university",
+        "html": "<p>Under the Equality Act 2010, a person can be disabled if they have a condition that has a substantial and long-term effect on daily life. A formal diagnosis is not required. Employers, colleges and universities must make <strong>reasonable adjustments</strong>.</p><ul><li>At work, ask for changes such as written instructions, a quieter desk, noise-cancelling headphones, flexible hours or regular check-ins.</li><li><strong>Access to Work</strong> is a government grant that can pay for support at work, such as coaching or equipment. You can apply without a diagnosis.</li><li>Colleges and universities have disability or neurodiversity teams who can often help before a diagnosis. University students in England can apply for Disabled Students' Allowance, which usually asks for evidence from a professional.</li></ul>"
+      },
+      {
+        "id": "prepare",
+        "heading": "Get ready for the assessment",
+        "html": "<p>Good notes make the assessment easier and more accurate. Start a folder (paper or on your phone) and add to it while you wait.</p><ul><li><strong>Examples:</strong> write down specific things that happen, with dates. What happened before, during and after. Include strengths and interests too.</li><li><strong>Early years:</strong> for autism and ADHD, assessors ask about early childhood. Look for baby books, nursery reports and old school reports, and ask relatives what they remember.</li><li><strong>Reports:</strong> keep copies of letters from school, speech and language therapy, occupational therapy, CAMHS or your GP.</li><li><strong>Questionnaires:</strong> fill in any forms from the service fully and return them quickly. A missing form can delay the appointment.</li><li><strong>Questions:</strong> write down what you want to ask, such as what happens after, and what support is available.</li></ul><p>Teachers, partners or close friends who know the person well can also write down what they notice.</p>"
+      },
+      {
+        "id": "while-you-wait",
+        "heading": "Help yourself and your family now",
+        "html": "<p>You can start using the strategies that help autistic people and people with ADHD now. They do no harm if the outcome is different, and they can make daily life calmer.</p><ul><li>Learn what overwhelms and what calms. Our guides on <a href=\"/families/meltdowns-and-neurodivergence/\">meltdowns</a>, <a href=\"/families/five-senses-autism-adhd/\">the senses</a> and <a href=\"/families/executive-functioning-adhd/\">executive functioning</a> include free worksheets.</li><li>Use routines, visual timetables and warnings before changes.</li><li>Look for your local Parent Carer Forum and your council's Local Offer website. Many run workshops and support groups that do not ask for a diagnosis.</li><li>Charities such as the National Autistic Society, ADHD UK, ADHD Foundation, Contact and Ambitious about Autism have helplines and online guides.</li><li>Look after yourself too. Waiting is stressful. Talk to your GP if you or your child is struggling with mood, sleep or anxiety, as help for those does not need to wait.</li></ul>"
+      },
+      {
+        "id": "private",
+        "heading": "Thinking about a private assessment?",
+        "html": "<p>Some families and adults pay for a private assessment. Before you do, check:</p><ul><li>that the assessment follows NICE guidance and is carried out by qualified professionals (for example, an autism assessment by a team, and an ADHD assessment by a psychiatrist or specialist nurse);</li><li>whether your GP, school and local council will accept the report. Most do if it meets NICE standards, but ask first;</li><li>for ADHD, whether your GP will agree to a <strong>shared care</strong> arrangement to prescribe medicine afterwards. If not, you may have to pay for private prescriptions;</li><li>the full cost, including any follow-up.</li></ul><p>Do not take yourself or your child off the NHS waiting list until you are sure the private route meets your needs.</p>"
+      },
+      {
+        "id": "urgent",
+        "heading": "If things get urgent",
+        "html": "<p>If you are worried about someone's safety, do not wait for the assessment. Call 999 in an emergency, or NHS 111 (option 2 for mental health in England) for urgent advice. Tell your GP if things get worse while you wait, as they can sometimes ask for an assessment to be moved forward.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society (May 2026). Our response to autism assessment waiting times",
+        "url": "https://www.autism.org.uk/what-we-do/news/our-response-to-autism-assessment-waiting-times"
+      },
+      {
+        "title": "NHS England Digital. Autism statistics",
+        "url": "https://digital.nhs.uk/data-and-information/publications/statistical/autism-statistics"
+      },
+      {
+        "title": "NICE (2011, updated 2017). Autism spectrum disorder in under 19s: recognition, referral and diagnosis (CG128)",
+        "url": "https://www.nice.org.uk/guidance/cg128"
+      },
+      {
+        "title": "NICE (2018, updated 2019). ADHD: diagnosis and management (NG87)",
+        "url": "https://www.nice.org.uk/guidance/ng87"
+      },
+      {
+        "title": "NHS Cheshire and Merseyside. Right to Choose neurodevelopmental assessments: information for families",
+        "url": "https://www.cheshireandmerseyside.nhs.uk/your-health/neurodevelopment-pathway/right-to-choose/families/"
+      },
+      {
+        "title": "Department for Education. SEND Code of Practice: 0 to 25 years",
+        "url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25"
+      },
+      {
+        "title": "Ambitious about Autism. Support at school: SEN support and EHC plans",
+        "url": "https://www.ambitiousaboutautism.org.uk/understanding-autism/education/support-at-school-and-ehc-plans"
+      },
+      {
+        "title": "IPSEA. Requesting an EHC needs assessment",
+        "url": "https://www.ipsea.org.uk/requesting-an-ehc-needs-assessment"
+      },
+      {
+        "title": "Citizens Advice. Check if you can get DLA for your child",
+        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/disability-living-allowance/before-you-claim-dla/check-if-you-can-get-dla/"
+      },
+      {
+        "title": "Contact. Busting myths about Disability Living Allowance eligibility",
+        "url": "https://contact.org.uk/news-and-blogs/busting-myths-about-disability-living-allowance-eligibility/"
+      },
+      {
+        "title": "GOV.UK. Access to Work: get support if you have a disability or health condition",
+        "url": "https://www.gov.uk/access-to-work"
+      },
+      {
+        "title": "GOV.UK. Definition of disability under the Equality Act 2010",
+        "url": "https://www.gov.uk/definition-of-disability-under-equality-act-2010"
+      }
+    ],
+    "related": [
+      "meltdowns-and-neurodivergence",
+      "inattentive-adhd",
+      "executive-functioning-adhd",
+      "five-senses-autism-adhd"
+    ],
+    "faq": [
+      {
+        "q": "Can my child get help at school without a diagnosis?",
+        "a": "Yes. Schools must support needs whether or not there is a diagnosis. Ask the SENCO about SEN support. You can also ask the council for an EHC needs assessment without a diagnosis."
+      },
+      {
+        "q": "What is Right to Choose for autism and ADHD?",
+        "a": "In England, NHS patients can choose an NHS-funded provider for their first outpatient appointment, including autism and ADHD assessments. Ask your GP to refer you. It does not apply in Scotland, Wales or Northern Ireland."
+      },
+      {
+        "q": "Can I claim DLA before my child is diagnosed?",
+        "a": "Yes. DLA depends on whether your child needs much more care or supervision than other children of the same age, not on a diagnosis. Keeping a diary of a typical day helps with the form."
+      },
+      {
+        "q": "How can I prepare for an autism or ADHD assessment?",
+        "a": "Keep dated examples of what you notice, collect early childhood information and school reports, return any questionnaires quickly, and write down your questions."
+      },
+      {
+        "q": "Should I go private to avoid the wait?",
+        "a": "It can be quicker, but check the assessment follows NICE guidance, that your GP and school will accept the report, and for ADHD whether your GP will agree to shared care for medicine. Stay on the NHS list until you are sure."
+      }
+    ]
+  },
+  {
     "id": "emotions-autism-adhd",
     "parent": "families",
     "group": "emotions",
@@ -1430,7 +1603,7 @@
       "emotions-autism-adhd",
       "five-senses-autism-adhd",
       "movement-and-body-senses",
-      "executive-functioning-adhd"
+      "waiting-for-an-assessment"
     ],
     "faq": [
       {
@@ -2605,7 +2778,7 @@
       "combined-adhd",
       "hyperactive-impulsive-adhd",
       "executive-functioning-adhd",
-      "adhd-and-sleep"
+      "waiting-for-an-assessment"
     ],
     "faq": [
       {
@@ -2877,7 +3050,7 @@
       "inattentive-adhd",
       "hyperactive-impulsive-adhd",
       "executive-functioning-adhd",
-      "adhd-and-sleep"
+      "waiting-for-an-assessment"
     ]
   },
   {
