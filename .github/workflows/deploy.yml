@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths: ["site/**", "deploy/**", "scripts/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
+  # Daily rebuild at 06:00 UTC: ended free Featured offers show as Basic, and owners get their reminder emails
+  schedule:
+    - cron: "0 6 * * *"
 
 concurrency:
   group: deploy
@@ -105,6 +108,10 @@ jobs:
             echo "::error::The new .htaccess rules caused a server error, so the previous rules were restored"
             exit 1
           fi
+
+      - name: Send directory reminder emails (free Featured offers ending)
+        if: steps.check.outputs.ready == 'true'
+        run: curl -sS --max-time 60 "https://www.neurodivergentresources.co.uk/notify.php?ci=$GITHUB_RUN_ID" || echo "::warning::Reminder emails could not be triggered"
 
       - name: Check the live site
         if: steps.check.outputs.ready == 'true'
