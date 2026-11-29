@@ -3,13 +3,23 @@ name: Find cover candidates
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   find:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/find_cover_candidates.py
+      - run: |
+          if [ -f scripts/cover_check.json ]; then python3 scripts/check_isbn_covers.py; else python3 scripts/find_cover_candidates.py; fi
       - uses: actions/upload-artifact@v4
         with:
           name: cover-candidates
           path: cover-candidates/
+      - name: Save candidates to this branch (not on main)
+        if: github.ref != 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f cover-candidates && git commit -m "Cover candidates for checking" && git push || true
