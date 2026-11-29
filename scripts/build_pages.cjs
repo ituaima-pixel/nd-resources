@@ -66,7 +66,7 @@ const pages = [
   {
     url: "/", title: "ND Resources: autism and ADHD books and resources (UK)",
     description: "Clear, calm resources and recommended books about autism and ADHD for neurodivergent people, families and professionals in the UK.",
-    ld: [{ "@context": "https://schema.org", "@graph": [ORG, { "@type": "WebSite", "@id": ORIGIN + "/#site", name: SITE_NAME, url: ORIGIN + "/", inLanguage: "en-GB", publisher: { "@id": ORIGIN + "/#org" } }] }],
+    ld: [{ "@context": "https://schema.org", "@graph": [ORG, { "@type": "WebSite", "@id": ORIGIN + "/#site", name: SITE_NAME, url: ORIGIN + "/", inLanguage: "en-GB", publisher: { "@id": ORIGIN + "/#org" }, potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: ORIGIN + "/search/?q={search_term_string}" }, "query-input": "required name=search_term_string" } }] }],
   },
   {
     url: "/shop/", title: "Autism, ADHD, OCD and Tourette books | ND Resources",
@@ -90,6 +90,11 @@ const pages = [
     url: "/professionals/", title: "Autism and ADHD resources for UK professionals | ND Resources",
     description: "UK-focused guidance, neuro-affirming practice principles and recommended books for teachers, SENCOs, clinicians, therapists and support workers.",
     ld: [crumbs([["Home", "/"], ["For professionals", "/professionals/"]])],
+  },
+  {
+    url: "/search/", title: "Search | ND Resources", noindex: true,
+    description: "Search every guide, recommended book and free link on ND Resources.",
+    ld: [crumbs([["Home", "/"], ["Search", "/search/"]])],
   },
   {
     url: "/about/", title: "About ND Resources",
@@ -131,6 +136,7 @@ const pages = [
 function headTags(pg) {
   const canonical = ORIGIN + pg.url;
   return [
+    pg.noindex ? `<meta name="robots" content="noindex, follow">` : "",
     `<link rel="canonical" href="${esc(canonical)}">`,
     `<meta property="og:site_name" content="${SITE_NAME}">`,
     `<meta property="og:locale" content="en_GB">`,
@@ -212,7 +218,7 @@ function serve() {
 
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    pages.map((pg) => `  <url><loc>${esc(ORIGIN + pg.url)}</loc></url>`).join("\n") + "\n</urlset>\n");
+    pages.filter((pg) => !pg.noindex).map((pg) => `  <url><loc>${esc(ORIGIN + pg.url)}</loc></url>`).join("\n") + "\n</urlset>\n");
   fs.writeFileSync(path.join(OUT, "robots.txt"),
     "User-agent: *\nAllow: /\nDisallow: /old-wordpress/\n\nSitemap: " + ORIGIN + "/sitemap.xml\n");
 

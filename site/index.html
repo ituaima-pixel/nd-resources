@@ -28,6 +28,7 @@
   --ochre: #b9852c;
   --ochre-soft: #f3e6c9;
   --notice: #fbf1d9;
+  --tint-teal: #dcebe9; --tint-ochre: #f3e6c9; --tint-brown: #ecdfd5;
   --cover-teal: #2c6a66;
   --cover-mustard: #c7923a;
   --cover-brown: #6b4a36;
@@ -40,14 +41,14 @@
   :root:not([data-theme="light"]) {
     --bg: #171c1f; --surface: #1f262a; --sunk: #12171a; --ink: #e9ece8; --muted: #a7b2b5;
     --line: #33403f; --accent: #7cc2bc; --accent-ink: #0f1a19; --ochre: #e2b45f; --ochre-soft: #3a3120;
-    --notice: #2f2a1c; --cover-teal: #2b5c59; --cover-mustard: #8f6a2b; --cover-brown: #5a4032;
+    --notice: #2f2a1c; --tint-teal: #1d3533; --tint-ochre: #3a3120; --tint-brown: #35291f; --cover-teal: #2b5c59; --cover-mustard: #8f6a2b; --cover-brown: #5a4032;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #171c1f; --surface: #1f262a; --sunk: #12171a; --ink: #e9ece8; --muted: #a7b2b5;
   --line: #33403f; --accent: #7cc2bc; --accent-ink: #0f1a19; --ochre: #e2b45f; --ochre-soft: #3a3120;
-  --notice: #2f2a1c; --cover-teal: #2b5c59; --cover-mustard: #8f6a2b; --cover-brown: #5a4032;
+  --notice: #2f2a1c; --tint-teal: #1d3533; --tint-ochre: #3a3120; --tint-brown: #35291f; --cover-teal: #2b5c59; --cover-mustard: #8f6a2b; --cover-brown: #5a4032;
   color-scheme: dark;
 }
 html.size-large { --step: 1.15; }
@@ -120,6 +121,94 @@ section + section { margin-top: 3.5rem; }
 .door-icon { width: 40px; height: 40px; }
 .promise { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; border-top: 1px solid var(--line); padding-top: 1.75rem; }
 .promise h3 { font-size: calc(1rem * var(--step)); margin-bottom: .3rem; }
+[id] { scroll-margin-top: 5.5rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Home: hero with search, three routes, featured guides, book categories */
+.home > section + section { margin-top: 3.5rem; }
+.home-hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.25rem, 4vw, 2.5rem); }
+.home-hero h1 { font-size: calc(2.2rem * var(--step)); }
+.home-hero .lede { font-size: calc(1.15rem * var(--step)); color: var(--muted); }
+.home-hero .hero-text { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+.hero-art { margin: 2.5rem 0 0; }
+.hero-art img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
+.sec-head p { flex-basis: 100%; }
+.routes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.route { display: grid; grid-template-rows: auto auto 1fr auto; gap: .75rem; background: var(--surface); border: 1px solid var(--line); border-top: 6px solid var(--band, var(--accent)); border-radius: var(--radius); padding: 1.3rem 1.3rem 1.2rem; }
+.route.ochre { --band: var(--cover-mustard); } .route.brown { --band: var(--cover-brown); }
+.route-top { display: flex; gap: .85rem; align-items: center; }
+.route-icon { width: 52px; height: 52px; flex: none; border-radius: 50%; background: var(--sunk); display: grid; place-items: center; }
+.route-icon svg { width: 30px; height: 30px; }
+.route h3 a { color: var(--ink); text-decoration: none; }
+.route h3 a:hover { color: var(--accent); text-decoration: underline; }
+.route-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .1rem; align-content: start; }
+.route-links .sub { font-family: var(--font-display); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: .6rem; }
+.route-links .sub:first-child { margin-top: 0; }
+.route-links a { display: flex; gap: .5rem; align-items: baseline; padding: .3rem 0; text-decoration: none; }
+.route-links a::before { content: "\203A"; font-weight: 700; color: var(--muted); }
+.route-links a:hover span { text-decoration: underline; }
+.route-links .count { margin-left: auto; font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.route .btn { justify-self: start; }
+.gcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.gcard { display: grid; grid-template-rows: auto 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--ink); }
+.gcard:hover { border-color: var(--accent); }
+.gcard:hover h3 { color: var(--accent); text-decoration: underline; }
+.gcard img { display: block; width: 100%; aspect-ratio: 5 / 3; object-fit: contain; background: var(--sunk); }
+.gcard-body { display: grid; gap: .45rem; padding: 1rem 1.1rem 1.2rem; align-content: start; }
+.gcard .go { font-family: var(--font-display); color: var(--accent); font-size: .95rem; }
+.cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .75rem; list-style: none; margin: 0; padding: 0; }
+.cat { display: flex; align-items: center; gap: .85rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .85rem 1rem; text-decoration: none; color: var(--ink); height: 100%; }
+.cat:hover { border-color: var(--accent); }
+.cat:hover strong { color: var(--accent); text-decoration: underline; }
+.cat-icon { width: 44px; height: 44px; flex: none; border-radius: 12px; display: grid; place-items: center; background: var(--tile, var(--sunk)); }
+.cat-icon svg { width: 26px; height: 26px; }
+.cat span.n { display: block; font-size: .85rem; color: var(--muted); }
+.help-strip { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: center; border-left: 4px solid var(--ochre); background: var(--ochre-soft); border-radius: 0 var(--radius) var(--radius) 0; padding: 1rem 1.2rem; }
+.help-strip svg { width: 36px; height: 36px; }
+
+/* Site search */
+.site-search { display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+.site-search label { font-family: var(--font-display); font-weight: 500; }
+.search-row { display: flex; gap: .5rem; }
+.search-row input { flex: 1; min-width: 0; font: inherit; font-size: calc(1.05rem * var(--step)); padding: .75rem .9rem .75rem 2.6rem; border: 2px solid var(--muted); border-radius: 10px; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2355626a' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat .8rem center / 1.2rem; color: var(--ink); }
+.search-row input:focus-visible { border-color: var(--accent); }
+.search-row input::-webkit-search-cancel-button { cursor: pointer; }
+.search-row .btn { padding-inline: 1.3rem; }
+.search-hints { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; font-size: .9rem; }
+.search-hints .muted { margin-right: .2rem; }
+.chip { font: inherit; font-size: .88rem; background: var(--sunk); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: .25rem .75rem; cursor: pointer; }
+.chip:hover { border-color: var(--accent); }
+.search-status { font-size: .9rem; color: var(--muted); min-height: 1.4em; }
+.search-results { display: grid; gap: 1.1rem; }
+.search-results:empty { display: none; }
+.sr-group .sr-h { font-size: calc(.95rem * var(--step)); margin-bottom: .35rem; color: var(--muted); }
+.sr-list { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--line); }
+.sr-list li { border-bottom: 1px solid var(--line); }
+.sr-list a { display: grid; grid-template-columns: auto 1fr; gap: .15rem .8rem; align-items: center; padding: .6rem .25rem; text-decoration: none; color: var(--ink); }
+.sr-list a:hover .t { color: var(--accent); text-decoration: underline; }
+.sr-list .t { font-weight: 700; color: var(--accent); }
+.sr-list .s { grid-column: 2; font-size: .88rem; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sr-list .thumb { grid-row: span 2; width: 34px; height: 50px; border-radius: 3px; background: var(--sunk); overflow: hidden; display: grid; place-items: center; }
+.sr-list .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.sr-list .thumb svg { width: 22px; height: 22px; }
+.sr-more { font: inherit; font-family: var(--font-display); font-size: .92rem; background: none; border: 0; color: var(--accent); text-decoration: underline; cursor: pointer; padding: .4rem 0; }
+.home-hero .search-results { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; max-height: 26rem; overflow-y: auto; }
+.search-panel { background: var(--sunk); border-bottom: 1px solid var(--line); }
+.search-panel .wrap { padding-block: 1rem 1.25rem; max-width: 760px; }
+.search-panel .search-results { margin-top: .75rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; max-height: 60vh; overflow-y: auto; }
+.search-btn { display: inline-flex; align-items: center; gap: .4rem; }
+.search-btn svg { width: 1rem; height: 1rem; }
+@media (max-width: 900px) { .routes { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr); }
+  .comfort-btn { padding: .35rem .6rem; font-size: .85rem; }
+  .hide-sm { display: none; }
+  .brand { font-size: .98rem; }
+  .hero-art { max-width: 420px; margin-top: 0; }
+  .home-hero h1 { font-size: calc(1.7rem * var(--step)); }
+  .search-row .btn { padding-inline: 1rem; }
+}
 
 /* Products */
 .shop-head { display: grid; gap: 1rem; margin-bottom: 1.5rem; }
@@ -276,9 +365,14 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         <li><a href="/about/" data-nav="about">About</a></li>
       </ul>
     </nav>
-    <button class="comfort-btn" id="comfort-toggle" aria-expanded="false" aria-controls="comfort">Comfort settings</button>
+    <button class="comfort-btn search-btn" id="search-toggle" aria-expanded="false" aria-controls="search-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Search</button>
+    <button class="comfort-btn" id="comfort-toggle" aria-expanded="false" aria-controls="comfort">Comfort<span class="hide-sm"> settings</span></button>
   </div>
 </header>
+
+<div class="search-panel" id="search-panel" hidden>
+  <div class="wrap" id="search-panel-inner"></div>
+</div>
 
 <div class="comfort" id="comfort" hidden>
   <div class="wrap">
@@ -308,6 +402,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       <li><a href="/families/">For you and your family</a></li>
       <li><a href="/professionals/">For professionals</a></li>
       <li><a href="/about/">About</a></li>
+      <li><a href="/search/">Search</a></li>
     </ul>
   </div>
 </footer>
@@ -405,16 +500,48 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 
   var pages = {
     home: function () {
-      var feat = products.length;
-      return '<section class="hero"><span class="label">Autism and ADHD</span><h1>Clear, calm resources for neurodivergent people, families and the professionals who support them</h1>' +
-        '<p class="lede">Downloadable books and printables, plus free links to trusted information. Everything is written in plain language and designed to be easy on the senses.</p></section>' +
-        '<section aria-labelledby="doors-h"><h2 id="doors-h" class="label" style="margin-bottom:1rem">Where would you like to go?</h2><div class="doors">' +
-          door("shop", "Shop", "Books, printables and guides to download straight away.", "Browse the shop", '<rect x="6" y="10" width="28" height="24" rx="3" fill="none" stroke="var(--accent)" stroke-width="2.5"/><path d="M13 14V9a7 7 0 0 1 14 0v5" fill="none" stroke="var(--accent)" stroke-width="2.5"/>') +
-          door("families", "For you and your family", "For people who are autistic or have ADHD, and the people close to them.", "See resources", '<circle cx="14" cy="13" r="5" fill="none" stroke="var(--accent)" stroke-width="2.5"/><circle cx="28" cy="16" r="4" fill="none" stroke="var(--accent)" stroke-width="2.5"/><path d="M5 34c1-7 5-10 9-10s8 3 9 10M22 34c1-5 3-8 6-8s5 3 6 8" fill="none" stroke="var(--accent)" stroke-width="2.5"/>') +
-          door("professionals", "For professionals", "Guidance and tools for teachers, clinicians and support workers.", "See resources", '<rect x="7" y="6" width="26" height="30" rx="3" fill="none" stroke="var(--accent)" stroke-width="2.5"/><path d="M13 15h14M13 21h14M13 27h9" stroke="var(--accent)" stroke-width="2.5"/>') +
+      var famGuides = guides.filter(function (g) { return g.parent === "families" && !g.hub; });
+      var proGroup = function (grp) { return guides.filter(function (g) { return g.parent === "professionals" && !g.hub && (g.group || "") === grp; }); };
+      var cats = SHOP_LIST.map(function (c) { return { id: c[0], name: c[1], icon: c[2], tint: c[3], n: productsFor(c[0]).length }; }).filter(function (c) { return c.n; });
+      var gl = function (g, short) { return '<li><a href="' + guideUrl(g) + '"><span>' + esc(short || g.navTitle || g.title) + '</span></a></li>'; };
+      var shortT = { "autism-assessors": "Becoming an autism assessor", "adhd-assessors": "Becoming an ADHD assessor", "non-medical-prescriber": "Becoming a non-medical prescriber", "anxiety-and-neurodivergence": "Anxiety", "ocd-and-neurodivergence": "OCD", "tics-and-neurodivergence": "Tics and Tourette syndrome", "emotions-autism-adhd": "Understanding emotions", "meltdowns-and-neurodivergence": "Meltdowns", "double-empathy-problem": "The double empathy problem" };
+      var proSubs = [["Career guides", ""], ["Assessment and screening tools", "assessment"], ["Co-occurring conditions", "co-occurring"]];
+      var featured = ["emotions-autism-adhd", "meltdowns-and-neurodivergence", "double-empathy-problem"].map(function (id) { return guides.filter(function (g) { return g.id === id; })[0]; }).filter(Boolean);
+      var art = { "emotions-autism-adhd": "emotions-body-clues", "meltdowns-and-neurodivergence": "stress-bucket", "double-empathy-problem": "double-empathy-bridge" };
+      return '<div class="home">' +
+        '<section class="home-hero" aria-labelledby="hero-h"><div class="hero-text"><span class="label">Autism, ADHD and neurodivergence</span>' +
+          '<h1 id="hero-h">Clear, calm help for neurodivergent people, families and professionals</h1>' +
+          '<p class="lede">Plain-language guides, free trusted links and recommended books, all in one place.</p>' +
+          searchBox("home", "", true) + '</div>' +
+          '<figure class="hero-art"><img src="/images/illustrations/home-signpost.svg" alt="" width="480" height="360"></figure></section>' +
+        '<section aria-labelledby="routes-h"><div class="sec-head"><h2 id="routes-h">Where would you like to start?</h2></div><div class="routes">' +
+          '<div class="route"><div class="route-top"><span class="route-icon">' + ICON.family + '</span><h3><a href="/families/">For you and your family</a></h3></div>' +
+            '<p class="muted">For autistic and ADHD people, and the people who love and support them.</p>' +
+            '<ul class="route-links"><li class="sub">Guides</li>' + famGuides.map(function (g) { return gl(g, shortT[g.id]); }).join("") +
+            '<li class="sub">Free help</li><li><a href="/families/#free-links"><span>Trusted UK links and support</span></a></li></ul>' +
+            '<a class="btn btn-alt" href="/families/">All family help</a></div>' +
+          '<div class="route ochre"><div class="route-top"><span class="route-icon">' + ICON.professionals + '</span><h3><a href="/professionals/">For professionals</a></h3></div>' +
+            '<p class="muted">For clinicians, assessors, prescribers, teachers and support workers.</p>' +
+            '<ul class="route-links">' + proSubs.map(function (sub) { var gs = proGroup(sub[1]); return gs.length ? '<li class="sub">' + sub[0] + '</li>' + gs.map(function (g) { return gl(g, shortT[g.id]); }).join("") : ""; }).join("") + '</ul>' +
+            '<a class="btn btn-alt" href="/professionals/">All for professionals</a></div>' +
+          '<div class="route brown"><div class="route-top"><span class="route-icon">' + ICON.shop + '</span><h3><a href="/shop/">Book shop</a></h3></div>' +
+            '<p class="muted">' + products.filter(isBook).length + ' books we recommend, sorted by who they are for. Links go to Amazon UK.</p>' +
+            '<ul class="route-links">' + cats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") + '</ul>' +
+            '<a class="btn btn-alt" href="/shop/">Browse all books</a></div>' +
         '</div></section>' +
-        (feat ? '<section aria-labelledby="feat-h"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:1rem"><h2 id="feat-h">From the shop</h2><a href="/shop/">See everything</a></div><div class="grid">' + products.slice(0, 3).map(card).join("") + '</div></section>' : "") +
-        '<section class="promise" aria-label="How this site is designed"><div><h3>Plain language</h3><p class="muted">Short sentences, literal words and no jargon.</p></div><div><h3>Easy on the senses</h3><p class="muted">No pop-ups, autoplay or flashing. Change text size and colours in Comfort settings.</p></div><div><h3>Instant downloads</h3><p class="muted">Pay once and get your file by email straight away.</p></div></section>';
+        (featured.length ? '<section aria-labelledby="feat-h"><div class="sec-head"><h2 id="feat-h">Popular guides</h2><a href="/families/">All family guides</a></div><div class="gcards">' + featured.map(function (g) {
+          return '<a class="gcard" href="' + guideUrl(g) + '"><img src="/images/illustrations/' + art[g.id] + '.svg" alt="" loading="lazy" width="400" height="240"><div class="gcard-body"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(clip(g.lede, 140)) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></div></a>';
+        }).join("") + '</div></section>' : "") +
+        (cats.length ? '<section aria-labelledby="cats-h"><div class="sec-head"><h2 id="cats-h">Find a book</h2><a href="/shop/">See all books</a><p class="muted">Choose who the book is for, or a topic.</p></div><ul class="cats">' + cats.map(function (c) {
+          return '<li><a class="cat" href="/shop/' + c.id + '/"><span class="cat-icon" style="--tile:var(--tint-' + c.tint + ')">' + ICON[c.icon] + '</span><span><strong>' + esc(c.name) + '</strong><span class="n">' + c.n + ' book' + (c.n === 1 ? "" : "s") + '</span></span></a></li>';
+        }).join("") + '</ul></section>' : "") +
+        '<section class="help-strip" aria-labelledby="help-h">' + ICON.help + '<div><h2 id="help-h" style="font-size:calc(1.1rem * var(--step))">Need help now?</h2><p>In an emergency call 999. For emotional support at any time, call Samaritans free on <strong>116 123</strong>.</p></div></section>' +
+        '<section class="promise" aria-label="How this site is designed"><div><h3>Plain language</h3><p class="muted">Short sentences, literal words and no jargon.</p></div><div><h3>Easy on the senses</h3><p class="muted">No pop-ups, autoplay or flashing. Change text size and colours in Comfort settings.</p></div><div><h3>Trusted sources</h3><p class="muted">Guides are checked against UK guidance and link to where the information comes from.</p></div></section>' +
+        '</div>';
+    },
+    search: function () {
+      var q = ""; try { q = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
+      return '<div class="res-intro"><span class="label">Search</span><h1>Search the site</h1><p class="muted prose">Search every guide, book and free link on ND Resources.</p></div><div style="max-width:760px">' + searchBox("page", q, true) + '</div>';
     },
     shop: function () {
       var base = filter === "all" ? products : productsFor(filter);
@@ -438,7 +565,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         [["emotions-h", "Emotions", "emotions"]].map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
-        '<div class="two-col"><div>' + r.map(function (g) { return '<section class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</section>'; }).join("") + '</div>' +
+        '<h2 id="free-links" class="sr-only">Free trusted links</h2><div class="two-col"><div>' + r.map(function (g) { return '<section class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</section>'; }).join("") + '</div>' +
         '<aside class="aside" aria-label="Help now and downloads"><div class="urgent"><h3>Need help now?</h3><p>In an emergency call 999. For emotional support any time, call Samaritans free on <strong>116 123</strong>.</p></div>' +
         (prods.length ? '<h3>Books for families</h3>' + prods.map(function (p) { return '<a href="/books/' + esc(p.id) + '/">' + esc(p.title) + '</a>'; }).join("<br>") + '<a href="/shop/">Visit the shop</a>' : "") + '</aside></div>';
     },
@@ -523,6 +650,119 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '</div></div>';
     }
   };
+
+  // Home page icons (original, drawn in brand colours)
+  function ic(body) { return '<svg viewBox="0 0 32 32" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + '</svg>'; }
+  var ICON = {
+    family: ic('<circle cx="11" cy="10" r="4"/><circle cx="22.5" cy="13" r="3"/><path d="M4 27c.8-6 3.6-9 7-9s6.2 3 7 9M18 27c.6-4 2.3-6.5 4.5-6.5S26.4 23 27 27"/>'),
+    professionals: ic('<rect x="7" y="5" width="18" height="23" rx="3"/><path d="M12 5V3.5h8V5M11.5 13h9M11.5 18h9M11.5 23h5"/>'),
+    shop: ic('<path d="M4 8c4-2 8-2 12 1 4-3 8-3 12-1v18c-4-2-8-2-12 1-4-3-8-3-12-1z"/><path d="M16 9v18"/>'),
+    parents: ic('<circle cx="11" cy="8" r="3.5"/><circle cx="22" cy="14" r="2.6"/><path d="M5 28c.5-7 3-11 6-11s5.5 4 6 11M17.5 28c.4-4.5 2-7 4.5-7s4.1 2.5 4.5 7"/><path d="M15 19.5l4-1"/>'),
+    adults: ic('<circle cx="16" cy="9" r="4.5"/><path d="M7 28c1-7 4.5-11 9-11s8 4 9 11"/>'),
+    children: ic('<circle cx="14" cy="12" r="3.5"/><path d="M8 28c.6-5.5 3-9 6-9s5.4 3.5 6 9"/><path d="M24 6l1.2 2.6 2.8.3-2.1 1.9.6 2.8L24 12.2l-2.5 1.4.6-2.8L20 8.9l2.8-.3z"/>'),
+    professionals2: ic('<rect x="7" y="5" width="18" height="23" rx="3"/><path d="M12 5V3.5h8V5M11.5 13h9M11.5 18h9M11.5 23h5"/>'),
+    prescribing: ic('<rect x="5" y="11" width="22" height="10" rx="5" transform="rotate(-35 16 16)"/><path d="M13 11.5l6 9"/>'),
+    ocd: ic('<path d="M25 13a9.5 9.5 0 0 0-17.5-2.5M7 19a9.5 9.5 0 0 0 17.5 2.5"/><path d="M7 5v6h6M25 27v-6h-6"/>'),
+    tics: ic('<path d="M3 17h5l3-8 4 15 4-12 3 5h7"/>'),
+    pda: ic('<circle cx="16" cy="16" r="11"/><path d="M9 17c2.5-3 4.5-3 7 0s4.5 3 7 0"/>'),
+    help: ic('<circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="4.5"/><path d="M8.2 8.2l4.6 4.6M23.8 8.2l-4.6 4.6M8.2 23.8l4.6-4.6M23.8 23.8l-4.6-4.6"/>'),
+    guide: ic('<path d="M8 4h12l5 5v19H8z"/><path d="M20 4v5h5M12 15h9M12 20h9"/>'),
+    link: ic('<path d="M14 18a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M18 14a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l1.5-1.5"/>')
+  };
+  var SHOP_LIST = [["parents", "Parents and carers", "parents", "teal"], ["adults", "Autistic and ADHD adults", "adults", "ochre"], ["children", "For children and teens", "children", "brown"], ["professionals", "Professionals", "professionals2", "teal"], ["prescribing", "Prescribing medication", "prescribing", "ochre"], ["ocd", "OCD", "ocd", "brown"], ["tics", "Tics and Tourette", "tics", "teal"], ["pda", "PDA", "pda", "ochre"]];
+  function clip(t, n) { t = String(t || ""); if (t.length <= n) return t; t = t.slice(0, n - 1); return t.slice(0, t.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "…"; }
+
+  // Site search: guides, books, section pages and free links, all searched in the browser
+  function searchBox(where, q, hints) {
+    var id = "q-" + where;
+    return '<form class="site-search" role="search" action="/search/" method="get" data-where="' + where + '"><label for="' + id + '">Search guides, books and free links</label>' +
+      '<div class="search-row"><input type="search" id="' + id + '" name="q" value="' + esc(q) + '" autocomplete="off" placeholder="For example: PDA" aria-describedby="' + id + '-status"><button class="btn" type="submit">Search</button></div>' +
+      (hints ? '<div class="search-hints"><span class="muted">Try:</span>' + ["Meltdowns", "PDA", "Screening tools", "Books for parents", "Becoming an assessor"].map(function (h) { return '<button type="button" class="chip" data-q="' + h + '">' + h + '</button>'; }).join("") + '</div>' : "") +
+      '<p class="search-status" id="' + id + '-status" role="status" aria-live="polite"></p><div class="search-results"></div></form>';
+  }
+  var STOP = " a an and the of for to in on with my i me how what is are do can about my our your ";
+  var SYN = [["autism", "autistic", "asd", "asc", "asperger", "aspergers"], ["adhd", "attention", "hyperactivity"], ["ocd", "obsessive", "compulsive"], ["tic", "tics", "tourette", "tourettes"], ["pda", "demand"], ["parent", "parents", "carer", "carers", "mum", "dad", "family", "families", "parenting"], ["child", "children", "kid", "kids", "childhood"], ["teen", "teens", "teenager", "teenagers", "adolescent", "adolescents"], ["school", "teacher", "teachers", "senco", "education", "classroom"], ["prescribe", "prescribing", "prescriber", "prescribers", "medication", "medicine", "v300"], ["assess", "assessment", "assessor", "assessors", "diagnosis", "diagnostic", "diagnose"], ["meltdown", "meltdowns", "shutdown", "shutdowns", "overwhelm"], ["emotion", "emotions", "emotional", "feelings", "feeling"], ["anxiety", "anxious", "worry"], ["women", "woman", "girls", "female"], ["screening", "screen", "questionnaire"], ["job", "career", "careers", "work"]];
+  function norm(t) { return " " + String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/[^a-z0-9]+/g, " ").trim() + " "; }
+  var sIndex = null;
+  function buildIndex() {
+    var docs = [], aud = function (p) { return (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", "); };
+    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Book shop", "All recommended books."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
+    SHOP_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Books: " + c[1], sub: n + " recommended books", t: norm("books " + c[1] + " " + (AUD[c[0]] || "")), m: norm("shop category"), b: " " }); });
+    guides.forEach(function (g) { docs.push({ k: "guide", url: guideUrl(g), title: g.title, sub: clip(g.lede, 150), label: g.label, t: norm(g.title + " " + (g.navTitle || "")), m: norm([g.label, g.lede, g.description].join(" ") + " " + (g.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((g.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
+    products.forEach(function (p) { docs.push({ k: "book", url: "/books/" + encodeURIComponent(p.id) + "/", id: p.id, title: p.title, sub: [p.author, aud(p)].filter(Boolean).join(" · "), t: norm(p.title + " " + (p.subtitle || "")), m: norm(["book books", p.author, p.topic, aud(p), (p.tags || []).join(" ")].join(" ")), b: norm(p.summary) }); });
+    if (resources) ["families", "professionals"].forEach(function (k) { (resources[k] || []).forEach(function (grp) { grp.items.forEach(function (r) {
+      var url = r.url; if (r.amazon) return; if (!url) return;
+      docs.push({ k: "link", url: url, title: r.title, sub: r.note || grp.heading, t: norm(r.title), m: norm(grp.heading + " " + (r.note || "")), b: " " });
+    }); }); });
+    return docs;
+  }
+  function variants(tok) {
+    var out = [tok];
+    SYN.forEach(function (g) { if (g.indexOf(tok) > -1 || (tok.length >= 4 && g.some(function (w) { return w.indexOf(tok) === 0; }))) out = out.concat(g); });
+    return out;
+  }
+  function hit(text, v) { return v.some(function (w) { return text.indexOf(" " + w + (w.length < 3 ? " " : "")) > -1; }); }
+  function runSearch(q) {
+    if (!sIndex) sIndex = buildIndex();
+    var toks = norm(q).trim().split(" ").filter(function (t) { return t && STOP.indexOf(" " + t + " ") < 0; });
+    if (!toks.length) return null;
+    var vs = toks.map(variants), res = [];
+    sIndex.forEach(function (d) {
+      var score = 0;
+      for (var i = 0; i < vs.length; i++) {
+        var s = hit(d.t, vs[i]) ? 6 : hit(d.m, vs[i]) ? 3 : hit(d.b, vs[i]) ? 1 : 0;
+        if (!s) return;
+        score += s;
+      }
+      if (hit(d.t, [norm(q).trim()])) score += 4;
+      score += { page: 3, guide: 2, book: 0, link: 0 }[d.k];
+      res.push({ d: d, s: score });
+    });
+    res.sort(function (a, b) { return b.s - a.s; });
+    return res.map(function (r) { return r.d; });
+  }
+  function renderSearch(form, showAll) {
+    var input = form.querySelector("input"), q = input.value.trim(), out = form.querySelector(".search-results"), st = form.querySelector(".search-status");
+    if (!q) { out.innerHTML = ""; st.textContent = ""; return; }
+    if (!products.length && !guides.length) { st.textContent = "Loading…"; return; }
+    var r = runSearch(q) || [];
+    var groups = [["Pages and guides", r.filter(function (d) { return d.k === "page" || d.k === "guide"; })], ["Books", r.filter(function (d) { return d.k === "book"; })], ["Free links", r.filter(function (d) { return d.k === "link"; })]];
+    var limit = showAll || form.dataset.where === "page" ? 1e9 : 5;
+    st.textContent = r.length ? r.length + " result" + (r.length === 1 ? "" : "s") + " for “" + q + "”" : "No results for “" + q + "”. Try a shorter or different word.";
+    out.innerHTML = groups.filter(function (g) { return g[1].length; }).map(function (g) {
+      var hl = form.dataset.where === "page" ? "h2" : "h3";
+      return '<div class="sr-group"><' + hl + ' class="sr-h">' + g[0] + ' <span style="font-weight:400">(' + g[1].length + ')</span></' + hl + '><ul class="sr-list">' + g[1].slice(0, limit).map(function (d) {
+        var ext = d.k === "link", thumb = d.k === "book" ? '<span class="thumb"><img src="/images/' + esc(d.id) + '.jpg?v=' + BUILD + '" alt="" loading="lazy" onerror="this.remove()"></span>' : '<span class="thumb">' + (d.k === "link" ? ICON.link : d.k === "page" ? ICON.shop : ICON.guide) + '</span>';
+        return '<li><a href="' + esc(d.url) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + '>' + thumb + '<span class="t">' + esc(d.title) + (ext ? '<span class="sr-only"> (opens in a new tab)</span>' : "") + '</span><span class="s">' + esc(d.sub) + '</span></a></li>';
+      }).join("") + '</ul>' + (g[1].length > limit ? '<a class="sr-more" href="/search/?q=' + encodeURIComponent(q) + '">See all ' + g[1].length + ' ' + g[0].toLowerCase() + '</a>' : "") + '</div>';
+    }).join("");
+  }
+  var sTimer = null;
+  document.addEventListener("input", function (e) {
+    var f = e.target.closest && e.target.closest(".site-search"); if (!f) return;
+    clearTimeout(sTimer); sTimer = setTimeout(function () { renderSearch(f); if (f.dataset.where === "page") { try { history.replaceState(null, "", "/search/" + (f.q.value.trim() ? "?q=" + encodeURIComponent(f.q.value.trim()) : "")); } catch (err) {} } }, 160);
+  });
+  document.addEventListener("submit", function (e) {
+    var f = e.target.closest && e.target.closest(".site-search"); if (!f) return;
+    if (f.dataset.where === "page") { e.preventDefault(); renderSearch(f); }
+    else if (!f.q.value.trim()) { e.preventDefault(); f.q.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest && e.target.closest(".chip[data-q]"); if (!c) return;
+    var f = c.closest(".site-search"); f.q.value = c.dataset.q; renderSearch(f); f.q.focus();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var f = e.target.closest && e.target.closest(".site-search");
+    if (f && f.dataset.where === "panel") { closeSearchPanel(); }
+  });
+  var sp = document.getElementById("search-panel"), stg = document.getElementById("search-toggle");
+  function closeSearchPanel() { sp.hidden = true; stg.setAttribute("aria-expanded", "false"); stg.focus(); }
+  stg.addEventListener("click", function () {
+    if (!sp.hidden) return closeSearchPanel();
+    if (!sp.firstElementChild.firstChild) sp.firstElementChild.innerHTML = searchBox("panel", "", false);
+    sp.hidden = false; stg.setAttribute("aria-expanded", "true"); sp.querySelector("input").focus();
+  });
   function guideUrl(g) { return "/" + esc(g.parent) + "/" + (g.hub ? esc(g.hub) + "/" : "") + esc(g.id) + "/"; }
   function setRails() {
     view.querySelectorAll(".rail-track").forEach(function (tr) {
@@ -550,12 +790,12 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   function route(keepScroll) {
     var c = current();
     if (firstRoute && c.filter) filter = c.filter;
-    var fresh = !(firstRoute && prerendered) || (c.page === "shop" && filter !== (c.filter || "all"));
+    var fresh = !(firstRoute && prerendered) || c.page === "search" || (c.page === "shop" && filter !== (c.filter || "all"));
     firstRoute = false;
     if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : pages[c.page]();
     document.querySelectorAll("[data-nav]").forEach(function (a) { if (a.dataset.nav === c.nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     if (!prerendered) {
-      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About" };
+      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", search: "Search" };
       document.title = (titles[c.nav] ? titles[c.nav] + " · " : "") + "ND Resources";
     }
     setRails();
@@ -614,7 +854,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     fetch("/site.json?v=" + Date.now(), { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return { retailers: {} }; }),
     fetch("/resources.json?v=" + Date.now(), { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return { families: [], professionals: [], principles: [] }; }),
     fetch("/guides.json?v=" + Date.now(), { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return []; })
-  ]).then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; route(); });
+  ]).then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
 })();
 </script>
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Body clues to feelings</title><desc id="d">A simple figure with four labelled body clues: hot face, racing heart, tight tummy and tense hands. A thought bubble asks: what am I feeling?</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<path d="M170 228v-58q0-34 30-34t30 34v58z" fill="#2c6a66"/>
+<circle cx="200" cy="100" r="28" fill="#2c6a66"/>
+<g fill="#fffefa"><circle cx="191" cy="97" r="3"/><circle cx="209" cy="97" r="3"/></g>
+<path d="M192 110q8 4 16 0" stroke="#fffefa" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<g fill="#b5523b"><circle cx="186" cy="106" r="4" opacity=".6"/><circle cx="214" cy="106" r="4" opacity=".6"/></g>
+<path d="M207 160c-5-4-8-6-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 6-8 10z" fill="#b5523b" stroke="#fffefa" stroke-width="1.5"/>
+<g fill="none" stroke="#fffefa" stroke-width="2" stroke-linecap="round"><path d="M186 192q7-6 14 0t14 0"/></g>
+<g fill="#fffefa" stroke="#6b4a36" stroke-width="2"><rect x="24" y="78" width="96" height="28" rx="14"/><rect x="280" y="138" width="104" height="28" rx="14"/><rect x="24" y="178" width="104" height="28" rx="14"/><rect x="280" y="190" width="104" height="28" rx="14"/></g>
+<g font-family="Verdana, sans-serif" font-size="12" fill="#1f2b33" text-anchor="middle"><text x="72" y="96">hot face</text><text x="332" y="156">racing heart</text><text x="76" y="196">tight tummy</text><text x="332" y="208">tense hands</text></g>
+<g stroke="#6b4a36" stroke-width="1.6" stroke-dasharray="3 4" fill="none"><path d="M120 92h62"/><path d="M280 152h-64"/><path d="M128 192h56"/><path d="M280 204h-48"/></g>
+<path d="M262 30h100a16 16 0 0 1 16 16v20a16 16 0 0 1-16 16h-72l-26 18 6-18h-8a16 16 0 0 1-16-16V46a16 16 0 0 1 16-16z" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="312" y="54" text-anchor="middle" font-family="Lexend, Verdana, sans-serif" font-size="13" fill="#1f2b33">What am I</text><text x="312" y="71" text-anchor="middle" font-family="Lexend, Verdana, sans-serif" font-size="13" fill="#1f2b33">feeling?</text>
+</svg>
