@@ -230,6 +230,12 @@ section + section { margin-top: 3.5rem; }
 .cover.brown { background: var(--cover-brown); }
 .cover .ct { position: relative; font-family: var(--font-display); font-size: 1.1rem; line-height: 1.25; max-width: 14ch; }
 .cover .ex { position: absolute; top: .75rem; left: .75rem; background: rgba(255,255,255,.92); color: #1f2b33; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; padding: .15rem .5rem; border-radius: 6px; font-family: var(--font-display); }
+.cover.item { padding: 0; }
+.cover.item img.tile { object-fit: cover; }
+.cover.item img.photo { background: #fff; }
+.rail-track .cover.item, .book-row .cover.item { padding: 0; overflow: hidden; }
+.rail-track .cover.item:has(img.photo), .book-row .cover.item:has(img.photo) { background: #fff; }
+.rail-track .cover.item img.photo, .book-row .cover.item img.photo { object-fit: contain; object-position: center; background: #fff; padding: 8px; box-shadow: none; }
 .cover svg.lines { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .18; }
 .tags { display: flex; flex-wrap: wrap; gap: .35rem; list-style: none; margin: 0; padding: 0; }
 .tags li { font-size: .78rem; background: var(--sunk); border-radius: 6px; padding: .1rem .5rem; }
@@ -460,26 +466,34 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   }
   function buyLabel(b) { var r = (site.retailers || {})[b.retailer] || {}; return r.label || ("Buy from " + b.retailer); }
   function isBook(p) { return p.kind === "book"; }
+  function isItem(p) { return p.kind === "product"; }
+  function onAmazon(p) { return isBook(p) || isItem(p); }
+  function pUrl(p) { return (isItem(p) ? "/products/" : "/books/") + encodeURIComponent(p.id) + "/"; }
   function money(p) {
-    if (isBook(p)) return "See price on Amazon";
+    if (onAmazon(p)) return "See price on Amazon";
     if (p.price == null || p.price === "") return "Price coming soon";
     try { return new Intl.NumberFormat("en-GB", { style: "currency", currency: p.currency || "GBP" }).format(p.price); }
     catch (e) { return p.price + " " + (p.currency || ""); }
   }
-  var AUD = { parents: "Parents and carers", adults: "Adults", children: "For children", professionals: "Professionals", prescribing: "Prescribing medication", ocd: "OCD", tics: "Tics and Tourette", pda: "PDA", families: "Individuals and families" };
+  var AUD = { parents: "Parents and carers", adults: "Adults", children: "For children", professionals: "Professionals", prescribing: "Prescribing medication", ocd: "OCD", tics: "Tics and Tourette", pda: "PDA", families: "Individuals and families", sensory: "Sensory and calm tools", "executive-function": "Executive function aids", "emotions-communication": "Emotions and communication", sleep: "Sleep and comfort", "focus-work": "Focus and work", "professional-tools": "Tools for professionals" };
+  var ITEM_CATS = ["sensory", "executive-function", "emotions-communication", "sleep", "focus-work", "professional-tools"];
   var FAMILY_AUD = ["parents", "adults", "children", "families"];
 
   function cover(p, big) {
-    var src = p.cover || (isBook(p) ? "/images/" + p.id + ".jpg?v=" + BUILD : "");
+    var src = p.cover || (isBook(p) || (isItem(p) && p.photo) ? "/images/" + p.id + ".jpg?v=" + BUILD : "");
+    if (isItem(p)) {
+      var tile = '<img class="tile" src="/images/tiles/' + esc(p.tile || "cubes") + '-' + esc(p.coverColor || "teal") + '.svg" alt="" loading="lazy">';
+      return '<div class="cover item ' + esc(p.coverColor || "teal") + '">' + tile + (src ? '<img class="book-img photo" src="' + esc(src) + '" alt="' + esc(p.title) + '" loading="lazy" onload="if(this.naturalWidth/this.naturalHeight>0.8)this.classList.add(&quot;wide&quot;)" onerror="this.remove()">' : "") + '</div>';
+    }
     var plain = '<svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 70 C 25 50, 45 85, 105 55 M-5 82 C 30 62, 55 95, 105 68 M-5 94 C 35 76, 60 104, 105 80" stroke="#fff" stroke-width="1.2" fill="none"/></svg><span class="ct">' + esc(p.title) + '</span>';
     var img = src ? '<img class="book-img" src="' + esc(src) + '" alt="Cover of ' + esc(p.title) + '" loading="lazy" onload="if(this.naturalWidth/this.naturalHeight>0.8)this.classList.add(&quot;wide&quot;)" onerror="this.remove()">' : "";
     return '<div class="cover ' + esc(p.coverColor || "teal") + '">' + plain + img + (p.example ? '<span class="ex">Example</span>' : "") + '</div>';
   }
   var BUILD = "__BUILD__";
   function card(p) {
-    return '<a class="card" href="/books/' + esc(p.id) + '/">' + cover(p) +
+    return '<a class="card" href="' + esc(pUrl(p)) + '">' + cover(p) +
       '<div class="card-body"><span class="label">' + esc((p.audience || []).map(function (x) { return AUD[x] || x; }).join(" / ") || p.type) + '</span><h3>' + esc(p.title) + '</h3><p class="muted">' + esc(p.subtitle) + '</p>' +
-      (isBook(p) ? "" : '<div class="card-foot"><span class="price">' + esc(money(p)) + '</span><span class="muted" style="font-size:.85rem">' + esc(p.format) + '</span></div>') + '</div></a>';
+      (onAmazon(p) ? "" : '<div class="card-foot"><span class="price">' + esc(money(p)) + '</span><span class="muted" style="font-size:.85rem">' + esc(p.format) + '</span></div>') + '</div></a>';
   }
   function list(items) { return '<ul class="checklist">' + items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>"; }
   function resList(items) {
@@ -489,6 +503,14 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       var t = url ? '<a href="' + esc(url) + '" target="_blank" rel="' + rel + '">' + esc(r.title) + '</a>' : '<strong>' + esc(r.title) + '</strong>';
       return '<li>' + (r.note && r.note.length < 30 ? '<span class="kind">' + esc(r.note) + '</span>' + t : t + (r.note ? '<span class="muted">' + esc(r.note) + '</span>' : "")) + '</li>';
     }).join("") + '</ul>';
+  }
+  function railGroup(gr, hid, carousel, noun) {
+    var row = carousel
+      ? '<div class="rail" role="group" aria-labelledby="' + hid + '"><button class="rail-btn prev" type="button" data-rail="-1" aria-label="Scroll back through ' + esc(gr.heading) + '" disabled><span aria-hidden="true">&larr;</span></button>' +
+        '<div class="rail-track" tabindex="0" aria-label="' + esc(gr.heading) + ', ' + gr.items.length + ' ' + noun + '">' + gr.items.map(card).join("") + '</div>' +
+        '<button class="rail-btn next" type="button" data-rail="1" aria-label="Scroll for more ' + esc(gr.heading) + '"' + (gr.items.length > 3 ? "" : " disabled") + '><span aria-hidden="true">&rarr;</span></button></div>'
+      : '<div class="book-row">' + gr.items.map(card).join("") + '</div>';
+    return '<h3 id="' + hid + '">' + esc(gr.heading) + ' <span class="muted" style="font-size:.85rem;font-weight:400">(' + gr.items.length + ')</span></h3>' + (gr.note ? '<p class="muted">' + esc(gr.note) + '</p>' : "") + row;
   }
   var DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases.";
   function disclose(g) { return g.items.some(function (i) { return i.amazon; }) ? '<p class="muted" style="font-size:.85rem">Book links go to Amazon UK. ' + DISCLOSURE + '</p>' : ""; }
@@ -503,6 +525,10 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       var famGuides = guides.filter(function (g) { return g.parent === "families" && !g.hub; });
       var proGroup = function (grp) { return guides.filter(function (g) { return g.parent === "professionals" && !g.hub && (g.group || "") === grp; }); };
       var cats = SHOP_LIST.map(function (c) { return { id: c[0], name: c[1], icon: c[2], tint: c[3], n: productsFor(c[0]).length }; }).filter(function (c) { return c.n; });
+      var icats = ITEM_LIST.map(function (c) { return { id: c[0], name: c[1], icon: c[2], tint: c[3], n: productsFor(c[0]).length }; }).filter(function (c) { return c.n; });
+      var tiles = function (list, unit) { return '<ul class="cats">' + list.map(function (c) {
+          return '<li><a class="cat" href="/shop/' + c.id + '/"><span class="cat-icon" style="--tile:var(--tint-' + c.tint + ')">' + ICON[c.icon] + '</span><span><strong>' + esc(c.name) + '</strong><span class="n">' + c.n + ' ' + unit + (c.n === 1 ? "" : "s") + '</span></span></a></li>';
+        }).join("") + '</ul>'; };
       var gl = function (g, short) { return '<li><a href="' + guideUrl(g) + '"><span>' + esc(short || g.navTitle || g.title) + '</span></a></li>'; };
       var shortT = { "autism-assessors": "Becoming an autism assessor", "adhd-assessors": "Becoming an ADHD assessor", "non-medical-prescriber": "Becoming a non-medical prescriber", "anxiety-and-neurodivergence": "Anxiety", "ocd-and-neurodivergence": "OCD", "tics-and-neurodivergence": "Tics and Tourette syndrome", "emotions-autism-adhd": "Understanding emotions", "meltdowns-and-neurodivergence": "Meltdowns", "double-empathy-problem": "The double empathy problem", "executive-functioning-adhd": "Executive functioning in ADHD" };
       var proSubs = [["Career guides", ""], ["Assessment and screening tools", "assessment"], ["Co-occurring conditions", "co-occurring"]];
@@ -524,17 +550,17 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
             '<p class="muted">For clinicians, assessors, prescribers, teachers and support workers.</p>' +
             '<ul class="route-links">' + proSubs.map(function (sub) { var gs = proGroup(sub[1]); return gs.length ? '<li class="sub">' + sub[0] + '</li>' + gs.map(function (g) { return gl(g, shortT[g.id]); }).join("") : ""; }).join("") + '</ul>' +
             '<a class="btn btn-alt" href="/professionals/">All for professionals</a></div>' +
-          '<div class="route brown"><div class="route-top"><span class="route-icon">' + ICON.shop + '</span><h3><a href="/shop/">Book shop</a></h3></div>' +
-            '<p class="muted">' + products.filter(isBook).length + ' books we recommend, sorted by who they are for. Links go to Amazon UK.</p>' +
-            '<ul class="route-links">' + cats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") + '</ul>' +
-            '<a class="btn btn-alt" href="/shop/">Browse all books</a></div>' +
+          '<div class="route brown"><div class="route-top"><span class="route-icon">' + ICON.shop + '</span><h3><a href="/shop/">Shop</a></h3></div>' +
+            '<p class="muted">' + products.filter(isBook).length + ' books and ' + products.filter(isItem).length + ' everyday products we recommend. Links go to Amazon UK.</p>' +
+            '<ul class="route-links"><li class="sub">Books</li>' + cats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") +
+            (icats.length ? '<li class="sub">Products</li>' + icats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") : "") + '</ul>' +
+            '<a class="btn btn-alt" href="/shop/">Browse the shop</a></div>' +
         '</div></section>' +
         (featured.length ? '<section aria-labelledby="feat-h"><div class="sec-head"><h2 id="feat-h">Popular guides</h2><a href="/families/">All family guides</a></div><div class="gcards">' + featured.map(function (g) {
           return '<a class="gcard" href="' + guideUrl(g) + '"><img src="/images/illustrations/' + art[g.id] + '.svg" alt="" loading="lazy" width="400" height="240"><div class="gcard-body"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(clip(g.lede, 140)) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></div></a>';
         }).join("") + '</div></section>' : "") +
-        (cats.length ? '<section aria-labelledby="cats-h"><div class="sec-head"><h2 id="cats-h">Find a book</h2><a href="/shop/">See all books</a><p class="muted">Choose who the book is for, or a topic.</p></div><ul class="cats">' + cats.map(function (c) {
-          return '<li><a class="cat" href="/shop/' + c.id + '/"><span class="cat-icon" style="--tile:var(--tint-' + c.tint + ')">' + ICON[c.icon] + '</span><span><strong>' + esc(c.name) + '</strong><span class="n">' + c.n + ' book' + (c.n === 1 ? "" : "s") + '</span></span></a></li>';
-        }).join("") + '</ul></section>' : "") +
+        (cats.length ? '<section aria-labelledby="cats-h"><div class="sec-head"><h2 id="cats-h">Find a book</h2><a href="/shop/">See all books</a><p class="muted">Choose who the book is for, or a topic.</p></div>' + tiles(cats, "book") + '</section>' : "") +
+        (icats.length ? '<section aria-labelledby="icats-h"><div class="sec-head"><h2 id="icats-h">Helpful everyday products</h2><a href="/shop/sensory/">See sensory tools</a><p class="muted">Ear defenders, timers, feelings cards and more, chosen for autistic and ADHD people.</p></div>' + tiles(icats, "product") + '</section>' : "") +
         '<section class="help-strip" aria-labelledby="help-h">' + ICON.help + '<div><h2 id="help-h" style="font-size:calc(1.1rem * var(--step))">Need help now?</h2><p>In an emergency call 999. For emotional support at any time, call Samaritans free on <strong>116 123</strong>.</p></div></section>' +
         '<section class="promise" aria-label="How this site is designed"><div><h3>Plain language</h3><p class="muted">Short sentences, literal words and no jargon.</p></div><div><h3>Easy on the senses</h3><p class="muted">No pop-ups, autoplay or flashing. Change text size and colours in Comfort settings.</p></div><div><h3>Trusted sources</h3><p class="muted">Guides are checked against UK guidance and link to where the information comes from.</p></div></section>' +
         '</div>';
@@ -548,13 +574,15 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       var topics = base.map(function (p) { return p.topic; }).filter(function (t, i, a) { return t && a.indexOf(t) === i; }).sort();
       if (topics.indexOf(topic) < 0) topic = "all";
       var shown = topic === "all" ? base : base.filter(function (p) { return p.topic === topic; });
-      var CAT_H1 = { parents: "Books for parents and carers", adults: "Books for autistic and ADHD adults", children: "Books for neurodivergent children", professionals: "Autism and ADHD books for professionals", prescribing: "Books on prescribing medication", ocd: "OCD books", tics: "Tics and Tourette syndrome books", pda: "PDA and demand avoidance books" };
-      return '<div class="shop-head"><h1>' + esc(CAT_H1[filter] || "Shop") + '</h1><p class="muted prose">Books we recommend about autism, ADHD, OCD and Tourette syndrome. Book links take you to Amazon UK to buy.</p>' + exampleNotice() +
+      var CAT_H1 = { parents: "Books for parents and carers", adults: "Books for autistic and ADHD adults", children: "Books for neurodivergent children", professionals: "Autism and ADHD books for professionals", prescribing: "Books on prescribing medication", ocd: "OCD books", tics: "Tics and Tourette syndrome books", pda: "PDA and demand avoidance books", sensory: "Sensory and calm tools", "executive-function": "Executive function aids for ADHD", "emotions-communication": "Emotions and communication aids", sleep: "Sleep and comfort products", "focus-work": "Focus and work aids", "professional-tools": "Tools for professionals" };
+      var itemCat = ITEM_CATS.indexOf(filter) > -1;
+      var CAT_INTRO = { sensory: "Ear defenders, ear plugs, weighted and deep-pressure items, chews, fidgets and calm-space tools that many autistic and ADHD people find helpful.", "executive-function": "Visual timers, routine charts, planners and reminders that make time and tasks easier to see.", "emotions-communication": "Feelings cards and toys, feelings wheels, visual schedules and conversation cards.", sleep: "Wake-up lights, sleep clocks, white noise, sleep masks and comfortable bedding and clothing.", "focus-work": "Noise-cancelling headphones and ways to move while you work or study.", "professional-tools": "Therapy cards and kit for clinic rooms, classrooms and assessments." };
+      return '<div class="shop-head"><h1>' + esc(CAT_H1[filter] || "Shop") + '</h1><p class="muted prose">' + (itemCat ? esc(CAT_INTRO[filter]) + ' We have chosen well-reviewed products from trusted brands. Links take you to Amazon UK to buy.' : 'Books and everyday products we recommend for autism, ADHD, OCD and Tourette syndrome. Links take you to Amazon UK to buy.') + '</p>' + exampleNotice() +
         '<div class="filters" role="group" aria-label="Show books for">' +
-        [["all", "Everything"], ["parents", "Parents and carers"], ["adults", "Autistic and ADHD adults"], ["children", "For children"], ["professionals", "Professionals"], ["prescribing", "Prescribing medication"], ["ocd", "OCD"], ["tics", "Tics and Tourette"], ["pda", "PDA"]].filter(function (f) { return f[0] === "all" || productsFor(f[0]).length; }).map(function (f) {
+        [["all", "Everything"], ["parents", "Parents and carers"], ["adults", "Autistic and ADHD adults"], ["children", "For children"], ["professionals", "Professionals"], ["prescribing", "Prescribing medication"], ["ocd", "OCD"], ["tics", "Tics and Tourette"], ["pda", "PDA"], ["sensory", "Sensory and calm"], ["executive-function", "Executive function"], ["emotions-communication", "Emotions and communication"], ["sleep", "Sleep and comfort"], ["focus-work", "Focus and work"], ["professional-tools", "Tools for professionals"]].filter(function (f) { return f[0] === "all" || productsFor(f[0]).length; }).map(function (f) {
           return '<button class="seg" id="filter-' + f[0] + '" data-filter="' + f[0] + '" aria-pressed="' + (filter === f[0]) + '">' + f[1] + '</button>';
         }).join("") + '</div>' +
-        (topics.length > 1 ? '<div class="topic-row"><label for="topic-filter">Topic</label><select id="topic-filter"><option value="all">All topics</option>' + topics.map(function (t) { return '<option' + (t === topic ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join("") + '</select><span class="muted" style="font-size:.9rem">' + shown.length + ' book' + (shown.length === 1 ? '' : 's') + '</span></div>' : "") +
+        (topics.length > 1 ? '<div class="topic-row"><label for="topic-filter">Topic</label><select id="topic-filter"><option value="all">All topics</option>' + topics.map(function (t) { return '<option' + (t === topic ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join("") + '</select><span class="muted" style="font-size:.9rem">' + shown.length + (itemCat ? ' product' : filter === "all" ? ' item' : ' book') + (shown.length === 1 ? '' : 's') + '</span></div>' : "") +
         '</div><div class="grid">' + shown.map(card).join("") + '</div>' +
         (shown.length ? "" : '<div class="notice prose"><p><strong>Our first downloads are coming soon.</strong> In the meantime, the free resources <a href="/families/">for you and your family</a> and <a href="/professionals/">for professionals</a> are ready to use.</p></div>');
     },
@@ -600,11 +628,12 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       var byId = function (bid) { return products.filter(function (p) { return p.id === bid; })[0]; };
       var books = (g.books || []).map(byId).filter(Boolean);
       var groups = (g.bookGroups || []).map(function (gr) { return { heading: gr.heading, note: gr.note, items: (gr.ids || []).map(byId).filter(Boolean) }; }).filter(function (gr) { return gr.items.length; });
+      var pgroups = (g.productGroups || []).map(function (gr) { return { heading: gr.heading, note: gr.note, items: (gr.ids || []).map(byId).filter(Boolean) }; }).filter(function (gr) { return gr.items.length; });
       var booksTitle = g.booksHeading || "Books for assessors";
       var hubG = g.hub ? guides.filter(function (x) { return x.id === g.hub && x.parent === g.parent; })[0] : null;
       var kids = guides.filter(function (x) { return x.hub === g.id && x.parent === g.parent; });
       var srcs = g.sources || [];
-      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
+      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(pgroups.length ? [{ id: "products", heading: g.productsHeading || "Products that can help" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/' + esc(g.parent) + '/">' + esc(parentName) + '</a>' + (hubG ? ' <span class="muted">/</span> <a href="' + guideUrl(hubG) + '">' + esc(hubG.title) + '</a>' : "") + ' <span class="muted">/ ' + esc(g.title) + '</span></p>' +
         '<div class="guide-head"><span class="label">' + esc(g.label) + '</span><h1>' + esc(g.title) + '</h1><p class="lede">' + esc(g.lede) + '</p><p class="muted" style="font-size:.9rem">Last checked ' + esc(g.checked) + '. ' + esc(g.checkedNote || "Fees and pay change often, so always confirm with the provider.") + '</p>' + (g.download ? '<p><a class="btn" href="' + esc(g.download.url) + '" download>' + esc(g.download.label) + '</a> <span class="muted" style="font-size:.9rem;margin-left:.5rem">' + esc(g.download.note || "") + '</span></p>' : "") + '</div>' +
         '<div class="guide"><div class="guide-body">' +
@@ -613,17 +642,12 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
           g.sections.map(function (s) { return '<section class="guide-sec" id="' + esc(s.id) + '" aria-labelledby="' + esc(s.id) + '-h"><h2 id="' + esc(s.id) + '-h">' + esc(s.heading) + '</h2>' + s.html + '</section>'; }).join("") +
           (books.length || groups.length ? '<section class="guide-sec" id="books" aria-labelledby="books-h" style="max-width:none"><h2 id="books-h">' + esc(booksTitle) + '</h2><p class="muted">' + esc(g.booksIntro || "Reading we recommend from the shop.") + '</p>' +
             (books.length ? '<div class="book-row">' + books.map(card).join("") + '</div>' : "") +
-            groups.map(function (gr, gi) {
-              var hid = "bookgroup-" + gi;
-              var row = g.carousel
-                ? '<div class="rail" role="group" aria-labelledby="' + hid + '"><button class="rail-btn prev" type="button" data-rail="-1" aria-label="Scroll back through ' + esc(gr.heading) + '" disabled><span aria-hidden="true">&larr;</span></button>' +
-                  '<div class="rail-track" tabindex="0" aria-label="' + esc(gr.heading) + ', ' + gr.items.length + ' books">' + gr.items.map(card).join("") + '</div>' +
-                  '<button class="rail-btn next" type="button" data-rail="1" aria-label="Scroll for more ' + esc(gr.heading) + '"' + (gr.items.length > 3 ? "" : " disabled") + '><span aria-hidden="true">&rarr;</span></button></div>'
-                : '<div class="book-row">' + gr.items.map(card).join("") + '</div>';
-              return '<h3 id="' + hid + '">' + esc(gr.heading) + ' <span class="muted" style="font-size:.85rem;font-weight:400">(' + gr.items.length + ')</span></h3>' + (gr.note ? '<p class="muted">' + esc(gr.note) + '</p>' : "") + row;
-            }).join("") +
+            groups.map(function (gr, gi) { return railGroup(gr, "bookgroup-" + gi, g.carousel, "books"); }).join("") +
             (g.shopLink ? '<p><a class="btn" href="' + esc(g.shopLink.url) + '">' + esc(g.shopLink.label) + '</a></p>' : "") +
             '<p class="muted" style="font-size:.85rem">Book pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
+          (pgroups.length ? '<section class="guide-sec" id="products" aria-labelledby="products-h" style="max-width:none"><h2 id="products-h">' + esc(g.productsHeading || "Products that can help") + '</h2><p class="muted">' + esc(g.productsIntro || "Well-reviewed everyday products from the shop. Everyone is different, so try one thing at a time and notice what helps.") + '</p>' +
+            pgroups.map(function (gr, gi) { return railGroup(gr, "prodgroup-" + gi, true, "products"); }).join("") +
+            '<p class="muted" style="font-size:.85rem">Product pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
           (srcs.length ? '<section class="guide-sec" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p class="muted">This guide summarises the sources below in our own words. Links open in a new tab.</p>' + resList(srcs) +
           (g.parent === "families" ? '<p class="notice">This guide is general information, not medical advice. If you are worried about yourself or someone you care for, talk to your GP or care team.</p></section>' : '<p class="notice">This guide is general information to help you plan, not clinical, legal or careers advice. Follow your professional body, your employer and current NICE guidance.</p></section>') : '<section class="guide-sec"><p class="notice">This page is general information, not clinical advice. Follow your professional body, your employer and current NICE guidance.</p></section>') +
         '</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><ol>' + secs.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + esc(s.heading) + '</a></li>'; }).join("") + '</ol></nav></div>';
@@ -631,14 +655,14 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     product: function (id) {
       var p = products.filter(function (x) { return x.id === id; })[0];
       if (!p) return '<h1>Product not found</h1><p><a href="/shop/">Back to the shop</a></p>';
-      var facts = [["Type", p.type], ["Format", p.format], ["Pages", p.pages], ["Author", p.author], ["Publisher", p.publisher], ["Edition", p.edition], ["Topic", p.topic], ["Best for", p.bestFor], ["For", (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", ")]]
+      var facts = [["Type", p.type], ["Format", p.format], ["Pages", p.pages], ["Author", p.author], ["Brand", p.brand], ["Publisher", p.publisher], ["Edition", p.edition], ["Topic", p.topic], ["Best for", p.bestFor], ["For", (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", ")]]
         .filter(function (f) { return f[1]; }).map(function (f) { return "<dt>" + f[0] + "</dt><dd>" + esc(f[1]) + "</dd>"; }).join("");
       var prev = (p.previews || []).map(function (i) { return '<figure style="margin:0"><img src="' + esc(i.src) + '" alt="' + esc(i.alt) + '" style="border-radius:var(--radius);border:1px solid var(--line)"></figure>'; }).join("");
-      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/shop/">Shop</a> <span class="muted">/ ' + esc(p.title) + '</span></p>' + (p.example ? '<p class="notice" style="margin-bottom:1.5rem">This is an example product to show the layout.</p>' : "") +
+      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/shop/">Shop</a>' + (isItem(p) && p.audience && p.audience[0] ? ' <span class="muted">/</span> <a href="/shop/' + esc(p.audience[0]) + '/">' + esc(AUD[p.audience[0]] || p.audience[0]) + '</a>' : "") + ' <span class="muted">/ ' + esc(p.title) + '</span></p>' + (p.example ? '<p class="notice" style="margin-bottom:1.5rem">This is an example product to show the layout.</p>' : "") +
         '<div class="product"><div class="detail-stack">' + cover(p, true) + (prev ? '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem">' + prev + '</div>' : "") + '</div>' +
         '<div class="detail-stack"><div style="display:grid;gap:.5rem"><span class="label">' + esc(p.type) + '</span><h1>' + esc(p.title) + '</h1><p class="muted" style="font-size:1.1em">' + esc(p.subtitle) + '</p>' +
         '<ul class="tags">' + (p.tags || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + '</ul></div>' +
-        (isBook(p) ? '<div class="buy">' + buyLinks(p).map(function (l, i) {
+        (onAmazon(p) ? '<div class="buy">' + buyLinks(p).map(function (l, i) {
             return '<a class="btn' + (i ? ' btn-alt' : '') + '" href="' + esc(l.href) + '" target="_blank" rel="sponsored noopener">' + esc(l.label) + '</a>';
           }).join("") + '<p class="muted" style="font-size:.9rem">Opens the retailer in a new tab. ' + esc(buyDisclosure(buyLinks(p))) + '</p><dl class="facts">' + facts + '</dl></div>' :
         '<div class="buy"><span class="price">' + esc(money(p)) + '</span>' +
@@ -665,11 +689,18 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     ocd: ic('<path d="M25 13a9.5 9.5 0 0 0-17.5-2.5M7 19a9.5 9.5 0 0 0 17.5 2.5"/><path d="M7 5v6h6M25 27v-6h-6"/>'),
     tics: ic('<path d="M3 17h5l3-8 4 15 4-12 3 5h7"/>'),
     pda: ic('<circle cx="16" cy="16" r="11"/><path d="M9 17c2.5-3 4.5-3 7 0s4.5 3 7 0"/>'),
+    sensory: ic('<path d="M9 17v-3a7 7 0 0 1 14 0v3"/><rect x="6" y="16" width="5" height="9" rx="2.5"/><rect x="21" y="16" width="5" height="9" rx="2.5"/>'),
+    timer: ic('<circle cx="16" cy="17.5" r="10"/><path d="M16 17.5V10M13 4h6"/><path d="M16 17.5l5 4"/>'),
+    feelings: ic('<circle cx="16" cy="16" r="11"/><path d="M12 13.5v1M20 13.5v1M11.5 19.5c2.5 2.6 6.5 2.6 9 0"/>'),
+    sleep: ic('<path d="M24 19.5A10 10 0 1 1 12.5 6a8 8 0 0 0 11.5 13.5z"/><path d="M20 6h4l-4 4h4"/>'),
+    focus: ic('<path d="M7 18v-2a9 9 0 0 1 18 0v2"/><rect x="4.5" y="17" width="5.5" height="9" rx="2.5"/><rect x="22" y="17" width="5.5" height="9" rx="2.5"/>'),
+    kit: ic('<rect x="4" y="10" width="24" height="16" rx="3"/><path d="M12 10V7h8v3M16 14v8M12 18h8"/>'),
     help: ic('<circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="4.5"/><path d="M8.2 8.2l4.6 4.6M23.8 8.2l-4.6 4.6M8.2 23.8l4.6-4.6M23.8 23.8l-4.6-4.6"/>'),
     guide: ic('<path d="M8 4h12l5 5v19H8z"/><path d="M20 4v5h5M12 15h9M12 20h9"/>'),
     link: ic('<path d="M14 18a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M18 14a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l1.5-1.5"/>')
   };
   var SHOP_LIST = [["parents", "Parents and carers", "parents", "teal"], ["adults", "Autistic and ADHD adults", "adults", "ochre"], ["children", "For children and teens", "children", "brown"], ["professionals", "Professionals", "professionals2", "teal"], ["prescribing", "Prescribing medication", "prescribing", "ochre"], ["ocd", "OCD", "ocd", "brown"], ["tics", "Tics and Tourette", "tics", "teal"], ["pda", "PDA", "pda", "ochre"]];
+  var ITEM_LIST = [["sensory", "Sensory and calm tools", "sensory", "teal"], ["executive-function", "Executive function aids", "timer", "ochre"], ["emotions-communication", "Emotions and communication", "feelings", "brown"], ["sleep", "Sleep and comfort", "sleep", "teal"], ["focus-work", "Focus and work", "focus", "ochre"], ["professional-tools", "Tools for professionals", "kit", "brown"]];
   function clip(t, n) { t = String(t || ""); if (t.length <= n) return t; t = t.slice(0, n - 1); return t.slice(0, t.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "…"; }
 
   // Site search: guides, books, section pages and free links, all searched in the browser
@@ -681,15 +712,16 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       '<p class="search-status" id="' + id + '-status" role="status" aria-live="polite"></p><div class="search-results"></div></form>';
   }
   var STOP = " a an and the of for to in on with my i me how what is are do can about my our your ";
-  var SYN = [["autism", "autistic", "asd", "asc", "asperger", "aspergers"], ["adhd", "attention", "hyperactivity"], ["ocd", "obsessive", "compulsive"], ["tic", "tics", "tourette", "tourettes"], ["pda", "demand"], ["parent", "parents", "carer", "carers", "mum", "dad", "family", "families", "parenting"], ["child", "children", "kid", "kids", "childhood"], ["teen", "teens", "teenager", "teenagers", "adolescent", "adolescents"], ["school", "teacher", "teachers", "senco", "education", "classroom"], ["prescribe", "prescribing", "prescriber", "prescribers", "medication", "medicine", "v300"], ["assess", "assessment", "assessor", "assessors", "diagnosis", "diagnostic", "diagnose"], ["meltdown", "meltdowns", "shutdown", "shutdowns", "overwhelm"], ["emotion", "emotions", "emotional", "feelings", "feeling"], ["anxiety", "anxious", "worry"], ["women", "woman", "girls", "female"], ["screening", "screen", "questionnaire"], ["job", "career", "careers", "work"], ["executive", "organisation", "organise", "organised", "disorganised", "organization", "organized", "planning", "procrastination", "procrastinate", "forgetful"]];
+  var SYN = [["autism", "autistic", "asd", "asc", "asperger", "aspergers"], ["adhd", "attention", "hyperactivity"], ["ocd", "obsessive", "compulsive"], ["tic", "tics", "tourette", "tourettes"], ["pda", "demand"], ["parent", "parents", "carer", "carers", "mum", "dad", "family", "families", "parenting"], ["child", "children", "kid", "kids", "childhood"], ["teen", "teens", "teenager", "teenagers", "adolescent", "adolescents"], ["school", "teacher", "teachers", "senco", "education", "classroom"], ["prescribe", "prescribing", "prescriber", "prescribers", "medication", "medicine", "v300"], ["assess", "assessment", "assessor", "assessors", "diagnosis", "diagnostic", "diagnose"], ["meltdown", "meltdowns", "shutdown", "shutdowns", "overwhelm"], ["emotion", "emotions", "emotional", "feelings", "feeling"], ["anxiety", "anxious", "worry"], ["women", "woman", "girls", "female"], ["screening", "screen", "questionnaire"], ["job", "career", "careers", "work"], ["sensory", "sensation", "senses", "noise", "noisy", "loud"], ["ear", "ears", "defenders", "earplugs", "earmuffs"], ["fidget", "fidgets", "fiddle", "stim", "stimming", "chew", "chewing"], ["timer", "timers", "clock", "time"], ["sleep", "sleeping", "bedtime", "insomnia", "night"], ["weighted", "blanket", "pressure"], ["product", "products", "tool", "tools", "aid", "aids", "gift", "gifts"], ["executive", "organisation", "organise", "organised", "disorganised", "organization", "organized", "planning", "procrastination", "procrastinate", "forgetful"]];
   function norm(t) { return " " + String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/[^a-z0-9]+/g, " ").trim() + " "; }
   var sIndex = null;
   function buildIndex() {
     var docs = [], aud = function (p) { return (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", "); };
-    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Book shop", "All recommended books."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
+    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Shop", "All recommended books and everyday products."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
     SHOP_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Books: " + c[1], sub: n + " recommended books", t: norm("books " + c[1] + " " + (AUD[c[0]] || "")), m: norm("shop category"), b: " " }); });
+    ITEM_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Products: " + c[1], sub: n + " recommended products", t: norm("products " + c[1]), m: norm("shop category products tools aids"), b: " " }); });
     guides.forEach(function (g) { docs.push({ k: "guide", url: guideUrl(g), title: g.title, sub: clip(g.lede, 150), label: g.label, t: norm(g.title + " " + (g.navTitle || "")), m: norm([g.label, g.lede, g.description].join(" ") + " " + (g.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((g.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
-    products.forEach(function (p) { docs.push({ k: "book", url: "/books/" + encodeURIComponent(p.id) + "/", id: p.id, title: p.title, sub: [p.author, aud(p)].filter(Boolean).join(" · "), t: norm(p.title + " " + (p.subtitle || "")), m: norm(["book books", p.author, p.topic, aud(p), (p.tags || []).join(" ")].join(" ")), b: norm(p.summary) }); });
+    products.forEach(function (p) { docs.push({ k: "book", url: pUrl(p), id: p.id, title: p.title, sub: [p.author || p.brand, aud(p)].filter(Boolean).join(" · "), t: norm(p.title + " " + (p.subtitle || "")), m: norm([isItem(p) ? "product products" : "book books", p.author, p.brand, p.topic, aud(p), (p.tags || []).join(" ")].join(" ")), b: norm(p.summary) }); });
     if (resources) ["families", "professionals"].forEach(function (k) { (resources[k] || []).forEach(function (grp) { grp.items.forEach(function (r) {
       var url = r.url; if (r.amazon) return; if (!url) return;
       docs.push({ k: "link", url: url, title: r.title, sub: r.note || grp.heading, t: norm(r.title), m: norm(grp.heading + " " + (r.note || "")), b: " " });
@@ -781,7 +813,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   function current() {
     var parts = location.pathname.replace(/index\.html$/, "").split("/").filter(Boolean);
     if (parts[0] === "shop" && parts.length === 2) return { page: "shop", filter: decodeURIComponent(parts[1]), nav: "shop" };
-    if (parts[0] === "books" && parts[1]) return { page: "product", id: decodeURIComponent(parts[1]), nav: "shop" };
+    if ((parts[0] === "books" || parts[0] === "products") && parts[1]) return { page: "product", id: decodeURIComponent(parts[1]), nav: "shop" };
     if (parts.length === 3 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[2]), hub: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts.length === 2 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };

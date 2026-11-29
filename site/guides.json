@@ -395,7 +395,25 @@
       }
     ],
     "sources": [],
-    "group": "assessment"
+    "group": "assessment",
+    "productGroups": [
+      {
+        "heading": "Kit for assessment and therapy rooms",
+        "ids": [
+          "fidget-toys-pack-50-pcs-clinic-classroom",
+          "sand-timers-6-pack",
+          "wooden-feelings-wheel-with-stand",
+          "learning-resources-big-feelings-pineapple-deluxe-set",
+          "emotions-blob-cards-pip-wilson-ian-long",
+          "feelings-blob-cards-pip-wilson-ian-long",
+          "a-therapeutic-treasure-deck-of-strengths-and-self-esteem-car",
+          "learning-resources-feelings-and-emotions-puzzle-cards"
+        ],
+        "note": "Fidgets, timers and feelings resources to help children feel settled."
+      }
+    ],
+    "productsHeading": "Useful kit for assessments",
+    "productsIntro": "Well-reviewed products from the shop that many clinicians keep in the room."
   },
   {
     "id": "screening-tools",
@@ -1048,7 +1066,30 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/"
       }
     ],
-    "checkedNote": "Based on published research, summarised in plain language."
+    "checkedNote": "Based on published research, summarised in plain language.",
+    "productGroups": [
+      {
+        "heading": "Naming feelings",
+        "ids": [
+          "learning-resources-big-feelings-pineapple",
+          "learning-resources-all-about-me-feelings-activity-set",
+          "learning-resources-feelings-and-emotions-puzzle-cards",
+          "emotions-face-feelings-fan-flash-cards",
+          "feelings-wheel-10-6-inch-large",
+          "colour-coded-emotional-regulation-keychain-4-mood-discs"
+        ],
+        "note": "Tools that help children and adults put a name to what they feel, which helps with alexithymia."
+      },
+      {
+        "heading": "Talking and visual supports",
+        "ids": [
+          "who-what-why-conversation-cards-for-kids",
+          "really-good-conversations-for-kids-1",
+          "visual-timetable-with-86-pecs-style-cards-now-and-next-board",
+          "first-then-now-next-later-visual-schedule"
+        ]
+      }
+    ]
   },
   {
     "id": "meltdowns-and-neurodivergence",
@@ -1233,6 +1274,50 @@
         "title": "PDA Society. Helpful approaches for parents and carers",
         "url": "https://www.pdasociety.org.uk/wp-content/uploads/2025/06/Helpful-approaches-for-parents-and-carers-updated.pdf"
       }
+    ],
+    "productGroups": [
+      {
+        "heading": "Quieter and calmer: ear defenders and ear plugs",
+        "ids": [
+          "alpine-muffy-kids-ear-defenders-25-db-ages-up-to-16",
+          "3m-peltor-kids-ear-protectors-h510ak",
+          "dr-meter-ear-defenders-for-children-27-4-db",
+          "loop-engage-kids-2-ear-plugs-6-12-yrs",
+          "loop-engage-2-ear-plugs",
+          "loop-experience-2-ear-plugs",
+          "dr-meter-ear-defenders-for-adults-31-db"
+        ],
+        "note": "Cutting noise can stop a stress bucket from filling so fast. Ear plugs are more discreet for school or work."
+      },
+      {
+        "heading": "Deep pressure and calm spaces",
+        "ids": [
+          "silentnight-kids-weighted-blanket-3kg",
+          "odoxia-weighted-lap-pad-animal-buddy",
+          "sensory-body-sock",
+          "pop-up-mini-sensory-tent-blackout",
+          "the-twiddlers-liquid-motion-timers-5-pack"
+        ],
+        "note": "Weighted items are not for babies or children under 3. A common guide is about 10% of body weight, and the person must be able to take it off easily. Ask an occupational therapist before using one with a young child."
+      },
+      {
+        "heading": "Chews and fidgets",
+        "ids": [
+          "ark-krypto-bite-chew-necklace",
+          "ark-textured-grabber-sensory-chew",
+          "tangle-jr-fidget",
+          "learning-resources-cool-down-cubes-sensory-fidget-set",
+          "fidget-toys-set-18-pcs"
+        ],
+        "note": "Chewing and fiddling are healthy ways to regulate. Check chews often and replace worn ones."
+      },
+      {
+        "heading": "Showing feelings without words",
+        "ids": [
+          "colour-coded-emotional-regulation-keychain-4-mood-discs",
+          "emotions-face-feelings-fan-flash-cards"
+        ]
+      }
     ]
   },
   {
@@ -1342,6 +1427,27 @@
       {
         "title": "Mitchell, Sheppard and Cassidy (2021). Autism and the double empathy problem: implications for development and mental health. British Journal of Developmental Psychology, 39(1), 1–18",
         "url": "https://nottingham-repository.worktribe.com/output/4871895"
+      }
+    ],
+    "productGroups": [
+      {
+        "heading": "Understanding each other",
+        "ids": [
+          "who-what-why-conversation-cards-for-kids",
+          "really-good-conversations-for-kids-1",
+          "feelings-wheel-10-6-inch-large",
+          "emotions-face-feelings-fan-flash-cards"
+        ],
+        "note": "Low-pressure ways to talk about thoughts and feelings, without guessing."
+      },
+      {
+        "heading": "Making plans clear",
+        "ids": [
+          "visual-timetable-with-86-pecs-style-cards-now-and-next-board",
+          "first-then-now-next-later-visual-schedule",
+          "today-s-activities-daily-routine-visual-timetable"
+        ],
+        "note": "Visual schedules take the guesswork out of what happens next, for everyone."
       }
     ]
   },
@@ -1542,6 +1648,64 @@
       {
         "title": "GOV.UK. Access to Work",
         "url": "https://www.gov.uk/access-to-work"
+      }
+    ],
+    "productGroups": [
+      {
+        "heading": "Visual timers: see time passing",
+        "ids": [
+          "time-timer-mod-home-edition-60-min",
+          "liorque-visual-timer-60-minute",
+          "learning-resources-time-tracker-traffic-light-timer",
+          "pomodoro-timer-cube-5-10-25-50",
+          "sand-timers-6-pack",
+          "time-timer-mod-60-min-office"
+        ],
+        "note": "Time you can see helps with time blindness and with starting and stopping tasks."
+      },
+      {
+        "heading": "Routines and planners",
+        "ids": [
+          "magnetic-chore-chart-visual-timetable",
+          "2-in-1-morning-bedtime-routine-chart",
+          "visual-timetable-with-86-pecs-style-cards-now-and-next-board",
+          "tms-a4-magnetic-weekly-planner-dry-wipe",
+          "clever-fox-planner-undated-weekly-and-monthly",
+          "adhd-daily-planner-for-neurodivergent-adults"
+        ],
+        "note": "Put the plan outside your head, where you can see it."
+      },
+      {
+        "heading": "Remembering things",
+        "ids": [
+          "tile-essentials-bluetooth-trackers-keys-wallet",
+          "jfa-weekly-pill-organiser-7-day-am-pm"
+        ],
+        "note": "Trackers for keys and bags, and a pill box for ADHD medication."
+      },
+      {
+        "heading": "Mornings and sleep",
+        "ids": [
+          "lumie-bodyclock-spark-100-wake-up-light",
+          "tommee-tippee-groclock-sleep-trainer",
+          "myhalos-blackout-sleep-mask",
+          "marpac-dohm-classic-white-noise-machine"
+        ],
+        "note": "A gentler start helps with ADHD sleep inertia."
+      },
+      {
+        "heading": "Focus and movement while working",
+        "ids": [
+          "sony-wh-1000xm5-noise-cancelling-headphones",
+          "soundcore-anker-space-one-noise-cancelling-headphones",
+          "loop-switch-2-adjustable-ear-plugs",
+          "core-balance-wobble-cushion",
+          "gaiam-classic-balance-ball-chair",
+          "agm-mini-under-desk-pedal-exerciser",
+          "bontec-standing-desk-converter-80cm",
+          "galaxy-fidget-cube"
+        ],
+        "note": "Block noise, and let the body move so the brain can focus."
       }
     ]
   }
