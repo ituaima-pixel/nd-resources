@@ -1219,7 +1219,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       '<h3>About you</h3><div class="f-grid">' + inp("name", "Full name, or clinic name", "text", true, "", ' autocomplete="name"') + inp("title", "Job title as it should appear", "text", false, "For example: Clinical psychologist") +
       sel("profession", "Profession", DIR.profession.map(function (x) { return x[1]; }), true) + inp("email", "Your email", "email", true, "Private: we use it to reply to you.", ' autocomplete="email"') + '</div>' +
       '<h3>Registration</h3><div class="f-grid">' + sel("register", "Professional register", regs, true) + inp("regnumber", "Registration or PIN number", "text", true, 'Coaches and tutors: write "none".') + '</div>' +
-      '<h3>Your plan</h3><div class="f-grid">' + sel("tier", "Plan", tiers.map(function (t) { return t.name + (t.monthly ? " (£" + t.monthly + " a month)" : " (free)"); }), true) + sel("billing", "Billing, for paid plans", ["Monthly", "Yearly (two months free)"]) + '</div>' +
+      '<h3>Your plan</h3><div class="f-grid">' + sel("tier", "Plan", tiers.map(function (t) { return t.name + (t.monthly ? " (£" + t.monthly + " a month)" : " (free)"); }), true) + sel("billing", "Billing, for paid plans", ["Monthly", "Yearly (save 10%)"]) + '</div>' +
       '<h3>What you offer</h3>' + checks("conditions", "Conditions you work with", DIR.condition) + checks("services", "Services", DIR.service) + checks("ages", "Age groups", DIR.age) +
       '<div class="f-grid"><label class="f f-inline"><input type="checkbox" name="online" value="Yes"> I work online</label>' + inp("towns", "Towns where you see people in person", "text", false, "Up to 3, for example: Leeds, York") +
       inp("fees", "Fees from (£)", "text", false, "For example: 950 for an adult autism assessment") + inp("waiting", "Typical waiting time", "text", false, "For example: about 6 weeks") + '</div>' +
@@ -1234,7 +1234,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       '<div class="dir-apply"><button class="btn" type="submit">Send application</button><span class="muted">We reply within 3 working days.</span></div>' +
       '<p class="dir-form-msg" id="dir-form-msg" role="status" aria-live="polite"></p></form></section>';
   }
-  function dirPrice(t) { return t.monthly ? '<span class="dir-price">&pound;' + t.monthly + '<small> a month</small></span><span class="muted">or &pound;' + t.annual + ' a year</span>' : '<span class="dir-price">Free</span><span class="muted">' + esc(t.note || "") + '</span>'; }
+  function dirPrice(t) { return t.monthly ? '<span class="dir-price">&pound;' + t.monthly + '<small> a month</small></span><span class="muted">or &pound;' + t.annual + ' a year (save 10%)</span>' : '<span class="dir-price">Free</span><span class="muted">' + esc(t.note || "") + '</span>'; }
   function dirCrumbs(last, mid) { return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> ' + (mid ? '<a href="/find-a-clinician/">Find a clinician</a> <span class="muted">/</span> ' : "") + '<span class="muted">' + esc(last) + '</span></p>'; }
 
   pages.directory = function () {
@@ -1293,7 +1293,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     return '<div class="dir">' + dirCrumbs("List your practice", true) +
       '<div class="prose"><span class="label">For clinicians</span><h1>List your practice</h1><p class="lede muted">Reach families and adults looking for autism and ADHD support in the UK. Open to every discipline: assessors, psychiatrists, psychologists, nurse and pharmacist prescribers, OTs, speech and language therapists, therapists, coaches and tutors.</p></div>' +
       (c.launchOffer && c.launchOffer.on ? '<p class="dir-offer">' + esc(c.launchOffer.text) + '</p>' : "") +
-      '<section aria-labelledby="tiers-h"><h2 id="tiers-h">Plans</h2><p class="muted">Annual plans get two months free. Cancel any time.</p><ul class="dir-tiers">' + tiers.map(function (t) {
+      '<section aria-labelledby="tiers-h"><h2 id="tiers-h">Plans</h2><p class="muted">Save 10% when you pay yearly. Cancel any time.</p><ul class="dir-tiers">' + tiers.map(function (t) {
         return '<li class="dir-tier' + (t.highlight ? " is-highlight" : "") + '">' + (t.highlight ? '<span class="dir-badge featured">Most visible</span>' : "") + '<h3>' + esc(t.name) + '</h3><p class="dir-price-wrap">' + dirPrice(t) + '</p><ul class="checklist">' + t.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join("") + '</ul></li>';
       }).join("") + '</ul><div class="dir-apply">' + dirApply() + '<span class="muted">By applying you agree to our <a href="/find-a-clinician/terms/">directory terms</a>.</span></div></section>' +
       '<section aria-labelledby="how-h"><h2 id="how-h">How it works</h2><ol class="dir-steps">' + steps.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span class="muted">' + esc(x[1]) + '</span></li>'; }).join("") + '</ol></section>' +

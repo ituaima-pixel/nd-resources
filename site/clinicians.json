@@ -5,9 +5,9 @@
   "launchOffer": { "on": true, "places": 25, "text": "Founding offer: the first 25 clinicians we approve get Featured free for 3 months, then choose any tier or stay on Basic for free." },
   "tiers": [
     { "id": "basic", "name": "Basic", "monthly": 0, "annual": 0, "features": ["Name, profession and register check", "Town, region or online", "Up to 3 services", "Link to your website"], "note": "Free. Shown after paid listings." },
-    { "id": "standard", "name": "Standard", "monthly": 15, "annual": 150, "features": ["Everything in Basic", "Photo and full profile (up to 150 words)", "Fees, waiting time and funding, including NHS Right to Choose", "All conditions, services and age groups", "Email, phone and up to 3 locations"] },
-    { "id": "featured", "name": "Featured", "monthly": 35, "annual": 350, "features": ["Everything in Standard", "Top of results for your filters", "\"Featured\" badge, marked as paid", "Monthly views and clicks report"], "highlight": true },
-    { "id": "clinic", "name": "Clinic", "monthly": 60, "annual": 600, "features": ["One clinic page", "Up to 10 clinicians, each with a Standard listing", "Clinic logo and team list"] }
+    { "id": "standard", "name": "Standard", "monthly": 15, "annual": 162, "features": ["Everything in Basic", "Photo and full profile (up to 150 words)", "Fees, waiting time and funding, including NHS Right to Choose", "All conditions, services and age groups", "Email, phone and up to 3 locations"] },
+    { "id": "featured", "name": "Featured", "monthly": 35, "annual": 378, "features": ["Everything in Standard", "Top of results for your filters", "\"Featured\" badge, marked as paid", "Monthly views and clicks report"], "highlight": true },
+    { "id": "clinic", "name": "Clinic", "monthly": 60, "annual": 648, "features": ["One clinic page", "Up to 10 clinicians, each with a Standard listing", "Clinic logo and team list"] }
   ],
   "listings": [
     {
