@@ -6719,7 +6719,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07BBS8849?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "clever-fox-planner-undated-weekly-and-monthly",
@@ -6772,7 +6773,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0FPRH7NL6?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "tile-essentials-bluetooth-trackers-keys-wallet",
@@ -6905,7 +6907,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0BS4DK3WV?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "emotions-face-feelings-fan-flash-cards",
@@ -7359,7 +7362,8 @@
         "url": "https://www.amazon.co.uk/dp/B0DB8HK9TG?tag=ndresources-21"
       }
     ],
-    "note": "Safety: weighted products are not suitable for babies or children under 3. A common guide is about 10% of body weight. The person must be able to move it off themselves easily. Ask an occupational therapist before using one with a young or disabled child."
+    "note": "Safety: weighted products are not suitable for babies or children under 3. A common guide is about 10% of body weight. The person must be able to move it off themselves easily. Ask an occupational therapist before using one with a young or disabled child.",
+    "photo": true
   },
   {
     "id": "sockshop-kids-bamboo-socks-with-hand-linked-toes",
@@ -7411,7 +7415,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B09Y2MYL5C?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "soundcore-anker-space-one-noise-cancelling-headphones",
@@ -7545,7 +7550,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07HK7CDWY?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "bontec-standing-desk-converter-80cm",
@@ -7770,6 +7776,7 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0BQ8BSTYQ?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   }
 ]
