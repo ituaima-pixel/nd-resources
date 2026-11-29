@@ -488,6 +488,27 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   .dir-cta .btn { justify-self: start; }
 }
 .table-wrap table.dir-table, .table-wrap table.dir-regs { min-width: 0; }
+.dir-form-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1rem, 3vw, 1.75rem); margin: 2rem 0; scroll-margin-top: 6rem; }
+.dir-form-wrap > h2 { margin-top: 0; }
+.dir-form h3 { margin: 1.5rem 0 .6rem; font-size: 1.1rem; }
+.dir-form .f-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .9rem 1.25rem; margin-bottom: .9rem; }
+.dir-form .f { display: grid; gap: .3rem; align-content: start; margin-bottom: .9rem; }
+.dir-form .f-grid .f { margin-bottom: 0; }
+.dir-form .f > span, .dir-form legend { font-family: var(--font-display); font-size: .95rem; }
+.dir-form em { font-style: normal; color: var(--muted); font-size: .85rem; }
+.dir-form small { font-size: .85rem; }
+.dir-form input[type=text], .dir-form input[type=email], .dir-form input[type=url], .dir-form input[type=tel], .dir-form select, .dir-form textarea { font: inherit; font-size: 1rem; padding: .55rem .65rem; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); width: 100%; box-sizing: border-box; }
+.dir-form input:focus-visible, .dir-form select:focus-visible, .dir-form textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.dir-form .f-inline { display: flex; gap: .55rem; align-items: flex-start; }
+.dir-form .f-inline input, .f-checks input { width: 1.15rem; height: 1.15rem; margin: .2rem 0 0; accent-color: var(--accent); flex: none; }
+.f-checks { border: 0; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .45rem 1rem; }
+.f-checks legend { padding: 0; margin-bottom: .5rem; }
+.f-checks label { display: flex; gap: .5rem; align-items: flex-start; font-size: .95rem; }
+.dir-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.dir-form-msg { margin: .5rem 0 0; font-family: var(--font-display); }
+.dir-form-msg:empty { display: none; }
+.dir-form-msg.err { color: #9b2c1f; }
+.dir-form-msg.ok { background: var(--tint-teal); border-radius: var(--radius); padding: 1rem 1.2rem; }
 
 @media (max-width: 760px) {
   .product, .two-col, .guide { grid-template-columns: 1fr; gap: 1.75rem; }
@@ -1184,8 +1205,34 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   function dirApply() {
     var c = clinicians || {};
     if (c.applyUrl) return '<a class="btn" href="' + esc(c.applyUrl) + '" target="_blank" rel="noopener">Apply to be listed</a>';
-    var body = "Name:\nProfession and job title:\nProfessional register and number:\nTier (Basic, Standard, Featured or Clinic):\nConditions you work with:\nServices you offer:\nAge groups:\nOnline, and/or towns where you see people:\nFees from (£):\nFunding (private, NHS Right to Choose, insurance, local authority):\nWebsite:\nPublic email and phone:\nShort bio (up to 150 words):\n\nPlease attach your indemnity insurance certificate, and a photo if you would like one (Standard and above).";
-    return '<a class="btn" href="mailto:' + esc(c.applyEmail || "hello@neurodivergentresources.co.uk") + '?subject=' + encodeURIComponent("Directory application") + '&body=' + encodeURIComponent(body) + '">Apply to be listed</a>';
+    return '<a class="btn" href="#apply">Apply to be listed</a>';
+  }
+  function dirForm() {
+    var tiers = (clinicians && clinicians.tiers) || [];
+    var inp = function (name, label, type, req, hint, extra) { return '<label class="f"><span>' + label + (req ? ' <em>(required)</em>' : "") + '</span>' + (hint ? '<small class="muted">' + hint + '</small>' : "") + '<input name="' + name + '" type="' + (type || "text") + '"' + (req ? " required" : "") + (extra || "") + '></label>'; };
+    var checks = function (name, label, opts) { return '<fieldset class="f-checks"><legend>' + label + '</legend>' + opts.map(function (o) { return '<label><input type="checkbox" name="' + name + '[]" value="' + esc(o[1]) + '"> ' + esc(o[1]) + '</label>'; }).join("") + '</fieldset>'; };
+    var sel = function (name, label, opts, req) { return '<label class="f"><span>' + label + (req ? ' <em>(required)</em>' : "") + '</span><select name="' + name + '"' + (req ? " required" : "") + '><option value="">Choose</option>' + opts.map(function (o) { return '<option>' + esc(o) + '</option>'; }).join("") + '</select></label>'; };
+    var regs = ["GMC", "NMC", "GPhC", "HCPC", "Social Work England", "BACP", "UKCP", "NCPS", "BPC", "BABCP", "CQC (clinic)", "None: coach, tutor or advocate"];
+    return '<section id="apply" class="dir-form-wrap" aria-labelledby="apply-h"><h2 id="apply-h">Apply to be listed</h2><p class="muted">Takes about 10 minutes. We check your registration before anything goes live, and only ask for payment once you are approved.</p>' +
+      '<form class="dir-form" id="dir-form" action="/apply.php" method="post" enctype="multipart/form-data" novalidate>' +
+      '<div class="hp" aria-hidden="true"><label>Leave this empty <input name="website_url" tabindex="-1" autocomplete="off"></label></div>' +
+      '<h3>About you</h3><div class="f-grid">' + inp("name", "Full name, or clinic name", "text", true, "", ' autocomplete="name"') + inp("title", "Job title as it should appear", "text", false, "For example: Clinical psychologist") +
+      sel("profession", "Profession", DIR.profession.map(function (x) { return x[1]; }), true) + inp("email", "Your email", "email", true, "Private: we use it to reply to you.", ' autocomplete="email"') + '</div>' +
+      '<h3>Registration</h3><div class="f-grid">' + sel("register", "Professional register", regs, true) + inp("regnumber", "Registration or PIN number", "text", true, 'Coaches and tutors: write "none".') + '</div>' +
+      '<h3>Your plan</h3><div class="f-grid">' + sel("tier", "Plan", tiers.map(function (t) { return t.name + (t.monthly ? " (£" + t.monthly + " a month)" : " (free)"); }), true) + sel("billing", "Billing, for paid plans", ["Monthly", "Yearly (two months free)"]) + '</div>' +
+      '<h3>What you offer</h3>' + checks("conditions", "Conditions you work with", DIR.condition) + checks("services", "Services", DIR.service) + checks("ages", "Age groups", DIR.age) +
+      '<div class="f-grid"><label class="f f-inline"><input type="checkbox" name="online" value="Yes"> I work online</label>' + inp("towns", "Towns where you see people in person", "text", false, "Up to 3, for example: Leeds, York") +
+      inp("fees", "Fees from (£)", "text", false, "For example: 950 for an adult autism assessment") + inp("waiting", "Typical waiting time", "text", false, "For example: about 6 weeks") + '</div>' +
+      checks("funding", "Funding you accept", DIR.funding) +
+      '<div class="f-grid">' + inp("rtc", "If NHS Right to Choose: which NHS contract?", "text", false, "Provider or ICB name") + inp("languages", "Languages", "text", false, "Besides English") + '</div>' +
+      '<h3>Your listing</h3><div class="f-grid">' + inp("website", "Website", "url", false, "", ' placeholder="https://"') + inp("public_email", "Email to show on your listing", "email", false, "Standard plans and above") + inp("phone", "Phone to show on your listing", "tel", false, "Standard plans and above") + '</div>' +
+      '<label class="f"><span>Short bio</span><small class="muted">Up to 150 words, in your own voice. Standard plans and above.</small><textarea name="bio" rows="6" maxlength="1500"></textarea></label>' +
+      '<div class="f-grid"><label class="f"><span>Indemnity insurance certificate</span><small class="muted">PDF or photo, under 5 MB.</small><input type="file" name="insurance" accept=".pdf,image/jpeg,image/png,image/webp"></label>' +
+      '<label class="f"><span>Your photo or logo</span><small class="muted">Square works best. JPG or PNG, under 5 MB. Optional.</small><input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></label></div>' +
+      '<label class="f"><span>Anything else we should know?</span><textarea name="notes" rows="3" maxlength="1500"></textarea></label>' +
+      '<label class="f f-inline"><input type="checkbox" name="agree" value="Yes" required> I agree to the <a href="/find-a-clinician/terms/" target="_blank">directory terms</a> and confirm my details are accurate. <em>(required)</em></label>' +
+      '<div class="dir-apply"><button class="btn" type="submit">Send application</button><span class="muted">We reply within 3 working days.</span></div>' +
+      '<p class="dir-form-msg" id="dir-form-msg" role="status" aria-live="polite"></p></form></section>';
   }
   function dirPrice(t) { return t.monthly ? '<span class="dir-price">&pound;' + t.monthly + '<small> a month</small></span><span class="muted">or &pound;' + t.annual + ' a year</span>' : '<span class="dir-price">Free</span><span class="muted">' + esc(t.note || "") + '</span>'; }
   function dirCrumbs(last, mid) { return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> ' + (mid ? '<a href="/find-a-clinician/">Find a clinician</a> <span class="muted">/</span> ' : "") + '<span class="muted">' + esc(last) + '</span></p>'; }
@@ -1241,7 +1288,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   pages.dirJoin = function () {
     var c = clinicians || {}, tiers = c.tiers || [];
     var regs = [["Psychiatrists, paediatricians, GPs", "GMC"], ["Nurses and nurse prescribers", "NMC (with V300 annotation if you prescribe)"], ["Pharmacist prescribers", "GPhC"], ["Psychologists, OTs, SLTs, physios, dietitians, arts therapists", "HCPC"], ["Social workers", "Social Work England"], ["Counsellors and psychotherapists", "BACP, UKCP, NCPS or BPC"], ["CBT therapists", "BABCP"], ["Clinics", "CQC registration, plus each clinician's own register"], ["Coaches, tutors and SEN advocates", "No legal register: enhanced DBS if you work with children, qualifications and insurance"]];
-    var steps = [["Apply", "Send us your details using the button below. It takes about 10 minutes."], ["We check", "We check your professional register and insurance, usually within 3 working days."], ["Pay", "Once approved, we send you a secure Stripe payment link for your tier. Basic is free, so skip this step."], ["Go live", "Your listing goes live within a working day of payment."], ["Stay in control", "Change your details by email, and change plan or cancel at any time from the link in your Stripe receipt."]];
+    var steps = [["Apply", "Fill in the application form below. It takes about 10 minutes."], ["We check", "We check your professional register and insurance, usually within 3 working days."], ["Pay", "Once approved, we send you a secure Stripe payment link for your tier. Basic is free, so skip this step."], ["Go live", "Your listing goes live within a working day of payment."], ["Stay in control", "Change your details by email, and change plan or cancel at any time from the link in your Stripe receipt."]];
     var faq = [["Is a listing an endorsement?", "No. Every listing is labelled as paid or free, and families are told we check registration but do not recommend individual clinicians. Our guides never name or link to individual clinicians."], ["Who sees my listing?", "Parents, carers, autistic and ADHD adults and professionals who use ND Resources for UK guides on assessment, ADHD, sensory needs, emotions and more."], ["Do you pass on enquiries?", "No. People contact you directly through your website, email or phone, so we never handle their health information."], ["Can I cancel?", "Yes. Monthly plans cancel at the end of the month. Annual plans can be cancelled for a full refund within 14 days; after that, they run to the end of the year."], ["Do prices include VAT?", "Prices are what you pay. If we become VAT registered, we will tell you before any change."], ["What if my registration lapses?", "We recheck every year. If your registration lapses or is suspended, we take the listing down straight away."]];
     return '<div class="dir">' + dirCrumbs("List your practice", true) +
       '<div class="prose"><span class="label">For clinicians</span><h1>List your practice</h1><p class="lede muted">Reach families and adults looking for autism and ADHD support in the UK. Open to every discipline: assessors, psychiatrists, psychologists, nurse and pharmacist prescribers, OTs, speech and language therapists, therapists, coaches and tutors.</p></div>' +
@@ -1253,7 +1300,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       '<section aria-labelledby="check-h" class="prose"><h2 id="check-h">What we check</h2><p>Every listing, free or paid, is checked against the public register before it goes live and every 12 months after. Your listing shows the date we last checked.</p><div class="table-wrap"><table class="dir-regs"><thead><tr><th>Profession</th><th>We check</th></tr></thead><tbody>' + regs.map(function (r) { return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>'; }).join("") + '</tbody></table></div>' +
       '<p>We also ask everyone for a current professional indemnity insurance certificate. If you say you take NHS Right to Choose referrals, tell us which NHS contract you work under. We refuse or remove listings with lapsed or suspended registration, misleading claims (for example, a "cure") or complaints upheld by a regulator.</p></section>' +
       '<section class="faq prose"><h2>Questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join("") + '</div></section>' +
-      '<div class="dir-apply">' + dirApply() + '<span class="muted">Questions first? Email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.</span></div></div>';
+      dirForm() + '<p class="muted">Questions first? Email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.</p></div>';
   };
 
   pages.dirTerms = function () {
@@ -1271,6 +1318,24 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       '<p><a href="/find-a-clinician/list-your-practice/">&larr; Back to List your practice</a></p></div>';
   };
   view.addEventListener("change", function (e) { if (e.target.closest && e.target.closest("#dir-filters")) dirRefresh(); });
+  view.addEventListener("submit", function (e) {
+    var f = e.target; if (f.id !== "dir-form") return;
+    e.preventDefault();
+    var msg = document.getElementById("dir-form-msg"), btn = f.querySelector('button[type="submit"]');
+    var bad = Array.prototype.filter.call(f.querySelectorAll("[required]"), function (x) { return x.type === "checkbox" ? !x.checked : !x.value.trim(); });
+    if (!bad.length && f.email.value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())) bad = [f.email];
+    if (bad.length) { msg.className = "dir-form-msg err"; msg.textContent = "Please fill in the required fields (marked “required”) and check your email address."; bad[0].focus(); return; }
+    var big = Array.prototype.some.call(f.querySelectorAll('input[type="file"]'), function (x) { return x.files[0] && x.files[0].size > 5 * 1024 * 1024; });
+    if (big) { msg.className = "dir-form-msg err"; msg.textContent = "Each file must be under 5 MB."; return; }
+    btn.disabled = true; btn.textContent = "Sending…"; msg.className = "dir-form-msg"; msg.textContent = "";
+    fetch("/apply.php", { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.ok) { f.innerHTML = '<p class="dir-form-msg ok" role="status" tabindex="-1">' + esc(res.message) + '</p>'; f.firstChild.focus(); }
+        else { msg.className = "dir-form-msg err"; msg.textContent = res.message; btn.disabled = false; btn.textContent = "Send application"; }
+      })
+      .catch(function () { msg.className = "dir-form-msg err"; msg.innerHTML = 'Sorry, the form could not be sent. Please try again, or email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.'; btn.disabled = false; btn.textContent = "Send application"; });
+  });
   view.addEventListener("click", function (e) {
     if (e.target.id !== "dir-clear") return;
     var f = document.getElementById("dir-filters"); DIR_FILTERS.forEach(function (x) { f.elements[x[0]].value = ""; }); dirRefresh(); f.elements.profession.focus();
