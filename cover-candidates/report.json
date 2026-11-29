@@ -1,0 +1,568 @@
+[
+ {
+  "id": "smart-but-scattered",
+  "title": "Smart but Scattered",
+  "author": "Peg Dawson, Richard Guare, Colin Guare",
+  "isbn": "9781462554591",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462554591.jpg",
+    "bytes": 143827
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462554591.jpg",
+    "bytes": 141826
+   }
+  ]
+ },
+ {
+  "id": "smart-but-scattered-teens",
+  "title": "Smart but Scattered Teens",
+  "author": "Richard Guare, Peg Dawson, Colin Guare",
+  "isbn": "9781609182298",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781609182298.jpg",
+    "bytes": 156425
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781609182298-L.jpg?default=false",
+    "bytes": 13321
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781609182298.jpg",
+    "bytes": 150161
+   }
+  ]
+ },
+ {
+  "id": "late-lost-and-unprepared",
+  "title": "Late, Lost, and Unprepared",
+  "author": "Joyce Cooper-Kahn, Laurie Dietzel",
+  "isbn": "9781032507835",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781032507835.jpg",
+    "bytes": 163474
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781032507835-L.jpg?default=false",
+    "bytes": 50539
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781032507835.jpg",
+    "bytes": 111293
+   }
+  ]
+ },
+ {
+  "id": "taking-charge-of-adhd",
+  "title": "Taking Charge of ADHD",
+  "author": "Russell A. Barkley",
+  "isbn": "9781462542673",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462542673.jpg",
+    "bytes": 151607
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781462542673-L.jpg?default=false",
+    "bytes": 45649
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462542673.jpg",
+    "bytes": 148832
+   }
+  ]
+ },
+ {
+  "id": "12-principles-for-raising-a-child-with-adhd",
+  "title": "12 Principles for Raising a Child with ADHD",
+  "author": "Russell A. Barkley",
+  "isbn": "9781462542550",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462542550.jpg",
+    "bytes": 105597
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781462542550-L.jpg?default=false",
+    "bytes": 38142
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462542550.jpg",
+    "bytes": 97375
+   }
+  ]
+ },
+ {
+  "id": "all-dogs-have-adhd",
+  "title": "All Dogs Have ADHD",
+  "author": "Kathy Hoopmann",
+  "isbn": "9781787756601",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781787756601.jpg",
+    "bytes": 108858
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781787756601-L.jpg?default=false",
+    "bytes": 33114
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781787756601.jpg",
+    "bytes": 30522
+   }
+  ]
+ },
+ {
+  "id": "can-i-tell-you-about-adhd",
+  "title": "Can I tell you about ADHD?",
+  "author": "Susan Yarney",
+  "isbn": "9781849053594",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781849053594.jpg",
+    "bytes": 80229
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781849053594-L.jpg?default=false",
+    "bytes": 16294
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781849053594.jpg",
+    "bytes": 42483
+   }
+  ]
+ },
+ {
+  "id": "my-whirling-twirling-motor",
+  "title": "My Whirling, Twirling Motor",
+  "author": "Merriam Sarcia Saunders",
+  "isbn": "9781433829369",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781433829369.jpg",
+    "bytes": 195187
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781433829369-L.jpg?default=false",
+    "bytes": 78236
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781433829369.jpg",
+    "bytes": 229278
+   }
+  ]
+ },
+ {
+  "id": "the-survival-guide-for-kids-with-adhd",
+  "title": "The Survival Guide for Kids with ADHD",
+  "author": "John F. Taylor",
+  "isbn": "9798885549622",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9798885549622.jpg",
+    "bytes": 98734
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9798885549622.jpg",
+    "bytes": 60965
+   }
+  ]
+ },
+ {
+  "id": "thriving-with-adhd-workbook-for-kids",
+  "title": "Thriving with ADHD Workbook for Kids",
+  "author": "Kelli Miller",
+  "isbn": "9781641520416",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781641520416.jpg",
+    "bytes": 196164
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781641520416.jpg",
+    "bytes": 222016
+   }
+  ]
+ },
+ {
+  "id": "executive-functioning-workbook-for-teens",
+  "title": "The Executive Functioning Workbook for Teens",
+  "author": "Sharon A. Hansen",
+  "isbn": "9781608826568",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781608826568.jpg",
+    "bytes": 162585
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781608826568.jpg",
+    "bytes": 32224
+   }
+  ]
+ },
+ {
+  "id": "the-adhd-workbook-for-teens",
+  "title": "The ADHD Workbook for Teens",
+  "author": "Lara Honos-Webb",
+  "isbn": "9781572248656",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781572248656.jpg",
+    "bytes": 159924
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781572248656-L.jpg?default=false",
+    "bytes": 60626
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781572248656.jpg",
+    "bytes": 50448
+   }
+  ]
+ },
+ {
+  "id": "taking-charge-of-adult-adhd",
+  "title": "Taking Charge of Adult ADHD",
+  "author": "Russell A. Barkley",
+  "isbn": "9781462546855",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462546855.jpg",
+    "bytes": 136728
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781462546855-L.jpg?default=false",
+    "bytes": 32907
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462546855.jpg",
+    "bytes": 128017
+   }
+  ]
+ },
+ {
+  "id": "smart-but-scattered-guide-to-success",
+  "title": "The Smart but Scattered Guide to Success",
+  "author": "Peg Dawson, Richard Guare",
+  "isbn": "9781462516964",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462516964.jpg",
+    "bytes": 131571
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781462516964-L.jpg?default=false",
+    "bytes": 26164
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462516964.jpg",
+    "bytes": 117183
+   }
+  ]
+ },
+ {
+  "id": "how-to-adhd",
+  "title": "How to ADHD",
+  "author": "Jessica McCabe",
+  "isbn": "9781805221258",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781805221258.jpg",
+    "bytes": 142162
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781805221258-L.jpg?default=false",
+    "bytes": 33186
+   }
+  ]
+ },
+ {
+  "id": "adhd-2-0",
+  "title": "ADHD 2.0",
+  "author": "Edward M. Hallowell, John J. Ratey",
+  "isbn": "9781399813280",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781399813280.jpg",
+    "bytes": 109229
+   }
+  ]
+ },
+ {
+  "id": "your-brains-not-broken",
+  "title": "Your Brain's Not Broken",
+  "author": "Tamara Rosier",
+  "isbn": "9780800739423",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9780800739423.jpg",
+    "bytes": 155410
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9780800739423-L.jpg?default=false",
+    "bytes": 42905
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9780800739423.jpg",
+    "bytes": 212183
+   }
+  ]
+ },
+ {
+  "id": "adhd-an-a-z",
+  "title": "ADHD an A-Z",
+  "author": "Leanne Maskell",
+  "isbn": "9781839973857",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781839973857.jpg",
+    "bytes": 61394
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781839973857-L.jpg?default=false",
+    "bytes": 17727
+   }
+  ]
+ },
+ {
+  "id": "a-radical-guide-for-women-with-adhd",
+  "title": "A Radical Guide for Women with ADHD",
+  "author": "Sari Solden, Michelle Frank",
+  "isbn": "9781684032617",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781684032617.jpg",
+    "bytes": 131664
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781684032617-L.jpg?default=false",
+    "bytes": 49257
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781684032617.jpg",
+    "bytes": 157613
+   }
+  ]
+ },
+ {
+  "id": "order-from-chaos",
+  "title": "Order from Chaos",
+  "author": "Jaclyn Paul",
+  "isbn": "9780578578873",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9780578578873.jpg",
+    "bytes": 102357
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9780578578873-L.jpg?default=false",
+    "bytes": 50161
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9780578578873.jpg",
+    "bytes": 143176
+   }
+  ]
+ },
+ {
+  "id": "organizing-solutions-for-people-with-adhd",
+  "title": "Organizing Solutions for People with ADHD",
+  "author": "Susan C. Pinsky",
+  "isbn": "9781592335121",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781592335121.jpg",
+    "bytes": 93750
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781592335121-L.jpg?default=false",
+    "bytes": 29029
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781592335121.jpg",
+    "bytes": 23350
+   }
+  ]
+ },
+ {
+  "id": "adhd-is-awesome",
+  "title": "ADHD Is Awesome",
+  "author": "Penn Holderness, Kim Holderness",
+  "isbn": "9781400338610",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781400338610.jpg",
+    "bytes": 97142
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781400338610-L.jpg?default=false",
+    "bytes": 44857
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781400338610.jpg",
+    "bytes": 103224
+   }
+  ]
+ },
+ {
+  "id": "executive-functions-barkley",
+  "title": "Executive Functions",
+  "author": "Russell A. Barkley",
+  "isbn": "9781462545933",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462545933.jpg",
+    "bytes": 113663
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462545933.jpg",
+    "bytes": 80047
+   }
+  ]
+ },
+ {
+  "id": "coaching-students-with-executive-skills-challenges",
+  "title": "Coaching Students with Executive Skills Challenges",
+  "author": "Peg Dawson, Richard Guare",
+  "isbn": "9781462552191",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462552191.jpg",
+    "bytes": 134372
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462552191.jpg",
+    "bytes": 141765
+   }
+  ]
+ },
+ {
+  "id": "executive-function-skills-in-the-classroom",
+  "title": "Executive Function Skills in the Classroom",
+  "author": "Laurie Faith, Carol-Anne Bush, Peg Dawson",
+  "isbn": "9781462548927",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462548927.jpg",
+    "bytes": 166063
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781462548927-L.jpg?default=false",
+    "bytes": 41218
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462548927.jpg",
+    "bytes": 182982
+   }
+  ]
+ },
+ {
+  "id": "executive-function-in-the-classroom",
+  "title": "Executive Function in the Classroom",
+  "author": "Christopher Kaufman",
+  "isbn": "9781598570946",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781598570946.jpg",
+    "bytes": 144172
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781598570946.jpg",
+    "bytes": 26641
+   }
+  ]
+ },
+ {
+  "id": "executive-function-in-education",
+  "title": "Executive Function in Education",
+  "author": "Lynn Meltzer (ed.)",
+  "isbn": "9781462534531",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781462534531.jpg",
+    "bytes": 118552
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781462534531-L.jpg?default=false",
+    "bytes": 42805
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781462534531.jpg",
+    "bytes": 86130
+   }
+  ]
+ }
+]
