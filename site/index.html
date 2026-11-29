@@ -466,6 +466,14 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .btn-quiet:hover { border-color: var(--accent); }
 .dir-team { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .75rem; }
 .dir-team li { display: grid; gap: .15rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; font-size: .95rem; }
+.dir-first { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2rem; align-items: center; background: var(--tint-ochre); border-radius: var(--radius); padding: 1.4rem 1.5rem; margin: 2rem 0; }
+.dir-first h2 { margin: .2rem 0 .5rem; }
+.dir-first p { margin: 0 0 .6rem; }
+.dir-first-cta { display: grid; gap: .6rem; justify-items: center; text-align: center; }
+.dir-code { font-family: var(--font-display); letter-spacing: .04em; background: var(--surface); padding: .05rem .4rem; border-radius: 6px; white-space: nowrap; }
+.dir-examples { margin: 2rem 0; }
+.dir-examples .dir-card { opacity: .92; border-style: dashed; }
+@media (max-width: 760px) { .dir-first { grid-template-columns: 1fr; } .dir-first-cta { justify-items: start; text-align: left; } }
 .dir-offer { background: var(--tint-ochre); border-radius: var(--radius); padding: .9rem 1.1rem; font-family: var(--font-display); margin: 1.25rem 0; max-width: 46rem; }
 .dir-tiers { list-style: none; padding: 0; margin: 1rem 0 1.25rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
 .dir-tier { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; display: grid; gap: .5rem; align-content: start; }
@@ -1186,7 +1194,20 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     return w.join(", ");
   }
   function dirServices(l) { var s = dirLabels("service", l.services); return isPaid(l) ? s : s.slice(0, 3); }
-  function dirCard(l) {
+  // While the directory is new: made-up example cards (never linked, always labelled) and an invitation to join
+  function dirExamples() {
+    if (!clinicians || dirListings().filter(function (l) { return !l.sample; }).length >= 6) return "";
+    var ex = (clinicians.listings || []).filter(function (l) { return l.sample; });
+    var o = clinicians.launchOffer || {};
+    var join = '<section class="dir-first" aria-labelledby="first-h"><div><span class="label">For clinicians</span><h2 id="first-h">Be one of our first clinicians</h2>' +
+      '<p>' + (o.on ? 'The first ' + esc(o.places || 25) + ' clinicians we approve get a <strong>Featured listing free for 3 months</strong>. Use code <strong class="dir-code">FEATURED-ZJ6H85</strong> when you apply. No card needed, and you can stay on free Basic afterwards.' : 'Basic listings are free. Every clinician\'s registration is checked.') + '</p>' +
+      '<p class="muted">Open to every discipline: assessors, psychiatrists, psychologists, nurse and pharmacist prescribers, OTs, speech and language therapists, therapists, coaches and tutors.</p></div>' +
+      '<div class="dir-first-cta"><a class="btn" href="/find-a-clinician/list-your-practice/#apply">Apply now</a><a href="/find-a-clinician/list-your-practice/">See plans and how it works</a></div></section>';
+    if (!ex.length) return join;
+    return join + '<section class="dir-examples" aria-labelledby="ex-h"><h2 id="ex-h">How listings will look</h2><p class="muted">These are made-up examples to show the layout. They are not real clinicians and cannot be contacted.</p>' +
+      '<ul class="dir-list">' + ex.map(function (l) { return dirCard(l, true); }).join("") + '</ul></section>';
+  }
+  function dirCard(l, example) {
     var paid = isPaid(l), bits = [];
     if (paid && (l.conditions || []).length) bits.push(dirLabels("condition", l.conditions).join(", "));
     var meta = [];
@@ -1194,8 +1215,8 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if (paid && l.feesFrom) meta.push('<span>From &pound;' + esc(Number(l.feesFrom).toLocaleString("en-GB")) + '</span>');
     if (paid && (l.funding || []).indexOf("rtc") > -1) meta.push('<span class="dir-rtc">NHS Right to Choose</span>');
     return '<li class="dir-card' + (l.tier === "featured" ? " is-featured" : "") + '">' + dirAvatar(l) +
-      '<div class="dir-card-body"><div class="dir-card-top">' + dirBadge(l) + (l.sample ? '<span class="dir-badge sample">Sample</span>' : "") + dirOwner(l) + '</div>' +
-      '<h3><a href="/find-a-clinician/' + esc(l.id) + '/">' + esc(l.name) + '</a></h3><p class="dir-role">' + esc(l.title || dirLabel("profession", l.profession)) + '</p>' +
+      '<div class="dir-card-body"><div class="dir-card-top">' + (example ? '<span class="dir-badge sample">Example listing</span>' : "") + dirBadge(l) + (l.sample && !example ? '<span class="dir-badge sample">Sample</span>' : "") + dirOwner(l) + '</div>' +
+      '<h3>' + (example ? esc(l.name) : '<a href="/find-a-clinician/' + esc(l.id) + '/">' + esc(l.name) + '</a>') + '</h3><p class="dir-role">' + esc(l.title || dirLabel("profession", l.profession)) + '</p>' +
       '<p class="dir-services">' + esc(dirServices(l).join(" · ")) + '</p>' + (bits.length ? '<p class="muted dir-cond">' + esc(bits.join(" · ")) + '</p>' : "") +
       '<p class="dir-meta">' + meta.join("") + '</p><p class="dir-check"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' + esc(l.register.body) + ' registration checked ' + esc(l.checked) + '</p></div></li>';
   }
@@ -1206,7 +1227,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     var any = Object.keys(s).length;
     var head = '<p class="dir-count" role="status">' + (list.length ? list.length + (list.length === 1 ? " clinician" : " clinicians") + (any ? (list.length === 1 ? " matches" : " match") + " your filters" : "") : (any ? "No clinicians match these filters yet." : "No clinicians are listed yet.")) + '</p>';
     if (!list.length) return head + '<div class="notice"><p>' + (any ? 'Try removing a filter, or choose "Online" to see clinicians who work across the UK.' : 'The directory is new and our first clinicians are joining now. Please check back soon.') + '</p><p>Are you a clinician? <a href="/find-a-clinician/list-your-practice/">List your practice</a>.</p></div>';
-    return head + '<ul class="dir-list">' + list.map(dirCard).join("") + '</ul>';
+    return head + '<ul class="dir-list">' + list.map(function (l) { return dirCard(l); }).join("") + '</ul>';
   }
   function dirFilterForm(s) {
     return '<form class="dir-filters" id="dir-filters" aria-label="Filter clinicians"><h2 class="sr-only">Filters</h2>' + DIR_FILTERS.map(function (f) {
@@ -1263,7 +1284,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     return '<div class="dir">' + dirCrumbs("Find a clinician") +
       '<div class="dir-head"><div><span class="label">Directory</span><h1>Find a clinician</h1><p class="lede muted">Assessors, psychiatrists, psychologists, nurse prescribers, therapists, OTs, speech and language therapists, coaches and tutors who work with autistic and ADHD children and adults in the UK. Every clinician\'s registration is checked.</p></div>' +
       '<aside class="dir-join"><h2>Are you a clinician?</h2><p class="muted">List your practice from free. Founding offer for our first clinicians.</p><a class="btn" href="/find-a-clinician/list-your-practice/">List your practice</a></aside></div>' +
-      dirSampleNotice() + dirFilterForm(s) + '<div id="dir-results">' + dirResults(s) + '</div>' +
+      dirSampleNotice() + dirFilterForm(s) + '<div id="dir-results">' + dirResults(s) + '</div>' + dirExamples() +
       '<p class="notice dir-disclaimer">' + DIR_DISCLAIMER + '</p>' +
       '<section class="dir-help prose"><h2>Before you book</h2><ul><li><strong>Check their register entry.</strong> Each listing links to the public register, so you can see it is current.</li><li><strong>Ask about the assessment.</strong> NICE says autism assessments should involve a team, not one person working alone. Ask who will be involved and what you will get.</li><li><strong>Right to Choose.</strong> In England, adults and children referred for an autism or ADHD assessment can often choose an NHS-funded provider. Read our guide to <a href="/families/waiting-for-an-assessment/">waiting for an assessment</a>.</li><li><strong>Private prescribing.</strong> Ask whether your GP will agree to shared care before you pay for a private ADHD assessment.</li></ul></section></div>';
   };
