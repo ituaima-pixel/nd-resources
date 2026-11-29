@@ -1708,5 +1708,251 @@
         "note": "Block noise, and let the body move so the brain can focus."
       }
     ]
+  },
+  {
+    "id": "movement-and-body-senses",
+    "parent": "families",
+    "group": "sensory",
+    "label": "Guide for individuals and families",
+    "title": "Balance, body awareness and body signals: the hidden senses in autism and ADHD",
+    "metaTitle": "Vestibular, proprioception and interoception in autism and ADHD | ND Resources",
+    "description": "A plain-language UK guide to the vestibular (balance and motion), proprioceptive (body position) and interoceptive (inside body signals) senses in autistic and ADHD children and adults: signs of avoiding and seeking, heavy work, toileting, safety and when to get help.",
+    "lede": "Balance, body position and inside signals like hunger and needing the toilet are senses too. Many autistic and ADHD children and adults process them differently. This guide explains what that looks like and what helps.",
+    "checked": "29 November 2026",
+    "checkedNote": "Based on published research and UK NHS and occupational therapy guidance, summarised in plain language.",
+    "go": "Read the guide",
+    "summary": [
+      "Three senses work out of sight: vestibular (balance and motion), proprioception (body position and force) and interoception (signals from inside the body).",
+      "Each can feel too strong, so a person avoids it, or too weak, so they seek more of it or miss it. Most people have a mix.",
+      "Movement and heavy work (pushing, pulling, carrying, jumping) help many people feel calm and focused. Never force movement on someone who avoids it.",
+      "If inside signals are quiet or late, build in regular times to drink, eat and use the toilet, and use reminders rather than waiting for the feeling."
+    ],
+    "books": [],
+    "booksHeading": "Books that can help",
+    "booksIntro": "Books from the shop on sensory processing, movement and body awareness. Open a book to see details and buy it on Amazon UK.",
+    "carousel": true,
+    "bookGroups": [
+      {
+        "heading": "For parents and carers",
+        "note": "Understanding sensory differences and everyday activities to help at home.",
+        "ids": [
+          "the-out-of-sync-child",
+          "the-out-of-sync-child-has-fun",
+          "raising-a-sensory-smart-child",
+          "sensory-and-motor-strategies"
+        ]
+      },
+      {
+        "heading": "Books for children",
+        "note": "Picture books and guides that help children notice what their body is telling them.",
+        "ids": [
+          "listening-to-my-body",
+          "interoception-how-i-feel"
+        ]
+      },
+      {
+        "heading": "For adults",
+        "note": "Understanding your own sensory needs and looking after yourself.",
+        "ids": [
+          "too-loud-too-bright-too-fast-too-tight",
+          "looking-after-your-autistic-self"
+        ]
+      },
+      {
+        "heading": "For school and professionals",
+        "note": "Programmes and practical guides for teachers, SENCOs and therapists.",
+        "ids": [
+          "interoception",
+          "interoception-and-regulation",
+          "sensory-circuits",
+          "sensory-integration",
+          "sensory-perceptual-issues-in-autism"
+        ]
+      }
+    ],
+    "shopLink": {
+      "url": "/shop/parents/",
+      "label": "See all books for parents and carers"
+    },
+    "sections": [
+      {
+        "id": "what",
+        "heading": "The senses you can't see",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/senses-three-hidden.svg\" alt=\"A simple figure with three labels: balance and motion from the inner ear, body position and force from the muscles and joints, and inside signals such as hunger and heartbeat\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Three senses work quietly in the background: balance and motion, body position, and signals from inside the body.</figcaption></figure><p>Most of us learned about five senses at school: sight, hearing, touch, taste and smell. But the body has more. Three of them work quietly in the background, all day long:</p><ul><li><strong>Vestibular (balance and motion)</strong>: tiny organs in the inner ear tell you which way is up, whether you are moving, and how fast. This sense helps with balance, posture and feeling steady.</li><li><strong>Proprioception (body position and force)</strong>: sensors in your muscles and joints tell you where your arms and legs are without looking, and how hard to push, pull or grip.</li><li><strong>Interoception (inside signals)</strong>: this sense tells you what is going on inside: hunger, thirst, needing the toilet, pain, feeling sick, heartbeat, breathing, and feeling hot or cold.</li></ul><p>Many autistic and ADHD people, children and adults, process these senses differently. A sense can feel <strong>too strong</strong>, so the person avoids it, or <strong>too weak</strong>, so the person seeks more of it or does not notice it. Most people have a mix, and it can change from day to day with tiredness, stress and the setting.</p><p>These differences are not bad behaviour and are not something a child can just stop. Once you know which sense is involved, it is often much easier to help.</p>"
+      },
+      {
+        "id": "vestibular",
+        "heading": "Vestibular: balance and motion",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/senses-vestibular.svg\" alt=\"Left: a smiling child swings high on a swing, labelled seeks movement. Right: a worried person grips the handrail on an escalator, labelled avoids movement\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Some people crave movement and others find it frightening or sickening. Many people have a bit of both.</figcaption></figure><p>The vestibular sense reacts to every change in head position and every start, stop, turn and bump.</p><h3>When movement feels too strong</h3><ul><li>Distress or dizziness when the head tips back, such as having hair washed, lying back at the dentist or doing forward rolls.</li><li>Avoiding swings, slides, roundabouts, climbing frames and rough play. Fear of having feet off the ground.</li><li>Anxiety on escalators, in lifts, on stairs without a rail, or on uneven ground.</li><li>Travel sickness in cars, coaches, trains or boats, or feeling sick on bumpy journeys.</li><li>Moving slowly and carefully, and seeming cautious or clingy in busy play spaces.</li></ul><h3>When movement feels too weak (seeking it)</h3><ul><li>Always on the go: spinning, rocking, swinging on chairs, jumping on furniture.</li><li>Spinning for a long time without getting dizzy.</li><li>Taking risks, such as climbing high or jumping from heights, without seeming to notice danger.</li><li>Finding it hard to sit still, and focusing better while moving.</li></ul><p>In adults this can look like avoiding escalators, glass lifts, fairground rides or boats; feeling sick as a passenger but fine when driving; or needing to rock, pace, jiggle a leg or use a rocking chair to think and calm down.</p>"
+      },
+      {
+        "id": "proprioception",
+        "heading": "Proprioception: body position and force",
+        "html": "<p>Proprioception is the body's sense of itself. It lets you walk through a doorway without bumping, hold an egg without breaking it, and know where your feet are on the stairs. It also has a calming, organising effect for many people, which is why squeezing, pushing and carrying can feel so good.</p><h3>When the body sense is less clear</h3><ul><li>Bumping into things and people, tripping, or seeming clumsy.</li><li>Using too much or too little force: pressing so hard that pencils break, slamming doors, hugging too hard, or a very light, weak grip.</li><li>Crashing and flopping: throwing themselves onto sofas, beds or people, rough play, stamping feet.</li><li>Chewing clothes, pencils or sleeves, grinding teeth.</li><li>Loving tight hugs, heavy blankets, being squashed under cushions or wrapped up tightly.</li><li>Finding sport, handwriting, dressing and other skills that need body control harder and more tiring.</li></ul><h3>When body input feels too much</h3><ul><li>Distress with certain positions, such as lying on the tummy or sitting cross-legged on the floor.</li><li>Disliking tight clothes, seatbelts, being held still or being hugged.</li><li>Avoiding sudden or effortful movement, such as jumping, ball games or being pulled or lifted quickly.</li></ul><p>Adults may notice clumsiness, bruises they cannot explain, dropping things, or a strong need for pressure, such as sleeping under heavy covers or pressing hard against things to feel settled.</p>"
+      },
+      {
+        "id": "interoception",
+        "heading": "Interoception: signals from inside the body",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/senses-body-signals.svg\" alt=\"A timeline with four faces: at 9am, 10am and 11am the person feels fine, then at 11.05am they suddenly feel desperate for the toilet\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>For some people a body signal is silent until it is suddenly urgent. There is no gentle early warning.</figcaption></figure><p>Interoception covers all the signals from inside: hunger and fullness, thirst, needing a wee or a poo, pain, feeling sick, being too hot or too cold, a racing heart, breathing, tiredness and the body side of emotions.</p><p>For many neurodivergent people these signals are <strong>too quiet</strong>, <strong>too loud</strong> or <strong>hard to read</strong>:</p><ul><li><strong>Late signals.</strong> Not noticing hunger until shaky and irritable, or the toilet until it is an emergency. This is a common reason for accidents and toilet training taking longer.</li><li><strong>Missed signals.</strong> Forgetting to eat or drink all day, not feeling cold, staying in a coat in a hot room, or not noticing an injury or illness.</li><li><strong>Overwhelming signals.</strong> A small tummy ache, a full bladder or a slight change in temperature can feel huge and frightening.</li><li><strong>Confusing signals.</strong> It can be hard to tell hunger from anxiety, or a racing heart from excitement. A child may say they feel sick when they are worried, or be cross when they are actually hungry or tired.</li></ul><p>Interoception and emotions are closely linked, because feelings show up in the body first. If body signals are hard to read, feelings can be hard to name too. This is called <strong>alexithymia</strong>, and you can read more in our guide to <a href=\"/families/emotions-autism-adhd/#interoception\">understanding emotions</a>.</p><p><strong>Pain and illness:</strong> some people do not show pain in the usual ways, or feel it much more strongly. Tell doctors and dentists how your child usually shows pain, and do not rely only on them saying it hurts.</p>"
+      },
+      {
+        "id": "looks-like",
+        "heading": "Avoiding and seeking: a quick guide",
+        "html": "<p>The table shows common examples. Nobody has all of them, and many people without autism or ADHD have some. It is a guide to spotting patterns, not a test.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Signs of avoiding and seeking for the vestibular, proprioceptive and interoceptive senses\"><table class=\"wide\"><thead><tr><th scope=\"col\">Sense</th><th scope=\"col\">May avoid (feels too strong)</th><th scope=\"col\">May seek or miss (feels too weak)</th><th scope=\"col\">Ideas that often help</th></tr></thead><tbody><tr><th scope=\"row\">Vestibular: balance and motion</th><td>Swings, slides, lifts and escalators. Head tipped back. Travel sickness.</td><td>Constant spinning, rocking, jumping and climbing. Can't sit still.</td><td>Slow, steady, predictable movement for avoiders. Planned movement breaks for seekers.</td></tr><tr><th scope=\"row\">Proprioception: body position and force</th><td>Tight clothes, being held, certain positions, sudden effortful movement.</td><td>Crashing, rough play, chewing, heavy hugs. Too much or too little force.</td><td>Heavy work: pushing, pulling, carrying, climbing. Deep pressure if welcome.</td></tr><tr><th scope=\"row\">Interoception: inside signals</th><td>Small aches or a full bladder feel alarming. Strong reactions to heat or hunger.</td><td>Does not notice hunger, thirst, cold, pain or needing the toilet until late.</td><td>Body check-ins, regular drink, snack and toilet times, visual reminders.</td></tr></tbody></table></div><p>The same person can avoid one kind of input and seek another, for example hating swings but loving to be squashed under cushions.</p>"
+      },
+      {
+        "id": "kids",
+        "heading": "For children: your body's secret senses",
+        "html": "<div class=\"kid-zone\"><p class=\"kid-intro\">This part is for you. You can read it on your own, or with a grown-up.</p><h3>You have more than five senses</h3><p>You know about seeing, hearing, touching, tasting and smelling. But your body has secret senses too.</p><ul><li><strong>Your balance sense</strong> lives deep inside your ears. It tells you if you are upside down, spinning or wobbling.</li><li><strong>Your body sense</strong> lives in your muscles and joints. It tells you where your arms and legs are, even with your eyes shut. Try it: close your eyes and touch your nose!</li><li><strong>Your inside sense</strong> tells you when you are hungry, thirsty, tired, too hot, too cold or need the toilet.</li></ul><h3>Everyone's senses are different</h3><p>Some people love spinning and jumping and could do it all day. Some people feel wobbly and sick on a swing. Some people only notice they need a wee when it is very, very urgent. None of this is wrong. Your brain just does senses in its own way.</p><figure class=\"illus\"><img src=\"/images/illustrations/senses-body-check.svg\" alt=\"A check-in card with five questions and pictures: am I thirsty, am I hungry, do I need the toilet, am I hot or cold, do I need to move or rest, each with a tick box\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Try a body check-in a few times a day, like at break time and after school.</figcaption></figure><h3>Things you can try</h3><ul><li><strong>Do a body check-in.</strong> Stop and ask yourself the questions in the picture. A grown-up can set a reminder.</li><li><strong>If you need to move,</strong> try ten wall push-ups, jumping on the spot, or carrying something heavy for a grown-up.</li><li><strong>If you feel wobbly or sick,</strong> look at something still, sit down, and tell a grown-up.</li><li><strong>Tell people what helps you.</strong> You could say “I need a movement break” or “Swings make me feel sick”.</li></ul></div>"
+      },
+      {
+        "id": "why",
+        "heading": "What the research says",
+        "html": "<ul><li><strong>Sensory differences are part of autism.</strong> Being over- or under-reactive to sensory input is one of the features used to diagnose autism in the DSM-5. The National Autistic Society describes balance, body awareness and interoception as senses that are often affected.</li><li><strong>They are common in ADHD too.</strong> A 2017 study by Bijlenga and colleagues of 116 adults with ADHD found more over- and under-sensitivity than in the general population, and this was linked to ADHD symptoms, not to autistic traits.</li><li><strong>Moving may help ADHD brains work.</strong> A 2015 study by Sarver and colleagues found that children with ADHD did better on a working-memory task when they moved more, while other children did not. Fidgeting and moving may be the brain's way of staying alert, not just a distraction.</li><li><strong>Interoception is complicated.</strong> Reviews show that autistic people, on average, report and process inside signals differently, but results vary a lot between studies and between people. Some research suggests that difficulty reading body signals is more closely linked to alexithymia (difficulty naming feelings) than to autism itself.</li><li><strong>Toileting is often affected.</strong> The children's bowel and bladder charity ERIC explains that weak or late interoceptive signals are one reason toilet training can be harder for autistic children.</li></ul><p>Research on specific therapies is still developing. Occupational therapy approaches that build daily movement and sensory activities into routines are widely used in the UK, but there is no single proven programme. Go with what your child or you find helpful, and stop anything that causes distress.</p>"
+      },
+      {
+        "id": "movement-helps",
+        "heading": "What helps: movement and heavy work",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/senses-heavy-work.svg\" alt=\"Three small pictures of heavy work: a person pushing against a wall, a person carrying a full basket, and a child jumping onto a big soft cushion\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Heavy work means using muscles against resistance. Pushing, carrying and jumping are easy ways to build it into the day.</figcaption></figure><p>Occupational therapists often talk about a <strong>sensory diet</strong>: a plan of movement and sensory activities spread through the day, a bit like meals and snacks. Small, regular doses usually work better than one big burst.</p><h3>Heavy work (for body awareness and calm)</h3><p>Heavy work is any activity where muscles push or pull against resistance. For many people it is both calming and alerting, so it suits seekers and avoiders alike.</p><ul><li>Pushing: wall push-ups, pushing a laden trolley or a pram, pushing a heavy box across the floor.</li><li>Pulling: tug of war, pulling a sledge or a friend on a blanket, resistance bands.</li><li>Carrying: shopping bags, a backpack with a few books, laundry baskets, watering cans.</li><li>Jumping and crashing: trampoline, space hopper, jumping onto a crash pad or pile of cushions.</li><li>Climbing, crawling, swimming, digging, kneading dough and squeezing putty.</li><li>Deep pressure, if welcome: a firm hug, rolling a gym ball over the back, being wrapped in a blanket “burrito”, or a weighted lap pad.</li></ul><h3>Movement (for the balance sense)</h3><ul><li><strong>Seekers:</strong> plan movement in before tasks that need sitting, such as a trampoline before homework or a run round the playground before class. Try a wobble cushion, a balance board or a peanut ball. Linear movement (back and forth, up and down) tends to be calming. Spinning is very strong input, so keep it short and let the person stay in control.</li><li><strong>Avoiders:</strong> never force movement. Start slow, low and predictable, with feet near the ground: a low swing they can stop with their feet, rocking in a chair, walking along a line on the floor. Hold a hand or a rail, let them watch first, and build up gradually.</li><li><strong>Travel:</strong> sit facing forwards, look out at the horizon, keep the car cool, avoid screens and reading, and take breaks. Speak to a pharmacist about travel sickness medicines.</li></ul><p>Watch for signs that movement has been too much: going pale, sweaty, yawning, hiccups, feeling sick or suddenly becoming more hyper. Stop and do something calm and heavy, such as lying under cushions.</p>"
+      },
+      {
+        "id": "interoception-helps",
+        "heading": "What helps with body signals",
+        "html": "<ul><li><strong>Don't wait for the signal.</strong> Build in regular times to drink, eat and use the toilet, rather than waiting until the person feels it. Visual timetables, a vibrating watch or a water bottle with times marked on it can do the reminding.</li><li><strong>Body check-ins.</strong> A few times a day, pause and ask: am I thirsty, hungry, hot or cold, do I need the toilet, do I need to move or rest? Use a picture card for children.</li><li><strong>Name what you notice.</strong> “Your cheeks are red and you're pulling at your jumper. I wonder if you're hot.” Over time this helps link sensations to words.</li><li><strong>Practise noticing in calm moments.</strong> Play games like feeling your heartbeat after jumping, or noticing hands before and after holding something cold. Kelly Mahler's interoception activities and the book Listening to My Body are good places to start.</li><li><strong>Check clothing for the weather.</strong> Some people do not feel cold or heat. Help them check the weather app or a thermometer rather than how they feel.</li><li><strong>Plan for toileting.</strong> Scheduled toilet trips, a discreet vibrating reminder, and a toilet pass at school can prevent accidents. Constipation is common and can make signals even more confusing, so ask your GP if you are worried.</li><li><strong>Remember hunger and mood.</strong> Many meltdowns and arguments start with a missed meal or drink. A snack and a drink are worth trying first.</li></ul><p>For more on linking body signals and feelings, see <a href=\"/families/emotions-autism-adhd/\">understanding emotions</a> and our guide to <a href=\"/families/meltdowns-and-neurodivergence/\">meltdowns</a>.</p>"
+      },
+      {
+        "id": "adults",
+        "heading": "For adults",
+        "html": "<p>Sensory differences do not end in childhood. Many adults only learn about these senses after an autism or ADHD diagnosis, and suddenly a lot of things make sense.</p><ul><li><strong>Movement:</strong> you might avoid escalators or boats, feel sick as a passenger, or need to pace, rock or move your legs to think. Build movement into the day: walking meetings, a standing desk, a wobble cushion, a rocking chair or a short walk before demanding tasks.</li><li><strong>Body awareness:</strong> if you bump into things or drop things often, give yourself more space and time, and choose sport or exercise that feels good rather than ones that rely on fine coordination. Swimming, climbing, weights and yoga are popular with many neurodivergent adults.</li><li><strong>Pressure:</strong> heavy covers, a compression sheet, a weighted wrap or tight-fitting clothes can help you settle, especially for sleep.</li><li><strong>Inside signals:</strong> if you forget to eat, drink or go to the toilet when focused, use alarms, a marked water bottle, and snacks within reach. If you struggle to tell anxiety from hunger or illness, keep a simple log for a week or two. If you rarely notice pain, get injuries and new symptoms checked even if they do not seem bad.</li></ul><p>At work you can ask for reasonable adjustments, such as movement breaks, a desk you can stand at, a quieter seat away from busy walkways, or flexible break times for eating.</p>"
+      },
+      {
+        "id": "school",
+        "heading": "At school and nursery",
+        "html": "<ul><li>Share what you have noticed with the class teacher and the SENCO. A one-page profile saying what your child avoids, what they seek and what helps is very useful.</li><li>Ask about <strong>movement breaks</strong>, jobs that involve heavy work (taking the register to the office, carrying books, stacking chairs) and a wobble cushion or move-and-sit seat.</li><li>Many primary schools run a short morning <strong>sensory circuit</strong>: alerting, organising and calming activities before lessons.</li><li>For children who avoid movement, ask that PE and playground equipment are introduced gradually and that they are never made to join in.</li><li>Agree a <strong>toilet plan</strong>: regular reminders, a toilet pass, and access to water at all times. Children with late signals may need to go without waiting for a break.</li><li>Children who don't feel hot or cold may need reminders to take a coat off or put one on.</li></ul>"
+      },
+      {
+        "id": "safety",
+        "heading": "Safety with sensory equipment",
+        "html": "<ul><li><strong>Swings and hammocks</strong> must be fixed to a beam or frame rated for the weight, by a competent adult, and checked often.</li><li><strong>Trampolines and crash pads:</strong> one child at a time, supervised, with clear space all round. Garden trampolines need a safety net.</li><li><strong>Spinning:</strong> let the person control it and stop if they look pale, sweaty or sick. Never spin someone who does not want it.</li><li><strong>Weighted items</strong> are not for babies or children under 3. The Royal College of Occupational Therapists has published guidance on weighted blankets, and NHS children's therapy services advise that a child must be supervised, must be able to take a weighted item off by themselves, and must never be restrained with one. NHS guidance often mentions a limit of about 10% of body weight and advises removing a weighted blanket once a child is asleep. Ask an occupational therapist before using weighted products with a child.</li><li><strong>Compression clothing and sheets</strong> should feel firm, not tight. Keep the head and face uncovered.</li><li><strong>Never use sensory equipment as a punishment or to hold someone still</strong>, and stop anything that causes distress.</li></ul>"
+      },
+      {
+        "id": "help",
+        "heading": "When to get more help",
+        "html": "<p>Talk to your GP, health visitor, school SENCO or your child's paediatrician if sensory differences are causing distress, stopping everyday activities such as dressing, eating, toileting, sleep or school, or putting someone at risk. They can refer to an <strong>NHS occupational therapist</strong>, who can assess sensory needs and suggest a plan. Many NHS children's therapy services also have free sensory advice pages and workshops for parents.</p><p>See a GP promptly about <strong>new</strong> or <strong>sudden</strong> dizziness, balance problems, falls, clumsiness or changes in walking, as these can have medical causes. The same applies to ongoing constipation, wetting or soiling, or pain that is not explained.</p><p>If an adult thinks they may be autistic or ADHD, see our pages on assessment and getting support on the <a href=\"/families/\">For you and your family</a> page.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society. Sensory differences: a guide for all audiences",
+        "url": "https://autism.org.uk/advice-and-guidance/topics/sensory-differences/sensory-differences/all-audiences"
+      },
+      {
+        "title": "Berkshire Healthcare NHS Foundation Trust. Vestibular (movement) system",
+        "url": "https://www.berkshirehealthcare.nhs.uk/advice/sensory-processing/vestibular-movement-system"
+      },
+      {
+        "title": "Berkshire Healthcare NHS Foundation Trust. Proprioception (body awareness and body position)",
+        "url": "https://www.berkshirehealthcare.nhs.uk/advice/sensory-processing/proprioception"
+      },
+      {
+        "title": "Leicestershire Partnership NHS Trust, Autism Space. Sensory processing",
+        "url": "https://www.leicspart.nhs.uk/autism-space/health-and-lifestyle/sensory-processing/"
+      },
+      {
+        "title": "ERIC, The Children's Bowel and Bladder Charity. Interoception and toileting",
+        "url": "https://eric.org.uk/interoception-and-toileting/"
+      },
+      {
+        "title": "Royal College of Occupational Therapists. Sensory approaches (including the weighted blankets guide)",
+        "url": "https://www.rcot.co.uk/explore-resources/children-young-people-families/sensory-approaches"
+      },
+      {
+        "title": "Somerset NHS Foundation Trust, Children and Young People's Therapy Service. Guidance on the use of weighted blankets",
+        "url": "https://www.somersetft.nhs.uk/children-and-young-peoples-therapy-service/guidance-on-the-use-of-weighted-blankets/"
+      },
+      {
+        "title": "Bijlenga, Tjon-Ka-Jie, Schuijers and Kooij (2017). Atypical sensory profiles as core features of adult ADHD, irrespective of autistic symptoms. European Psychiatry, 43, 51–57",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28371743/"
+      },
+      {
+        "title": "Sarver, Rapport, Kofler and colleagues (2015). Hyperactivity in attention-deficit/hyperactivity disorder (ADHD): impairing deficit or compensatory behavior? Journal of Abnormal Child Psychology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4675699/"
+      },
+      {
+        "title": "DuBois, Ameis, Lai, Casanova and Desarkar (2016). Interoception in autism spectrum disorder: a review. International Journal of Developmental Neuroscience",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27269967/"
+      },
+      {
+        "title": "Characterizing interoceptive differences in autism: a systematic review and meta-analysis of case-control studies",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35819587/"
+      },
+      {
+        "title": "Shah, Hall, Catmur and Bird (2016). Alexithymia, not autism, is associated with impaired interoception. Cortex",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27253723/"
+      }
+    ],
+    "productsHeading": "Products that can help",
+    "productsIntro": "Equipment many families and adults find useful. Read the safety notes, and ask an occupational therapist if you are unsure.",
+    "productGroups": [
+      {
+        "heading": "Balance and movement",
+        "note": "For people who seek movement, and for gently building confidence in those who avoid it.",
+        "ids": [
+          "wooden-sensory-balance-board-kids",
+          "olupp-sensory-spinning-chair",
+          "ohuhu-portable-indoor-swing-chair",
+          "national-geographic-stepping-stones",
+          "sensory-scooter-board-floor-surfer",
+          "slim-panda-peanut-ball-100cm",
+          "core-balance-wobble-cushion",
+          "gaiam-classic-balance-ball-chair"
+        ]
+      },
+      {
+        "heading": "Heavy work: jump, crash, push and pull",
+        "note": "Using muscles against resistance is calming and organising for many people.",
+        "ids": [
+          "ativafit-kids-mini-trampoline-with-handle",
+          "toyrific-space-hopper-20-inch",
+          "odoxia-sensory-crash-pad",
+          "senodeer-kids-play-tunnel-6ft",
+          "jfa-therapy-putty-5-strengths",
+          "gritin-resistance-bands-set-of-5",
+          "agm-mini-under-desk-pedal-exerciser"
+        ]
+      },
+      {
+        "heading": "Deep pressure",
+        "note": "Weighted products are not for babies or children under 3. The person must be able to take them off easily. Ask an occupational therapist about weight and timing.",
+        "ids": [
+          "odoxia-lycra-sensory-compression-sheet",
+          "odoxia-compression-vest-for-kids",
+          "sentire-sensory-weighted-vest-kids",
+          "sentire-sensory-freddie-frog-weighted-shoulder-wrap",
+          "sleepymoon-weighted-shoulder-wrap-1-35kg",
+          "sensory-body-sock",
+          "odoxia-weighted-lap-pad-animal-buddy"
+        ]
+      },
+      {
+        "heading": "Body signals: drinks, toilet and travel",
+        "note": "Reminders do the noticing, so you don't have to wait for a signal that comes late.",
+        "ids": [
+          "sahara-sailor-1l-water-bottle-time-markers",
+          "waterh-boost-kids-smart-water-bottle",
+          "e-vibra-potty-training-reminder-watch",
+          "tabtime-vibrating-reminder-watch",
+          "kids-travel-sickness-wristbands"
+        ]
+      },
+      {
+        "heading": "Activity ideas",
+        "note": "Cards to help plan movement and calm activities into the day.",
+        "ids": [
+          "sensory-sid-sensory-diet-activity-cards",
+          "yoga-pretzels-cards"
+        ]
+      }
+    ]
   }
 ]

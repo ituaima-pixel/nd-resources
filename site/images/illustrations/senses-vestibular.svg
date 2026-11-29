@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Seeking and avoiding movement</title><desc id="d">Left: a smiling child swings high on a swing, labelled seeks movement. Right: a worried person grips the handrail on an escalator, labelled avoids movement.</desc>
+<rect width="400" height="240" rx="16" fill="#fffefa"/>
+<rect x="8" y="8" width="188" height="224" rx="12" fill="#dcebe9"/><rect x="204" y="8" width="188" height="224" rx="12" fill="#f3e6c9"/>
+<g font-family="Lexend, Verdana, sans-serif" font-size="14" fill="#1f2b33" text-anchor="middle"><text x="102" y="34">Seeks movement</text><text x="298" y="34">Avoids movement</text></g>
+<path d="M40 50h124" stroke="#6b4a36" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#6b4a36" stroke-width="2.5"><path d="M86 52l34 104M110 52l34 104"/></g>
+<path d="M112 156h40" stroke="#6b4a36" stroke-width="6" stroke-linecap="round"/>
+<path d="M118 152v-34q0-16 14-16t14 16v34z" fill="#2c6a66"/>
+<circle cx="132" cy="88" r="14" fill="#2c6a66"/>
+<g fill="#fffefa"><circle cx="127" cy="86" r="2"/><circle cx="137" cy="86" r="2"/></g><path d="M126 92q6 5 12 0" stroke="#fffefa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M120 112l-12-10M144 112l-6-12" stroke="#2c6a66" stroke-width="6" stroke-linecap="round"/>
+<path d="M146 156l14 18" stroke="#2c6a66" stroke-width="7" stroke-linecap="round"/>
+<g stroke="#e0a73c" stroke-width="3" fill="none" stroke-linecap="round"><path d="M40 150q10 30 40 44"/><path d="M30 130q8 36 44 60"/></g>
+<path d="M228 212l60-60h40l40-40v100z" fill="#e8d3a6"/>
+<g stroke="#6b4a36" stroke-width="2" fill="none"><path d="M232 212l14-14h14l14-14h14l14-14h14l14-14h14l14-14h14l14-14"/><path d="M224 182l96-96" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M276 176v-34q0-16 14-16t14 16v34z" fill="#2c6a66"/>
+<circle cx="290" cy="112" r="14" fill="#2c6a66"/>
+<g fill="#fffefa"><circle cx="285" cy="110" r="2"/><circle cx="295" cy="110" r="2"/></g><path d="M284 119q6-4 12 0" stroke="#fffefa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M280 140l-6-6 8-18" stroke="#2c6a66" stroke-width="6" stroke-linecap="round" fill="none"/>
+<g stroke="#b5523b" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M262 98q4-4 0-8M318 98q-4-4 0-8M256 106q6-6 0-14"/></g>
+<g font-family="Verdana, sans-serif" font-size="11" fill="#1f2b33" text-anchor="middle"><text x="102" y="216">spins, swings, rocks</text><text x="298" y="72">dizzy, sick, unsafe</text></g>
+</svg>

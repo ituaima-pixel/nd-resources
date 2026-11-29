@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">The three hidden senses</title><desc id="d">A simple figure with three labels: balance and motion from the inner ear (vestibular), body position and force from muscles and joints (proprioception), and signals from inside the body such as hunger and heartbeat (interoception).</desc>
+<rect width="400" height="240" rx="16" fill="#dcebe9"/>
+<path d="M172 228v-60q0-36 28-36t28 36v60z" fill="#2c6a66"/>
+<circle cx="200" cy="96" r="27" fill="#2c6a66"/>
+<g fill="#fffefa"><circle cx="191" cy="93" r="3"/><circle cx="209" cy="93" r="3"/></g>
+<path d="M192 106q8 4 16 0" stroke="#fffefa" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M176 146l-26 26-6 30" stroke="#2c6a66" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224 146l24 22 18-18" stroke="#2c6a66" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#e0a73c" stroke="#fffefa" stroke-width="2"><circle cx="150" cy="172" r="7"/><circle cx="248" cy="168" r="7"/><circle cx="185" cy="214" r="6"/><circle cx="215" cy="214" r="6"/></g>
+<path d="M229 90a6 6 0 1 1 0 10a3 3 0 1 1 0-5" stroke="#e0a73c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M200 186c-5-4-8-6-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 6-8 10z" fill="#b5523b" stroke="#fffefa" stroke-width="1.5"/>
+<g fill="#fffefa" stroke="#6b4a36" stroke-width="2"><rect x="262" y="26" width="128" height="46" rx="14"/><rect x="10" y="118" width="128" height="46" rx="14"/><rect x="262" y="176" width="128" height="46" rx="14"/></g>
+<g font-family="Verdana, sans-serif" fill="#1f2b33" text-anchor="middle"><g font-size="12"><text x="326" y="45">Balance and motion</text><text x="74" y="137">Body position, force</text><text x="326" y="195">Inside signals</text></g><g font-size="10.5" fill="#6b4a36"><text x="326" y="62">vestibular · inner ear</text><text x="74" y="154">proprioception · joints</text><text x="326" y="212">interoception · gut, heart</text></g></g>
+<g stroke="#6b4a36" stroke-width="1.6" stroke-dasharray="3 4" fill="none"><path d="M262 60l-26 30"/><path d="M138 150l6 16"/><path d="M262 198l-52-14"/></g>
+<text x="20" y="40" font-family="Lexend, Verdana, sans-serif" font-size="15" fill="#1f2b33">Senses you</text><text x="20" y="60" font-family="Lexend, Verdana, sans-serif" font-size="15" fill="#1f2b33">can't see</text>
+</svg>
