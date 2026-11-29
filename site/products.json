@@ -177,7 +177,11 @@
       }
     ],
     "previews": [],
-    "topic": "Speech, language & communication"
+    "topic": "Speech, language & communication",
+    "review": [
+      "A practical guide for parents on building connection and communication with autistic children, focusing on following the child's lead.",
+      "Useful for parents of younger children, including those who are minimally speaking."
+    ]
   },
   {
     "id": "sensory-perceptual-issues-in-autism",
@@ -540,6 +544,10 @@
     "coverUrls": [
       "https://static.wixstatic.com/media/b70b2e_520271d12cdb423ba5cc7c5de6d60062~mv2.png/v1/fill/w_1000%2Ch_750%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/b70b2e_520271d12cdb423ba5cc7c5de6d60062~mv2.png",
       "https://images.thenile.io/r1000/9781032150222.jpg"
+    ],
+    "review": [
+      "Written to help clinicians recognise autism that is often missed, especially in women, adults and people who mask. It covers presentation, assessment and identity.",
+      "Useful for assessors, therapists and adults who wonder whether they might be autistic."
     ]
   },
   {
@@ -902,7 +910,11 @@
         "url": "https://www.amazon.co.uk/dp/1800811241?tag=ndresources-21"
       }
     ],
-    "previews": []
+    "previews": [],
+    "review": [
+      "Barry Prizant, a speech and language specialist and co-author of SCERTS, explains autistic behaviour as meaningful communication and coping, not symptoms to stop.",
+      "A respectful, hopeful book for parents and professionals. The revised edition includes more autistic voices."
+    ]
   },
   {
     "id": "neurodiversity-affirming-psychotherapy",
@@ -986,7 +998,11 @@
         "url": "https://www.amazon.co.uk/dp/1932565221?tag=ndresources-21"
       }
     ],
-    "previews": []
+    "previews": [],
+    "review": [
+      "Tony Attwood's structured CBT programme to help autistic children understand and manage anxiety or anger, with session-by-session activities.",
+      "Best for therapists, teachers or confident parents working with children aged about 9 to 13."
+    ]
   },
   {
     "id": "cognitive-behavioral-therapy-for-adult-adhd",
@@ -1293,7 +1309,11 @@
         "url": "https://www.amazon.co.uk/dp/1942197144?tag=ndresources-21"
       }
     ],
-    "previews": []
+    "previews": [],
+    "review": [
+      "Kelly Mahler, an occupational therapist, explains interoception (sensing what is happening inside the body) and how it links to emotions and self-regulation, with activities to build awareness.",
+      "Written mainly for professionals but readable for interested parents."
+    ]
   },
   {
     "id": "sensory-being-for-sensory-beings",
@@ -1351,7 +1371,11 @@
         "url": "https://www.amazon.co.uk/dp/1785920170?tag=ndresources-21"
       }
     ],
-    "previews": []
+    "previews": [],
+    "review": [
+      "A practical guide for school staff on building trust, flexibility and collaboration with pupils who have a PDA profile.",
+      "Good to share with a child's school."
+    ]
   },
   {
     "id": "autism-in-the-early-years",
@@ -1405,7 +1429,11 @@
         "url": "https://www.amazon.co.uk/dp/1501101498?tag=ndresources-21"
       }
     ],
-    "previews": []
+    "previews": [],
+    "review": [
+      "The school version of Ross Greene's Collaborative and Proactive Solutions approach. It shows teachers how to replace punishment with problem-solving alongside pupils.",
+      "Good for teachers, SENCOs and school leaders, and for parents to share with school."
+    ]
   },
   {
     "id": "managing-adhd-in-school",
@@ -1432,7 +1460,11 @@
         "url": "https://www.amazon.co.uk/dp/1559570431?tag=ndresources-21"
       }
     ],
-    "previews": []
+    "previews": [],
+    "review": [
+      "A practical classroom handbook from Barkley for teachers and SENCOs, with ready-to-use strategies for attention, behaviour, organisation and homework.",
+      "Good to share with a child's school; many strategies fit easily into UK classrooms."
+    ]
   },
   {
     "id": "how-to-teach-and-manage-children-with-adhd",
@@ -1543,6 +1575,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781805010692.jpg"
+    ],
+    "review": [
+      "Sarah Hendrickx, a UK autism specialist diagnosed in adulthood, looks at how autism presents across life in women and girls, from childhood to older age.",
+      "Useful for women exploring a diagnosis, families and professionals."
     ]
   },
   {
@@ -1629,7 +1665,11 @@
         "url": "https://www.amazon.co.uk/dp/1849050740?tag=ndresources-21"
       }
     ],
-    "previews": []
+    "previews": [],
+    "review": [
+      "Written by UK authors closely linked to the original PDA research and the PDA Society, it describes the PDA profile and the approaches that tend to help at home and school.",
+      "A solid introduction for parents and professionals."
+    ]
   },
   {
     "id": "british-national-formulary-bnf-92",
@@ -4085,7 +4125,8 @@
       "https://media1.jpc.de/image/w2400/front/0/9780199363360.jpg",
       "https://images-us.bookshop.org/ingram/9780199363360.jpg",
       "https://covers.openlibrary.org/b/isbn/9780199363360-L.jpg?default=false"
-    ]
+    ],
+    "seoTitle": "Managing Tourette Syndrome: Parent Workbook | ND Resources"
   },
   {
     "id": "managing-tourette-syndrome-therapist-guide",
@@ -4119,7 +4160,8 @@
       "https://images-us.bookshop.org/ingram/9780199363346.jpg",
       "https://covers.openlibrary.org/b/isbn/9780199363346-L.jpg?default=false"
     ],
-    "coverLookup": false
+    "coverLookup": false,
+    "seoTitle": "Managing Tourette Syndrome: Therapist Guide | ND Resources"
   },
   {
     "id": "tourette-syndrome-the-facts",
@@ -4353,6 +4395,10 @@
       "https://images.thenile.io/r1000/9780063092464.jpg",
       "https://covers.openlibrary.org/b/isbn/9780063092464-L.jpg?default=false",
       "https://images-us.bookshop.org/ingram/9780063092464.jpg"
+    ],
+    "review": [
+      "Ross Greene's well-known approach, Collaborative and Proactive Solutions, starts from the idea that kids do well if they can. Parents learn to find the lagging skills and unsolved problems behind outbursts and solve them together with the child.",
+      "A helpful read for families dealing with frequent meltdowns or explosive behaviour."
     ]
   },
   {
@@ -4585,6 +4631,10 @@
       "https://images.thenile.io/r1000/9781839977688.jpg",
       "https://covers.openlibrary.org/b/isbn/9781839977688-L.jpg?default=false",
       "https://images-us.bookshop.org/ingram/9781839977688.jpg"
+    ],
+    "review": [
+      "Amanda Diekman, an autistic parent, explains how lowering everyday demands can reduce stress and conflict for children with PDA profiles and other high-anxiety children.",
+      "Practical and compassionate, especially for families where usual parenting advice backfires."
     ]
   },
   {
@@ -4856,6 +4906,10 @@
       "https://images.thenile.io/r1000/9781800754652.jpg",
       "https://covers.openlibrary.org/b/isbn/9781800754652-L.jpg?default=false",
       "https://images-us.bookshop.org/ingram/9781800754652.jpg"
+    ],
+    "review": [
+      "Psychologist Sharon Saline draws on interviews with young people to explain how ADHD feels from the inside. The focus is on connection, collaboration and building motivation rather than punishment.",
+      "A warm read for parents of children and teens who feel stuck in conflict."
     ]
   },
   {
@@ -4889,6 +4943,10 @@
       "https://images.thenile.io/r1000/9780593419410.jpg",
       "https://covers.openlibrary.org/b/isbn/9780593419410-L.jpg?default=false",
       "https://images-us.bookshop.org/ingram/9780593419410.jpg"
+    ],
+    "review": [
+      "A long-standing guide to sensory processing differences, with checklists that help parents recognise patterns and practical ideas for home and school.",
+      "A good starting point for parents new to sensory differences. Pair it with your child's occupational therapist's advice."
     ]
   },
   {
@@ -4921,6 +4979,10 @@
       "https://images.thenile.io/r1000/9781800960565.jpg",
       "https://covers.openlibrary.org/b/isbn/9781800960565-L.jpg?default=false",
       "https://images-us.bookshop.org/ingram/9781800960565.jpg"
+    ],
+    "review": [
+      "Psychologist Devon Price, who is autistic, explores masking and how autistic adults can begin to live more openly, with reflection exercises throughout.",
+      "Especially relevant for late-diagnosed adults."
     ]
   },
   {
@@ -5153,6 +5215,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781462554591.jpg"
+    ],
+    "review": [
+      "Dawson and Guare explain the executive skills, such as planning, working memory and emotional control, and show parents how to assess and build them one at a time.",
+      "One of the most practical books on executive function for children and teens."
     ]
   },
   {
@@ -5252,6 +5318,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781462542673.jpg"
+    ],
+    "review": [
+      "A classic, practical guide for parents from Russell Barkley, one of the best-known ADHD researchers. It explains why ADHD affects self-control and time, then gives a step-by-step plan for home and school.",
+      "Best for parents who want a clear, structured approach with plenty of practical detail. It is long, so many parents dip into the chapters they need."
     ]
   },
   {
@@ -5285,6 +5355,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781462542550.jpg"
+    ],
+    "review": [
+      "Barkley boils his parenting advice down to twelve short principles, such as keeping a disability perspective and making time and rewards visible.",
+      "Useful for busy parents who want the key ideas without a long manual."
     ]
   },
   {
@@ -5319,6 +5393,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781787756601.jpg"
+    ],
+    "review": [
+      "Kathy Hoopmann pairs photos of dogs with simple text to show ADHD traits in a light-hearted, positive way.",
+      "A gentle way to start conversations with children and siblings."
     ]
   },
   {
@@ -5353,6 +5431,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781849053594.jpg"
+    ],
+    "review": [
+      "Part of the Can I tell you about series, written as if by a child with ADHD explaining their experience to friends, family and teachers.",
+      "Useful for classmates and siblings as well as the child."
     ]
   },
   {
@@ -5421,6 +5503,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9798885549622.jpg"
+    ],
+    "review": [
+      "A short, upbeat guide written directly for children, with cartoons and plain explanations of what ADHD is and what helps at home and school.",
+      "Good for roughly ages 8 to 12 to read alone or with a parent."
     ]
   },
   {
@@ -5489,6 +5575,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781608826568.jpg"
+    ],
+    "review": [
+      "Short, practical activities to help teenagers with planning, organisation, time management and emotional control.",
+      "Good for teens who prefer doing to reading."
     ]
   },
   {
@@ -5523,6 +5613,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781572248656.jpg"
+    ],
+    "review": [
+      "A workbook of short activities that help teenagers understand their ADHD and build skills for focus, organisation and confidence.",
+      "Works best when a teen chooses the sections that matter to them."
     ]
   },
   {
@@ -5556,6 +5650,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781462546855.jpg"
+    ],
+    "review": [
+      "Barkley's guide for adults, written in short sections that are easy to dip into. It explains ADHD as a difficulty with self-management and gives concrete tools for time, money, work and relationships.",
+      "A good first book after an adult diagnosis, especially if long chapters are hard going."
     ]
   },
   {
@@ -5622,6 +5720,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781805221258.jpg"
+    ],
+    "review": [
+      "From the creator of the popular How to ADHD YouTube channel. Jessica McCabe shares what she has learned about living with ADHD, mixed with research and practical tips.",
+      "Friendly and very readable, especially for teens and adults newly diagnosed."
     ]
   },
   {
@@ -5656,6 +5758,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781399813280.jpg"
+    ],
+    "review": [
+      "Hallowell and Ratey, both psychiatrists with ADHD themselves, give an upbeat, strengths-based overview of current ADHD science and everyday strategies.",
+      "An easy, encouraging read for adults and parents, though it is written for a US audience."
     ]
   },
   {
@@ -5690,7 +5796,11 @@
     "coverUrls": [
       "https://images.thenile.io/r1000/9780800739423.jpg"
     ],
-    "note": "Published by a Christian publisher; content is mostly secular."
+    "note": "Published by a Christian publisher; content is mostly secular.",
+    "review": [
+      "Tamara Rosier, an ADHD coach with ADHD herself, explains the emotional side of ADHD and offers strategies for focus, motivation and self-acceptance.",
+      "A kind, practical read for adults."
+    ]
   },
   {
     "id": "adhd-an-a-z",
@@ -9514,6 +9624,10 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9781837991266.jpg"
+    ],
+    "review": [
+      "A colourful picture book that explains ADHD to young children in a positive, simple way.",
+      "Good for reading together after a diagnosis."
     ]
   },
   {

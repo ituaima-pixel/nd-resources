@@ -44,7 +44,7 @@ function isoDate(d) { const t = Date.parse(d + " UTC"); return isNaN(t) ? undefi
 // Google shows about 60 characters of a title: use the first version that fits, else the shortest
 function fitTitle(options) {
   options = options.filter(Boolean).map((t) => t.replace(/ \| ND Resources \| ND Resources$/, " | ND Resources"));
-  return options.find((t) => t.length <= 65) || options.reduce((a, b) => (b.length < a.length ? b : a));
+  return options.find((t) => t.length <= 60) || options.reduce((a, b) => (b.length < a.length ? b : a));
 }
 const books = products.filter((p) => p.kind === "book");
 const items = products.filter((p) => p.kind === "product"); // non-book Amazon products (sensory tools, timers...)
@@ -58,16 +58,16 @@ const SHOP_CATS = [
   { id: "adults", name: "Books for autistic and ADHD adults", title: "Books for autistic and ADHD adults | ND Resources", description: "{n} recommended books for autistic and ADHD adults, including AuDHD, late diagnosis, women and girls, and lived experience. Plain-language summaries." },
   { id: "children", name: "Books for neurodivergent children", title: "Books for autistic and ADHD children | ND Resources", description: "{n} recommended books written for autistic and ADHD children and teens, including feelings, anxiety, OCD and tics. Plain-language summaries for parents." },
   { id: "professionals", name: "Autism and ADHD books for professionals", title: "Autism and ADHD books for professionals | ND Resources", description: "{n} recommended books for clinicians, teachers, SENCOs and therapists on autism and ADHD assessment, diagnosis, therapy, education and neuro-affirming practice." },
-  { id: "prescribing", name: "Books on prescribing medication", title: "Non-medical prescribing and ADHD medication books | ND Resources", description: "{n} recommended books for non-medical prescribers (V300) and clinicians: pharmacology, formularies, consultation skills and mental health and ADHD prescribing." },
+  { id: "prescribing", name: "Books on prescribing medication", title: "Non-medical prescribing books | ND Resources", description: "{n} recommended books for non-medical prescribers (V300) and clinicians: pharmacology, formularies, consultation skills and mental health and ADHD prescribing." },
   { id: "ocd", name: "OCD books", title: "Best OCD books for adults, children, parents and clinicians", description: "{n} recommended books on OCD: self-help and memoirs, books for children and teens, guides for parents, clinician manuals, and OCD with autism." },
   { id: "tics", name: "Tics and Tourette syndrome books", title: "Tics and Tourette syndrome books | ND Resources", description: "{n} recommended books on tics and Tourette syndrome: books for children and teens, guides for parents, therapy manuals and lived experience, including with autism and ADHD." },
-  { id: "pda", name: "PDA and demand avoidance books", title: "PDA books: pathological demand avoidance for parents, schools and adults | ND Resources", description: "{n} recommended books on PDA (pathological demand avoidance): low-demand parenting, guides for schools, books for children and PDAers' own experiences." },
-  { id: "sensory", name: "Sensory and calm tools", title: "Sensory tools for autism and ADHD: ear defenders, chews, fidgets | ND Resources", description: "{n} well-reviewed sensory and calm tools for autistic and ADHD children and adults: ear defenders, Loop ear plugs, weighted items, chews, fidgets, calm spaces, balance boards, crash pads and body-signal reminders." },
-  { id: "executive-function", name: "Executive function aids", title: "ADHD executive function aids: visual timers and planners | ND Resources", description: "{n} executive function aids for ADHD: Time Timer and other visual timers, routine charts, planners, item trackers and pill organisers. UK links." },
-  { id: "emotions-communication", name: "Emotions and communication aids", title: "Feelings cards, emotion wheels and visual schedules | ND Resources", description: "{n} emotions and communication aids for autistic and ADHD children and adults: feelings cards and toys, feelings wheels, visual timetables and conversation cards." },
-  { id: "sleep", name: "Sleep and comfort products", title: "Sleep aids for autistic and ADHD children and adults | ND Resources", description: "{n} sleep and comfort products: wake-up lights, sleep trainer clocks, white noise, blackout sleep masks, ear plugs, weighted blankets and seamless socks." },
-  { id: "focus-work", name: "Focus and work aids", title: "ADHD focus aids: noise cancelling and movement at work | ND Resources", description: "{n} focus and work aids for ADHD and autistic adults and students: noise-cancelling headphones, ear plugs, wobble cushions, ball chairs and under-desk pedals." },
-  { id: "professional-tools", name: "Tools for professionals", title: "Therapy cards and clinic kit for autism and ADHD | ND Resources", description: "{n} tools for clinicians, therapists and teachers: Blob cards, strengths cards, feelings wheels, fidget kits and feelings play sets." },
+  { id: "pda", name: "PDA and demand avoidance books", title: "PDA books for parents, schools and adults | ND Resources", description: "{n} recommended books on PDA (pathological demand avoidance): low-demand parenting, guides for schools, books for children and PDAers' own experiences." },
+  { id: "sensory", name: "Sensory and calm tools", title: "Sensory tools for autism and ADHD | ND Resources", description: "{n} well-reviewed sensory and calm tools for autistic and ADHD children and adults: ear defenders, Loop ear plugs, weighted items, chews, fidgets, calm spaces, balance boards, crash pads and body-signal reminders." },
+  { id: "executive-function", name: "Executive function aids", title: "ADHD visual timers and planners | ND Resources", description: "{n} executive function aids for ADHD: Time Timer and other visual timers, routine charts, planners, item trackers and pill organisers. UK links." },
+  { id: "emotions-communication", name: "Emotions and communication aids", title: "Feelings cards and visual schedules | ND Resources", description: "{n} emotions and communication aids for autistic and ADHD children and adults: feelings cards and toys, feelings wheels, visual timetables and conversation cards." },
+  { id: "sleep", name: "Sleep and comfort products", title: "Sleep aids for autism and ADHD | ND Resources", description: "{n} sleep and comfort products: wake-up lights, sleep trainer clocks, white noise, blackout sleep masks, ear plugs, weighted blankets and seamless socks." },
+  { id: "focus-work", name: "Focus and work aids", title: "ADHD focus aids for work and study | ND Resources", description: "{n} focus and work aids for ADHD and autistic adults and students: noise-cancelling headphones, ear plugs, wobble cushions, ball chairs and under-desk pedals." },
+  { id: "professional-tools", name: "Tools for professionals", title: "Therapy cards and clinic tools | ND Resources", description: "{n} tools for clinicians, therapists and teachers: Blob cards, strengths cards, feelings wheels, fidget kits and feelings play sets." },
 ];
 
 // Every page: address, title, description, extra schema.org data
@@ -91,12 +91,12 @@ const pages = [
     };
   }),
   {
-    url: "/families/", title: "Autism and ADHD help for individuals and families | ND Resources",
+    url: "/families/", title: "Autism and ADHD help for you and your family | ND Resources",
     description: "Free, trusted UK links for autistic and ADHD people and their families: after a diagnosis, waiting for an assessment, school support and where to get help now.",
     ld: [crumbs([["Home", "/"], ["For you and your family", "/families/"]])],
   },
   {
-    url: "/professionals/", title: "Autism and ADHD resources for UK professionals | ND Resources",
+    url: "/professionals/", title: "Autism and ADHD help for UK professionals | ND Resources",
     description: "UK-focused guidance, neuro-affirming practice principles and recommended books for teachers, SENCOs, clinicians, therapists and support workers.",
     ld: [crumbs([["Home", "/"], ["For professionals", "/professionals/"]])],
   },
@@ -116,6 +116,16 @@ const pages = [
     ld: [crumbs([["Home", "/"], ["Community", "/community/"], ["Privacy notice", "/community/privacy/"]])],
   },
   {
+    url: "/privacy/", title: "Privacy and cookies | ND Resources",
+    description: "How ND Resources looks after your information: no accounts, no tracking cookies, comfort settings kept on your device, and your rights under UK GDPR.",
+    ld: [crumbs([["Home", "/"], ["Privacy and cookies", "/privacy/"]])],
+  },
+  {
+    url: "/404/", file: "404.html", title: "Page not found | ND Resources", noindex: true, notFound: true,
+    description: "Sorry, we can't find that page. Search ND Resources or start from the home page.",
+    ld: [],
+  },
+  {
     url: "/about/", title: "About ND Resources: who we are and how to contact us",
     description: "ND Resources is run by One Medic Ltd in the UK. Who we are, how we write our guides, how the site is paid for, and how to contact us.",
     ld: [crumbs([["Home", "/"], ["About", "/about/"]]), { "@context": "https://schema.org", "@graph": [ORG, { "@type": "AboutPage", "@id": ORIGIN + "/about/#page", url: ORIGIN + "/about/", name: "About ND Resources", inLanguage: "en-GB", about: { "@id": ORIGIN + "/#org" }, publisher: { "@id": ORIGIN + "/#org" } }] }],
@@ -124,8 +134,9 @@ const pages = [
     const hub = g.hub ? guides.find((x) => x.id === g.hub && x.parent === g.parent) : null;
     const url = `/${g.parent}/${hub ? encodeURIComponent(hub.id) + "/" : ""}${encodeURIComponent(g.id)}/`;
     const parentName = g.parent === "professionals" ? "For professionals" : "For you and your family";
-    const article = { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.description, url: ORIGIN + url, inLanguage: "en-GB", publisher: { "@id": ORIGIN + "/#org" }, isPartOf: { "@id": ORIGIN + "/#site" }, citation: (g.sources || []).map((s) => s.url), dateModified: isoDate(g.checked), author: { "@id": ORIGIN + "/#org" }, image: g.image ? ORIGIN + g.image : undefined };
-    return { url, title: g.metaTitle ? fitTitle([`${g.metaTitle} | ${SITE_NAME}`, g.metaTitle.replace(/ \| ND Resources$/, "")]) : `${g.title} | ${SITE_NAME}`, description: clip(g.description), ld: [article, crumbs([["Home", "/"], [parentName, `/${g.parent}/`], ...(hub ? [[hub.title, `/${g.parent}/${hub.id}/`]] : []), [g.title, url]])] };
+    const article = { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.description, url: ORIGIN + url, inLanguage: "en-GB", publisher: { "@id": ORIGIN + "/#org" }, isPartOf: { "@id": ORIGIN + "/#site" }, citation: (g.sources || []).map((s) => s.url), dateModified: isoDate(g.checked), author: { "@type": "Organization", name: "ND Resources team", url: ORIGIN + "/about/#how-we-check" }, image: g.image ? ORIGIN + g.image : undefined };
+    const faqLd = (g.faq || []).length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [];
+    return { url, lastmod: isoDate(g.checked), share: true, title: g.metaTitle ? fitTitle([`${g.metaTitle} | ${SITE_NAME}`, g.metaTitle.replace(/ \| ND Resources$/, "")]) : `${g.title} | ${SITE_NAME}`, description: clip(g.description), ld: [article, crumbs([["Home", "/"], [parentName, `/${g.parent}/`], ...(hub ? [[hub.title, `/${g.parent}/${hub.id}/`]] : []), [g.title, url]]), ...faqLd] };
   }),
   ...items.map((p) => {
     const url = pUrl(p);
@@ -141,7 +152,7 @@ const pages = [
     const url = `/books/${encodeURIComponent(p.id)}/`;
     const by = p.author ? ` by ${p.author}` : "";
     const author1 = p.author ? String(p.author).split(/\s*(?:,|;|&|\band\b)\s*/)[0].replace(/\s*\(eds?\.?\)$/i, "") : "";
-    const title = fitTitle([`${p.title}${by} | ${SITE_NAME}`, author1 ? `${p.title} by ${author1} | ${SITE_NAME}` : "", `${p.title} | ${SITE_NAME}`, p.title]);
+    const title = fitTitle([p.seoTitle || "", `${p.title}${by} | ${SITE_NAME}`, author1 ? `${p.title} by ${author1} | ${SITE_NAME}` : "", `${p.title} | ${SITE_NAME}`, p.title]);
     const forWho = (p.audience || []).map((a) => AUD[a] || a);
     let description = p.summary || `${p.title}${by}${p.subtitle ? ": " + p.subtitle : ""}.`;
     if (description.length < 110) description = description.replace(/\s*$/, "") + (/[.!?]$/.test(description.trim()) ? "" : ".") + (by && !description.includes(author1) ? ` A book${by}` : " A book") + (forWho.length ? ` recommended for ${forWho.join(", ")}.` : ".");
@@ -158,23 +169,66 @@ const pages = [
       audience: forWho.length ? { "@type": "Audience", audienceType: forWho.join(", ") } : undefined,
       image: image || undefined, inLanguage: "en",
     };
-    return { url, title, description, image, type: "book", ld: [book, crumbs([["Home", "/"], ["Shop", "/shop/"], [p.title, url]])] };
+    const bcat = SHOP_CATS.find((c) => (p.audience || []).includes(c.id));
+    return { url, title, description, image, type: "book", ld: [book, crumbs([["Home", "/"], ["Shop", "/shop/"], ...(bcat ? [[bcat.name, `/shop/${bcat.id}/`]] : []), [p.title, url]])] };
   }),
 ];
 
+// Sharing pictures (1200x630) for pages without a cover: what Facebook, WhatsApp and LinkedIn show when a link is shared
+const slugOf = (u) => (u === "/" ? "home" : u.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-"));
+for (const pg of pages) {
+  if (pg.image || pg.noindex) continue;
+  const g = guides.find((x) => pg.url.endsWith(`/${encodeURIComponent(x.id)}/`) && pg.url.startsWith(`/${x.parent}/`));
+  const firstArt = g ? ((g.sections || []).map((x) => x.html).join(" ").match(/\/images\/illustrations\/([a-z0-9-]+)\.svg/) || [])[1] : null;
+  pg.shareImage = `/images/share/${slugOf(pg.url)}.jpg`;
+  pg.shareHeading = g ? g.title : pg.title.replace(/ \| ND Resources$/, "");
+  pg.shareLabel = g ? g.label : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : "ND Resources";
+  pg.shareArt = firstArt || (pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : null);
+  pg.shareAlt = `${pg.shareHeading}, from ND Resources`;
+  if (!pg.shareArt && pg.url.startsWith("/shop/")) {
+    const cid = pg.url.split("/")[2];
+    pg.shareCovers = shopItems.filter((p) => (!cid || (p.audience || []).includes(cid)) && fs.existsSync(path.join(SRC, "images", p.id + ".jpg"))).slice(0, 4).map((p) => p.id);
+  }
+}
+function shareCard(pg) {
+  const font = (f) => "data:font/woff2;base64," + fs.readFileSync(path.join(SRC, "fonts", f)).toString("base64");
+  const art = pg.shareArt && fs.existsSync(path.join(SRC, "images", "illustrations", pg.shareArt + ".svg")) ? fs.readFileSync(path.join(SRC, "images", "illustrations", pg.shareArt + ".svg"), "utf8") : "";
+  const mark = fs.readFileSync(path.join(SRC, "favicon.svg"), "utf8");
+  const covers = (pg.shareCovers || []).map((id) => `<img src="data:image/jpeg;base64,${fs.readFileSync(path.join(SRC, "images", id + ".jpg")).toString("base64")}">`).join("");
+  return `<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Lexend; font-weight: 400 600; src: url(${font("lexend.woff2")}) format("woff2"); }
+@font-face { font-family: Atkinson; font-weight: 400; src: url(${font("atkinson-hyperlegible-400.woff2")}) format("woff2"); }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { background: #f5f4ef; color: #1f2b33; font-family: Atkinson, Verdana, sans-serif; display: grid; grid-template-columns: ${art || covers ? "1fr 440px" : "1fr"}; }
+.covers { background: #dcebe9; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; padding: 40px; align-content: center; }
+.covers img { width: 100%; height: 250px; object-fit: contain; background: #fff; border-radius: 6px; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+.text { padding: 64px 56px 56px 72px; display: flex; flex-direction: column; border-left: 18px solid #2c6a66; }
+.label { font: 600 26px Lexend, sans-serif; color: #2c6a66; text-transform: uppercase; letter-spacing: .06em; }
+h1 { font: 600 ${pg.shareHeading.length > 60 ? 50 : 60}px/1.15 Lexend, sans-serif; margin: 22px 0 0; }
+.brand { margin-top: auto; white-space: nowrap; display: flex; align-items: center; gap: 16px; font: 600 30px Lexend, sans-serif; }
+.brand svg { width: 52px; height: 52px; }
+.brand span { color: #55626a; font: 400 24px Atkinson, sans-serif; margin-left: 8px; }
+.art { background: #dcebe9; display: flex; align-items: center; justify-content: center; padding: 30px; }
+.art svg { width: 100%; height: auto; max-height: 560px; }
+</style></head><body><div class="text"><div class="label">${esc(pg.shareLabel)}</div><h1>${esc(pg.shareHeading)}</h1>
+<div class="brand">${mark}ND Resources<span>neurodivergentresources.co.uk</span></div></div>${art ? `<div class="art">${art}</div>` : covers ? `<div class="covers">${covers}</div>` : ""}</body></html>`;
+}
+
 function headTags(pg) {
   const canonical = ORIGIN + pg.url;
+  const img = pg.image || (pg.shareImage ? ORIGIN + pg.shareImage : null);
   return [
     pg.noindex ? `<meta name="robots" content="noindex, follow">` : "",
-    `<link rel="canonical" href="${esc(canonical)}">`,
+    pg.notFound ? "" : `<link rel="canonical" href="${esc(canonical)}">`,
     `<meta property="og:site_name" content="${SITE_NAME}">`,
     `<meta property="og:locale" content="en_GB">`,
     `<meta property="og:type" content="${pg.type === "book" ? "book" : "website"}">`,
     `<meta property="og:title" content="${esc(pg.title)}">`,
     `<meta property="og:description" content="${esc(pg.description)}">`,
-    `<meta property="og:url" content="${esc(canonical)}">`,
-    pg.image ? `<meta property="og:image" content="${esc(pg.image)}">` : "",
-    `<meta name="twitter:card" content="${pg.image ? "summary" : "summary"}">`,
+    pg.notFound ? "" : `<meta property="og:url" content="${esc(canonical)}">`,
+    img ? `<meta property="og:image" content="${esc(img)}">` : "",
+    pg.shareImage && !pg.image ? `<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${esc(pg.shareAlt || pg.title)}">` : "",
+    `<meta name="twitter:card" content="${pg.shareImage && !pg.image ? "summary_large_image" : "summary"}">`,
     ...pg.ld.map(jsonLd),
   ].filter(Boolean).join("\n");
 }
@@ -184,6 +238,7 @@ function finish(html, pg) {
   html = html.replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(pg.description)}">`);
   html = html.replace(/<\/head>/, headTags(pg) + "\n</head>");
   html = html.replace(/ data-rendered="1"/, "");
+  if (pg.notFound) html = html.replace(/<html([^>]*)>/, '<html$1 data-not-found="">');
   return "<!doctype html>\n" + html.replace(/^<!doctype html>\s*/i, "");
 }
 
@@ -195,7 +250,7 @@ function copyDir(from, to) {
   }
 }
 
-const TYPES = { ".html": "text/html", ".json": "application/json", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".css": "text/css", ".js": "text/javascript" };
+const TYPES = { ".woff2": "font/woff2", ".html": "text/html", ".json": "application/json", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".css": "text/css", ".js": "text/javascript" };
 function serve() {
   const server = http.createServer((req, res) => {
     const p = decodeURIComponent(new URL(req.url, "http://x").pathname);
@@ -235,19 +290,32 @@ function serve() {
     if (!html) throw new Error("Page did not render: " + pg.url);
     out.push([pg, finish(html, pg)]);
   }
+  // Sharing pictures
+  fs.mkdirSync(path.join(OUT, "images", "share"), { recursive: true });
+  const sp = await ctx.newPage();
+  await sp.setViewportSize({ width: 1200, height: 630 });
+  for (const pg of pages.filter((x) => x.shareImage)) {
+    await sp.setContent(shareCard(pg), { waitUntil: "load" });
+    await sp.evaluate(() => document.fonts.ready);
+    await sp.screenshot({ path: path.join(OUT, pg.shareImage), type: "jpeg", quality: 86 });
+  }
   await browser.close();
   server.close();
   if (errors.length) throw new Error("Script errors while building pages:\n" + errors.join("\n"));
 
   for (const [pg, html] of out) {
+    if (pg.file) { fs.writeFileSync(path.join(OUT, pg.file), html); continue; }
     const dir = path.join(OUT, decodeURIComponent(pg.url));
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), html);
   }
 
+  // Last-changed dates: a guide's "last checked" date; the home page and section pages take their newest guide's date
+  const latest = (list) => list.map((g) => isoDate(g.checked)).filter(Boolean).sort().pop();
+  const lastmodOf = (pg) => pg.lastmod || (pg.url === "/" ? latest(guides) : pg.url === "/families/" ? latest(guides.filter((g) => g.parent === "families")) : pg.url === "/professionals/" ? latest(guides.filter((g) => g.parent === "professionals")) : undefined);
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    pages.filter((pg) => !pg.noindex).map((pg) => `  <url><loc>${esc(ORIGIN + pg.url)}</loc></url>`).join("\n") + "\n</urlset>\n");
+    pages.filter((pg) => !pg.noindex).map((pg) => `  <url><loc>${esc(ORIGIN + pg.url)}</loc>${lastmodOf(pg) ? `<lastmod>${lastmodOf(pg)}</lastmod>` : ""}</url>`).join("\n") + "\n</urlset>\n");
   fs.writeFileSync(path.join(OUT, "robots.txt"),
     "User-agent: *\nAllow: /\nDisallow: /old-wordpress/\n\nSitemap: " + ORIGIN + "/sitemap.xml\n");
 
