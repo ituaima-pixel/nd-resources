@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Making a gap between the urge and the action</title><desc id="d">Three boxes joined by arrows. First, the urge: I want to shout out, grab it or go now. In the middle, a pause button labelled pause: breathe, squeeze, count to three. Last, choose: put my hand up, ask, or wait my turn. Underneath: the pause gets easier with practice and praise.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#1f2b33" text-anchor="middle">
+<rect x="14" y="40" width="112" height="128" rx="12" fill="#fffefa" stroke="#b5523b" stroke-width="2.5"/>
+<rect x="144" y="40" width="112" height="128" rx="12" fill="#fffefa" stroke="#e3b04b" stroke-width="2.5"/>
+<rect x="274" y="40" width="112" height="128" rx="12" fill="#fffefa" stroke="#2c6a66" stroke-width="2.5"/>
+<g stroke="#1f2b33" stroke-width="2.5" stroke-linecap="round" fill="none"><path d="M128 104h12M134 98l6 6-6 6"/><path d="M258 104h12M264 98l6 6-6 6"/></g>
+<path d="M70 66l6 12h12l-10 8 4 12-12-7-12 7 4-12-10-8h12z" fill="#b5523b"/>
+<circle cx="200" cy="80" r="18" fill="#e3b04b"/><rect x="192" y="71" width="5" height="18" rx="1" fill="#1f2b33"/><rect x="203" y="71" width="5" height="18" rx="1" fill="#1f2b33"/>
+<circle cx="330" cy="80" r="18" fill="#2c6a66"/><path d="M321 80l6 6 12-13" stroke="#fffefa" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="122" font-weight="bold">1. The urge</text><text x="70" y="140">shout out, grab,</text><text x="70" y="155">go right now</text>
+<text x="200" y="122" font-weight="bold">2. Pause</text><text x="200" y="140">breathe, squeeze,</text><text x="200" y="155">count to three</text>
+<text x="330" y="122" font-weight="bold">3. Choose</text><text x="330" y="140">hand up, ask,</text><text x="330" y="155">wait my turn</text>
+<text x="200" y="26" font-weight="bold">Making a gap between "I want to" and "I do"</text>
+<text x="200" y="198">The pause gets easier with practice,</text><text x="200" y="214">reminders and lots of praise.</text>
+</g></svg>

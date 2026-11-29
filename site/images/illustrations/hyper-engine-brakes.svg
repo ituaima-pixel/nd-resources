@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">A fast engine and slow brakes</title><desc id="d">A smiling racing car with a big engine labelled big, fast engine: lots of energy and ideas, and small wheels labelled brakes that take a moment to work. Beside it, a traffic light with three labels: red stop, amber think, green go.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#1f2b33">
+<path d="M20 196h250" stroke="#6b4a36" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 10"/>
+<path d="M40 160q0-26 30-30l40-4 22-28h56l28 30 44 6q14 2 14 16v12q0 6-6 6H46q-6 0-6-8z" fill="#b5523b" stroke="#1f2b33" stroke-width="2"/>
+<path d="M138 104h44l20 22h-72z" fill="#dcebe9" stroke="#1f2b33" stroke-width="1.5"/>
+<circle cx="160" cy="118" r="9" fill="#2c6a66"/><g fill="#fffefa"><circle cx="157" cy="116" r="1.6"/><circle cx="163" cy="116" r="1.6"/></g><path d="M156 121q4 3 8 0" stroke="#fffefa" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<rect x="56" y="128" width="50" height="22" rx="4" fill="#e3b04b" stroke="#1f2b33" stroke-width="1.5"/><path d="M62 134h38M62 140h38M62 146h38" stroke="#1f2b33" stroke-width="1"/>
+<circle cx="84" cy="178" r="16" fill="#1f2b33"/><circle cx="84" cy="178" r="6" fill="#eae8df"/><circle cx="220" cy="178" r="16" fill="#1f2b33"/><circle cx="220" cy="178" r="6" fill="#eae8df"/>
+<g stroke="#c7923a" stroke-width="2.5" stroke-linecap="round"><path d="M30 140h-14M30 152h-20M30 164h-12"/></g>
+<text x="22" y="34" font-weight="bold">Big, fast engine</text><text x="22" y="50">lots of energy and ideas</text>
+<path d="M70 58l8 62" stroke="#1f2b33" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="168" y="222" text-anchor="middle">brakes that take a moment to work</text>
+<path d="M200 212l14-14" stroke="#1f2b33" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="300" y="26" width="44" height="120" rx="10" fill="#1f2b33"/><path d="M322 146v58" stroke="#1f2b33" stroke-width="6"/>
+<circle cx="322" cy="50" r="13" fill="#b5523b"/><circle cx="322" cy="86" r="13" fill="#e3b04b"/><circle cx="322" cy="122" r="13" fill="#5a9e6f"/>
+<g font-weight="bold"><text x="352" y="54">Stop</text><text x="352" y="90">Think</text><text x="352" y="126">Go</text></g>
+</g></svg>
