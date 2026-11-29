@@ -85,15 +85,16 @@ p { margin: 0; }
 /* Header */
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
 header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--surface); border-bottom: 1px solid var(--line); }
-.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; padding-block: .75rem; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; padding-block: .75rem; }
 .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--ink); font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; margin-right: auto; }
 .brand-mark { width: 28px; height: 28px; flex: none; }
-nav.main ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem; }
-nav.main a { display: block; padding: .45rem .75rem; border-radius: 8px; text-decoration: none; color: var(--ink); font-family: var(--font-display); font-size: .95rem; }
+nav.main ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0; }
+nav.main a { display: block; padding: .45rem .55rem; border-radius: 8px; text-decoration: none; color: var(--ink); font-family: var(--font-display); font-size: .95rem; }
 nav.main a:hover { background: var(--sunk); }
 nav.main a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
 .comfort-btn { font: inherit; font-family: var(--font-display); font-size: .9rem; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: .4rem .75rem; cursor: pointer; }
 .comfort-btn:hover { background: var(--sunk); }
+@media (max-width: 1080px) { #comfort-toggle .hide-sm { display: none; } }
 
 /* Comfort panel */
 .comfort { background: var(--sunk); border-bottom: 1px solid var(--line); }
@@ -121,6 +122,32 @@ section + section { margin-top: 3.5rem; }
 .door-icon { width: 40px; height: 40px; }
 .promise { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; border-top: 1px solid var(--line); padding-top: 1.75rem; }
 .promise h3 { font-size: calc(1rem * var(--step)); margin-bottom: .3rem; }
+/* Community page */
+.community { display: grid; gap: 3rem; }
+.community > section + section { margin-top: 0; }
+.comm-hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.25rem, 4vw, 2.5rem); }
+.comm-hero h1 { font-size: calc(2.1rem * var(--step)); }
+.comm-hero .hero-text { display: grid; gap: 1rem; }
+.comm-hero img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.join-box { display: grid; gap: .6rem; justify-items: start; }
+.btn[aria-disabled="true"] { background: var(--sunk); color: var(--muted); cursor: default; }
+.comm-facts { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
+.comm-facts li { background: var(--tint-teal); border-radius: 999px; padding: .3rem .8rem; font-size: .9rem; font-family: var(--font-display); }
+.spaces { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .75rem; list-style: none; margin: 0; padding: 0; }
+.spaces li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem; display: grid; gap: .2rem; }
+.spaces li.sep { background: var(--ochre-soft); }
+.spaces strong { font-family: var(--font-display); }
+.rules { counter-reset: r; list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.rules li { counter-increment: r; display: grid; grid-template-columns: 2.2rem 1fr; gap: .2rem .8rem; }
+.rules li::before { content: counter(r); grid-row: span 2; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-family: var(--font-display); font-size: .95rem; }
+.rules strong { font-family: var(--font-display); }
+.crisis { background: var(--notice); border: 1px solid var(--line); border-left: 6px solid var(--ochre); border-radius: var(--radius); padding: 1.2rem 1.3rem; display: grid; gap: .7rem; }
+.crisis ul { margin: 0; padding-left: 1.2rem; display: grid; gap: .35rem; }
+.faq details { border-top: 1px solid var(--line); padding: .8rem 0; }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; font-family: var(--font-display); }
+.faq details p { margin: .6rem 0 0; }
+@media (max-width: 760px) { .comm-hero { grid-template-columns: 1fr; } .comm-hero figure { max-width: 420px; } }
 [id] { scroll-margin-top: 5.5rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
@@ -374,6 +401,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         <li><a href="/shop/" data-nav="shop">Shop</a></li>
         <li><a href="/families/" data-nav="families">For you and your family</a></li>
         <li><a href="/professionals/" data-nav="professionals">For professionals</a></li>
+        <li><a href="/community/" data-nav="community">Community</a></li>
         <li><a href="/about/" data-nav="about">About</a></li>
       </ul>
     </nav>
@@ -413,6 +441,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       <li><a href="/shop/">Shop</a></li>
       <li><a href="/families/">For you and your family</a></li>
       <li><a href="/professionals/">For professionals</a></li>
+      <li><a href="/community/">Community</a></li>
       <li><a href="/about/">About</a></li>
       <li><a href="/search/">Search</a></li>
     </ul>
@@ -631,6 +660,33 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<section><div class="two-col"><div>' + r.map(function (g) { return '<div class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</div>'; }).join("") + '</div>' +
         '<aside class="aside" aria-label="Books for professionals"><h3>Books for professionals</h3>' + (prods.length ? prods.map(function (p) { return '<a href="/books/' + esc(p.id) + '/">' + esc(p.title) + '</a>'; }).join("<br>") : '<p class="muted">Coming soon.</p>') + '<p class="muted" style="font-size:.9rem">Ask about licences for whole schools or services.</p></aside></div></section>';
     },
+    community: function () {
+      var c = site.community || {};
+      var open = !!(c.forumUrl && c.open);
+      var join = open
+        ? '<a class="btn" href="' + esc(c.forumUrl) + '" rel="noopener">Join the forum</a><span class="muted" style="font-size:.9rem">Free. Takes about two minutes. You choose a nickname.</span>'
+        : '<span class="btn" aria-disabled="true">Forum opening soon</span><span class="muted" style="font-size:.9rem">We are setting it up now. Check back soon.</span>';
+      var spaces = [["Start here", "Rules, how the forum works and where to get urgent help."], ["Introductions", "Say hello, as much or as little as you like."], ["Autism", "For autistic adults."], ["ADHD", "For ADHD adults."], ["AuDHD", "For people who are autistic and ADHD."], ["Late diagnosis", "Diagnosed, or realising, as an adult."], ["Work and study", "Jobs, university, adjustments and Access to Work."], ["Everyday life", "Relationships, home, health, sensory needs and money."], ["Off-topic", "Special interests, pets, games and anything else."]];
+      var rules = [["Adults only.", "You must be 18 or over. Parents and carers have their own area."], ["No proof needed.", "Diagnosed, waiting or self-identified: you belong here. Never question whether someone is “really” autistic or ADHD."], ["Be kind and assume good intent.", "People communicate differently. If a message seems blunt, ask before you judge."], ["No hate or harassment.", "No bullying, discrimination or anti-neurodiversity content."], ["Protect privacy.", "Use a nickname. Never share anyone’s real name, address, school, workplace or photos of children, and never screenshot other members’ posts."], ["Not medical advice.", "Share your experience, but never tell someone to start, stop or change medication."], ["Use content notes.", "Put “CN:” at the top of posts about heavy topics such as self-harm or abuse."], ["No selling or spam.", "No adverts, fundraising or recruiting without moderator approval."], ["Private messages are optional.", "Never pressure anyone to move to another app, meet up or share contact details."], ["Report, don’t reply.", "If something worries you, use the flag button. Moderators review every report."]];
+      var faq = [["Do I need a diagnosis to join?", "No. You do not need to show any proof. People who are diagnosed, on a waiting list or self-identified are all welcome."], ["Can I stay anonymous?", "Yes. You sign up with an email address and a nickname. We never ask for your real name, and other members never see your email address."], ["Who can read what I post?", "Only signed-in members. The forum is private, so posts do not appear on Google or to the public."], ["Is it free?", "Yes, the forum is free to join and use."], ["Can my teenager join?", "Not yet. The forum is for adults aged 18 and over. Parents and carers are welcome to join and use the Parents and carers area."], ["How do I leave and delete my data?", "You can download your data, delete your posts or ask us to delete your account at any time. The forum’s privacy notice explains how."]];
+      return '<div class="community">' +
+        '<section class="comm-hero"><div class="hero-text"><span class="label">Community</span><h1>A calm, private place to talk</h1>' +
+          '<p class="lede" style="font-size:calc(1.15rem * var(--step));color:var(--muted)">The ND Resources forum is for autistic, ADHD and other neurodivergent adults to share experiences, ask questions and support each other, with a separate space for parents and carers.</p>' +
+          '<ul class="comm-facts"><li>Free</li><li>Adults 18+</li><li>Nicknames welcome</li><li>No proof of diagnosis</li><li>Moderated</li><li>Members only, not on Google</li></ul>' +
+          '<div class="join-box">' + join + '</div></div>' +
+          '<figure style="margin:0"><img src="/images/illustrations/community-gathering.svg" alt="" width="480" height="360"></figure></section>' +
+        '<section><h2>Spaces in the forum</h2><p class="muted" style="margin-bottom:1rem">Talk in the space that fits, or just read until you feel ready.</p><ul class="spaces">' +
+          spaces.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span class="muted">' + esc(x[1]) + '</span></li>'; }).join("") +
+          '<li class="sep"><strong>Parents and carers</strong><span class="muted">A separate area for parents and carers of neurodivergent children and teens.</span></li></ul></section>' +
+        '<section class="two-col"><div><h2 style="margin-bottom:1rem">Community rules</h2><p class="muted" style="margin-bottom:1rem">Everyone agrees to these when they join.</p><ol class="rules">' +
+          rules.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span>' + esc(x[1]) + '</span></li>'; }).join("") + '</ol></div>' +
+          '<aside class="aside" aria-label="How we keep the forum safe"><h3>How we keep it safe</h3><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.4rem"><li>Volunteer moderators check reports every day.</li><li>New accounts are approved by a moderator.</li><li>Members can block, mute and report.</li><li>Only signed-in members can read posts.</li><li>Your email address is never shown.</li><li>Only essential cookies, no adverts or tracking.</li></ul></aside></section>' +
+        '<section class="crisis" aria-labelledby="crisis-h"><h2 id="crisis-h" style="font-size:calc(1.3rem * var(--step))">If you need help right now</h2><p>The forum is not watched 24 hours a day and cannot give crisis support. If you are struggling or in danger, please contact:</p><ul>' +
+          '<li><strong>999</strong> or A&amp;E if your life or someone else’s is in danger</li><li><strong>Samaritans:</strong> call <a href="tel:116123">116 123</a> free, any time</li><li><strong>Shout:</strong> text SHOUT to <a href="sms:85258">85258</a> free, any time (good if phone calls are hard)</li><li><strong>NHS 111:</strong> call 111 and choose the mental health option</li></ul></section>' +
+        '<section class="faq prose"><h2>Questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join("") + '</div>' +
+          '<p class="notice">Members share lived experience, not medical advice. Talk to your GP, prescriber or care team about your health and treatment.</p></section>' +
+        '</div>';
+    },
     about: function () {
       return '<div class="prose"><span class="label">About</span><h1>About ND Resources</h1>' +
         '<p>ND Resources brings trusted information about neurodivergence together in one place, so you don\'t have to search for it.</p>' +
@@ -739,7 +795,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   var sIndex = null;
   function buildIndex() {
     var docs = [], aud = function (p) { return (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", "); };
-    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Shop", "All recommended books and everyday products."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
+    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Shop", "All recommended books and everyday products."], ["/community/", "Community forum", "A free, private, moderated forum for neurodivergent adults, with a space for parents and carers."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
     SHOP_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Books: " + c[1], sub: n + " recommended books", t: norm("books " + c[1] + " " + (AUD[c[0]] || "")), m: norm("shop category"), b: " " }); });
     ITEM_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Products: " + c[1], sub: n + " recommended products", t: norm("products " + c[1]), m: norm("shop category products tools aids"), b: " " }); });
     guides.forEach(function (g) { docs.push({ k: "guide", url: guideUrl(g), title: g.title, sub: clip(g.lede, 150), label: g.label, t: norm(g.title + " " + (g.navTitle || "")), m: norm([g.label, g.lede, g.description].join(" ") + " " + (g.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((g.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
@@ -849,7 +905,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : pages[c.page]();
     document.querySelectorAll("[data-nav]").forEach(function (a) { if (a.dataset.nav === c.nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     if (!prerendered) {
-      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", search: "Search" };
+      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", community: "Community", search: "Search" };
       document.title = (titles[c.nav] ? titles[c.nav] + " · " : "") + "ND Resources";
     }
     setRails();
@@ -860,7 +916,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   (function () {
     var h = location.hash.slice(1);
     if (!h || h === "content") return;
-    var to = h.indexOf("product-") === 0 ? "/books/" + h.slice(8) + "/" : (h === "home" ? "/" : (["shop", "families", "professionals", "about"].indexOf(h) > -1 ? "/" + h + "/" : ""));
+    var to = h.indexOf("product-") === 0 ? "/books/" + h.slice(8) + "/" : (h === "home" ? "/" : (["shop", "families", "professionals", "community", "about"].indexOf(h) > -1 ? "/" + h + "/" : ""));
     if (to) location.replace(to);
   })();
 

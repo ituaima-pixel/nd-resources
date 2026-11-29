@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="t d"><title id="t">A calm community</title><desc id="d">Five simple figures sit around a low round table, each in their own way: one wears ear defenders, one has a fidget toy, one sits a little apart with a mug. Speech bubbles above them hold a heart, an infinity symbol, a question mark and three dots, showing people sharing at their own pace.</desc>
+<rect width="480" height="360" rx="24" fill="#eae8df"/>
+<circle cx="404" cy="70" r="34" fill="#f3e6c9"/>
+<circle cx="404" cy="70" r="21" fill="#e7c98c"/>
+<path d="M0 262q120-34 240-8t240-6V360H0z" fill="#9fc3c0"/>
+<path d="M0 300q130-24 250 0t230-6V360H0z" fill="#6fa39e"/>
+<ellipse cx="240" cy="262" rx="118" ry="30" fill="#6b4a36"/>
+<ellipse cx="240" cy="256" rx="118" ry="30" fill="#c7923a"/>
+<ellipse cx="240" cy="256" rx="100" ry="22" fill="#d9a955"/>
+<g stroke="#1f2b33" stroke-width="1.5" stroke-linejoin="round">
+<path d="M96 262v-46a22 22 0 0 1 44 0v46z" fill="#2c6a66"/>
+<circle cx="118" cy="174" r="17" fill="#ecdfd5"/>
+<path d="M180 240v-40a20 20 0 0 1 40 0v40z" fill="#fffefa"/>
+<circle cx="200" cy="164" r="16" fill="#c9a88f"/>
+<path d="M262 240v-40a20 20 0 0 1 40 0v40z" fill="#6b4a36"/>
+<circle cx="282" cy="164" r="16" fill="#ecdfd5"/>
+<path d="M342 262v-46a22 22 0 0 1 44 0v46z" fill="#c7923a"/>
+<circle cx="364" cy="174" r="17" fill="#8a6a55"/>
+<path d="M418 290v-40a19 19 0 0 1 38 0v40z" fill="#9fc3c0"/>
+<circle cx="437" cy="214" r="15" fill="#ecdfd5"/>
+</g>
+<g fill="none" stroke="#1f2b33" stroke-width="3" stroke-linecap="round"><path d="M100 172a18 18 0 0 1 36 0"/></g>
+<g fill="#1f2b33"><rect x="96" y="168" width="7" height="12" rx="3"/><rect x="133" y="168" width="7" height="12" rx="3"/></g>
+<circle cx="372" cy="222" r="7" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/><circle cx="372" cy="222" r="2.5" fill="#2c6a66"/>
+<path d="M420 252h-12v12a6 6 0 0 0 6 6h0a6 6 0 0 0 6-6z" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/>
+<g stroke="#1f2b33" stroke-width="1.5" stroke-linejoin="round" fill="#fffefa">
+<path d="M76 92h60a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-30l-12 12v-12H76a10 10 0 0 1-10-10v-26a10 10 0 0 1 10-10z"/>
+<path d="M170 64h60a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-24l-10 12v-12h-26a10 10 0 0 1-10-10v-26a10 10 0 0 1 10-10z"/>
+<path d="M258 64h60a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-26l-10 12v-12h-24a10 10 0 0 1-10-10v-26a10 10 0 0 1 10-10z"/>
+<path d="M342 92h60a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-26l-12 12v-12h-22a10 10 0 0 1-10-10v-26a10 10 0 0 1 10-10z"/>
+</g>
+<path d="M106 129c-10-7-15-11-15-17a6 6 0 0 1 11-3l4 4 4-4a6 6 0 0 1 11 3c0 6-5 10-15 17z" fill="#2c6a66"/>
+<path d="M200 87c-6-8-16-8-16 0s10 8 16 0 16-8 16 0-10 8-16 0z" fill="none" stroke="#c7923a" stroke-width="4" stroke-linecap="round"/>
+<text x="288" y="97" text-anchor="middle" font-family="Lexend, sans-serif" font-size="26" font-weight="600" fill="#6b4a36">?</text>
+<g fill="#2c6a66"><circle cx="358" cy="115" r="4"/><circle cx="372" cy="115" r="4"/><circle cx="386" cy="115" r="4"/></g>
+</svg>
