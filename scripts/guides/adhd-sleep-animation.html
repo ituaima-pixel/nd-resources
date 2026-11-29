@@ -1,0 +1,157 @@
+<figure class="illus sleep-anim"><style>
+.sleep-anim{position:relative}
+.sleep-anim .sl-toggle{position:absolute;opacity:0;width:1px;height:1px}
+.sleep-anim .sl-btn{display:inline-flex;align-items:center;gap:.4rem;margin:.5rem 0 .25rem;padding:.45rem .9rem;border:1px solid var(--line,#c9d6d4);border-radius:999px;background:var(--card,#fffefa);cursor:pointer;font:inherit;font-size:.95rem}
+.sleep-anim .sl-toggle:focus-visible+.sl-btn{outline:3px solid #9a6d22;outline-offset:2px}
+.sleep-anim .sl-stop,.sleep-anim .sl-toggle:checked+.sl-btn .sl-play{display:none}
+.sleep-anim .sl-toggle:checked+.sl-btn .sl-stop{display:inline}
+.sleep-anim svg{display:block;width:100%;max-width:480px;height:auto}
+.sleep-anim .sl-caps{display:grid;max-width:480px;margin-top:.4rem}
+.sleep-anim .sl-caps p{grid-area:1/1;margin:0;padding:.55rem .8rem;background:var(--card,#fffefa);border:1px solid var(--line,#c9d6d4);border-radius:10px;font-size:1rem;line-height:1.45;color:var(--ink,#1f2b33)}
+.sleep-anim .cap1,.sleep-anim .cap2,.sleep-anim .cap3,.sleep-anim .cap4,.sleep-anim .dawn,.sleep-anim .k2,.sleep-anim .k3,.sleep-anim .k4,.sleep-anim .k5,.sleep-anim .ring,.sleep-anim .eyes-tired,.sleep-anim .th,.sleep-anim .street,.sleep-anim .office,.sleep-anim .battery,.sleep-anim .zzz,.sleep-anim .yawn{opacity:0}
+.sleep-anim .feet,.sleep-anim .walker,.sleep-anim .bus,.sleep-anim .nod,.sleep-anim .bat-fill,.sleep-anim .focus-fill{transform-box:fill-box}
+.sleep-anim .nod{transform-origin:50% 100%}
+.sleep-anim .bat-fill{transform-origin:0 50%}
+.sleep-anim .focus-fill{transform-origin:50% 100%;transform:scaleY(.5)}
+.sleep-anim .walker{transform:translateX(-70px)}
+.sleep-anim .sl-toggle:checked~.sl-caps .cap0{animation:sl-off 22s linear both}
+.sleep-anim .sl-toggle:checked~.sl-caps .cap1{animation:sl-c1 22s linear both}
+.sleep-anim .sl-toggle:checked~.sl-caps .cap2{animation:sl-c2 22s linear both}
+.sleep-anim .sl-toggle:checked~.sl-caps .cap3{animation:sl-c3 22s linear both}
+.sleep-anim .sl-toggle:checked~.sl-caps .cap4{animation:sl-c4 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .bedroom{animation:sl-bedroom 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .dawn{animation:sl-dawn 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .k1{animation:sl-k1 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .k2{animation:sl-k2 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .k3{animation:sl-k3 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .k4{animation:sl-k4 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .k5{animation:sl-k5 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .ring{animation:sl-ring 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .eyes-open{animation:sl-eyesopen 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .eyes-tired{animation:sl-eyestired 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .th1{animation:sl-th1 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .th2{animation:sl-th2 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .th3{animation:sl-th3 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .feet{animation:sl-feet 22s ease-in-out both}
+.sleep-anim .sl-toggle:checked~svg .street{animation:sl-street 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .walker{animation:sl-walk 22s ease-in-out both}
+.sleep-anim .sl-toggle:checked~svg .yawn{animation:sl-yawn 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .bus{animation:sl-bus 22s ease-in both}
+.sleep-anim .sl-toggle:checked~svg .office{animation:sl-office 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .nod{animation:sl-nod 22s ease-in-out both}
+.sleep-anim .sl-toggle:checked~svg .focus-fill{animation:sl-focus 22s ease-in-out both}
+.sleep-anim .sl-toggle:checked~svg .zzz{animation:sl-zzz 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .battery{animation:sl-battery 22s linear both}
+.sleep-anim .sl-toggle:checked~svg .bat-fill{animation:sl-batfill 22s ease-in-out both}
+@keyframes sl-off{0%,100%{opacity:0}}
+@keyframes sl-c1{0%{opacity:0}2%,25%{opacity:1}27%,100%{opacity:0}}
+@keyframes sl-c2{0%,27%{opacity:0}29%,40%{opacity:1}42%,100%{opacity:0}}
+@keyframes sl-c3{0%,42%{opacity:0}44%,67%{opacity:1}69%,100%{opacity:0}}
+@keyframes sl-c4{0%,69%{opacity:0}71%,100%{opacity:1}}
+@keyframes sl-bedroom{0%,41%{opacity:1}43%,100%{opacity:0}}
+@keyframes sl-dawn{0%,26%{opacity:0}30%,100%{opacity:1}}
+@keyframes sl-k1{0%,7%{opacity:1}8%,100%{opacity:0}}
+@keyframes sl-k2{0%,7%{opacity:0}8%,14%{opacity:1}15%,100%{opacity:0}}
+@keyframes sl-k3{0%,14%{opacity:0}15%,21%{opacity:1}22%,100%{opacity:0}}
+@keyframes sl-k4{0%,21%{opacity:0}22%,27%{opacity:1}28%,100%{opacity:0}}
+@keyframes sl-k5{0%,27%{opacity:0}28%,100%{opacity:1}}
+@keyframes sl-ring{0%,28%{opacity:0}29%{opacity:1}30%{opacity:.2}31%{opacity:1}32%{opacity:.2}33%{opacity:1}34%{opacity:.2}35%,100%{opacity:0}}
+@keyframes sl-eyesopen{0%,28%{opacity:1}29%,100%{opacity:0}}
+@keyframes sl-eyestired{0%,28%{opacity:0}29%,100%{opacity:1}}
+@keyframes sl-th1{0%,2%{opacity:0}4%,10%{opacity:1}12%,100%{opacity:0}}
+@keyframes sl-th2{0%,10%{opacity:0}12%,18%{opacity:1}20%,100%{opacity:0}}
+@keyframes sl-th3{0%,18%{opacity:0}20%,26%{opacity:1}28%,100%{opacity:0}}
+@keyframes sl-feet{0%,4%{transform:translateY(0)}6%{transform:translateY(-5px)}8%{transform:translateY(0)}13%{transform:translateY(-5px)}15%{transform:translateY(0)}20%{transform:translateY(-5px)}22%,100%{transform:translateY(0)}}
+@keyframes sl-street{0%,42%{opacity:0}44%,67%{opacity:1}69%,100%{opacity:0}}
+@keyframes sl-walk{0%,44%{transform:translateX(-70px)}58%,100%{transform:translateX(70px)}}
+@keyframes sl-yawn{0%,47%{opacity:0}48%,52%{opacity:1}53%,100%{opacity:0}}
+@keyframes sl-bus{0%,54%{transform:translateX(0)}64%,100%{transform:translateX(230px)}}
+@keyframes sl-office{0%,67%{opacity:0}69%,100%{opacity:1}}
+@keyframes sl-nod{0%,74%{transform:rotate(0)}77%{transform:rotate(14deg)}79%{transform:rotate(0)}86%{transform:rotate(0)}89%{transform:rotate(16deg)}91%,100%{transform:rotate(0)}}
+@keyframes sl-focus{0%,70%{transform:scaleY(.5)}95%,100%{transform:scaleY(.15)}}
+@keyframes sl-zzz{0%,76%{opacity:0}77%,80%{opacity:1}81%,88%{opacity:0}89%,92%{opacity:1}93%,100%{opacity:0}}
+@keyframes sl-battery{0%,28%{opacity:0}30%,100%{opacity:1}}
+@keyframes sl-batfill{0%,30%{transform:scaleX(.35)}60%{transform:scaleX(.2)}95%,100%{transform:scaleX(.08)}}
+</style>
+<input type="checkbox" id="sl-play" class="sl-toggle"><label for="sl-play" class="sl-btn"><span class="sl-play">▶ Play the animation (22 seconds, no sound)</span><span class="sl-stop">■ Stop the animation</span></label>
+<svg viewBox="0 0 400 216" role="img" aria-labelledby="sl-t sl-d"><title id="sl-t">Going to work after a sleepless night</title><desc id="sl-d">Night: a man lies in bed with his eyes wide open. His bedside clock goes from 11:30pm to 1am, 3am and 5am while thoughts pop into his head: a to-do list, a song and a worry, and his feet keep moving. At 7am the alarm rings and the room gets light, and his eyes are heavy. On the way to work he yawns, holds a coffee and misses his bus. At his desk his energy battery is almost empty, a focus meter on the wall drops low, and his head keeps nodding forward.</desc>
+<defs><clipPath id="sl-clip"><rect width="400" height="216" rx="16"/></clipPath></defs>
+<g clip-path="url(#sl-clip)">
+<g class="bedroom">
+<rect width="400" height="216" fill="#2c4a5a"/>
+<rect class="dawn" width="400" height="216" fill="#f3e6c9"/>
+<rect x="28" y="26" width="72" height="64" rx="4" fill="#1f2b33" stroke="#9fc3c0" stroke-width="3"/>
+<circle cx="74" cy="46" r="10" fill="#f3e6c9"/><circle cx="79" cy="42" r="9" fill="#1f2b33"/>
+<g class="dawn"><rect x="28" y="26" width="72" height="64" rx="4" fill="#dcebe9" stroke="#9fc3c0" stroke-width="3"/><circle cx="64" cy="76" r="14" fill="#e3b04b"/></g>
+<path d="M64 26v64M28 58h72" stroke="#9fc3c0" stroke-width="3"/>
+<rect x="0" y="186" width="400" height="30" fill="#6b4a36" opacity=".55"/>
+<rect x="110" y="112" width="14" height="80" rx="4" fill="#6b4a36"/>
+<rect x="110" y="150" width="216" height="34" rx="6" fill="#6b4a36"/><rect x="316" y="140" width="10" height="52" rx="4" fill="#6b4a36"/>
+<rect x="128" y="130" width="40" height="22" rx="8" fill="#fffefa"/>
+<circle cx="150" cy="124" r="17" fill="#c7923a"/>
+<g class="eyes-open"><g fill="#fffefa"><circle cx="144" cy="121" r="4.5"/><circle cx="157" cy="121" r="4.5"/></g><g fill="#1f2b33"><circle cx="144" cy="120" r="2.2"/><circle cx="157" cy="120" r="2.2"/></g></g>
+<g class="eyes-tired" stroke="#1f2b33" stroke-width="2.2" stroke-linecap="round"><path d="M140 122h8M153 122h8"/></g>
+<path d="M146 132h8" stroke="#1f2b33" stroke-width="2" stroke-linecap="round"/>
+<path d="M168 132h132q14 0 14 10v10H164z" fill="#2c6a66"/>
+<g class="feet"><path d="M288 132q10-14 22-2v4h-22z" fill="#2c6a66"/></g>
+<g class="th th1"><circle cx="172" cy="96" r="3" fill="#fffefa"/><rect x="180" y="38" width="64" height="48" rx="12" fill="#fffefa"/><g stroke="#2c6a66" stroke-width="2" stroke-linecap="round"><path d="M190 52h6M202 52h32M190 62h6M202 62h28M190 72h6M202 72h20"/></g></g>
+<g class="th th2"><circle cx="172" cy="96" r="3" fill="#fffefa"/><rect x="180" y="38" width="64" height="48" rx="12" fill="#fffefa"/><path d="M204 74V50l18-4v22" stroke="#c7923a" stroke-width="3" fill="none"/><circle cx="200" cy="74" r="5" fill="#c7923a"/><circle cx="218" cy="70" r="5" fill="#c7923a"/></g>
+<g class="th th3"><circle cx="172" cy="96" r="3" fill="#fffefa"/><rect x="180" y="38" width="64" height="48" rx="12" fill="#fffefa"/><text x="212" y="74" text-anchor="middle" font-family="Verdana, sans-serif" font-size="30" font-weight="bold" fill="#b5523b">?</text></g>
+<rect x="338" y="150" width="46" height="42" rx="4" fill="#6b4a36"/>
+<rect x="334" y="116" width="54" height="30" rx="6" fill="#1f2b33"/>
+<g font-family="Verdana, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#9fc3c0"><text class="k1" x="361" y="136">23:30</text><text class="k2" x="361" y="136">01:00</text><text class="k3" x="361" y="136">03:00</text><text class="k4" x="361" y="136">05:00</text><text class="k5" x="361" y="136" fill="#e3b04b">07:00</text></g>
+<g class="ring" stroke="#b5523b" stroke-width="2.5" stroke-linecap="round"><path d="M328 112l-6-6M394 112l6-6M361 108v-8"/></g>
+</g>
+<g class="street">
+<rect width="400" height="216" fill="#dcebe9"/>
+<g fill="#9fc3c0"><rect x="10" y="60" width="60" height="120"/><rect x="80" y="90" width="50" height="90"/><rect x="140" y="40" width="70" height="140"/><rect x="330" y="70" width="70" height="110"/></g>
+<g fill="#dcebe9"><rect x="22" y="74" width="12" height="14"/><rect x="46" y="74" width="12" height="14"/><rect x="22" y="100" width="12" height="14"/><rect x="152" y="56" width="14" height="16"/><rect x="184" y="56" width="14" height="16"/><rect x="152" y="90" width="14" height="16"/><rect x="344" y="86" width="14" height="16"/><rect x="372" y="86" width="14" height="16"/></g>
+<rect y="180" width="400" height="36" fill="#eae8df"/><path d="M0 182h400" stroke="#55626a" stroke-width="2"/>
+<path d="M300 180V92" stroke="#55626a" stroke-width="4"/><rect x="284" y="78" width="32" height="20" rx="4" fill="#2c6a66"/><text x="300" y="92" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10" font-weight="bold" fill="#fffefa">BUS</text>
+<g class="bus"><rect x="220" y="112" width="150" height="62" rx="10" fill="#c7923a"/><g fill="#dcebe9"><rect x="230" y="122" width="24" height="20" rx="3"/><rect x="262" y="122" width="24" height="20" rx="3"/><rect x="294" y="122" width="24" height="20" rx="3"/><rect x="326" y="122" width="34" height="20" rx="3"/></g><circle cx="250" cy="176" r="10" fill="#1f2b33"/><circle cx="340" cy="176" r="10" fill="#1f2b33"/></g>
+<g class="walker">
+<circle cx="110" cy="96" r="15" fill="#c7923a"/>
+<g stroke="#1f2b33" stroke-width="2.2" stroke-linecap="round"><path d="M102 94h6M113 94h6"/></g>
+<path d="M106 104h8" stroke="#1f2b33" stroke-width="2" stroke-linecap="round"/>
+<ellipse class="yawn" cx="110" cy="105" rx="4" ry="5" fill="#1f2b33"/>
+<path d="M92 150v-26q0-12 18-12t18 12v26z" fill="#2c6a66"/>
+<path d="M102 150v28M118 150v28" stroke="#1f2b33" stroke-width="8" stroke-linecap="round"/>
+<path d="M126 122l12 12" stroke="#2c6a66" stroke-width="7" stroke-linecap="round"/>
+<path d="M134 128h12l-2 16h-8z" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/>
+<path d="M138 124q2-4 0-7M143 124q2-4 0-7" stroke="#55626a" stroke-width="1.3" fill="none"/>
+</g>
+</g>
+<g class="office">
+<rect width="400" height="216" fill="#fffefa"/>
+<rect y="180" width="400" height="36" fill="#eae8df"/>
+<rect x="24" y="30" width="62" height="118" rx="8" fill="#dcebe9" stroke="#1f2b33" stroke-width="1.5"/>
+<text x="55" y="48" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10.5" font-weight="bold" fill="#1f2b33">Focus</text>
+<rect x="44" y="56" width="22" height="80" rx="4" fill="#fffefa" stroke="#55626a"/>
+<rect class="focus-fill" x="44" y="56" width="22" height="80" rx="4" fill="#2c6a66"/>
+<rect x="210" y="70" width="104" height="70" rx="6" fill="#1f2b33"/><rect x="216" y="76" width="92" height="58" rx="3" fill="#dcebe9"/>
+<g stroke="#55626a" stroke-width="3" stroke-linecap="round"><path d="M224 90h60M224 102h72M224 114h50M224 126h66"/></g>
+<rect x="300" y="64" width="22" height="22" fill="#e3b04b" transform="rotate(8 311 75)"/>
+<path d="M256 140v10M240 150h32" stroke="#1f2b33" stroke-width="4"/>
+<rect x="110" y="150" width="250" height="10" rx="3" fill="#6b4a36"/><path d="M124 160v24M346 160v24" stroke="#6b4a36" stroke-width="6"/>
+<g fill="#fffefa" stroke="#1f2b33" stroke-width="1.3"><path d="M326 136h12l-2 14h-8z"/><path d="M340 140h11l-2 10h-7z"/></g>
+<path d="M126 182v-40q0-14 22-14t22 14v40z" fill="#2c6a66"/>
+<path d="M164 142l30 8" stroke="#2c6a66" stroke-width="7" stroke-linecap="round"/>
+<g class="nod"><circle cx="150" cy="108" r="16" fill="#c7923a"/><g stroke="#1f2b33" stroke-width="2.2" stroke-linecap="round"><path d="M142 106h6M153 106h6"/><path d="M146 116h8"/></g></g>
+<g class="zzz" font-family="Verdana, sans-serif" font-weight="bold" fill="#55626a"><text x="172" y="88" font-size="12">z</text><text x="182" y="76" font-size="15">z</text><text x="194" y="62" font-size="18">z</text></g>
+</g>
+<g class="battery" font-family="Verdana, sans-serif" font-size="10" fill="#1f2b33">
+<rect x="300" y="10" width="92" height="24" rx="8" fill="#fffefa" opacity=".92"/>
+<text x="308" y="26">energy</text>
+<rect x="350" y="15" width="32" height="14" rx="3" fill="none" stroke="#1f2b33" stroke-width="1.5"/><rect x="382" y="19" width="3" height="6" fill="#1f2b33"/>
+<rect class="bat-fill" x="352" y="17" width="28" height="10" rx="1.5" fill="#b5523b"/>
+</g>
+</g>
+</svg>
+<div class="sl-caps" aria-hidden="true">
+<p class="cap0">Press play to follow Tom's day after a night with almost no sleep.</p>
+<p class="cap1">Night. Tom is exhausted, but his mind races and his body clock says it is not bedtime yet. 11:30pm becomes 1am, then 3am, then 5am.</p>
+<p class="cap2">7am. The alarm goes off after about two hours of sleep. His energy is already low.</p>
+<p class="cap3">On the way to work, Tom yawns, gulps coffee and misses his bus.</p>
+<p class="cap4">At work, focus, memory, patience and mood are all harder. Poor sleep makes ADHD feel worse, so better sleep is part of ADHD care.</p>
+</div>
+</figure>

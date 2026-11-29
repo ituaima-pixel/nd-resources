@@ -9929,5 +9929,173 @@
     "coverUrls": [
       "https://images.thenile.io/r1000/9781886941977.jpg"
     ]
+  },
+  {
+    "id": "what-to-do-when-you-dread-your-bed",
+    "kind": "book",
+    "title": "What to Do When You Dread Your Bed",
+    "subtitle": "A Kid's Guide to Overcoming Problems with Sleep",
+    "author": "Dawn Huebner",
+    "publisher": "Magination Press",
+    "edition": "2008",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "ADHD and sleep: children",
+    "bestFor": "Children aged 6 to 12, read with a grown-up",
+    "tags": [
+      "ADHD",
+      "Sleep"
+    ],
+    "coverColor": "teal",
+    "summary": "A CBT-based workbook that helps children understand sleep and learn skills to settle a busy or worried mind at bedtime.",
+    "isbn": "9781433803185",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1433803186?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781433803185.jpg"
+    ]
+  },
+  {
+    "id": "goodnight-mind-for-teens",
+    "kind": "book",
+    "title": "Goodnight Mind for Teens",
+    "subtitle": "Skills to Help You Quiet Noisy Thoughts and Get the Sleep You Need",
+    "author": "Colleen E. Carney",
+    "publisher": "New Harbinger",
+    "edition": "2020",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "ADHD and sleep: teenagers",
+    "bestFor": "Teenagers",
+    "tags": [
+      "ADHD",
+      "Sleep"
+    ],
+    "coverColor": "brown",
+    "summary": "A practical CBT-I guide for teenagers on calming a racing mind, shifting a late body clock and getting enough sleep.",
+    "isbn": "9781684034383",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1684034388?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781684034383.jpg"
+    ]
+  },
+  {
+    "id": "goodnight-mind",
+    "kind": "book",
+    "title": "Goodnight Mind",
+    "subtitle": "Turn Off Your Noisy Thoughts and Get a Good Night's Sleep",
+    "author": "Colleen E. Carney, Rachel Manber",
+    "publisher": "New Harbinger",
+    "edition": "2013",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and sleep: adults",
+    "bestFor": "Adults with a busy mind at night",
+    "tags": [
+      "ADHD",
+      "Sleep"
+    ],
+    "coverColor": "teal",
+    "summary": "A short, practical guide from sleep psychologists to quieting a busy mind at bedtime, based on CBT for insomnia.",
+    "isbn": "9781608826186",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/160882618X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781608826186.jpg"
+    ]
+  },
+  {
+    "id": "quiet-your-mind-and-get-to-sleep",
+    "kind": "book",
+    "title": "Quiet Your Mind and Get to Sleep",
+    "subtitle": "Solutions to Insomnia for Those with Depression, Anxiety or Chronic Pain",
+    "author": "Colleen E. Carney, Rachel Manber",
+    "publisher": "New Harbinger",
+    "edition": "2009",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and sleep: adults",
+    "bestFor": "Adults with insomnia and anxiety or low mood",
+    "tags": [
+      "ADHD",
+      "Sleep"
+    ],
+    "coverColor": "mustard",
+    "summary": "A CBT-I workbook for people whose sleep problems come with anxiety, low mood or pain.",
+    "isbn": "9781572246270",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1572246278?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781572246270.jpg"
+    ]
+  },
+  {
+    "id": "sleep-better-durand",
+    "kind": "book",
+    "title": "Sleep Better!",
+    "subtitle": "A Guide to Improving Sleep for Children with Special Needs (revised edition)",
+    "author": "V. Mark Durand",
+    "publisher": "Paul H. Brookes",
+    "edition": "2014",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "ADHD and sleep: parents",
+    "bestFor": "Parents of neurodivergent children",
+    "tags": [
+      "ADHD",
+      "Sleep"
+    ],
+    "coverColor": "brown",
+    "summary": "Step-by-step sleep plans for parents of children with ADHD, autism and other additional needs, covering bedtime battles, night waking and early rising.",
+    "isbn": "9781598572940",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1598572946?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781598572940.jpg"
+    ]
   }
 ]

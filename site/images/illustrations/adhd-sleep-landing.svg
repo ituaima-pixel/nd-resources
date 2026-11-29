@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Landing your brain for sleep</title><desc id="d">A small plane flies down from a busy, sunny sky towards a runway at night with a moon. Along its path are four stops: screens off, bath and teeth, story or audiobook, and lights low. The runway says sleep.</desc>
+<rect width="400" height="240" rx="16" fill="#dcebe9"/>
+<path d="M200 0h184q16 0 16 16v208q0 16-16 16H200z" fill="#2c4a5a"/>
+<circle cx="360" cy="36" r="13" fill="#f3e6c9"/><circle cx="366" cy="32" r="12" fill="#2c4a5a"/>
+<g fill="#f3e6c9"><circle cx="300" cy="28" r="1.6"/><circle cx="330" cy="62" r="1.4"/><circle cx="250" cy="50" r="1.4"/><circle cx="380" cy="90" r="1.4"/></g>
+<circle cx="40" cy="36" r="13" fill="#e3b04b"/>
+<path d="M58 54q90 40 150 80t160 66" fill="none" stroke="#1f2b33" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g transform="translate(56 52) rotate(22)"><path d="M0 0h36q8 0 8 5t-8 5H0z" fill="#b5523b"/><path d="M14 0l8-14h6l-4 14zM14 10l8 14h6l-4-14z" fill="#c7923a"/><path d="M0 0l-6-8h6l6 8z" fill="#c7923a"/></g>
+<rect x="280" y="204" width="104" height="18" rx="4" fill="#55626a"/><g stroke="#f3e6c9" stroke-width="2"><path d="M290 213h12M312 213h12M334 213h12M356 213h12"/></g>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#1f2b33">
+<text x="332" y="198" text-anchor="middle" fill="#f3e6c9" font-weight="bold">Sleep</text>
+<text x="70" y="22" font-weight="bold">Busy day</text>
+<g><circle cx="118" cy="82" r="6" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/><rect x="62" y="96" width="90" height="20" rx="10" fill="#fffefa"/><text x="107" y="110" text-anchor="middle" font-size="10">Screens off</text></g>
+<g><circle cx="178" cy="118" r="6" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/><rect x="104" y="132" width="98" height="20" rx="10" fill="#fffefa"/><text x="153" y="146" text-anchor="middle" font-size="10">Bath and teeth</text></g>
+<g><circle cx="238" cy="154" r="6" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/><rect x="150" y="168" width="112" height="20" rx="10" fill="#fffefa"/><text x="206" y="182" text-anchor="middle" font-size="10">Story or audiobook</text></g>
+<g><circle cx="298" cy="180" r="6" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/><rect x="306" y="152" width="80" height="20" rx="10" fill="#fffefa"/><text x="346" y="166" text-anchor="middle" font-size="10">Lights low</text></g>
+</g></svg>

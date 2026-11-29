@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Steps to better sleep with ADHD</title><desc id="d">Four cards, numbered as steps. Step 1, set the body clock: the same wake-up time every day and daylight in the morning. Step 2, wind down: dim lights, screens away and write down busy thoughts. Step 3, sleep therapy: CBT for insomnia, which NICE recommends for adults. Step 4, talk to your prescriber: medicine timing, and whether melatonin or another medicine could help.</desc>
+<rect width="400" height="240" rx="16" fill="#dcebe9"/>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#1f2b33">
+<text x="200" y="24" text-anchor="middle" font-weight="bold">Steps to better sleep</text>
+<g><rect x="16" y="36" width="178" height="92" rx="12" fill="#fffefa" stroke="#9fc3c0" stroke-width="2"/><circle cx="36" cy="56" r="11" fill="#2c6a66"/><text x="36" y="60" text-anchor="middle" fill="#fffefa" font-weight="bold">1</text>
+<text x="54" y="60" font-weight="bold">Set the body clock</text><text x="28" y="84" font-size="10">Same wake-up time</text><text x="28" y="99" font-size="10">every day</text><text x="28" y="116" font-size="10">Morning daylight</text>
+<circle cx="164" cy="98" r="11" fill="#e3b04b"/><g stroke="#e3b04b" stroke-width="2" stroke-linecap="round"><path d="M164 80v-4M164 116v4M146 98h-4M182 98h4"/></g></g>
+<g><rect x="206" y="36" width="178" height="92" rx="12" fill="#fffefa" stroke="#9fc3c0" stroke-width="2"/><circle cx="226" cy="56" r="11" fill="#2c6a66"/><text x="226" y="60" text-anchor="middle" fill="#fffefa" font-weight="bold">2</text>
+<text x="244" y="60" font-weight="bold">Wind down</text><text x="218" y="84" font-size="10">Dim lights</text><text x="218" y="99" font-size="10">Screens away</text><text x="218" y="114" font-size="10">Write down thoughts</text>
+<path d="M346 112h26M350 112l4-24h10l4 24" fill="#f3e6c9" stroke="#c7923a" stroke-width="2"/><path d="M359 88v-8" stroke="#c7923a" stroke-width="2"/></g>
+<g><rect x="16" y="136" width="178" height="92" rx="12" fill="#fffefa" stroke="#9fc3c0" stroke-width="2"/><circle cx="36" cy="156" r="11" fill="#2c6a66"/><text x="36" y="160" text-anchor="middle" fill="#fffefa" font-weight="bold">3</text>
+<text x="54" y="160" font-weight="bold">Sleep therapy</text><text x="28" y="184" font-size="10">CBT for insomnia</text><text x="28" y="199" font-size="10">(NICE recommends</text><text x="28" y="214" font-size="10">it for adults)</text>
+<rect x="148" y="180" width="32" height="38" rx="3" fill="#dcebe9" stroke="#2c6a66" stroke-width="1.5"/><g stroke="#2c6a66" stroke-width="1.5"><path d="M154 190h20M154 198h20M154 206h14"/></g></g>
+<g><rect x="206" y="136" width="178" height="92" rx="12" fill="#fffefa" stroke="#9fc3c0" stroke-width="2"/><circle cx="226" cy="156" r="11" fill="#2c6a66"/><text x="226" y="160" text-anchor="middle" fill="#fffefa" font-weight="bold">4</text>
+<text x="244" y="160" font-weight="bold">Talk to your</text><text x="244" y="174" font-weight="bold">prescriber</text><text x="218" y="196" font-size="10">Medicine timing</text><text x="218" y="211" font-size="10">Melatonin?</text>
+<rect x="342" y="186" width="30" height="16" rx="8" fill="#b5523b"/><rect x="357" y="186" width="15" height="16" rx="8" fill="#e3b04b"/><path d="M357 186v16" stroke="#fffefa"/></g>
+</g></svg>
