@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Heavy work: push, carry, jump</title><desc id="d">Three small pictures of heavy work: a person pushing against a wall, a person carrying a full basket, and a child jumping onto a big soft cushion.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<g fill="#fffefa"><rect x="10" y="14" width="120" height="212" rx="12"/><rect x="140" y="14" width="120" height="212" rx="12"/><rect x="270" y="14" width="120" height="212" rx="12"/></g>
+<g font-family="Lexend, Verdana, sans-serif" font-size="15" fill="#1f2b33" text-anchor="middle"><text x="70" y="42">Push</text><text x="200" y="42">Carry</text><text x="330" y="42">Jump</text></g>
+<rect x="100" y="60" width="20" height="140" fill="#6b4a36" opacity=".8"/>
+<g fill="#2c6a66"><circle cx="62" cy="92" r="13"/><path d="M48 160l10-48q4-10 14-6l10 6-6 48z"/></g>
+<path d="M68 120l32-8M66 132l34-2" stroke="#2c6a66" stroke-width="7" stroke-linecap="round"/>
+<path d="M54 160l-14 38M74 160l-2 38" stroke="#2c6a66" stroke-width="8" stroke-linecap="round"/>
+<g fill="#2c6a66"><circle cx="200" cy="80" r="13"/><path d="M186 160v-50q0-14 14-14t14 14v50z"/></g>
+<path d="M188 160v38M212 160v38" stroke="#2c6a66" stroke-width="8" stroke-linecap="round"/>
+<path d="M170 122h60l-8 34h-44z" fill="#e0a73c" stroke="#6b4a36" stroke-width="2"/>
+<path d="M176 132h48M178 144h44" stroke="#6b4a36" stroke-width="1.5"/>
+<path d="M188 116l-14 8M212 116l14 8" stroke="#2c6a66" stroke-width="6" stroke-linecap="round"/>
+<rect x="288" y="176" width="84" height="30" rx="12" fill="#dcebe9" stroke="#2c6a66" stroke-width="2"/>
+<g fill="#2c6a66"><circle cx="330" cy="76" r="12"/><path d="M318 132v-30q0-12 12-12t12 12v30z"/></g>
+<path d="M320 98l-16-16M340 98l16-16" stroke="#2c6a66" stroke-width="6" stroke-linecap="round"/>
+<path d="M322 132l-8 22M338 132l8 22" stroke="#2c6a66" stroke-width="7" stroke-linecap="round"/>
+<g fill="#fffefa"><circle cx="326" cy="74" r="2"/><circle cx="334" cy="74" r="2"/></g><path d="M325 80q5 4 10 0" stroke="#fffefa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g stroke="#e0a73c" stroke-width="3" stroke-linecap="round"><path d="M296 166l-6-6M364 166l6-6M330 166v-6"/></g>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#6b4a36" text-anchor="middle"><text x="70" y="216">wall push-ups</text><text x="200" y="216">shopping, laundry</text><text x="330" y="222">crash pad, trampoline</text></g>
+</svg>

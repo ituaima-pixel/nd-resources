@@ -7806,5 +7806,950 @@
       }
     ],
     "photo": true
+  },
+  {
+    "id": "wooden-sensory-balance-board-kids",
+    "kind": "product",
+    "title": "Wooden Sensory Balance Board for Kids (ages 3+)",
+    "subtitle": "MagicMeadow",
+    "brand": "MagicMeadow",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Movement and balance",
+    "bestFor": "Children aged 3+",
+    "tags": [
+      "movement and balance"
+    ],
+    "coverColor": "teal",
+    "tile": "balanceboard",
+    "summary": "A curved wooden rocker board for rocking, balancing and see-saw play. Gives the balance sense a good workout indoors.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CHWFP571?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want."
+  },
+  {
+    "id": "olupp-sensory-spinning-chair",
+    "kind": "product",
+    "title": "OLUPP Sensory Spinning Chair with handles",
+    "subtitle": "OLUPP",
+    "brand": "OLUPP",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Movement and balance",
+    "bestFor": "Young children",
+    "tags": [
+      "movement and balance"
+    ],
+    "coverColor": "teal",
+    "tile": "spinner",
+    "summary": "A low spinning seat with two handles. Many children who seek movement love to spin, and the child controls the speed.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0FNWLX41L?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: supervise, let the child control the spinning, and stop if they look pale, sweaty or sick. Spinning is very strong input, so a little goes a long way."
+  },
+  {
+    "id": "ohuhu-portable-indoor-swing-chair",
+    "kind": "product",
+    "title": "Ohuhu Portable Indoor Swing Chair (hammock pod)",
+    "subtitle": "Ohuhu",
+    "brand": "Ohuhu",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Movement and balance",
+    "bestFor": "Children and adults",
+    "tags": [
+      "movement and balance"
+    ],
+    "coverColor": "teal",
+    "tile": "swing",
+    "summary": "A cosy hanging hammock chair with cushions and a hanging kit. Gentle swinging and a snug, enclosed seat in one.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08JGWTMRK?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: must be hung from a beam or frame rated for the weight, by a competent adult. Check fixings often and supervise children."
+  },
+  {
+    "id": "national-geographic-stepping-stones",
+    "kind": "product",
+    "title": "National Geographic Stepping Stones for Kids (10 stones)",
+    "subtitle": "National Geographic",
+    "brand": "National Geographic",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Movement and balance",
+    "bestFor": "Children aged 3+",
+    "tags": [
+      "movement and balance"
+    ],
+    "coverColor": "teal",
+    "tile": "stones",
+    "summary": "Ten non-slip stepping stones to build balance courses indoors or out. Easy to make harder or easier.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0C95JJC33?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want."
+  },
+  {
+    "id": "sensory-scooter-board-floor-surfer",
+    "kind": "product",
+    "title": "Sensory Scooter Board (floor surfer)",
+    "subtitle": "MagicMeadow",
+    "brand": "MagicMeadow",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Movement and balance",
+    "bestFor": "Children",
+    "tags": [
+      "movement and balance"
+    ],
+    "coverColor": "teal",
+    "tile": "scooter",
+    "summary": "A sit-down or lie-on-your-tummy scooter board, a classic in OT and PE. Great for movement, pulling and pushing games.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CKTQQ5L8?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: use sitting, kneeling or lying on the tummy on a flat floor, never standing. Keep fingers and hair away from the wheels."
+  },
+  {
+    "id": "slim-panda-peanut-ball-100cm",
+    "kind": "product",
+    "title": "Slim Panda Anti-Burst Peanut Ball (100 x 50 cm)",
+    "subtitle": "Slim Panda",
+    "brand": "Slim Panda",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Movement and balance",
+    "bestFor": "Children and adults",
+    "tags": [
+      "movement and balance"
+    ],
+    "coverColor": "teal",
+    "tile": "peanut",
+    "summary": "A peanut-shaped therapy ball that is more stable than a round one. Good for gentle bouncing, rocking and rolling over on the tummy.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0FCMD8S95?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want."
+  },
+  {
+    "id": "ativafit-kids-mini-trampoline-with-handle",
+    "kind": "product",
+    "title": "ATIVAFIT 36 inch Kids Mini Trampoline with handle",
+    "subtitle": "ATIVAFIT",
+    "brand": "ATIVAFIT",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Heavy work",
+    "bestFor": "Children aged 3 to 6",
+    "tags": [
+      "heavy work"
+    ],
+    "coverColor": "teal",
+    "tile": "trampoline",
+    "summary": "A small indoor trampoline with a foam handle to hold. Jumping gives both movement and strong body-awareness input.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CS612G2Y?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: one child at a time, always supervised, on a flat floor with space all round. Check the weight limit."
+  },
+  {
+    "id": "toyrific-space-hopper-20-inch",
+    "kind": "product",
+    "title": "Toyrific Space Hopper (20 inch)",
+    "subtitle": "Toyrific",
+    "brand": "Toyrific",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Heavy work",
+    "bestFor": "Children aged 3+",
+    "tags": [
+      "heavy work"
+    ],
+    "coverColor": "teal",
+    "tile": "hopper",
+    "summary": "A classic space hopper. Bouncing is hard work for the muscles and joints, which many children find calming afterwards.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0711RV2VD?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: supervise children, give plenty of clear space, and let the child stop whenever they want."
+  },
+  {
+    "id": "odoxia-sensory-crash-pad",
+    "kind": "product",
+    "title": "ODOXIA Sensory Crash Pad (122 x 91 or 152 x 152 cm)",
+    "subtitle": "ODOXIA",
+    "brand": "ODOXIA",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Heavy work",
+    "bestFor": "Children",
+    "tags": [
+      "heavy work"
+    ],
+    "coverColor": "teal",
+    "tile": "crashmat",
+    "summary": "A big, soft foam crash pad for jumping, flopping and crashing into safely. A favourite for children who crash into sofas and people.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0DNN9WJ4D?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: use on the floor with clear space around it. Jump from standing or a low step only, never from furniture height. Supervise."
+  },
+  {
+    "id": "senodeer-kids-play-tunnel-6ft",
+    "kind": "product",
+    "title": "SENODEER Kids Pop-up Play Tunnel (6 ft)",
+    "subtitle": "SENODEER",
+    "brand": "SENODEER",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Heavy work",
+    "bestFor": "Young children",
+    "tags": [
+      "heavy work"
+    ],
+    "coverColor": "teal",
+    "tile": "tunnel",
+    "summary": "A pop-up crawl tunnel. Crawling is great heavy work for the arms and shoulders, and the snug space can feel calming.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0BBV3FLGV?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: supervise young children."
+  },
+  {
+    "id": "jfa-therapy-putty-5-strengths",
+    "kind": "product",
+    "title": "JFA Medical Therapy Putty (5 strengths)",
+    "subtitle": "JFA Medical",
+    "brand": "JFA Medical",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Heavy work",
+    "bestFor": "Older children and adults",
+    "tags": [
+      "heavy work"
+    ],
+    "coverColor": "teal",
+    "tile": "putty",
+    "summary": "Five tubs of hand putty from extra soft to extra firm. Squeezing and pulling gives the hands heavy work, and it is quiet enough for a desk.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08PDK7FFQ?tag=ndresources-21"
+      }
+    ],
+    "note": "Not for children who put things in their mouth. Keep off fabrics and carpets."
+  },
+  {
+    "id": "gritin-resistance-bands-set-of-5",
+    "kind": "product",
+    "title": "Gritin Resistance Bands (set of 5)",
+    "subtitle": "Gritin",
+    "brand": "Gritin",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Heavy work",
+    "bestFor": "Older children and adults",
+    "tags": [
+      "heavy work"
+    ],
+    "coverColor": "teal",
+    "tile": "bands",
+    "summary": "Five loop bands from light to heavy. Tie one round chair legs to push feet against, or use for pulling and stretching exercises.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B07L9WLKZQ?tag=ndresources-21"
+      }
+    ],
+    "note": "Made of natural latex: do not use if anyone has a latex allergy."
+  },
+  {
+    "id": "odoxia-lycra-sensory-compression-sheet",
+    "kind": "product",
+    "title": "ODOXIA Sensory Compression Bed Sheet (Lycra)",
+    "subtitle": "ODOXIA",
+    "brand": "ODOXIA",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Weighted and deep pressure",
+    "bestFor": "Children and adults",
+    "tags": [
+      "weighted and deep pressure"
+    ],
+    "coverColor": "teal",
+    "tile": "sheet",
+    "summary": "A stretchy sheet that fits over the mattress so you can slide underneath and feel a firm, even hug. Some people find it helps them settle to sleep.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B081FBYJHH?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: not for babies or young children. The head must stay uncovered and the person must be able to get out easily on their own. Ask an occupational therapist if unsure."
+  },
+  {
+    "id": "odoxia-compression-vest-for-kids",
+    "kind": "product",
+    "title": "ODOXIA Compression Vest for Kids",
+    "subtitle": "ODOXIA",
+    "brand": "ODOXIA",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Weighted and deep pressure",
+    "bestFor": "Children",
+    "tags": [
+      "weighted and deep pressure"
+    ],
+    "coverColor": "teal",
+    "tile": "vest",
+    "summary": "A snug, stretchy vest worn under clothes that gives gentle all-day pressure. Lighter and more discreet than a weighted vest.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CJY41MJ1?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: it should feel firm, not tight. Check breathing, comfort and skin, and take it off if the child wants it off."
+  },
+  {
+    "id": "sentire-sensory-weighted-vest-kids",
+    "kind": "product",
+    "title": "Sentire-Sensory UK Adjustable Weighted Vest (kids 2 to 10+)",
+    "subtitle": "Sentire-Sensory UK",
+    "brand": "Sentire-Sensory UK",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Weighted and deep pressure",
+    "bestFor": "Children",
+    "tags": [
+      "weighted and deep pressure"
+    ],
+    "coverColor": "teal",
+    "tile": "vest",
+    "summary": "A UK-made adjustable vest with removable weights in three sizes. Some children find the extra weight helps them feel settled and focused.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08R5HH816?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: weighted products are not suitable for babies or children under 3. The person must be able to take it off easily and must never be made to wear it. Ask an occupational therapist about the right weight and how long to use it."
+  },
+  {
+    "id": "sentire-sensory-freddie-frog-weighted-shoulder-wrap",
+    "kind": "product",
+    "title": "Sentire-Sensory UK Freddie the Frog Weighted Shoulder Wrap (1 kg)",
+    "subtitle": "Sentire-Sensory UK",
+    "brand": "Sentire-Sensory UK",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Weighted and deep pressure",
+    "bestFor": "Children",
+    "tags": [
+      "weighted and deep pressure"
+    ],
+    "coverColor": "teal",
+    "tile": "wrap",
+    "summary": "A light 1 kg frog-shaped wrap for the shoulders or lap, for story time, homework or calm moments.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08ZNFDCVN?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: weighted products are not suitable for babies or children under 3. The person must be able to take it off easily and must never be made to wear it. Ask an occupational therapist about the right weight and how long to use it."
+  },
+  {
+    "id": "sleepymoon-weighted-shoulder-wrap-1-35kg",
+    "kind": "product",
+    "title": "Sleepymoon Weighted Shoulder and Neck Wrap (1.35 kg)",
+    "subtitle": "Sleepymoon",
+    "brand": "Sleepymoon",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Weighted and deep pressure",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "weighted and deep pressure"
+    ],
+    "coverColor": "teal",
+    "tile": "wrap",
+    "summary": "A soft weighted wrap that drapes over the neck and shoulders. A quick way for adults to get calming pressure at a desk or on the sofa.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B089B16T46?tag=ndresources-21"
+      }
+    ],
+    "note": "Safety: the person must be able to take it off easily. Not for children under 3."
+  },
+  {
+    "id": "sahara-sailor-1l-water-bottle-time-markers",
+    "kind": "product",
+    "title": "Sahara Sailor 1 Litre Water Bottle with time markers",
+    "subtitle": "Sahara Sailor",
+    "brand": "Sahara Sailor",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Body signals",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "body signals"
+    ],
+    "coverColor": "teal",
+    "tile": "bottle",
+    "summary": "A leakproof bottle with times printed down the side, so you can see whether you are on track. Helpful when thirst signals are quiet or easy to miss.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0BTLYGVFF?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "waterh-boost-kids-smart-water-bottle",
+    "kind": "product",
+    "title": "WaterH Boost Kids Smart Water Bottle (reminders and tracking, 473 ml)",
+    "subtitle": "WaterH",
+    "brand": "WaterH",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Body signals",
+    "bestFor": "Children",
+    "tags": [
+      "body signals"
+    ],
+    "coverColor": "teal",
+    "tile": "bottle",
+    "summary": "A smart bottle that lights up to remind your child to drink and tracks sips, so drinking does not rely on noticing thirst.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0FNWKXFWQ?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "e-vibra-potty-training-reminder-watch",
+    "kind": "product",
+    "title": "e-vibra Potty Training Watch (silent vibrating reminders)",
+    "subtitle": "e-vibra",
+    "brand": "e-vibra",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Body signals",
+    "bestFor": "Children",
+    "tags": [
+      "body signals"
+    ],
+    "coverColor": "teal",
+    "tile": "watch",
+    "summary": "A child's watch that vibrates quietly at set times or intervals. Useful as a private nudge to try the toilet, drink or eat.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B095X58XP8?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "tabtime-vibrating-reminder-watch",
+    "kind": "product",
+    "title": "TabTime Vibrating Reminder Watch (up to 10 alarms a day)",
+    "subtitle": "TabTime",
+    "brand": "TabTime",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Body signals",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "body signals"
+    ],
+    "coverColor": "teal",
+    "tile": "watch",
+    "summary": "A simple watch with silent vibrating alarms for meals, drinks, toilet breaks or medication, without needing a phone.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08S3LJHCM?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "kids-travel-sickness-wristbands",
+    "kind": "product",
+    "title": "Travel Sickness Wristbands for Kids (2 pairs)",
+    "subtitle": "SZSTYYP",
+    "brand": "SZSTYYP",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Body signals",
+    "bestFor": "Children",
+    "tags": [
+      "body signals"
+    ],
+    "coverColor": "teal",
+    "tile": "wristband",
+    "summary": "Acupressure wristbands for car, coach or boat journeys. Cheap and drug-free, and some children find them helpful.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09926SBMQ?tag=ndresources-21"
+      }
+    ],
+    "note": "Research on acupressure bands is mixed. Speak to a pharmacist about travel sickness medicines too."
+  },
+  {
+    "id": "sensory-sid-sensory-diet-activity-cards",
+    "kind": "product",
+    "title": "Sensory Sid Sensory Diet Activity Cards (44 cards)",
+    "subtitle": "Sensory Sid",
+    "brand": "Sensory Sid",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Activity ideas",
+    "bestFor": "Children",
+    "tags": [
+      "activity ideas"
+    ],
+    "coverColor": "teal",
+    "tile": "cards",
+    "summary": "44 picture cards of movement and sensory activities, created by occupational therapists. Handy for building a daily movement plan with your child.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08J8H5Q5Q?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "yoga-pretzels-cards",
+    "kind": "product",
+    "title": "Yoga Pretzels: 50 Fun Yoga Activities for Kids and Grownups (cards)",
+    "subtitle": "Tara Guber, Leah Kalish",
+    "brand": "Barefoot Books",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Activity ideas",
+    "bestFor": "Children and families",
+    "tags": [
+      "activity ideas"
+    ],
+    "coverColor": "teal",
+    "tile": "cards",
+    "summary": "A popular deck of 50 illustrated yoga and breathing cards. Holding poses gives balance and body-awareness practice in a calm way.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1905236042?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "listening-to-my-body",
+    "kind": "book",
+    "title": "Listening to My Body",
+    "subtitle": "A guide to helping kids understand the connection between their sensations and feelings",
+    "author": "Gabi Garcia, Ying Hui Tan",
+    "publisher": "Skinned Knee Publishing",
+    "edition": "2017",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Children aged 4 to 8",
+    "tags": [
+      "interoception",
+      "sensory"
+    ],
+    "coverColor": "teal",
+    "summary": "A gentle picture book that teaches children to notice body sensations and link them to feelings. A great first step for interoception.",
+    "isbn": "9780998958002",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/099895800X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780998958002.jpg"
+    ]
+  },
+  {
+    "id": "interoception-how-i-feel",
+    "kind": "book",
+    "title": "Interoception: How I Feel",
+    "subtitle": "Sensing My World from the Inside Out",
+    "author": "Cara N. Koscinski",
+    "publisher": "",
+    "edition": "2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Children and parents",
+    "tags": [
+      "interoception",
+      "sensory"
+    ],
+    "coverColor": "teal",
+    "summary": "A simple, visual guide for children to the body's inside signals, such as hunger, thirst, needing the toilet and feelings, written by an occupational therapist.",
+    "isbn": "9781732196100",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1732196109?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781732196100.jpg"
+    ]
+  },
+  {
+    "id": "interoception-and-regulation",
+    "kind": "book",
+    "title": "Interoception and Regulation",
+    "subtitle": "Teaching Skills of Body Awareness and Supporting Connection with Others",
+    "author": "Emma Goodall, Charlotte Brownlow",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2022",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals",
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Teachers, therapists and parents",
+    "tags": [
+      "interoception",
+      "sensory"
+    ],
+    "coverColor": "teal",
+    "summary": "A practical programme of short daily body-awareness activities to help children and adults notice inside signals and regulate.",
+    "isbn": "9781787757288",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1787757285?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781787757288.jpg"
+    ]
+  },
+  {
+    "id": "the-out-of-sync-child-has-fun",
+    "kind": "book",
+    "title": "The Out-of-Sync Child Has Fun",
+    "subtitle": "Activities for Kids with Sensory Processing Disorder (revised edition)",
+    "author": "Carol Stock Kranowitz",
+    "publisher": "TarcherPerigee",
+    "edition": "2006, revised ed.",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Parents and carers",
+    "tags": [
+      "sensory",
+      "movement"
+    ],
+    "coverColor": "teal",
+    "summary": "Hundreds of simple home activities for balance, body awareness and the other senses, using everyday things. The activity companion to The Out-of-Sync Child.",
+    "isbn": "9780399532719",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0399532714?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780399532719.jpg"
+    ]
+  },
+  {
+    "id": "raising-a-sensory-smart-child",
+    "kind": "book",
+    "title": "Raising a Sensory Smart Child",
+    "subtitle": "The Definitive Handbook for Helping Your Child with Sensory Processing Issues (revised edition)",
+    "author": "Lindsey Biel, Nancy Peske",
+    "publisher": "Penguin",
+    "edition": "2009, revised ed.",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Parents and carers",
+    "tags": [
+      "sensory"
+    ],
+    "coverColor": "teal",
+    "summary": "A thorough, practical handbook by an occupational therapist and a parent, with ideas for home, school and everyday challenges like haircuts and travel.",
+    "isbn": "9780143115342",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0143115340?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780143115342.jpg"
+    ]
+  },
+  {
+    "id": "too-loud-too-bright-too-fast-too-tight",
+    "kind": "book",
+    "title": "Too Loud, Too Bright, Too Fast, Too Tight",
+    "subtitle": "What to Do If You Are Sensory Defensive in an Overstimulating World",
+    "author": "Sharon Heller",
+    "publisher": "HarperCollins",
+    "edition": "2003",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Adults",
+    "tags": [
+      "sensory",
+      "adults"
+    ],
+    "coverColor": "teal",
+    "summary": "One of the few books about sensory sensitivity in adults, including movement, touch and balance. Explains why everyday life can feel overwhelming and what helps.",
+    "isbn": "9780060932923",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0060932929?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780060932923.jpg"
+    ]
+  },
+  {
+    "id": "looking-after-your-autistic-self",
+    "kind": "book",
+    "title": "Looking After Your Autistic Self",
+    "subtitle": "A Personalised Self-Care Approach to Managing Your Sensory and Emotional Well-Being",
+    "author": "Niamh Garvey",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Autistic teens and adults",
+    "tags": [
+      "sensory",
+      "autism",
+      "adults"
+    ],
+    "coverColor": "teal",
+    "summary": "A warm, practical self-care guide by an autistic author, covering sensory needs, energy, body signals and emotions.",
+    "isbn": "9781839975608",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1839975601?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781839975608.jpg"
+    ]
+  },
+  {
+    "id": "sensory-and-motor-strategies",
+    "kind": "book",
+    "title": "Sensory and Motor Strategies (3rd edition)",
+    "subtitle": "Practical Ways to Help Autistic Children and Young People Learn and Achieve",
+    "author": "Corinna Laurie",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2022, 3rd ed.",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Parents, teachers and OTs",
+    "tags": [
+      "sensory",
+      "movement",
+      "autism"
+    ],
+    "coverColor": "teal",
+    "summary": "A practical UK guide by an occupational therapist, with clear strategies for sensory and movement needs at home and school.",
+    "isbn": "9781839972720",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1839972726?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781839972720.jpg"
+    ]
+  },
+  {
+    "id": "sensory-circuits",
+    "kind": "book",
+    "title": "Sensory Circuits",
+    "subtitle": "A Sensory Motor Skills Programme for Children",
+    "author": "Jane Horwood",
+    "publisher": "LDA",
+    "edition": "2009",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Schools and SENCOs",
+    "tags": [
+      "sensory",
+      "movement",
+      "school"
+    ],
+    "coverColor": "teal",
+    "summary": "The short morning movement routine (alerting, organising and calming activities) used in many UK primary schools.",
+    "isbn": "9781855034716",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1855034719?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781855034716.jpg"
+    ]
   }
 ]
