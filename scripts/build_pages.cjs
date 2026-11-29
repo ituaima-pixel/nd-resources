@@ -108,7 +108,7 @@ const pages = [
   {
     url: "/community/", title: "Neurodivergent community forum | ND Resources",
     description: "A free, private, moderated forum for autistic, ADHD and neurodivergent adults in the UK, with a separate space for parents and carers. No proof of diagnosis needed.",
-    ld: [crumbs([["Home", "/"], ["Community", "/community/"]])],
+    ld: [crumbs([["Home", "/"], ["Community", "/community/"]]), { "@context": "https://schema.org", "@type": "VideoObject", name: "How to use the ND Resources community forum", description: "A calm 90-second guide to joining and using the ND Resources community forum: signing up with a nickname, approval, categories, posting, private messages, reporting a worry, urgent help and privacy. British English voiceover with subtitles.", thumbnailUrl: ORIGIN + "/media/forum-how-to-poster.jpg", uploadDate: "2026-11-29", duration: "PT1M28S", contentUrl: ORIGIN + "/media/forum-how-to.mp4", inLanguage: "en-GB", publisher: { "@type": "Organization", name: SITE_NAME, url: ORIGIN + "/" } }],
   },
   {
     url: "/community/privacy/", title: "Forum privacy notice | ND Resources",

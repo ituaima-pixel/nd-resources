@@ -5,6 +5,10 @@ Header set Cache-Control "no-cache, must-revalidate"
 Header unset Expires
 </FilesMatch>
 </IfModule>
+<IfModule mod_mime.c>
+AddType text/vtt .vtt
+AddType video/mp4 .mp4
+</IfModule>
 # One address for search engines: neurodivergentresources.co.uk -> www.neurodivergentresources.co.uk
 <IfModule mod_rewrite.c>
 RewriteEngine On
