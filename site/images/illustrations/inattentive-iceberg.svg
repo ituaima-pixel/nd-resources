@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">What people see and what is underneath</title><desc id="d">An iceberg. Above the water, the small part others see: quiet, dreamy, seems fine, could try harder. Below the water, the much bigger hidden part: working twice as hard, losing things and forgetting, worry and tiredness, feeling not good enough, and holding it together until home.</desc>
+<rect width="400" height="240" rx="16" fill="#dcebe9"/>
+<rect y="92" width="400" height="148" fill="#9fc3c0"/><path d="M0 92q20-6 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" fill="none" stroke="#2c6a66" stroke-width="2"/>
+<path d="M164 92l24-44 14 12 12-22 34 54z" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/>
+<path d="M164 92l-70 60 30 70 160 8 40-62-58-76z" fill="#eef5f4" stroke="#2c6a66" stroke-width="2"/>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#1f2b33">
+<text x="16" y="30" font-weight="bold">What others see</text>
+<text x="16" y="48">quiet, dreamy</text><text x="16" y="63">"seems fine"</text><text x="16" y="78">"could try harder"</text>
+<text x="252" y="30" font-weight="bold">The tip</text><text x="252" y="48">of the iceberg</text>
+<text x="205" y="118" text-anchor="middle" font-weight="bold">What is underneath</text>
+<g text-anchor="middle"><text x="205" y="138">working twice as hard</text><text x="205" y="156">losing things, forgetting</text><text x="205" y="174">worry and tiredness</text><text x="205" y="192">"not good enough"</text><text x="205" y="210">holding it in until home</text></g>
+</g></svg>
