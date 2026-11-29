@@ -1336,7 +1336,8 @@
     "type": "Book",
     "format": "Printed book, sold by Amazon UK",
     "audience": [
-      "professionals"
+      "professionals",
+      "pda"
     ],
     "topic": "Education & SEND",
     "bestFor": "Teachers, SENCOs",
@@ -1613,7 +1614,8 @@
     "format": "Printed book, sold by Amazon UK",
     "audience": [
       "professionals",
-      "parents"
+      "parents",
+      "pda"
     ],
     "topic": "PDA",
     "bestFor": "Professionals and parents",
@@ -4562,7 +4564,8 @@
     "type": "Book",
     "format": "Printed book, sold by Amazon UK",
     "audience": [
-      "parents"
+      "parents",
+      "pda"
     ],
     "topic": "PDA",
     "bestFor": "Parents and carers",
@@ -4595,7 +4598,8 @@
     "type": "Book",
     "format": "Printed book, sold by Amazon UK",
     "audience": [
-      "parents"
+      "parents",
+      "pda"
     ],
     "topic": "PDA",
     "bestFor": "Parents and carers",
@@ -4628,7 +4632,8 @@
     "type": "Book",
     "format": "Printed book, sold by Amazon UK",
     "audience": [
-      "parents"
+      "parents",
+      "pda"
     ],
     "topic": "PDA",
     "bestFor": "Parents and carers",
@@ -4662,7 +4667,8 @@
     "format": "Printed book, sold by Amazon UK",
     "audience": [
       "children",
-      "parents"
+      "parents",
+      "pda"
     ],
     "topic": "PDA",
     "bestFor": "Children, families and schools",
@@ -4697,7 +4703,8 @@
     "format": "Printed book, sold by Amazon UK",
     "audience": [
       "adults",
-      "parents"
+      "parents",
+      "pda"
     ],
     "topic": "PDA",
     "bestFor": "Adults and families",
@@ -4730,7 +4737,8 @@
     "type": "Book",
     "format": "Printed book, sold by Amazon UK",
     "audience": [
-      "adults"
+      "adults",
+      "pda"
     ],
     "topic": "Lived experience",
     "bestFor": "Adults and families",
@@ -4764,7 +4772,8 @@
     "format": "Printed book, sold by Amazon UK",
     "audience": [
       "parents",
-      "professionals"
+      "professionals",
+      "pda"
     ],
     "topic": "PDA",
     "bestFor": "Parents, teachers and therapists",

@@ -32,7 +32,7 @@ const template = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const clip = (s, n = 158) => { s = String(s || "").replace(/\s+/g, " ").trim(); if (s.length <= n) return s; const cut = s.slice(0, n - 1); return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "…"; };
-const AUD = { parents: "parents and carers", adults: "autistic and ADHD adults", children: "children", professionals: "professionals", prescribing: "prescribers", ocd: "people affected by OCD", tics: "people with tics and Tourette syndrome", families: "individuals and families" };
+const AUD = { parents: "parents and carers", adults: "autistic and ADHD adults", children: "children", professionals: "professionals", prescribing: "prescribers", ocd: "people affected by OCD", tics: "people with tics and Tourette syndrome", pda: "PDA families and adults", families: "individuals and families" };
 const jsonLd = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, "\\u003c") + "</script>";
 const crumbs = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, url], i) => ({ "@type": "ListItem", position: i + 1, name, item: ORIGIN + url })) });
 function authors(a) {
@@ -58,6 +58,7 @@ const SHOP_CATS = [
   { id: "prescribing", name: "Books on prescribing medication", title: "Non-medical prescribing and ADHD medication books | ND Resources", description: "{n} recommended books for non-medical prescribers (V300) and clinicians: pharmacology, formularies, consultation skills and mental health and ADHD prescribing." },
   { id: "ocd", name: "OCD books", title: "Best OCD books for adults, children, parents and clinicians", description: "{n} recommended books on OCD: self-help and memoirs, books for children and teens, guides for parents, clinician manuals, and OCD with autism." },
   { id: "tics", name: "Tics and Tourette syndrome books", title: "Tics and Tourette syndrome books | ND Resources", description: "{n} recommended books on tics and Tourette syndrome: books for children and teens, guides for parents, therapy manuals and lived experience, including with autism and ADHD." },
+  { id: "pda", name: "PDA and demand avoidance books", title: "PDA books: pathological demand avoidance for parents, schools and adults | ND Resources", description: "{n} recommended books on PDA (pathological demand avoidance): low-demand parenting, guides for schools, books for children and PDAers' own experiences." },
 ];
 
 // Every page: address, title, description, extra schema.org data
