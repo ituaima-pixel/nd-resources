@@ -32,7 +32,7 @@ const template = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const clip = (s, n = 158) => { s = String(s || "").replace(/\s+/g, " ").trim(); if (s.length <= n) return s; const cut = s.slice(0, n - 1); return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "…"; };
-const AUD = { parents: "parents and carers", adults: "autistic and ADHD adults", children: "children", professionals: "professionals", prescribing: "prescribers", ocd: "people affected by OCD", tics: "people with tics and Tourette syndrome", pda: "PDA families and adults", families: "individuals and families" };
+const AUD = { parents: "parents and carers", adults: "autistic and ADHD adults", children: "children", professionals: "professionals", prescribing: "prescribers", ocd: "people affected by OCD", tics: "people with tics and Tourette syndrome", pda: "PDA families and adults", families: "individuals and families", sensory: "sensory and calm tools", "executive-function": "executive function aids", "emotions-communication": "emotions and communication aids", sleep: "sleep and comfort", "focus-work": "focus and work", "professional-tools": "professionals" };
 const jsonLd = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, "\\u003c") + "</script>";
 const crumbs = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, url], i) => ({ "@type": "ListItem", position: i + 1, name, item: ORIGIN + url })) });
 function authors(a) {
@@ -47,6 +47,9 @@ function fitTitle(options) {
   return options.find((t) => t.length <= 65) || options.reduce((a, b) => (b.length < a.length ? b : a));
 }
 const books = products.filter((p) => p.kind === "book");
+const items = products.filter((p) => p.kind === "product"); // non-book Amazon products (sensory tools, timers...)
+const shopItems = books.concat(items);
+const pUrl = (p) => `/${p.kind === "product" ? "products" : "books"}/${encodeURIComponent(p.id)}/`;
 const ORG = { "@type": "Organization", "@id": ORIGIN + "/#org", name: SITE_NAME, url: ORIGIN + "/" };
 
 // Shop categories, each with its own page at /shop/<id>/ (the ids match the shop filters and "audience" in products.json)
@@ -59,6 +62,12 @@ const SHOP_CATS = [
   { id: "ocd", name: "OCD books", title: "Best OCD books for adults, children, parents and clinicians", description: "{n} recommended books on OCD: self-help and memoirs, books for children and teens, guides for parents, clinician manuals, and OCD with autism." },
   { id: "tics", name: "Tics and Tourette syndrome books", title: "Tics and Tourette syndrome books | ND Resources", description: "{n} recommended books on tics and Tourette syndrome: books for children and teens, guides for parents, therapy manuals and lived experience, including with autism and ADHD." },
   { id: "pda", name: "PDA and demand avoidance books", title: "PDA books: pathological demand avoidance for parents, schools and adults | ND Resources", description: "{n} recommended books on PDA (pathological demand avoidance): low-demand parenting, guides for schools, books for children and PDAers' own experiences." },
+  { id: "sensory", name: "Sensory and calm tools", title: "Sensory tools for autism and ADHD: ear defenders, chews, fidgets | ND Resources", description: "{n} well-reviewed sensory and calm tools for autistic and ADHD children and adults: ear defenders, Loop ear plugs, weighted items, chews, fidgets and calm spaces." },
+  { id: "executive-function", name: "Executive function aids", title: "ADHD executive function aids: visual timers and planners | ND Resources", description: "{n} executive function aids for ADHD: Time Timer and other visual timers, routine charts, planners, item trackers and pill organisers. UK links." },
+  { id: "emotions-communication", name: "Emotions and communication aids", title: "Feelings cards, emotion wheels and visual schedules | ND Resources", description: "{n} emotions and communication aids for autistic and ADHD children and adults: feelings cards and toys, feelings wheels, visual timetables and conversation cards." },
+  { id: "sleep", name: "Sleep and comfort products", title: "Sleep aids for autistic and ADHD children and adults | ND Resources", description: "{n} sleep and comfort products: wake-up lights, sleep trainer clocks, white noise, blackout sleep masks, ear plugs, weighted blankets and seamless socks." },
+  { id: "focus-work", name: "Focus and work aids", title: "ADHD focus aids: noise cancelling and movement at work | ND Resources", description: "{n} focus and work aids for ADHD and autistic adults and students: noise-cancelling headphones, ear plugs, wobble cushions, ball chairs and under-desk pedals." },
+  { id: "professional-tools", name: "Tools for professionals", title: "Therapy cards and clinic kit for autism and ADHD | ND Resources", description: "{n} tools for clinicians, therapists and teachers: Blob cards, strengths cards, feelings wheels, fidget kits and feelings play sets." },
 ];
 
 // Every page: address, title, description, extra schema.org data
@@ -69,16 +78,16 @@ const pages = [
     ld: [{ "@context": "https://schema.org", "@graph": [ORG, { "@type": "WebSite", "@id": ORIGIN + "/#site", name: SITE_NAME, url: ORIGIN + "/", inLanguage: "en-GB", publisher: { "@id": ORIGIN + "/#org" }, potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: ORIGIN + "/search/?q={search_term_string}" }, "query-input": "required name=search_term_string" } }] }],
   },
   {
-    url: "/shop/", title: "Autism, ADHD, OCD and Tourette books | ND Resources",
-    description: `${books.length} recommended books about autism, ADHD, OCD and Tourette syndrome for parents, neurodivergent adults, children and professionals.`,
-    ld: [crumbs([["Home", "/"], ["Shop", "/shop/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "Recommended books about autism and ADHD", itemListElement: books.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/books/${p.id}/`, name: p.title })) }],
+    url: "/shop/", title: "Autism and ADHD books, sensory tools and aids | ND Resources",
+    description: `${books.length} recommended books and ${items.length} everyday products for autism, ADHD, OCD and Tourette syndrome: sensory tools, visual timers, feelings cards and more.`,
+    ld: [crumbs([["Home", "/"], ["Shop", "/shop/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "Recommended books and products for autism and ADHD", itemListElement: shopItems.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: ORIGIN + pUrl(p), name: p.title })) }],
   },
-  ...SHOP_CATS.filter((c) => books.some((p) => (p.audience || []).includes(c.id))).map((c) => {
-    const list = books.filter((p) => (p.audience || []).includes(c.id));
+  ...SHOP_CATS.filter((c) => shopItems.some((p) => (p.audience || []).includes(c.id))).map((c) => {
+    const list = shopItems.filter((p) => (p.audience || []).includes(c.id));
     const url = `/shop/${c.id}/`;
     return {
       url, title: c.title, description: clip(c.description.replace("{n}", list.length)),
-      ld: [crumbs([["Home", "/"], ["Shop", "/shop/"], [c.name, url]]), { "@context": "https://schema.org", "@type": "ItemList", name: c.name, itemListElement: list.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/books/${p.id}/`, name: p.title })) }],
+      ld: [crumbs([["Home", "/"], ["Shop", "/shop/"], [c.name, url]]), { "@context": "https://schema.org", "@type": "ItemList", name: c.name, itemListElement: list.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: ORIGIN + pUrl(p), name: p.title })) }],
     };
   }),
   {
@@ -108,7 +117,17 @@ const pages = [
     const article = { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.description, url: ORIGIN + url, inLanguage: "en-GB", publisher: { "@id": ORIGIN + "/#org" }, isPartOf: { "@id": ORIGIN + "/#site" }, citation: (g.sources || []).map((s) => s.url), dateModified: isoDate(g.checked), author: { "@id": ORIGIN + "/#org" }, image: g.image ? ORIGIN + g.image : undefined };
     return { url, title: g.metaTitle ? fitTitle([`${g.metaTitle} | ${SITE_NAME}`, g.metaTitle.replace(/ \| ND Resources$/, "")]) : `${g.title} | ${SITE_NAME}`, description: clip(g.description), ld: [article, crumbs([["Home", "/"], [parentName, `/${g.parent}/`], ...(hub ? [[hub.title, `/${g.parent}/${hub.id}/`]] : []), [g.title, url]])] };
   }),
-  ...products.map((p) => {
+  ...items.map((p) => {
+    const url = pUrl(p);
+    const cat = SHOP_CATS.find((c) => (p.audience || []).includes(c.id));
+    const title = fitTitle([`${p.title} | ${cat ? cat.name : "Shop"} | ${SITE_NAME}`, `${p.title} | ${SITE_NAME}`, p.title]);
+    let description = (p.summary || p.title).replace(/\s*$/, "");
+    description = clip(description + (/[.!?]$/.test(description) ? "" : ".") + ` Recommended for ${p.bestFor ? p.bestFor.toLowerCase() : "autistic and ADHD people"}${cat ? " in our " + cat.name.toLowerCase() : ""}. Buy on Amazon UK.`);
+    const image = p.photo && fs.existsSync(path.join(SRC, "images", p.id + ".jpg")) ? `${ORIGIN}/images/${p.id}.jpg` : null;
+    const thing = { "@context": "https://schema.org", "@type": "CreativeWork", name: p.title, url: ORIGIN + url, description: p.summary || undefined, genre: p.topic || undefined, image: image || undefined, inLanguage: "en-GB" };
+    return { url, title, description, image, ld: [thing, crumbs([["Home", "/"], ["Shop", "/shop/"], ...(cat ? [[cat.name, `/shop/${cat.id}/`]] : []), [p.title, url]])] };
+  }),
+  ...products.filter((p) => p.kind !== "product").map((p) => {
     const url = `/books/${encodeURIComponent(p.id)}/`;
     const by = p.author ? ` by ${p.author}` : "";
     const author1 = p.author ? String(p.author).split(/\s*(?:,|;|&|\band\b)\s*/)[0].replace(/\s*\(eds?\.?\)$/i, "") : "";

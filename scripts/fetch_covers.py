@@ -36,6 +36,8 @@ def cover_for(p):
                 return data
         except Exception:
             pass
+    if p.get("kind") == "product":
+        return None  # never guess a product picture from a title search
     author = p.get("author", "").replace("(eds)", "").replace("(ed.)", "").split(" and ")[0].split(",")[0]
     q = urllib.parse.urlencode({"title": p["title"], "author": author, "limit": 5, "fields": "cover_i,title"})
     try:
@@ -75,6 +77,8 @@ def main():
     added = 0
     for p in products:
         path = os.path.join(IMAGES, p["id"] + ".jpg")
+        if p.get("kind") == "product" and not p.get("isbn"):
+            continue  # non-book products use illustrated tiles (scripts/make_product_tiles.py) or a supplied photo
         if os.path.exists(path) or p.get("coverLookup") is False:
             continue
         print(f"Looking up cover: {p['title']}")
