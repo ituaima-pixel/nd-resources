@@ -7,6 +7,10 @@ declare(strict_types=1);
 
 const TO = 'hello@neurodivergentresources.co.uk';
 const FROM = 'ND Resources website <noreply@neurodivergentresources.co.uk>';
+// Discount codes: code => what it gives. Checked here only, never shown on the website.
+const CODES = [
+    'FEATURED-ZJ6H85' => 'Featured plan free (owner code)',
+];
 const MAX_FILE = 5 * 1024 * 1024;
 const FILE_TYPES = ['application/pdf' => 'pdf', 'image/jpeg' => 'jpg', 'image/png' => 'png', 'image/webp' => 'webp'];
 
@@ -46,7 +50,7 @@ $labels = [
     'regnumber' => 'Registration number', 'tier' => 'Plan', 'billing' => 'Billing', 'conditions' => 'Conditions',
     'services' => 'Services', 'ages' => 'Age groups', 'online' => 'Works online', 'towns' => 'Towns and regions',
     'fees' => 'Fees from', 'waiting' => 'Waiting time', 'funding' => 'Funding', 'rtc' => 'Right to Choose contract',
-    'languages' => 'Languages', 'website' => 'Website', 'email' => 'Email (private, for us)', 'public_email' => 'Public email',
+    'languages' => 'Languages', 'website' => 'Website', 'code' => 'Discount code', 'email' => 'Email (private, for us)', 'public_email' => 'Public email',
     'phone' => 'Public phone', 'bio' => 'Bio', 'notes' => 'Anything else',
 ];
 $data = [];
@@ -54,6 +58,13 @@ foreach ($labels as $k => $label) $data[$k] = field($k, in_array($k, ['bio', 'no
 
 foreach (['name', 'profession', 'register', 'regnumber', 'tier', 'email'] as $req) {
     if ($data[$req] === '') finish(false, 'Please fill in all the required fields and try again.', 422);
+}
+$codeNote = '';
+if ($data['code'] !== '') {
+    $c = strtoupper(preg_replace('/\s+/', '', $data['code']));
+    if (!isset(CODES[$c])) finish(false, 'Sorry, that discount code is not valid. Check it, or leave the box empty.', 422);
+    $data['code'] = $c . ' (' . CODES[$c] . ')';
+    $codeNote = CODES[$c];
 }
 if (!filter_var($data['email'], FILTER_VALIDATE_EMAIL)) finish(false, 'Please check your email address and try again.', 422);
 if (empty($_POST['agree'])) finish(false, 'Please tick the box to agree to the directory terms.', 422);
@@ -70,7 +81,7 @@ foreach (['insurance' => 'Insurance certificate', 'photo' => 'Photo'] as $key =>
 }
 
 $when = gmdate('Y-m-d H:i') . ' UTC';
-$text = "New Find a clinician application ($when)\n\n";
+$text = "New Find a clinician application ($when)\n" . ($codeNote ? "DISCOUNT CODE USED: $codeNote. No payment needed.\n" : '') . "\n";
 foreach ($labels as $k => $label) if ($data[$k] !== '') $text .= "$label: {$data[$k]}\n";
 $text .= "\nFiles attached: " . ($files ? implode(', ', array_column($files, 'label')) : 'none') . "\n";
 $text .= "\nNext: check the register entry, then reply to this email with the Stripe payment link for their plan (Basic is free).\n";
@@ -85,7 +96,7 @@ if (is_dir($dir) || @mkdir($dir, 0700, true)) {
 }
 
 $cleanName = preg_replace('/[\r\n"<>]+/', ' ', $data['name']);
-$subject = '=?UTF-8?B?' . base64_encode('Directory application: ' . $cleanName . ' (' . $data['tier'] . ')') . '?=';
+$subject = '=?UTF-8?B?' . base64_encode('Directory application: ' . $cleanName . ' (' . ($codeNote ?: $data['tier']) . ')') . '?=';
 $boundary = 'nd' . bin2hex(random_bytes(12));
 $headers = "From: " . FROM . "\r\nReply-To: " . $data['email'] . "\r\nMIME-Version: 1.0\r\nContent-Type: multipart/mixed; boundary=\"$boundary\"";
 $body = "--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($text)) ;
@@ -95,5 +106,5 @@ foreach ($files as $f) {
 $body .= "--$boundary--\r\n";
 $sent = @mail(TO, $subject, $body, $headers);
 
-if ($sent || $saved) finish(true, 'Thank you. We have your application and will check your registration, usually within 3 working days. We will email you at ' . $data['email'] . '.');
+if ($sent || $saved) finish(true, ($codeNote ? 'Your discount code was accepted: ' . $codeNote . '. ' : '') . 'Thank you. We have your application and will check your registration, usually within 3 working days. We will email you at ' . $data['email'] . '.');
 finish(false, 'Sorry, something went wrong sending your application. Please email hello@neurodivergentresources.co.uk instead.', 500);
