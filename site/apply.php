@@ -106,5 +106,17 @@ foreach ($files as $f) {
 $body .= "--$boundary--\r\n";
 $sent = @mail(TO, $subject, $body, $headers);
 
-if ($sent || $saved) finish(true, ($codeNote ? 'Your discount code was accepted: ' . $codeNote . '. ' : '') . 'Thank you. We have your application and will check your registration, usually within 3 working days. We will email you at ' . $data['email'] . '.');
+// Automatic receipt to the applicant (fixed wording, so it cannot be used to send anything else)
+if ($sent || $saved) {
+    $first = preg_replace('/[\r\n]+/', ' ', $data['name']);
+    $receipt = "Dear $first,\n\nThank you for applying to list your practice in Find a clinician on ND Resources.\n\n"
+        . "What happens next:\n1. We check your professional registration ({$data['register']} {$data['regnumber']}).\n"
+        . "2. Once approved, we email you to confirm" . ($codeNote ? " (your discount code was accepted: $codeNote, so there is nothing to pay)" : ", with a secure payment link for paid plans") . ".\n"
+        . "3. Your listing goes live.\n\nIf anything in your application needs changing, just reply to this email.\n\n"
+        . "ND Resources\nhttps://www.neurodivergentresources.co.uk/find-a-clinician/\nOne Medic Ltd, trading as ND Resources\n";
+    @mail($data['email'], '=?UTF-8?B?' . base64_encode('We have your application: Find a clinician') . '?=',
+        chunk_split(base64_encode($receipt)),
+        "From: " . FROM . "\r\nReply-To: " . TO . "\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64");
+}
+if ($sent || $saved) finish(true, ($codeNote ? 'Your discount code was accepted: ' . $codeNote . '. ' : '') . 'Thank you. We have your application, and we have emailed a receipt to ' . $data['email'] . '. We will confirm as soon as your registration is checked.');
 finish(false, 'Sorry, something went wrong sending your application. Please email hello@neurodivergentresources.co.uk instead.', 500);
