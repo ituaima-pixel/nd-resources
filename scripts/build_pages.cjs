@@ -50,7 +50,7 @@ const books = products.filter((p) => p.kind === "book");
 const items = products.filter((p) => p.kind === "product"); // non-book Amazon products (sensory tools, timers...)
 const shopItems = books.concat(items);
 const pUrl = (p) => `/${p.kind === "product" ? "products" : "books"}/${encodeURIComponent(p.id)}/`;
-const ORG = { "@type": "Organization", "@id": ORIGIN + "/#org", name: SITE_NAME, legalName: "One Medic Ltd", url: ORIGIN + "/", logo: ORIGIN + "/icon-512.png", email: "community@neurodivergentresources.co.uk", areaServed: "GB", sameAs: ["https://forum.neurodivergentresources.co.uk/"] };
+const ORG = { "@type": "Organization", "@id": ORIGIN + "/#org", name: SITE_NAME, legalName: "One Medic Ltd", url: ORIGIN + "/", logo: ORIGIN + "/icon-512.png", email: "hello@neurodivergentresources.co.uk", areaServed: "GB", sameAs: ["https://forum.neurodivergentresources.co.uk/"] };
 
 // Shop categories, each with its own page at /shop/<id>/ (the ids match the shop filters and "audience" in products.json)
 const SHOP_CATS = [
