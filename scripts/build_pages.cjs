@@ -50,7 +50,7 @@ const books = products.filter((p) => p.kind === "book");
 const items = products.filter((p) => p.kind === "product"); // non-book Amazon products (sensory tools, timers...)
 const shopItems = books.concat(items);
 const pUrl = (p) => `/${p.kind === "product" ? "products" : "books"}/${encodeURIComponent(p.id)}/`;
-const ORG = { "@type": "Organization", "@id": ORIGIN + "/#org", name: SITE_NAME, url: ORIGIN + "/" };
+const ORG = { "@type": "Organization", "@id": ORIGIN + "/#org", name: SITE_NAME, legalName: "One Medic Ltd", url: ORIGIN + "/", logo: ORIGIN + "/icon-512.png", email: "community@neurodivergentresources.co.uk", areaServed: "GB", sameAs: ["https://forum.neurodivergentresources.co.uk/"] };
 
 // Shop categories, each with its own page at /shop/<id>/ (the ids match the shop filters and "audience" in products.json)
 const SHOP_CATS = [
@@ -116,9 +116,9 @@ const pages = [
     ld: [crumbs([["Home", "/"], ["Community", "/community/"], ["Privacy notice", "/community/privacy/"]])],
   },
   {
-    url: "/about/", title: "About ND Resources",
-    description: "ND Resources brings trusted information about autism, ADHD and neurodivergence together in one place for neurodivergent people, families and practitioners.",
-    ld: [crumbs([["Home", "/"], ["About", "/about/"]])],
+    url: "/about/", title: "About ND Resources: who we are and how to contact us",
+    description: "ND Resources is run by One Medic Ltd in the UK. Who we are, how we write our guides, how the site is paid for, and how to contact us.",
+    ld: [crumbs([["Home", "/"], ["About", "/about/"]]), { "@context": "https://schema.org", "@graph": [ORG, { "@type": "AboutPage", "@id": ORIGIN + "/about/#page", url: ORIGIN + "/about/", name: "About ND Resources", inLanguage: "en-GB", about: { "@id": ORIGIN + "/#org" }, publisher: { "@id": ORIGIN + "/#org" } }] }],
   },
   ...guides.map((g) => {
     const hub = g.hub ? guides.find((x) => x.id === g.hub && x.parent === g.parent) : null;
