@@ -1,8 +1,38 @@
 [
- ["what-to-do-when-you-dread-your-bed","What to Do When You Dread Your Bed","Dawn Huebner","9781433803185"],
- ["goodnight-mind-for-teens","Goodnight Mind for Teens","Colleen E. Carney","9781684034383"],
- ["goodnight-mind","Goodnight Mind","Colleen E. Carney, Rachel Manber","9781608826186"],
- ["quiet-your-mind-and-get-to-sleep","Quiet Your Mind and Get to Sleep","Colleen E. Carney, Rachel Manber","9781572246270"],
- ["sleep-better-durand","Sleep Better!","V. Mark Durand","9781598572940"],
- ["why-we-sleep","Why We Sleep","Matthew Walker","9780141983769"]
+ {
+  "id": "what-to-do-when-you-dread-your-bed",
+  "title": "What to Do When You Dread Your Bed",
+  "author": "Dawn Huebner",
+  "isbn": "9781433803185"
+ },
+ {
+  "id": "goodnight-mind-for-teens",
+  "title": "Goodnight Mind for Teens",
+  "author": "Colleen E. Carney",
+  "isbn": "9781684034383"
+ },
+ {
+  "id": "goodnight-mind",
+  "title": "Goodnight Mind",
+  "author": "Colleen E. Carney, Rachel Manber",
+  "isbn": "9781608826186"
+ },
+ {
+  "id": "quiet-your-mind-and-get-to-sleep",
+  "title": "Quiet Your Mind and Get to Sleep",
+  "author": "Colleen E. Carney, Rachel Manber",
+  "isbn": "9781572246270"
+ },
+ {
+  "id": "sleep-better-durand",
+  "title": "Sleep Better!",
+  "author": "V. Mark Durand",
+  "isbn": "9781598572940"
+ },
+ {
+  "id": "why-we-sleep",
+  "title": "Why We Sleep",
+  "author": "Matthew Walker",
+  "isbn": "9780141983769"
+ }
 ]
