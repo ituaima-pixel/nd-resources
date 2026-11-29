@@ -681,7 +681,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<section class="comm-hero"><div class="hero-text"><span class="label">Community</span><h1>A calm, private place to talk</h1>' +
           '<p class="lede" style="font-size:calc(1.15rem * var(--step));color:var(--muted)">The ND Resources forum is for autistic, ADHD and other neurodivergent adults to share experiences, ask questions and support each other, with a separate space for parents and carers.</p>' +
           '<ul class="comm-facts"><li>Free</li><li>Adults 18+</li><li>Nicknames welcome</li><li>No proof of diagnosis</li><li>Moderated</li><li>Members only, not on Google</li></ul>' +
-          '<div class="join-box">' + join + '</div></div>' +
+          '<div class="join-box">' + join + '</div><p class="muted" style="font-size:.9rem;margin-top:.75rem">Read the <a href="/community/privacy/">forum privacy notice</a> before you join.</p></div>' +
           '<figure style="margin:0"><img src="/images/illustrations/community-gathering.svg" alt="" width="480" height="360"></figure></section>' +
         '<section><h2>Spaces in the forum</h2><p class="muted" style="margin-bottom:1rem">Talk in the space that fits, or just read until you feel ready.</p><ul class="spaces">' +
           spaces.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span class="muted">' + esc(x[1]) + '</span></li>'; }).join("") +
@@ -694,6 +694,23 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<section class="faq prose"><h2>Questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join("") + '</div>' +
           '<p class="notice">Members share lived experience, not medical advice. Talk to your GP, prescriber or care team about your health and treatment.</p></section>' +
         '</div>';
+    },
+    communityPrivacy: function () {
+      var mail = '<a href="mailto:community@neurodivergentresources.co.uk">community@neurodivergentresources.co.uk</a>';
+      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/community/">Community</a> <span class="muted">/ Privacy notice</span></p>' +
+        '<div class="prose"><span class="label">Community forum</span><h1>Forum privacy notice</h1><p class="lede muted">How we look after your information in the ND Resources community forum. Last updated 29 November 2026.</p>' +
+        '<h2>Who we are</h2><p>The ND Resources community forum (forum.neurodivergentresources.co.uk) is run by One Medic Ltd, trading as ND Resources, which is the data controller. Contact: ' + mail + '.</p>' +
+        '<h2>What we collect</h2><ul><li><strong>Account details:</strong> your email address, a username (a nickname is fine) and a password, which is stored encrypted.</li><li><strong>What you post:</strong> topics, replies, private messages, reactions and an optional profile.</li><li><strong>Technical data:</strong> your IP address and browser type, used to keep the forum secure and stop spam.</li></ul><p>We never ask for your real name, proof of diagnosis or medical records.</p>' +
+        '<h2>Health information</h2><p>Posts about autism, ADHD or other conditions are health information, a special category of data under UK GDPR. We process it only because you choose to share it, with your explicit consent, which you give when you sign up. You can withdraw consent at any time by deleting your posts or your account.</p>' +
+        '<h2>Why we use it, and our legal basis</h2><div class="table-wrap"><table><thead><tr><th>Purpose</th><th>Legal basis</th></tr></thead><tbody><tr><td>Running your account and showing your posts to members</td><td>Contract (our community rules) and your consent</td></tr><tr><td>Sending sign-up, password and notification emails</td><td>Contract</td></tr><tr><td>Keeping members safe: moderation, safeguarding, preventing spam</td><td>Legitimate interests; vital interests if someone is at risk</td></tr></tbody></table></div><p>We do not sell your data, show adverts in the forum or use your posts for marketing.</p>' +
+        '<h2>Who can see it</h2><p>Posts are visible only to signed-in members, not to the public or search engines. Moderators can see posts and reports. Administrators can technically access private messages, but only look at them when one is flagged or someone’s safety is at risk. We share information with the police or emergency services only if someone’s life or safety is at serious risk, or if the law requires it.</p>' +
+        '<h2>Our suppliers</h2><p>Hetzner Online (servers, in the EU) and Brevo (email sending, France, EU). The UK recognises EU data protection as adequate.</p>' +
+        '<h2>Cookies</h2><p>The forum uses only essential cookies, to keep you signed in and secure. No tracking or advertising cookies.</p>' +
+        '<h2>How long we keep it</h2><p>Your account and posts stay until you delete them or ask us to. Backups are kept for about 7 days. Server logs with IP addresses are kept for up to 90 days.</p>' +
+        '<h2>Your rights</h2><p>You can download your data (your profile, then Activity, then Download all), edit or delete your posts, and ask us to delete your account, or to access, correct or restrict how we use your data. Email ' + mail + ' and we will reply within one month. If you are unhappy with how we handle your data, you can complain to the Information Commissioner’s Office at <a href="https://ico.org.uk" rel="noopener" target="_blank">ico.org.uk</a> or on 0303 123 1113.</p>' +
+        '<h2>Age</h2><p>The forum is for adults aged 18 and over. We delete accounts we believe belong to under-18s.</p>' +
+        '<h2>Changes</h2><p>We will post any changes in the forum’s Start here category and on this page.</p>' +
+        '<p><a href="/community/">&larr; Back to Community</a></p></div>';
     },
     about: function () {
       return '<div class="prose"><span class="label">About</span><h1>About ND Resources</h1>' +
@@ -914,6 +931,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if ((parts[0] === "books" || parts[0] === "products") && parts[1]) return { page: "product", id: decodeURIComponent(parts[1]), nav: "shop" };
     if (parts.length === 3 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[2]), hub: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts.length === 2 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
+    if (parts[0] === "community" && parts[1] === "privacy") return { page: "communityPrivacy", nav: "community" };
     if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
     return { page: "home", nav: "home" };
   }

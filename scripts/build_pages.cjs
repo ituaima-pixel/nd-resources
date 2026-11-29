@@ -111,6 +111,11 @@ const pages = [
     ld: [crumbs([["Home", "/"], ["Community", "/community/"]])],
   },
   {
+    url: "/community/privacy/", title: "Forum privacy notice | ND Resources",
+    description: "How the ND Resources community forum collects, uses and protects your information under UK GDPR, and how to use your rights.",
+    ld: [crumbs([["Home", "/"], ["Community", "/community/"], ["Privacy notice", "/community/privacy/"]])],
+  },
+  {
     url: "/about/", title: "About ND Resources",
     description: "ND Resources brings trusted information about autism, ADHD and neurodivergence together in one place for neurodivergent people, families and practitioners.",
     ld: [crumbs([["Home", "/"], ["About", "/about/"]])],
