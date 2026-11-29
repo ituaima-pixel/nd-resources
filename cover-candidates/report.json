@@ -1,0 +1,74 @@
+[
+ {
+  "id": "sometimes-i-drive-my-mom-crazy",
+  "title": "Sometimes I Drive My Mom Crazy, But I Know She's Crazy About Me",
+  "author": "Lawrence E. Shapiro",
+  "isbn": "9781882732036",
+  "hits": [
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781882732036-L.jpg?default=false",
+    "bytes": 64714
+   }
+  ]
+ },
+ {
+  "id": "adhd-what-every-parent-needs-to-know",
+  "title": "ADHD: What Every Parent Needs to Know",
+  "author": "American Academy of Pediatrics (Mark L. Wolraich, Joseph F. Hagan Jr, eds)",
+  "isbn": "9781610022644",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781610022644.jpg",
+    "bytes": 121122
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781610022644.jpg",
+    "bytes": 86717
+   }
+  ]
+ },
+ {
+  "id": "superparenting-for-add",
+  "title": "Superparenting for ADD",
+  "author": "Edward M. Hallowell, Peter S. Jensen",
+  "isbn": "9780345497772",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9780345497772.jpg",
+    "bytes": 124644
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9780345497772.jpg",
+    "bytes": 80773
+   }
+  ]
+ },
+ {
+  "id": "the-adhd-effect-on-marriage",
+  "title": "The ADHD Effect on Marriage",
+  "author": "Melissa Orlov",
+  "isbn": "9781886941977",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781886941977.jpg",
+    "bytes": 114439
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781886941977-L.jpg?default=false",
+    "bytes": 11731
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781886941977.jpg",
+    "bytes": 79068
+   }
+  ]
+ }
+]
