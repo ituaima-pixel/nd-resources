@@ -10,10 +10,7 @@ session_set_cookie_params(['lifetime' => 0, 'path' => '/', 'secure' => !empty($_
 session_start();
 $h = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES);
 $self = '/account.php';
-function page(string $title, string $html): void {
-    dir_page($title, "<p><a href='/find-a-clinician/'>&larr; Find a clinician</a></p>" . $html
-        . "<style>label.f{display:block;margin:.9rem 0}label.f span{display:block;font-weight:bold}input[type=text],input[type=email],input[type=url],input[type=tel],select{width:100%;box-sizing:border-box;font:inherit;padding:.5rem;border:1px solid #b9b5a6;border-radius:6px;background:#fff}textarea{padding:.5rem;border:1px solid #b9b5a6;border-radius:6px}fieldset{border:1px solid #d6d3c7;border-radius:8px;margin:1rem 0;background:#fff}fieldset label{display:inline-block;min-width:13rem;margin:.2rem 0}small{color:#5b6670}.ok{background:#dff0e6;padding:.8rem 1rem;border-radius:8px}.locked td{color:#5b6670}</style>");
-}
+function page(string $title, string $html): void { dir_page($title, $html); }
 
 // 1. Arriving from the emailed link
 if (isset($_GET['login'])) {
@@ -92,7 +89,7 @@ $paid = ($l['tier'] ?? 'basic') !== 'basic';
 $inp = fn($n, $label, $v, $type = 'text', $hint = '') => "<label class=f><span>$label</span><input type=$type name=$n value='{$h($v)}'>" . ($hint ? "<small>$hint</small>" : '') . "</label>";
 $checks = function ($n, $label, $kind, $selectedIds, $exclude = []) use ($tax, $h) {
     $o = "<fieldset><legend>$label</legend>";
-    foreach ($tax[$kind] ?? [] as $x) { if (in_array($x[0], $exclude, true)) continue; $o .= "<label><input type=checkbox name='{$n}[]' value='{$h($x[1])}'" . (in_array($x[0], $selectedIds, true) ? ' checked' : '') . "> {$h($x[1])}</label> "; }
+    foreach ($tax[$kind] ?? [] as $x) { if (in_array($x[0], $exclude, true)) continue; $o .= "<label class=c><input type=checkbox name='{$n}[]' value='{$h($x[1])}'" . (in_array($x[0], $selectedIds, true) ? ' checked' : '') . "><span>{$h($x[1])}</span></label>"; }
     return $o . '</fieldset>';
 };
 $regionIds = array_values(array_unique(array_filter(array_map(fn($x) => $x['region'] ?? '', $l['locations'] ?? []))));
@@ -114,19 +111,18 @@ if (!empty($rec['stripe']['active'])) {
     $billingBox = "<p>Your listing is a free Basic listing. Your photo, bio, contact details and full details show on paid plans.</p>" . ($links ? '<p>Upgrade: ' . implode('<br>', $links) . '</p>' : '');
 }
 
-page('Your listing', "<p style='text-align:right'><small>Logged in as {$h($email)} · <a href='$self?logout=1'>Log out</a></small></p>"
-    . "<h1>Your listing</h1>$msg"
-    . "<p><a class=btn href='/find-a-clinician/{$h($rec['id'])}/' target=_blank>View your listing</a> Shown as: <strong>$tier</strong></p>$billingBox"
+page('Your listing', "<div class=row style='justify-content:space-between'><h1 style='margin:0'>Your listing</h1><small>Logged in as {$h($email)} · <a href='$self?logout=1'>Log out</a></small></div>$msg"
+    . "<div class=row><a class=btn href='/find-a-clinician/{$h($rec['id'])}/' target=_blank>View your listing</a><p>Shown as: <strong>$tier</strong></p></div>$billingBox"
     . (count($mine) > 1 ? '<p>Your listings: ' . implode(' · ', array_map(fn($r) => "<a href='$self?listing={$h($r['id'])}'>{$h($r['listing']['name'])}</a>", $mine)) . '</p>' : '')
     . "<table class=locked><tr><th>Name</th><td>{$h($l['name'])}</td></tr><tr><th>Registration</th><td>{$h($l['register']['body'])} {$h($l['register']['number'])}</td></tr><tr><th>Plan</th><td>$tier</td></tr></table>"
     . "<p><small>To change your name or registration, email <a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a>, because we need to check the register again.</small></p>"
     . "<form method=post enctype='multipart/form-data'><input type=hidden name=csrf value='{$h($_SESSION['csrf'])}'><input type=hidden name=listing value='{$h($rec['id'])}'>"
-    . "<h2>Edit your details</h2><p><small>Changes go live straight away.</small></p>"
+    . "<h2>Edit your details</h2><p class=muted>Changes go live straight away.</p>"
     . $inp('title', 'Job title as it should appear', $l['title'] ?? '', 'text', 'For example: Clinical psychologist')
     . $checks('conditions', 'Conditions you work with', 'condition', $l['conditions'] ?? [])
     . $checks('services', 'Services', 'service', $l['services'] ?? [])
     . $checks('ages', 'Age groups', 'age', $l['ages'] ?? [])
-    . "<label class=f><input type=checkbox name=online value=Yes" . (!empty($l['online']) ? ' checked' : '') . "> I work online (UK-wide)</label>"
+    . "<label class='c' style='margin:0 0 1.2rem'><input type=checkbox name=online value=Yes" . (!empty($l['online']) ? ' checked' : '') . "><span>I work online (UK-wide)</span></label>"
     . $inp('towns', 'Towns where you see people in person', implode(', ', $towns), 'text', 'Up to 3, for example: Leeds, York')
     . $checks('regions', 'Regions you cover in person', 'where', $regionIds, ['online'])
     . $inp('fees', 'Fees from (£)', $fees, 'text', 'For example: 950 (adult autism assessment)')
@@ -137,6 +133,6 @@ page('Your listing', "<p style='text-align:right'><small>Logged in as {$h($email
     . $inp('public_email', 'Email to show on your listing', $l['email'] ?? '', 'email', 'Shown on paid plans')
     . $inp('phone', 'Phone to show on your listing', $l['phone'] ?? '', 'tel', 'Shown on paid plans')
     . "<label class=f><span>Short bio</span><textarea name=bio rows=7 maxlength=1500>{$h($l['bio'] ?? '')}</textarea><small>Up to 150 words. Shown on paid plans.</small></label>"
-    . "<label class=f><span>Photo or logo</span>" . (!empty($l['photo']) ? "<img src='{$h($l['photo'])}' alt='' width=96 height=96 style='display:block;border-radius:50%;margin:.4rem 0'><label><input type=checkbox name=remove_photo value=1> Remove photo</label><br>" : '') . "<input type=file name=photo accept='image/jpeg,image/png,image/webp'><small>Square works best. JPG, PNG or WebP, under 5 MB. Shown on paid plans.</small></label>"
+    . "<div class=f style='margin:0 0 1.2rem'><strong>Photo or logo</strong>" . (!empty($l['photo']) ? "<div class=photo><img src='{$h($l['photo'])}' alt='Your current photo' width=80 height=80><label class=c><input type=checkbox name=remove_photo value=1><span>Remove photo</span></label></div>" : '') . "<label class=f style='margin:.4rem 0 0'><span class=sr>Upload a new photo</span><input type=file name=photo accept='image/jpeg,image/png,image/webp'><small>Square works best. JPG, PNG or WebP, under 5 MB. Shown on paid plans.</small></label></div>"
     . "<p><button>Save changes</button></p></form>"
     . "<p><small>Please keep your details accurate. Listings that break the <a href='/find-a-clinician/terms/'>directory terms</a> are taken down.</small></p>");
