@@ -477,7 +477,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .dir-tier .checklist { margin: .25rem 0 0; font-size: .92rem; }
 .dir-apply { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin: 1rem 0 2rem; }
 .dir-steps { list-style: none; counter-reset: s; padding: 0; margin: 1rem 0 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
-.dir-steps li { counter-increment: s; display: grid; gap: .3rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; }
+.dir-steps li { counter-increment: s; display: grid; gap: .3rem; align-content: start; grid-template-rows: auto auto 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; }
 .dir-steps li::before { content: counter(s); width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--tint-teal); color: var(--accent); display: grid; place-items: center; font: 600 1rem var(--font-display); }
 .dir-cta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 1.5rem; align-items: center; background: var(--tint-teal); border-radius: var(--radius); padding: 1.25rem 1.4rem; margin: 0 0 2rem; }
 .dir-cta h2 { margin: 0 0 .25rem; font-size: 1.2rem; } .dir-cta p { margin: 0; }
