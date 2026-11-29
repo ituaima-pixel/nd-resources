@@ -9835,39 +9835,6 @@
     ]
   },
   {
-    "id": "sometimes-i-drive-my-mom-crazy",
-    "kind": "book",
-    "title": "Sometimes I Drive My Mom Crazy, But I Know She's Crazy About Me",
-    "subtitle": "A Self-Esteem Book for Overactive and Impulsive Children",
-    "author": "Lawrence E. Shapiro",
-    "publisher": "Childswork/Childsplay",
-    "edition": "1993",
-    "type": "Book",
-    "format": "Printed book, sold by Amazon UK",
-    "audience": [
-      "children",
-      "parents"
-    ],
-    "topic": "Combined ADHD: books for children",
-    "bestFor": "Children aged 5 to 10",
-    "tags": [
-      "ADHD"
-    ],
-    "coverColor": "ochre",
-    "summary": "Warm story told by a boy with ADHD about the ups and downs of his day, with activities to build self-esteem.",
-    "isbn": "9781882732036",
-    "buy": [
-      {
-        "retailer": "amazon",
-        "url": "https://www.amazon.co.uk/dp/1882732030?tag=ndresources-21"
-      }
-    ],
-    "previews": [],
-    "coverUrls": [
-      "https://images.thenile.io/r1000/9781882732036.jpg"
-    ]
-  },
-  {
     "id": "adhd-what-every-parent-needs-to-know",
     "kind": "book",
     "title": "ADHD: What Every Parent Needs to Know",
