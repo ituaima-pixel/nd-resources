@@ -86,7 +86,7 @@ jobs:
             -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
             public/images/ "$SG_USER@$SG_HOST:${SG_PATH:-www/neurodivergentresources.co.uk/public_html}/images/"
 
-      - name: Update site rules (fresh pages, one www-free address)
+      - name: Update site rules (fresh pages, one www address)
         if: steps.check.outputs.ready == 'true'
         env:
           SG_HOST: ${{ secrets.SG_HOST }}
@@ -98,7 +98,7 @@ jobs:
           ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "cd $P && touch .htaccess && cp .htaccess .htaccess.before-deploy && sed -i '/^# BEGIN ND-RESOURCES-CACHE/,/^# END ND-RESOURCES-CACHE/d' .htaccess && cat >> .htaccess && echo 'Site rules updated'" < deploy/htaccess-cache.txt
           # If the site stops answering after the rules change, put the previous .htaccess back
           sleep 3
-          code=$(curl -s -o /dev/null -w '%{http_code}' "https://neurodivergentresources.co.uk/?ci=$GITHUB_RUN_ID" || echo 000)
+          code=$(curl -s -o /dev/null -w '%{http_code}' "https://www.neurodivergentresources.co.uk/?ci=$GITHUB_RUN_ID" || echo 000)
           echo "Home page answered $code"
           if [ "$code" = "500" ]; then
             ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "cd $P && cp .htaccess.before-deploy .htaccess"
@@ -110,13 +110,13 @@ jobs:
         if: steps.check.outputs.ready == 'true'
         run: |
           for f in "" shop/ books/explaining-audhd/ sitemap.xml robots.txt products.json; do
-            echo "== /$f"; curl -sSI "https://neurodivergentresources.co.uk/$f?ci=$GITHUB_RUN_ID" | grep -iE "^(HTTP|cache-control|expires|x-proxy-cache|x-cache)" || true
+            echo "== /$f"; curl -sSI "https://www.neurodivergentresources.co.uk/$f?ci=$GITHUB_RUN_ID" | grep -iE "^(HTTP|cache-control|expires|x-proxy-cache|x-cache)" || true
           done
-          for u in http://neurodivergentresources.co.uk/ https://www.neurodivergentresources.co.uk/ https://neurodivergentresources.co.uk/shop https://neurodivergentresources.co.uk/no-such-page/; do
+          for u in http://neurodivergentresources.co.uk/ https://neurodivergentresources.co.uk/ https://neurodivergentresources.co.uk/shop/ http://www.neurodivergentresources.co.uk/ https://www.neurodivergentresources.co.uk/shop https://www.neurodivergentresources.co.uk/no-such-page/; do
             echo "== $u"; curl -sSI "$u" | grep -iE "^(HTTP|location)" || true
           done
-          echo "== /books/explaining-audhd/ head"; curl -s "https://neurodivergentresources.co.uk/books/explaining-audhd/?ci=$GITHUB_RUN_ID" | grep -oE "<title>[^<]*</title>|<link rel=\"canonical\"[^>]*>" || true
-          if curl -s "https://neurodivergentresources.co.uk/?ci=$GITHUB_RUN_ID" | grep -q "ND Resources"; then
+          echo "== /books/explaining-audhd/ head"; curl -s "https://www.neurodivergentresources.co.uk/books/explaining-audhd/?ci=$GITHUB_RUN_ID" | grep -oE "<title>[^<]*</title>|<link rel=\"canonical\"[^>]*>" || true
+          if curl -s "https://www.neurodivergentresources.co.uk/?ci=$GITHUB_RUN_ID" | grep -q "ND Resources"; then
             echo "Live page answered with the ND Resources site"
           else
             echo "::warning::Could not read the live page (SiteGround sometimes shows automated visitors a check page). The upload itself succeeded."
