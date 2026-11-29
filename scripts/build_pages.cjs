@@ -80,7 +80,7 @@ const pages = [
   {
     url: "/shop/", title: "Autism and ADHD books, sensory tools and aids | ND Resources",
     description: `${books.length} recommended books and ${items.length} everyday products for autism, ADHD, OCD and Tourette syndrome: sensory tools, visual timers, feelings cards and more.`,
-    ld: [crumbs([["Home", "/"], ["Shop", "/shop/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "Recommended books and products for autism and ADHD", itemListElement: shopItems.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: ORIGIN + pUrl(p), name: p.title })) }],
+    ld: [crumbs([["Home", "/"], ["Shop", "/shop/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "Shop categories: books and products for autism and ADHD", itemListElement: SHOP_CATS.filter((c) => shopItems.some((p) => (p.audience || []).includes(c.id))).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/shop/${c.id}/`, name: c.name })) }],
   },
   ...SHOP_CATS.filter((c) => shopItems.some((p) => (p.audience || []).includes(c.id))).map((c) => {
     const list = shopItems.filter((p) => (p.audience || []).includes(c.id));
