@@ -9394,5 +9394,276 @@
     "coverUrls": [
       "https://images.thenile.io/r1000/9781524874766.jpg"
     ]
+  },
+  {
+    "id": "my-wandering-dreaming-mind",
+    "kind": "book",
+    "title": "My Wandering Dreaming Mind",
+    "subtitle": "",
+    "author": "Merriam Sarcia Saunders",
+    "publisher": "Magination Press",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Inattentive ADHD: books for children",
+    "bestFor": "Children aged 4 to 8",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Picture book about Sophie, whose mind drifts off into daydreams, and how she learns to bring it back. With a note for parents.",
+    "isbn": "9781433831836",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/143383183X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781433831836.jpg"
+    ]
+  },
+  {
+    "id": "charlie-are-you-daydreaming-again",
+    "kind": "book",
+    "title": "Charlie, Are You Daydreaming Again?",
+    "subtitle": "",
+    "author": "Fabian Grolimund",
+    "publisher": "Hogrefe",
+    "edition": "2021",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Inattentive ADHD: books for children",
+    "bestFor": "Children aged 6 to 10",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Story about a dreamy boy at school, with ideas for children, parents and teachers on daydreaming and attention.",
+    "isbn": "9780889376359",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0889376352?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780889376359.jpg"
+    ]
+  },
+  {
+    "id": "my-amazing-adhd-brain",
+    "kind": "book",
+    "title": "My Amazing ADHD Brain",
+    "subtitle": "A Child's Guide to Thriving with ADHD",
+    "author": "Emily Snape",
+    "publisher": "Wren & Rook",
+    "edition": "2024",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Inattentive ADHD: books for children",
+    "bestFor": "Children aged 7 to 11",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "ochre",
+    "summary": "Bright, positive guide that helps children understand how their ADHD brain works, with tips for focus and feelings.",
+    "isbn": "9781837991266",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/183799126X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781837991266.jpg"
+    ]
+  },
+  {
+    "id": "the-adhd-workbook-for-teen-girls",
+    "kind": "book",
+    "title": "The ADHD Workbook for Teen Girls",
+    "subtitle": "Skills to Help You Manage Symptoms, Build Self-Confidence, and Thrive",
+    "author": "Catherine J. Mutti-Driscoll",
+    "publisher": "Instant Help Books",
+    "edition": "2024",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "ADHD in girls and women",
+    "bestFor": "Teenage girls aged 13 and up",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Practical workbook for teenage girls with ADHD on focus, organisation, emotions, friendships and confidence.",
+    "isbn": "9781648482809",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1648482805?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781648482809.jpg"
+    ]
+  },
+  {
+    "id": "understanding-girls-with-adhd",
+    "kind": "book",
+    "title": "Understanding Girls with ADHD",
+    "subtitle": "How They Feel and Why They Do What They Do (updated and revised)",
+    "author": "Kathleen G. Nadeau, Ellen Littman, Patricia O. Quinn",
+    "publisher": "Advantage Books",
+    "edition": "2015",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "ADHD in girls and women",
+    "bestFor": "Parents and teachers of girls with ADHD",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Classic guide to how ADHD shows up in girls from early childhood to the teenage years, including the quieter inattentive type.",
+    "isbn": "9780971460973",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0971460973?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780971460973.jpg"
+    ]
+  },
+  {
+    "id": "adhd-girls-to-women",
+    "kind": "book",
+    "title": "ADHD Girls to Women",
+    "subtitle": "Getting on the Radar",
+    "author": "Lotta Borg Skoglund",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2024",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults",
+      "parents",
+      "professionals"
+    ],
+    "topic": "ADHD in girls and women",
+    "bestFor": "Women, parents and professionals",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "A psychiatrist and researcher explains why ADHD in girls and women is missed, and how it changes across life, including hormones.",
+    "isbn": "9781805010548",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1805010549?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781805010548.jpg"
+    ]
+  },
+  {
+    "id": "the-queen-of-distraction",
+    "kind": "book",
+    "title": "The Queen of Distraction",
+    "subtitle": "How Women with ADHD Can Conquer Chaos, Find Focus, and Get More Done",
+    "author": "Terry Matlen",
+    "publisher": "New Harbinger",
+    "edition": "2014",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD in girls and women",
+    "bestFor": "Women with ADHD",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "ochre",
+    "summary": "Practical, kind self-help for women with ADHD on home, time, paperwork, relationships and self-care.",
+    "isbn": "9781626250895",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1626250898?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781626250895.jpg"
+    ]
+  },
+  {
+    "id": "women-with-attention-deficit-disorder",
+    "kind": "book",
+    "title": "Women with Attention Deficit Disorder",
+    "subtitle": "Embrace Your Differences and Transform Your Life (revised edition)",
+    "author": "Sari Solden",
+    "publisher": "Underwood Books",
+    "edition": "2012",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD in girls and women",
+    "bestFor": "Women diagnosed later in life",
+    "tags": [
+      "ADHD",
+      "inattentive ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Influential book on the hidden struggles of women with ADD, shame, and building a life that fits how you work.",
+    "isbn": "9780978590918",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0978590910?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780978590918.jpg"
+    ]
   }
 ]

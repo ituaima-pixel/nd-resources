@@ -1,0 +1,65 @@
+<figure class="illus wander-anim"><style>
+.wander-anim{position:relative}
+.wander-anim .wm-toggle{position:absolute;opacity:0;width:1px;height:1px}
+.wander-anim .wm-btn{display:inline-flex;align-items:center;gap:.4rem;margin:.5rem 0 .25rem;padding:.45rem .9rem;border:1px solid var(--line,#c9d6d4);border-radius:999px;background:var(--card,#fffefa);cursor:pointer;font:inherit;font-size:.95rem}
+.wander-anim .wm-toggle:focus-visible+.wm-btn{outline:3px solid #9a6d22;outline-offset:2px}
+.wander-anim .wm-stop,.wander-anim .wm-toggle:checked+.wm-btn .wm-play{display:none}
+.wander-anim .wm-toggle:checked+.wm-btn .wm-stop{display:inline}
+.wander-anim svg{display:block;width:100%;max-width:480px;height:auto}
+.wander-anim .wm-caps{display:grid;max-width:480px;margin-top:.4rem}
+.wander-anim .wm-caps p{grid-area:1/1;margin:0;padding:.55rem .8rem;background:var(--card,#fffefa);border:1px solid var(--line,#c9d6d4);border-radius:10px;font-size:1rem;line-height:1.45;color:var(--ink,#1f2b33)}
+.wander-anim .think,.wander-anim .list,.wander-anim .tick,.wander-anim .cap1,.wander-anim .cap2,.wander-anim .cap3{opacity:0}
+.wander-anim .bird{transform:translateX(-60px)}
+.wander-anim .pupils{transform:translateX(0)}
+.wander-anim .wm-toggle:checked~.wm-caps .cap0{animation:wm-off 15s linear both}
+.wander-anim .wm-toggle:checked~.wm-caps .cap1{animation:wm-c1 15s linear both}
+.wander-anim .wm-toggle:checked~.wm-caps .cap2{animation:wm-c2 15s linear both}
+.wander-anim .wm-toggle:checked~.wm-caps .cap3{animation:wm-c3 15s linear both}
+.wander-anim .wm-toggle:checked~svg .steps{animation:wm-steps 15s ease-in-out both}
+.wander-anim .wm-toggle:checked~svg .bird{animation:wm-bird 15s ease-in-out both}
+.wander-anim .wm-toggle:checked~svg .think{animation:wm-think 15s ease-in-out both}
+.wander-anim .wm-toggle:checked~svg .pupils{animation:wm-look 15s ease-in-out both}
+.wander-anim .wm-toggle:checked~svg .list{animation:wm-list 15s ease-in-out both}
+.wander-anim .wm-toggle:checked~svg .tick.t1{animation:wm-t1 15s linear both}
+.wander-anim .wm-toggle:checked~svg .tick.t2{animation:wm-t2 15s linear both}
+.wander-anim .wm-toggle:checked~svg .tick.t3{animation:wm-t3 15s linear both}
+@keyframes wm-off{0%,100%{opacity:0}}
+@keyframes wm-c1{0%{opacity:0}3%,28%{opacity:1}31%,100%{opacity:0}}
+@keyframes wm-c2{0%,33%{opacity:0}36%,61%{opacity:1}64%,100%{opacity:0}}
+@keyframes wm-c3{0%,66%{opacity:0}69%,100%{opacity:1}}
+@keyframes wm-steps{0%,34%{opacity:1}42%,62%{opacity:.12}70%,100%{opacity:1}}
+@keyframes wm-bird{0%,33%{transform:translateX(-60px)}58%,100%{transform:translateX(100px)}}
+@keyframes wm-think{0%,37%{opacity:0}43%,61%{opacity:1}66%,100%{opacity:0}}
+@keyframes wm-look{0%,35%{transform:translateX(0)}39%,62%{transform:translateX(4px)}66%,100%{transform:translateX(0)}}
+@keyframes wm-list{0%,64%{opacity:0}69%,100%{opacity:1}}
+@keyframes wm-t1{0%,74%{opacity:0}76%,100%{opacity:1}}
+@keyframes wm-t2{0%,82%{opacity:0}84%,100%{opacity:1}}
+@keyframes wm-t3{0%,90%{opacity:0}92%,100%{opacity:1}}
+</style>
+<input type="checkbox" id="wm-play" class="wm-toggle"><label for="wm-play" class="wm-btn"><span class="wm-play">▶ Play the animation (15 seconds, no sound)</span><span class="wm-stop">■ Stop the animation</span></label>
+<svg viewBox="0 0 400 216" role="img" aria-labelledby="wm-t wm-d"><title id="wm-t">A wandering mind in class</title><desc id="wm-d">A child sits at a desk while the teacher gives three steps: get your book, turn to page 12, answer questions 1 to 4. A bird flies past the window. The child looks at it and their mind drifts into a daydream, and the three steps fade away. Then a written checklist appears on the desk and the steps are ticked off one by one, showing how written steps help them find their place again.</desc>
+<defs><clipPath id="wm-win"><rect x="292" y="22" width="92" height="84" rx="6"/></clipPath></defs>
+<rect width="400" height="216" rx="16" fill="#f3e6c9"/>
+<path d="M0 196h400v4q0 16-16 16H16q-16 0-16-16z" fill="#eae8df"/>
+<rect x="292" y="22" width="92" height="84" rx="6" fill="#dcebe9" stroke="#6b4a36" stroke-width="4"/>
+<path d="M338 22v84M292 64h92" stroke="#6b4a36" stroke-width="3"/>
+<g clip-path="url(#wm-win)"><g class="bird"><path d="M300 54q8-8 14 0q6-8 14 0" fill="none" stroke="#1f2b33" stroke-width="3" stroke-linecap="round"/></g></g>
+<path d="M14 16h150q8 0 8 8v66q0 8-8 8h-110l-16 14v-14h-24q-8 0-8-8v-66q0-8 8-8z" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/>
+<g font-family="Verdana, sans-serif" font-size="12" fill="#1f2b33"><text x="24" y="35" font-weight="bold">Teacher:</text>
+<g class="steps"><text x="24" y="54">1. Get your book</text><text x="24" y="71">2. Turn to page 12</text><text x="24" y="88">3. Answer 1 to 4</text></g></g>
+<g class="think"><circle cx="232" cy="106" r="4" fill="#fffefa" stroke="#c7923a" stroke-width="2"/><circle cx="244" cy="92" r="6" fill="#fffefa" stroke="#c7923a" stroke-width="2"/>
+<path d="M216 66q-8-16 10-20 6-14 22-8 16-4 16 10 12 8 0 18-6 10-20 4-18 6-26-4z" fill="#fffefa" stroke="#c7923a" stroke-width="2"/>
+<path d="M226 58q6-6 11 0q5-6 11 0" fill="none" stroke="#1f2b33" stroke-width="2.2" stroke-linecap="round"/><circle cx="256" cy="52" r="5" fill="#e3b04b"/></g>
+<path d="M160 196v-30q0-22 40-22t40 22v30z" fill="#2c6a66"/>
+<circle cx="200" cy="122" r="26" fill="#2c6a66"/>
+<g fill="#fffefa"><circle cx="191" cy="118" r="5"/><circle cx="209" cy="118" r="5"/></g>
+<g class="pupils" fill="#1f2b33"><circle cx="191" cy="119" r="2.4"/><circle cx="209" cy="119" r="2.4"/></g>
+<path d="M193 132q7 4 14 0" stroke="#fffefa" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="110" y="178" width="180" height="12" rx="3" fill="#6b4a36"/><path d="M122 190v20M278 190v20" stroke="#6b4a36" stroke-width="6" stroke-linecap="round"/>
+<g class="list"><rect x="12" y="118" width="92" height="74" rx="5" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/>
+<g font-family="Verdana, sans-serif" font-size="11" fill="#1f2b33"><text x="20" y="135" font-weight="bold">My steps</text><text x="36" y="152">book</text><text x="36" y="167">page 12</text><text x="36" y="182">Q 1 to 4</text></g>
+<g fill="none" stroke="#55626a" stroke-width="1.3"><rect x="20" y="143" width="10" height="10" rx="2"/><rect x="20" y="158" width="10" height="10" rx="2"/><rect x="20" y="173" width="10" height="10" rx="2"/></g>
+<g fill="none" stroke="#2c6a66" stroke-width="2.4" stroke-linecap="round"><path class="tick t1" d="M21 148l3 3 6-7"/><path class="tick t2" d="M21 163l3 3 6-7"/><path class="tick t3" d="M21 178l3 3 6-7"/></g></g>
+</svg>
+<div class="wm-caps" aria-hidden="true"><p class="cap0">A child at their desk, ready to listen to the teacher.</p><p class="cap1">The teacher gives three steps. The child is listening.</p><p class="cap2">A bird flies past. Their mind drifts, and the steps quietly slip away.</p><p class="cap3">Written steps help them find their place again. Not lazy: a brain that wanders.</p></div>
+<figcaption>Press play to watch a child drift into a daydream during instructions, then get back on track with a written checklist. There is no sound and nothing flashes.</figcaption></figure>
