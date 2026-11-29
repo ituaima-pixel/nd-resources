@@ -106,6 +106,11 @@ const pages = [
     ld: [crumbs([["Home", "/"], ["Search", "/search/"]])],
   },
   {
+    url: "/community/", title: "Neurodivergent community forum | ND Resources",
+    description: "A free, private, moderated forum for autistic, ADHD and neurodivergent adults in the UK, with a separate space for parents and carers. No proof of diagnosis needed.",
+    ld: [crumbs([["Home", "/"], ["Community", "/community/"]])],
+  },
+  {
     url: "/about/", title: "About ND Resources",
     description: "ND Resources brings trusted information about autism, ADHD and neurodivergence together in one place for neurodivergent people, families and practitioners.",
     ld: [crumbs([["Home", "/"], ["About", "/about/"]])],

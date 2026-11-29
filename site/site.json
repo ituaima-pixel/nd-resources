@@ -32,5 +32,10 @@
     "publisherId": "3169527",
     "note": "Awin account One Medic LTD. A retailer button appears on every book once that retailer has enabled:true and its awinmid (advertiser ID from the Awin dashboard) is filled in."
   },
+  "community": {
+    "forumUrl": "https://forum.neurodivergentresources.co.uk/",
+    "open": true,
+    "note": "Forum is live. Set open to false to hide the Join button and show Forum opening soon."
+  },
   "affiliateDisclosure": "Some links on this page are affiliate links. If you buy through them, ND Resources may earn a small commission at no extra cost to you."
 }
