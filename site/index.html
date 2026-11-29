@@ -11,9 +11,13 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#2c6a66">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;500;600&display=swap">
+<link rel="preload" href="/fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Fonts are served from this site (SIL Open Font License), so no visitor data goes to Google */
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/atkinson-hyperlegible-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Atkinson Hyperlegible'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/atkinson-hyperlegible-700.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Lexend'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(/fonts/lexend.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
 <style>
 /* Layout: one calm column, a plain top bar, three clear doors (Shop, You & family, Professionals). Products and resources render from JSON files. */
 :root {
@@ -385,6 +389,12 @@ section + section { margin-top: 3.5rem; }
 @media (max-width: 760px) { .rail { grid-template-columns: 1fr auto auto; grid-template-areas: "t t t" ". p n"; } .rail-track { grid-area: t; grid-auto-columns: 72%; } .rail-btn.prev { grid-area: p; } .rail-btn.next { grid-area: n; } }
 .book-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1rem; }
 .book-row .cover .ct { font-size: .95rem; }
+.more-like { margin-top: 3rem; }
+.related-guides { display: grid; gap: .6rem; }
+.related-guides ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+.related-guides a { font-weight: 600; }
+.see-also { margin-top: 2rem; }
+.see-also .features { margin-top: 1rem; }
 /* Slim, seamless book rows on guide pages: covers only, short titles, no card boxes */
 .rail { display: block; position: relative; margin: .25rem 0 1.75rem; }
 .rail-track { grid-auto-columns: calc((100% - 4 * .9rem) / 5); gap: .9rem; padding: 4px 2px 6px; scrollbar-width: none; }
@@ -474,13 +484,14 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 
 <footer>
   <div class="wrap">
-    <p>&copy; <span id="year"></span> ND Resources. Digital downloads for personal and professional use. As an Amazon Associate I earn from qualifying purchases.</p>
+    <p>&copy; <span id="year"></span> ND Resources. Clear, calm guides and recommended books about autism and ADHD. As an Amazon Associate I earn from qualifying purchases.</p>
     <ul>
       <li><a href="/shop/">Shop</a></li>
       <li><a href="/families/">For you and your family</a></li>
       <li><a href="/professionals/">For professionals</a></li>
       <li><a href="/community/">Community</a></li>
       <li><a href="/about/">About</a></li>
+      <li><a href="/privacy/">Privacy and cookies</a></li>
       <li><a href="/search/">Search</a></li>
     </ul>
   </div>
@@ -550,16 +561,19 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   }
   var AUD = { parents: "Parents and carers", adults: "Adults", children: "For children", professionals: "Professionals", prescribing: "Prescribing medication", ocd: "OCD", tics: "Tics and Tourette", pda: "PDA", families: "Individuals and families", sensory: "Sensory and calm tools", "executive-function": "Executive function aids", "emotions-communication": "Emotions and communication", sleep: "Sleep and comfort", "focus-work": "Focus and work", "professional-tools": "Tools for professionals" };
   var ITEM_CATS = ["sensory", "executive-function", "emotions-communication", "sleep", "focus-work", "professional-tools"];
+  var AUD_LONG = { parents: "parents and carers", adults: "autistic and ADHD adults", children: "children and teens", professionals: "professionals", prescribing: "prescribers", ocd: "people affected by OCD", tics: "people with tics and Tourette syndrome", pda: "PDA families", sensory: "sensory and calm tools", "executive-function": "executive function aids", "emotions-communication": "emotions and communication aids", sleep: "sleep and comfort", "focus-work": "focus and work aids", "professional-tools": "tools for professionals" };
   var FAMILY_AUD = ["parents", "adults", "children", "families"];
 
   function cover(p, big) {
+    // The main picture on a book or product page loads straight away; covers in lists wait until they scroll into view
+    var lz = big ? 'loading="eager" fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"';
     var src = p.cover || (isBook(p) || (isItem(p) && p.photo) ? "/images/" + p.id + ".jpg?v=" + BUILD : "");
     if (isItem(p)) {
       var tile = '<img class="tile" src="/images/tiles/' + esc(p.tile || "cubes") + '-' + esc(p.coverColor || "teal") + '.svg" alt="" loading="lazy">';
-      return '<div class="cover item ' + esc(p.coverColor || "teal") + '">' + tile + (src ? '<img class="book-img photo" src="' + esc(src) + '" alt="' + esc(p.title) + '" loading="lazy" onload="if(this.naturalWidth/this.naturalHeight>0.8)this.classList.add(&quot;wide&quot;)" onerror="this.remove()">' : "") + '</div>';
+      return '<div class="cover item ' + esc(p.coverColor || "teal") + '">' + tile + (src ? '<img class="book-img photo" src="' + esc(src) + '" alt="' + esc(p.title) + '" ' + lz + ' onload="if(this.naturalWidth/this.naturalHeight>0.8)this.classList.add(&quot;wide&quot;)" onerror="this.remove()">' : "") + '</div>';
     }
     var plain = '<svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 70 C 25 50, 45 85, 105 55 M-5 82 C 30 62, 55 95, 105 68 M-5 94 C 35 76, 60 104, 105 80" stroke="#fff" stroke-width="1.2" fill="none"/></svg><span class="ct">' + esc(p.title) + '</span>';
-    var img = src ? '<img class="book-img" src="' + esc(src) + '" alt="Cover of ' + esc(p.title) + '" loading="lazy" onload="if(this.naturalWidth/this.naturalHeight>0.8)this.classList.add(&quot;wide&quot;)" onerror="this.remove()">' : "";
+    var img = src ? '<img class="book-img" src="' + esc(src) + '" alt="Cover of ' + esc(p.title) + '" ' + lz + ' onload="if(this.naturalWidth/this.naturalHeight>0.8)this.classList.add(&quot;wide&quot;)" onerror="this.remove()">' : "";
     return '<div class="cover ' + esc(p.coverColor || "teal") + '">' + plain + img + (p.example ? '<span class="ex">Example</span>' : "") + '</div>';
   }
   var BUILD = "__BUILD__";
@@ -688,7 +702,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     families: function () {
       var r = resources ? resources.families : [];
       return '<div class="res-intro"><span class="label">Resources</span><h1>For you and your family</h1><p class="prose muted">Whether you have just been diagnosed, are waiting for an assessment, or are supporting someone you love, these are good places to start. All links are free and open in a new tab.</p></div>' +
-        [["adhd-h", "ADHD", "adhd"], ["emotions-h", "Emotions and communication", "emotions"], ["everyday-h", "Everyday life", "everyday-life"], ["sensory-h", "Sensory", "sensory"]].map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
+        [["assess-h", "Getting an assessment", "assessment"], ["adhd-h", "ADHD", "adhd"], ["emotions-h", "Emotions and communication", "emotions"], ["everyday-h", "Everyday life", "everyday-life"], ["sensory-h", "Sensory", "sensory"]].map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
         '<h2 id="free-links" class="sr-only">Free trusted links</h2><div class="two-col"><div>' + r.map(function (g) { return '<section class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</section>'; }).join("") + '</div>' +
@@ -755,6 +769,25 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<h2>Changes</h2><p>We will post any changes in the forum’s Start here category and on this page.</p>' +
         '<p><a href="/community/">&larr; Back to Community</a></p></div>';
     },
+    notfound: function () {
+      return '<div class="prose"><span class="label">Page not found</span><h1>Sorry, we can\'t find that page</h1>' +
+        '<p class="lede muted">The link may be old or mistyped. Try searching, or start from one of these pages.</p></div><div style="max-width:760px;margin:1.5rem 0">' + searchBox("page", "", true) + '</div>' +
+        '<div class="prose"><ul><li><a href="/">Home</a></li><li><a href="/families/">For you and your family</a>: guides on emotions, meltdowns, sensory needs, ADHD and sleep</li><li><a href="/professionals/">For professionals</a>: career guides, assessment and screening tools</li><li><a href="/shop/">Shop</a>: recommended books and everyday products</li><li><a href="/community/">Community forum</a></li></ul></div>';
+    },
+    privacy: function () {
+      var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
+      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/ Privacy and cookies</span></p>' +
+        '<div class="prose"><span class="label">Privacy</span><h1>Privacy and cookies</h1><p class="lede muted">How we look after your information when you use this website. Last updated 29 November 2026.</p>' +
+        '<h2>The short version</h2><ul><li>You can use the whole site without an account or giving us any personal details.</li><li>We do not use analytics, advertising or tracking cookies.</li><li>Your comfort settings are saved only in your own browser.</li><li>When you follow a link to Amazon or another site, that site\'s own privacy policy applies.</li></ul>' +
+        '<h2>Who we are</h2><p>This website is run by One Medic Ltd, trading as ND Resources, which is the data controller for it. We are registered with the Information Commissioner\'s Office (registration number ZB860289). Contact: ' + mail + '.</p>' +
+        '<h2>What we collect</h2><ul><li><strong>Server logs:</strong> like every website, our hosting company (SiteGround) records technical details of each visit, such as your IP address, browser type, the page requested and the time. These logs keep the site secure and working, and are kept for a limited time. Our legal basis is our legitimate interest in running a secure website.</li>' +
+        '<li><strong>Emails you send us:</strong> if you email us, we use your email address and message only to reply, and keep them for as long as needed to deal with your message. Our legal basis is our legitimate interest in answering you.</li></ul>' +
+        '<h2>Cookies and storage on your device</h2><p>This site does not set cookies. If you change Comfort settings (text size, spacing or softer colours), your choice is saved in your browser\'s local storage so it is remembered next time. It never leaves your device, and you can clear it in your browser settings. Fonts, images and videos are served from our own website.</p>' +
+        '<h2>Links to Amazon and other sites</h2><p>Book and product links go to Amazon UK. As an Amazon Associate we earn from qualifying purchases. When you click a link, Amazon may set its own cookies to record that you came from our site, under Amazon\'s own privacy notice. We do not receive your name or what else you buy. Free resource links go to other organisations, whose own privacy policies apply.</p>' +
+        '<h2>Community forum</h2><p>The community forum is a separate service with its own sign-up. Read the <a href="/community/privacy/">forum privacy notice</a>.</p>' +
+        '<h2>Your rights</h2><p>Under UK GDPR you can ask to see, correct or delete personal information we hold about you, or object to how we use it. Email ' + mail + ' and we will reply within one month. If you are unhappy with how we handle your information, you can complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner\'s Office</a>.</p>' +
+        '<h2>Changes</h2><p>We will update this page if anything changes, and show the date at the top.</p></div>';
+    },
     about: function () {
       var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
       return '<div class="prose"><span class="label">About</span><h1>About ND Resources</h1>' +
@@ -765,6 +798,11 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<li><strong>Families and carers</strong>, with plain-language guides on emotions, meltdowns, sensory needs, ADHD and sleep, plus free worksheets.</li>' +
         '<li><strong>Professionals</strong>, with career guides, assessment and screening tools, and guides to conditions that often come together, such as OCD, anxiety and tics.</li></ul>' +
         '<h2>How we write our guides</h2><p>We explain what things mean, what to do next and where to find more help. We base our guides on NHS and NICE guidance and published research, and we link to the original source so you can check it. We use neuro-affirming language and respect each person\'s own words for themselves. We never host copyrighted assessment or screening tools: we link to the official publisher instead.</p>' +
+        '<h2 id="how-we-check">Who writes and checks our guides</h2><p>Every guide is written and checked by the ND Resources team. This is how we do it:</p>' +
+        '<ul><li><strong>Sources first:</strong> every guide is based on NICE guidelines, NHS information, professional bodies and published research, listed at the end of the guide with links.</li>' +
+        '<li><strong>Checked and dated:</strong> each guide shows the date it was last checked. We review guides at least once a year, and sooner when NICE or NHS guidance changes.</li>' +
+        '<li><strong>Corrections:</strong> if you spot something out of date or wrong, email us and we will check it and update the guide.</li>' +
+        '<li><strong>Independent:</strong> no company pays to be included, and earning from a link never changes what we recommend.</li></ul>' +
         '<h2>Not medical advice</h2><p>Our guides are general information. They are not a diagnosis and do not replace advice from your GP, prescriber, care team or other professional who knows you. If you are worried about yourself or someone you care for, talk to them.</p>' +
         '<p class="notice">In an emergency call 999. For emotional support at any time, call Samaritans free on <strong>116 123</strong>.</p>' +
         '<h2>How the site is paid for</h2><p>ND Resources is free to use. We recommend books and everyday products we think are genuinely useful. Their links go to Amazon UK, and as an Amazon Associate we earn from qualifying purchases. This costs you nothing extra and never changes what we recommend. Other links go to free, trusted sources and open in a new tab.</p>' +
@@ -785,9 +823,11 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       var hubG = g.hub ? guides.filter(function (x) { return x.id === g.hub && x.parent === g.parent; })[0] : null;
       var kids = guides.filter(function (x) { return x.hub === g.id && x.parent === g.parent; });
       var srcs = g.sources || [];
-      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(pgroups.length ? [{ id: "products", heading: g.productsHeading || "Products that can help" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
+      var faq = g.faq || [];
+      var rel = (g.related || []).map(function (rid) { return guides.filter(function (x) { return x.id === rid; })[0]; }).filter(Boolean);
+      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(pgroups.length ? [{ id: "products", heading: g.productsHeading || "Products that can help" }] : []).concat(faq.length ? [{ id: "questions", heading: "Common questions" }] : []).concat(rel.length ? [{ id: "related", heading: "Related guides" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/' + esc(g.parent) + '/">' + esc(parentName) + '</a>' + (hubG ? ' <span class="muted">/</span> <a href="' + guideUrl(hubG) + '">' + esc(hubG.title) + '</a>' : "") + ' <span class="muted">/ ' + esc(g.title) + '</span></p>' +
-        '<div class="guide-head"><span class="label">' + esc(g.label) + '</span><h1>' + esc(g.title) + '</h1><p class="lede">' + esc(g.lede) + '</p><p class="muted" style="font-size:.9rem">Last checked ' + esc(g.checked) + '. ' + esc(g.checkedNote || "Fees and pay change often, so always confirm with the provider.") + '</p>' + (g.download ? '<p><a class="btn" href="' + esc(g.download.url) + '" download>' + esc(g.download.label) + '</a> <span class="muted" style="font-size:.9rem;margin-left:.5rem">' + esc(g.download.note || "") + '</span></p>' : "") + '</div>' +
+        '<div class="guide-head"><span class="label">' + esc(g.label) + '</span><h1>' + esc(g.title) + '</h1><p class="lede">' + esc(g.lede) + '</p><p class="muted" style="font-size:.9rem">Written and checked by the <a href="/about/#how-we-check">ND Resources team</a>. Last checked ' + esc(g.checked) + '. ' + esc(g.checkedNote || "Fees and pay change often, so always confirm with the provider.") + '</p>' + (g.download ? '<p><a class="btn" href="' + esc(g.download.url) + '" download>' + esc(g.download.label) + '</a> <span class="muted" style="font-size:.9rem;margin-left:.5rem">' + esc(g.download.note || "") + '</span></p>' : "") + '</div>' +
         '<div class="guide"><div class="guide-body">' +
           (g.summary && g.summary.length ? '<section class="glance" aria-labelledby="glance-h"><h2 id="glance-h" style="font-size:calc(1.2rem * var(--step))">At a glance</h2>' + list(g.summary) + '</section>' : "") +
           (kids.length ? '<section class="guide-sec" id="articles" aria-labelledby="articles-h" style="max-width:none"><h2 id="articles-h">' + esc(g.articlesHeading || "Articles") + '</h2><div class="features">' + kids.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(k.lede) + '</p><span class="go">Read the article &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
@@ -800,6 +840,8 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
           (pgroups.length ? '<section class="guide-sec" id="products" aria-labelledby="products-h" style="max-width:none"><h2 id="products-h">' + esc(g.productsHeading || "Products that can help") + '</h2><p class="muted">' + esc(g.productsIntro || "Well-reviewed everyday products from the shop. Everyone is different, so try one thing at a time and notice what helps.") + '</p>' +
             pgroups.map(function (gr, gi) { return railGroup(gr, "prodgroup-" + gi, true, "products"); }).join("") +
             '<p class="muted" style="font-size:.85rem">Product pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
+          (faq.length ? '<section class="guide-sec faq" id="questions" aria-labelledby="questions-h"><h2 id="questions-h">Common questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div></section>' : "") +
+          (rel.length ? '<section class="guide-sec see-also" id="related" aria-labelledby="related-h" style="max-width:none"><h2 id="related-h">Related guides</h2><div class="features">' + rel.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
           (srcs.length ? '<section class="guide-sec" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p class="muted">This guide summarises the sources below in our own words. Links open in a new tab.</p>' + resList(srcs) +
           (g.parent === "families" ? '<p class="notice">This guide is general information, not medical advice. If you are worried about yourself or someone you care for, talk to your GP or care team.</p></section>' : '<p class="notice">This guide is general information to help you plan, not clinical, legal or careers advice. Follow your professional body, your employer and current NICE guidance.</p></section>') : '<section class="guide-sec"><p class="notice">This page is general information, not clinical advice. Follow your professional body, your employer and current NICE guidance.</p></section>') +
         '</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><ol>' + secs.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + esc(s.heading) + '</a></li>'; }).join("") + '</ol></nav></div>';
@@ -809,8 +851,17 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       if (!p) return '<h1>Product not found</h1><p><a href="/shop/">Back to the shop</a></p>';
       var facts = [["Type", p.type], ["Format", p.format], ["Pages", p.pages], ["Author", p.author], ["Brand", p.brand], ["Publisher", p.publisher], ["Edition", p.edition], ["Topic", p.topic], ["Best for", p.bestFor], ["For", (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", ")]]
         .filter(function (f) { return f[1]; }).map(function (f) { return "<dt>" + f[0] + "</dt><dd>" + esc(f[1]) + "</dd>"; }).join("");
+      var inList = function (g) { return [].concat(g.books || [], (g.bookGroups || []).reduce(function (a, gr) { return a.concat(gr.ids || []); }, []), (g.productGroups || []).reduce(function (a, gr) { return a.concat(gr.ids || []); }, [])).indexOf(p.id) > -1; };
+      var inGuides = guides.filter(inList);
+      var groupOf = function (g) { return (g.bookGroups || []).concat(g.productGroups || []).filter(function (gr) { return (gr.ids || []).indexOf(p.id) > -1; })[0]; };
+      var auds = (p.audience || []).map(function (a) { return (AUD_LONG[a] || AUD[a] || a); });
+      var whoFor = (p.bestFor ? 'Best for ' + p.bestFor.replace(/^./, function (c) { return c.toLowerCase(); }) + '. ' : '') + (auds.length ? 'We list it ' + (isItem(p) ? 'in ' : 'for ') + auds.join(', ').replace(/, ([^,]*)$/, ' and $1') + '.' : '') + (p.topic ? ' Topic: ' + p.topic.replace(/^Executive function: /, 'executive function, ') + '.' : '') + (p.pages ? ' ' + p.pages + ' pages.' : '');
+      var cat = (p.audience || [])[0];
+      var similar = products.filter(function (x) { return x.id !== p.id && x.kind === p.kind && p.topic && x.topic === p.topic; });
+      if (similar.length < 6) similar = similar.concat(products.filter(function (x) { return x.id !== p.id && x.kind === p.kind && similar.indexOf(x) < 0 && (x.audience || []).indexOf(cat) > -1; }));
+      similar = similar.slice(0, 6);
       var prev = (p.previews || []).map(function (i) { return '<figure style="margin:0"><img src="' + esc(i.src) + '" alt="' + esc(i.alt) + '" style="border-radius:var(--radius);border:1px solid var(--line)"></figure>'; }).join("");
-      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/shop/">Shop</a>' + (isItem(p) && p.audience && p.audience[0] ? ' <span class="muted">/</span> <a href="/shop/' + esc(p.audience[0]) + '/">' + esc(AUD[p.audience[0]] || p.audience[0]) + '</a>' : "") + ' <span class="muted">/ ' + esc(p.title) + '</span></p>' + (p.example ? '<p class="notice" style="margin-bottom:1.5rem">This is an example product to show the layout.</p>' : "") +
+      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/shop/">Shop</a>' + (onAmazon(p) && p.audience && p.audience[0] ? ' <span class="muted">/</span> <a href="/shop/' + esc(p.audience[0]) + '/">' + esc(AUD[p.audience[0]] || p.audience[0]) + '</a>' : "") + ' <span class="muted">/ ' + esc(p.title) + '</span></p>' + (p.example ? '<p class="notice" style="margin-bottom:1.5rem">This is an example product to show the layout.</p>' : "") +
         '<div class="product"><div class="detail-stack">' + cover(p, true) + (prev ? '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem">' + prev + '</div>' : "") + '</div>' +
         '<div class="detail-stack"><div style="display:grid;gap:.5rem"><span class="label">' + esc(p.type) + '</span><h1>' + esc(p.title) + '</h1><p class="muted" style="font-size:1.1em">' + esc(p.subtitle) + '</p>' +
         '<ul class="tags">' + (p.tags || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + '</ul></div>' +
@@ -823,7 +874,11 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<div class="prose"><p>' + esc(p.summary) + '</p>' + (p.photoSimilar ? '<p class="muted" style="font-size:.9rem">The photo shows a similar product. Check the retailer listing for the exact item.</p>' : "") + (p.note ? '<p class="notice">' + esc(p.note) + '</p>' : "") + (p.description || []).map(function (d) { return "<p>" + esc(d) + "</p>"; }).join("") + '</div>' +
         (p.includes && p.includes.length ? '<div style="display:grid;gap:.75rem"><h2>What is inside</h2>' + list(p.includes) + '</div>' : "") +
         (p.goodFor && p.goodFor.length ? '<div style="display:grid;gap:.75rem"><h2>Useful for</h2>' + list(p.goodFor) + '</div>' : "") +
-        '</div></div>';
+        (p.review && p.review.length ? '<div class="prose"><h2>Our view</h2>' + p.review.map(function (d) { return "<p>" + esc(d) + "</p>"; }).join("") + '</div>' : "") +
+        (p.bestFor || (p.audience || []).length ? '<div class="prose"><h2>Who ' + (isItem(p) ? 'it' : 'this book') + ' suits</h2><p>' + esc(whoFor) + '</p></div>' : "") +
+        (inGuides.length ? '<div class="related-guides"><h2>Recommended in these guides</h2><ul>' + inGuides.map(function (g) { var gr = groupOf(g); return '<li><a href="' + guideUrl(g) + '">' + esc(g.title) + '</a>' + (gr ? '<p class="muted" style="margin:.2rem 0 0">Listed under “' + esc(gr.heading) + '”' + (gr.note ? ': ' + esc(gr.note) : '.') + '</p>' : '') + '</li>'; }).join("") + '</ul></div>' : "") +
+        '</div></div>' +
+        (similar.length ? '<section class="more-like" aria-labelledby="more-h"><div class="sec-head"><h2 id="more-h">' + (isItem(p) ? 'Similar products' : 'More books like this') + '</h2>' + (cat ? '<a href="/shop/' + esc(cat) + '/">More in ' + esc(AUD[cat] || cat) + '</a>' : "") + '</div><div class="book-row">' + similar.map(card).join("") + '</div></section>' : "");
     }
   };
 
@@ -980,6 +1035,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if ((parts[0] === "books" || parts[0] === "products") && parts[1]) return { page: "product", id: decodeURIComponent(parts[1]), nav: "shop" };
     if (parts.length === 3 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[2]), hub: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts.length === 2 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
+    if (parts[0] === "404" || document.documentElement.hasAttribute("data-not-found")) return { page: "notfound", nav: "" };
     if (parts[0] === "community" && parts[1] === "privacy") return { page: "communityPrivacy", nav: "community" };
     if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
     return { page: "home", nav: "home" };
@@ -1008,11 +1064,11 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   })();
 
   view.addEventListener("change", function (e) {
-    if (e.target.id === "topic-filter") { topic = e.target.value; route(true); var t = document.getElementById("topic-filter"); if (t) t.focus(); }
+    if (e.target.id === "topic-filter") { topic = e.target.value; loadData().then(function () { route(true); var t = document.getElementById("topic-filter"); if (t) t.focus(); }); return; }
   });
   view.addEventListener("click", function (e) {
     var f = e.target.closest("[data-filter]");
-    if (f) { filter = f.dataset.filter; try { history.replaceState(null, "", filter === "all" ? "/shop/" : "/shop/" + filter + "/"); } catch (err) {} route(true); var nb = document.getElementById("filter-" + filter); if (nb) nb.focus(); return; }
+    if (f) { filter = f.dataset.filter; try { history.replaceState(null, "", filter === "all" ? "/shop/" : "/shop/" + filter + "/"); } catch (err) {} loadData().then(function () { route(true); var nb = document.getElementById("filter-" + filter); if (nb) nb.focus(); }); return; }
     var vb = e.target.closest("[data-vid]");
     if (vb) {
       var v = document.getElementById("forum-video"), tk = v && v.textTracks && v.textTracks[0];
@@ -1062,12 +1118,25 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 
   document.getElementById("skip").addEventListener("click", function (e) { e.preventDefault(); document.getElementById("content").focus(); });
   if (!prerendered) view.innerHTML = '<p class="muted">Loading…</p>';
-  Promise.all([
-    fetch("/products.json?v=" + Date.now(), { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return []; }),
-    fetch("/site.json?v=" + Date.now(), { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return { retailers: {} }; }),
-    fetch("/resources.json?v=" + Date.now(), { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return { families: [], professionals: [], principles: [] }; }),
-    fetch("/guides.json?v=" + Date.now(), { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return []; })
-  ]).then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
+  // The shop and guide data is only needed for search, shop filters and pages that were not built ahead.
+  // Each deploy gets its own address (?v=<build>), so browsers keep a copy between pages.
+  var dataP = null;
+  function loadData() {
+    if (dataP) return dataP;
+    var v = BUILD.indexOf("__") === 0 ? String(Date.now()) : BUILD;
+    var get = function (f, fb) { return fetch("/" + f + "?v=" + v).then(function (r) { return r.json(); }).catch(function () { return fb; }); };
+    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", [])])
+      .then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; sIndex = null; route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
+    return dataP;
+  }
+  window.ndLoadData = loadData;
+  if (!prerendered || location.pathname.indexOf("/search/") === 0) loadData();
+  else {
+    document.documentElement.setAttribute("data-rendered", "1"); setRails();
+    var later = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(function () { loadData(); }, { timeout: 4000 }); };
+    if (document.readyState === "complete") later(); else window.addEventListener("load", later);
+    ["focusin", "pointerdown", "keydown"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest(".site-search, #search-toggle, [data-filter], #topic-filter")) loadData(); }, true); });
+  }
 })();
 </script>
 

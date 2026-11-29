@@ -4,7 +4,7 @@
     "parent": "professionals",
     "label": "Guide for professionals",
     "title": "Becoming an autism assessor in the UK",
-    "metaTitle": "How to become an autism assessor in the UK: tools, training and jobs | ND Resources",
+    "metaTitle": "How to become an autism assessor in the UK | ND Resources",
     "description": "A UK guide to autism assessment for professionals: how NICE assessment pathways work for children and adults, the tools used (ADOS-2, ADI-R, DISCO and more), how assessors train, and how to find assessor jobs.",
     "lede": "How autism assessment works in the UK, the tools assessors use, how those skills are learnt, and how to find work as an assessor in the NHS or with private providers.",
     "checked": "27 November 2026",
@@ -110,6 +110,30 @@
         "title": "Parliamentary and Health Service Ombudsman: patient choice and ADHD and autism assessment",
         "url": "https://www.ombudsman.org.uk/publications/improving-access-adhd-and-autism-assessment-and-treatment-commissioning/poor-information-and-understanding-about-patient-choice-affects-access"
       }
+    ],
+    "related": [
+      "adhd-assessors",
+      "screening-tools",
+      "child-assessment",
+      "ados-2-and-online-observations"
+    ],
+    "faq": [
+      {
+        "q": "Who can carry out an autism assessment in the UK?",
+        "a": "NICE recommends assessment by a multidisciplinary team with training and competence in autism. Teams often include psychiatrists, clinical psychologists, speech and language therapists, paediatricians, nurses and occupational therapists."
+      },
+      {
+        "q": "Do I need ADOS-2 training to become an autism assessor?",
+        "a": "Not always, but many employers ask for it. ADOS-2 is one of the most widely used observation tools, and clinical training courses are offered by approved trainers. Some services use other structured observations instead."
+      },
+      {
+        "q": "Can nurses become autism assessors?",
+        "a": "Yes. Many mental health and learning disability nurses work as autism assessors after extra training in assessment tools and diagnostic criteria, usually within a multidisciplinary team."
+      },
+      {
+        "q": "How much do autism assessors earn?",
+        "a": "Pay varies by profession, band and sector. The guide's section on getting a job gives current NHS bands and typical private rates. Fees and pay change often, so always check with the employer."
+      }
     ]
   },
   {
@@ -117,7 +141,7 @@
     "parent": "professionals",
     "label": "Guide for professionals",
     "title": "Becoming an ADHD assessor in the UK",
-    "metaTitle": "How to become an ADHD assessor in the UK: NHS and private practice | ND Resources",
+    "metaTitle": "How to become an ADHD assessor in the UK | ND Resources",
     "description": "A UK guide for professionals on becoming an ADHD assessor: NICE NG87 assessment, the tools used (DIVA-5, ACE+, Conners 4, QbTest), training and prescribing, and NHS vs private practice jobs compared.",
     "lede": "How ADHD assessment works in the UK, the tools assessors use, how the skills are learnt, and how working in the NHS compares with private practice.",
     "checked": "27 November 2026",
@@ -203,6 +227,11 @@
         "title": "NHS Employers: Agenda for Change pay scales 2025/26",
         "url": "https://www.nhsemployers.org/articles/pay-scales-202526"
       }
+    ],
+    "related": [
+      "autism-assessors",
+      "non-medical-prescriber",
+      "screening-tools"
     ]
   },
   {
@@ -371,14 +400,19 @@
       "url": "/shop/prescribing/",
       "label": "See all prescribing books in the shop"
     },
-    "carousel": true
+    "carousel": true,
+    "related": [
+      "adhd-assessors",
+      "tics-and-neurodivergence",
+      "anxiety-and-neurodivergence"
+    ]
   },
   {
     "id": "child-assessment",
     "parent": "professionals",
     "label": "Section for professionals",
     "title": "Assessment tools",
-    "metaTitle": "Assessment tools: autism assessment methods explained | ND Resources",
+    "metaTitle": "Autism assessment methods explained | ND Resources",
     "description": "Articles for UK professionals on how autism and neurodevelopmental assessments for children are carried out, starting with ADOS-2 compared with online observations.",
     "lede": "Articles for professionals on how neurodevelopmental assessments for children are carried out, the tools used, and how in-person and online methods compare.",
     "checked": "27 November 2026",
@@ -413,7 +447,11 @@
       }
     ],
     "productsHeading": "Useful kit for assessments",
-    "productsIntro": "Well-reviewed products from the shop that many clinicians keep in the room."
+    "productsIntro": "Well-reviewed products from the shop that many clinicians keep in the room.",
+    "related": [
+      "autism-assessors",
+      "screening-tools"
+    ]
   },
   {
     "id": "screening-tools",
@@ -502,7 +540,31 @@
         "url": "https://discovery.ucl.ac.uk/10225147/"
       }
     ],
-    "group": "assessment"
+    "group": "assessment",
+    "related": [
+      "autism-assessors",
+      "adhd-assessors",
+      "ocd-and-neurodivergence",
+      "ados-2-and-online-observations"
+    ],
+    "faq": [
+      {
+        "q": "Can a screening tool diagnose autism or ADHD?",
+        "a": "No. Screening tools only show whether a full assessment may be worth it. A diagnosis needs a full assessment by a trained clinician or team."
+      },
+      {
+        "q": "Which screening tools does the NHS use for adult autism?",
+        "a": "NICE suggests the AQ-10 for adults with possible autism who do not have a moderate or severe learning disability. Services may use other tools as well. Scores are never used alone."
+      },
+      {
+        "q": "Which screening tools are used for adult ADHD?",
+        "a": "A common one is the Adult ADHD Self-Report Scale (ASRS) from the World Health Organization. Services also use their own questionnaires and reports from people who know the person well."
+      },
+      {
+        "q": "Why do screening tools miss some women?",
+        "a": "Many tools were developed with mostly male samples, and many women learn to mask their differences. Scores can come out lower even when someone is autistic or has ADHD. This is why a clinical conversation matters more than a cut-off score."
+      }
+    ]
   },
   {
     "id": "anxiety-and-neurodivergence",
@@ -510,7 +572,7 @@
     "group": "co-occurring",
     "label": "Guide for professionals",
     "title": "Anxiety and neurodivergence",
-    "metaTitle": "Anxiety with autism, ADHD and other neurodivergence: a guide for professionals | ND Resources",
+    "metaTitle": "Anxiety in autism and ADHD: a professional guide | ND Resources",
     "description": "A UK guide for professionals on anxiety in autistic people, people with ADHD and other neurodivergent people: how common it is, how to tell it apart, screening tools and adapting support.",
     "lede": "How anxiety shows up with autism, ADHD, PDA, tics and learning disability, how to tell it apart, which tools to use, and how to adapt support.",
     "checked": "28 November 2026",
@@ -595,6 +657,12 @@
         "title": "NICE CG170: Autism spectrum disorder in under 19s, support and management",
         "url": "https://www.nice.org.uk/guidance/cg170"
       }
+    ],
+    "related": [
+      "ocd-and-neurodivergence",
+      "tics-and-neurodivergence",
+      "emotions-autism-adhd",
+      "meltdowns-and-neurodivergence"
     ]
   },
   {
@@ -602,7 +670,7 @@
     "parent": "professionals",
     "label": "Guide for professionals",
     "title": "OCD and neurodivergence",
-    "metaTitle": "OCD with autism and ADHD: co-occurrence and differential diagnosis | ND Resources",
+    "metaTitle": "OCD with autism and ADHD: differential diagnosis | ND Resources",
     "description": "A UK guide for professionals on OCD in autistic people and people with ADHD: how often they co-occur, how to tell them apart, screening tools and adapting treatment.",
     "lede": "How OCD co-occurs with autism and ADHD, how to tell them apart, which screening tools to use, and how to adapt treatment.",
     "checked": "28 November 2026",
@@ -754,7 +822,12 @@
       "url": "/shop/ocd/",
       "label": "See all OCD books in the shop"
     },
-    "carousel": true
+    "carousel": true,
+    "related": [
+      "anxiety-and-neurodivergence",
+      "tics-and-neurodivergence",
+      "screening-tools"
+    ]
   },
   {
     "id": "tics-and-neurodivergence",
@@ -762,7 +835,7 @@
     "group": "co-occurring",
     "label": "Guide for professionals",
     "title": "Tics, Tourette syndrome and neurodivergence",
-    "metaTitle": "Tics and Tourette syndrome with autism, ADHD and OCD: a guide for professionals | ND Resources",
+    "metaTitle": "Tics and Tourette's with autism, ADHD and OCD | ND Resources",
     "description": "A UK guide for professionals on tics and Tourette syndrome alongside autism, ADHD, OCD and anxiety: how often they co-occur, how to tell tics from stims and compulsions, assessment tools and support.",
     "lede": "How tics and Tourette syndrome overlap with autism, ADHD, OCD and anxiety, how to tell tics from stims and compulsions, and what helps.",
     "checked": "28 November 2026",
@@ -884,7 +957,12 @@
       "url": "/shop/tics/",
       "label": "See all tics and Tourette books in the shop"
     },
-    "carousel": true
+    "carousel": true,
+    "related": [
+      "ocd-and-neurodivergence",
+      "anxiety-and-neurodivergence",
+      "non-medical-prescriber"
+    ]
   },
   {
     "id": "ados-2-and-online-observations",
@@ -892,7 +970,7 @@
     "hub": "child-assessment",
     "label": "Assessment tools",
     "title": "ADOS-2 vs Online Observations",
-    "metaTitle": "ADOS-2 vs Online Observations in autism assessment for children | ND Resources",
+    "metaTitle": "ADOS-2 vs online observations in autism assessment | ND Resources",
     "description": "How in-person ADOS-2 and online observations are carried out in autism assessments for children, teenagers and adults (Modules 3 and 4), how the activities compare, and what the evidence says.",
     "lede": "How in-person ADOS-2 and online observations are carried out with children, teenagers and adults, how the activities compare, and what the research says.",
     "checked": "27 November 2026",
@@ -977,6 +1055,184 @@
         "title": "Hogrefe: ADOS-2 (UK distributor)",
         "url": "https://www.hogrefe.com/uk/shop/autism-diagnostic-observation-schedule-2nd-edition.html"
       }
+    ],
+    "related": [
+      "autism-assessors",
+      "screening-tools",
+      "child-assessment"
+    ]
+  },
+  {
+    "id": "waiting-for-an-assessment",
+    "parent": "families",
+    "group": "assessment",
+    "label": "Guide for individuals and families",
+    "title": "Waiting for an autism or ADHD assessment: what you can do now",
+    "metaTitle": "Waiting for an autism or ADHD assessment? What to do now | ND Resources",
+    "description": "A plain-language UK guide for families and adults waiting for an NHS autism or ADHD assessment: how long waits are, NHS Right to Choose in England, school support and EHC needs assessments without a diagnosis, benefits, work adjustments, and how to prepare.",
+    "lede": "Waits for an NHS autism or ADHD assessment are often more than a year. The good news is that a lot of help does not depend on a diagnosis. This guide explains what you can do while you wait, and how to get ready for the assessment.",
+    "checked": "29 November 2026",
+    "checkedNote": "Based on NICE guidance, NHS information, the SEND Code of Practice, the Equality Act 2010 and advice from UK charities, summarised in plain language. Rules differ in Scotland, Wales and Northern Ireland. Not legal or medical advice.",
+    "go": "Read the guide",
+    "summary": [
+      "In England about 270,000 people had an open referral for an autism assessment in March 2026, and about nine in ten had waited longer than the 13 weeks NICE recommends.",
+      "In England you may be able to use NHS Right to Choose to be assessed by a different NHS-funded provider. Ask your GP.",
+      "Children can get SEN support at school, and you can ask the council for an EHC needs assessment, without a diagnosis.",
+      "Disability Living Allowance, PIP, Access to Work and reasonable adjustments are based on needs, not on a diagnosis.",
+      "Use the wait to keep notes, gather reports and learn what helps. That makes the assessment easier and support starts sooner."
+    ],
+    "books": [],
+    "booksHeading": "Books that can help while you wait",
+    "booksIntro": "Books from the shop for families and adults. Open a book to see details and buy it on Amazon UK.",
+    "carousel": true,
+    "bookGroups": [
+      {
+        "heading": "For parents and carers",
+        "note": "Understanding and supporting your child now, with or without a diagnosis.",
+        "ids": [
+          "uniquely-human",
+          "your-child-is-not-broken",
+          "the-explosive-child",
+          "taking-charge-of-adhd",
+          "smart-but-scattered"
+        ]
+      },
+      {
+        "heading": "For adults",
+        "note": "For adults who think they may be autistic or have ADHD.",
+        "ids": [
+          "unmasking-autism",
+          "taking-charge-of-adult-adhd",
+          "adhd-2-0",
+          "girl-unmasked",
+          "adhd-girls-to-women"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-long",
+        "heading": "How long are the waits?",
+        "html": "<p>Waiting lists for NHS autism and ADHD assessments are very long in most of the UK. In England, about <strong>270,700 people</strong> had an open referral for suspected autism in March 2026, and around <strong>nine in ten</strong> had been waiting longer than 13 weeks. NICE guidance says an autism assessment should start within 3 months of referral. Waits for ADHD assessment are often as long or longer, especially for adults.</p><p>Waits vary a lot between areas. Your GP, the service you were referred to, or your local Integrated Care Board (ICB) website can usually tell you the current wait. It is fine to ask.</p><figure class=\"illus\"><img src=\"/images/illustrations/waiting-help-now.svg\" alt=\"A long path leads to a door marked Assessment. Before the door are signs for school support, benefits, work and college adjustments, and strategies at home, all available now.\" width=\"480\" height=\"300\" loading=\"lazy\"><figcaption>Much of the help that matters does not need a diagnosis first.</figcaption></figure><p>A long wait is frustrating, but it does not mean you have to wait for help. Most support in the UK is based on <strong>needs</strong>, not on a diagnosis.</p>"
+      },
+      {
+        "id": "right-to-choose",
+        "heading": "NHS Right to Choose (England)",
+        "html": "<p>In England, NHS patients have a legal right to choose which provider they see for their first outpatient appointment. This includes autism and ADHD assessments. Some NHS-funded providers have much shorter waits than local services, and many assess online.</p><ul><li><strong>How to ask:</strong> see your GP and say you would like to use Right to Choose for the assessment. The GP needs to agree that the referral is clinically appropriate. For a child, talk to the school or another professional who knows them first, as their information often helps.</li><li><strong>Ages:</strong> autism referrals can be made at any age. ADHD assessments are usually from about age 5.</li><li><strong>Check before you choose:</strong> the provider must have an NHS contract in England. Ask whether they offer follow-up and medication, or whether that comes back to your local services. Some only assess online.</li><li><strong>If you are already on a list:</strong> you cannot usually be referred twice for the same condition at the same time. Ask your GP how a switch would work in your area.</li></ul><p>Right to Choose does not apply in Scotland, Wales or Northern Ireland. There, ask your GP or local service about waiting times and any other options.</p>"
+      },
+      {
+        "id": "school",
+        "heading": "Support at school without a diagnosis",
+        "html": "<p>Schools must support children's needs whether or not they have a diagnosis. Under the SEND Code of Practice (England), a child who needs more help than most children of the same age can get <strong>SEN support</strong>, with a plan that is reviewed regularly.</p><ul><li>Ask to meet the class teacher and the SENCO (special educational needs coordinator). Describe what you see at home and ask what they see at school.</li><li>Ask what can be put in place now: a quiet space, movement breaks, visual timetables, help with organising, changes to uniform or seating, or extra time.</li><li>Ask for a written SEN support plan with targets and a review date.</li></ul><p>If your child's needs are greater, you can ask the local council for an <strong>Education, Health and Care (EHC) needs assessment</strong>. You do not need a diagnosis or the school's permission. Parents, schools and professionals can ask, and young people aged 16 to 25 can ask themselves. The council must decide within 6 weeks whether to assess, and the whole process to a final plan should take no more than 20 weeks. The charity IPSEA has free template letters.</p><p>In Wales the system uses Individual Development Plans (IDPs), in Scotland Additional Support for Learning, and in Northern Ireland the SEN Code of Practice. The same idea applies: support should follow the child's needs.</p>"
+      },
+      {
+        "id": "money",
+        "heading": "Benefits and money",
+        "html": "<p>You do not need a diagnosis to claim disability benefits. What matters is the extra help a person needs because of their difficulties.</p><ul><li><strong>Disability Living Allowance (DLA) for children under 16:</strong> based on whether your child needs much more care or supervision than other children of the same age. It is not means-tested. Many families of autistic children and children with ADHD qualify. Keep a diary of a typical day and night before you fill in the form.</li><li><strong>Personal Independence Payment (PIP):</strong> for ages 16 and over, based on how your difficulties affect daily living and getting around.</li><li><strong>Carer's Allowance:</strong> may be possible if you care for someone who gets the middle or higher rate of DLA care, or the daily living part of PIP.</li></ul><p>Charities such as Contact and Citizens Advice give free help with forms. In Scotland, Child Disability Payment and Adult Disability Payment replace DLA and PIP.</p>"
+      },
+      {
+        "id": "work-college",
+        "heading": "At work, college and university",
+        "html": "<p>Under the Equality Act 2010, a person can be disabled if they have a condition that has a substantial and long-term effect on daily life. A formal diagnosis is not required. Employers, colleges and universities must make <strong>reasonable adjustments</strong>.</p><ul><li>At work, ask for changes such as written instructions, a quieter desk, noise-cancelling headphones, flexible hours or regular check-ins.</li><li><strong>Access to Work</strong> is a government grant that can pay for support at work, such as coaching or equipment. You can apply without a diagnosis.</li><li>Colleges and universities have disability or neurodiversity teams who can often help before a diagnosis. University students in England can apply for Disabled Students' Allowance, which usually asks for evidence from a professional.</li></ul>"
+      },
+      {
+        "id": "prepare",
+        "heading": "Get ready for the assessment",
+        "html": "<p>Good notes make the assessment easier and more accurate. Start a folder (paper or on your phone) and add to it while you wait.</p><ul><li><strong>Examples:</strong> write down specific things that happen, with dates. What happened before, during and after. Include strengths and interests too.</li><li><strong>Early years:</strong> for autism and ADHD, assessors ask about early childhood. Look for baby books, nursery reports and old school reports, and ask relatives what they remember.</li><li><strong>Reports:</strong> keep copies of letters from school, speech and language therapy, occupational therapy, CAMHS or your GP.</li><li><strong>Questionnaires:</strong> fill in any forms from the service fully and return them quickly. A missing form can delay the appointment.</li><li><strong>Questions:</strong> write down what you want to ask, such as what happens after, and what support is available.</li></ul><p>Teachers, partners or close friends who know the person well can also write down what they notice.</p>"
+      },
+      {
+        "id": "while-you-wait",
+        "heading": "Help yourself and your family now",
+        "html": "<p>You can start using the strategies that help autistic people and people with ADHD now. They do no harm if the outcome is different, and they can make daily life calmer.</p><ul><li>Learn what overwhelms and what calms. Our guides on <a href=\"/families/meltdowns-and-neurodivergence/\">meltdowns</a>, <a href=\"/families/five-senses-autism-adhd/\">the senses</a> and <a href=\"/families/executive-functioning-adhd/\">executive functioning</a> include free worksheets.</li><li>Use routines, visual timetables and warnings before changes.</li><li>Look for your local Parent Carer Forum and your council's Local Offer website. Many run workshops and support groups that do not ask for a diagnosis.</li><li>Charities such as the National Autistic Society, ADHD UK, ADHD Foundation, Contact and Ambitious about Autism have helplines and online guides.</li><li>Look after yourself too. Waiting is stressful. Talk to your GP if you or your child is struggling with mood, sleep or anxiety, as help for those does not need to wait.</li></ul>"
+      },
+      {
+        "id": "private",
+        "heading": "Thinking about a private assessment?",
+        "html": "<p>Some families and adults pay for a private assessment. Before you do, check:</p><ul><li>that the assessment follows NICE guidance and is carried out by qualified professionals (for example, an autism assessment by a team, and an ADHD assessment by a psychiatrist or specialist nurse);</li><li>whether your GP, school and local council will accept the report. Most do if it meets NICE standards, but ask first;</li><li>for ADHD, whether your GP will agree to a <strong>shared care</strong> arrangement to prescribe medicine afterwards. If not, you may have to pay for private prescriptions;</li><li>the full cost, including any follow-up.</li></ul><p>Do not take yourself or your child off the NHS waiting list until you are sure the private route meets your needs.</p>"
+      },
+      {
+        "id": "urgent",
+        "heading": "If things get urgent",
+        "html": "<p>If you are worried about someone's safety, do not wait for the assessment. Call 999 in an emergency, or NHS 111 (option 2 for mental health in England) for urgent advice. Tell your GP if things get worse while you wait, as they can sometimes ask for an assessment to be moved forward.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society (May 2026). Our response to autism assessment waiting times",
+        "url": "https://www.autism.org.uk/what-we-do/news/our-response-to-autism-assessment-waiting-times"
+      },
+      {
+        "title": "NHS England Digital. Autism statistics",
+        "url": "https://digital.nhs.uk/data-and-information/publications/statistical/autism-statistics"
+      },
+      {
+        "title": "NICE (2011, updated 2017). Autism spectrum disorder in under 19s: recognition, referral and diagnosis (CG128)",
+        "url": "https://www.nice.org.uk/guidance/cg128"
+      },
+      {
+        "title": "NICE (2018, updated 2019). ADHD: diagnosis and management (NG87)",
+        "url": "https://www.nice.org.uk/guidance/ng87"
+      },
+      {
+        "title": "NHS Cheshire and Merseyside. Right to Choose neurodevelopmental assessments: information for families",
+        "url": "https://www.cheshireandmerseyside.nhs.uk/your-health/neurodevelopment-pathway/right-to-choose/families/"
+      },
+      {
+        "title": "Department for Education. SEND Code of Practice: 0 to 25 years",
+        "url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25"
+      },
+      {
+        "title": "Ambitious about Autism. Support at school: SEN support and EHC plans",
+        "url": "https://www.ambitiousaboutautism.org.uk/understanding-autism/education/support-at-school-and-ehc-plans"
+      },
+      {
+        "title": "IPSEA. Requesting an EHC needs assessment",
+        "url": "https://www.ipsea.org.uk/requesting-an-ehc-needs-assessment"
+      },
+      {
+        "title": "Citizens Advice. Check if you can get DLA for your child",
+        "url": "https://www.citizensadvice.org.uk/benefits/sick-or-disabled-people-and-carers/disability-living-allowance/before-you-claim-dla/check-if-you-can-get-dla/"
+      },
+      {
+        "title": "Contact. Busting myths about Disability Living Allowance eligibility",
+        "url": "https://contact.org.uk/news-and-blogs/busting-myths-about-disability-living-allowance-eligibility/"
+      },
+      {
+        "title": "GOV.UK. Access to Work: get support if you have a disability or health condition",
+        "url": "https://www.gov.uk/access-to-work"
+      },
+      {
+        "title": "GOV.UK. Definition of disability under the Equality Act 2010",
+        "url": "https://www.gov.uk/definition-of-disability-under-equality-act-2010"
+      }
+    ],
+    "related": [
+      "meltdowns-and-neurodivergence",
+      "inattentive-adhd",
+      "executive-functioning-adhd",
+      "five-senses-autism-adhd"
+    ],
+    "faq": [
+      {
+        "q": "Can my child get help at school without a diagnosis?",
+        "a": "Yes. Schools must support needs whether or not there is a diagnosis. Ask the SENCO about SEN support. You can also ask the council for an EHC needs assessment without a diagnosis."
+      },
+      {
+        "q": "What is Right to Choose for autism and ADHD?",
+        "a": "In England, NHS patients can choose an NHS-funded provider for their first outpatient appointment, including autism and ADHD assessments. Ask your GP to refer you. It does not apply in Scotland, Wales or Northern Ireland."
+      },
+      {
+        "q": "Can I claim DLA before my child is diagnosed?",
+        "a": "Yes. DLA depends on whether your child needs much more care or supervision than other children of the same age, not on a diagnosis. Keeping a diary of a typical day helps with the form."
+      },
+      {
+        "q": "How can I prepare for an autism or ADHD assessment?",
+        "a": "Keep dated examples of what you notice, collect early childhood information and school reports, return any questionnaires quickly, and write down your questions."
+      },
+      {
+        "q": "Should I go private to avoid the wait?",
+        "a": "It can be quicker, but check the assessment follows NICE guidance, that your GP and school will accept the report, and for ADHD whether your GP will agree to shared care for medicine. Stay on the NHS list until you are sure."
+      }
     ]
   },
   {
@@ -985,7 +1241,7 @@
     "group": "emotions",
     "label": "Guide for individuals and families",
     "title": "Understanding emotions in autism and ADHD",
-    "metaTitle": "Do autistic people feel emotions and empathy? Emotions in autism and ADHD | ND Resources",
+    "metaTitle": "Do autistic people feel emotions and empathy? | ND Resources",
     "description": "A plain-language guide for autistic people, people with ADHD and their families: how emotions are felt, noticed and shown, why the myth that autistic people lack empathy is wrong, and practical ways to understand feelings.",
     "lede": "Autistic people and people with ADHD feel emotions fully, often intensely. This guide explains why feelings can be hard to notice, name or show, and what helps.",
     "checked": "28 November 2026",
@@ -1089,6 +1345,30 @@
           "first-then-now-next-later-visual-schedule"
         ]
       }
+    ],
+    "related": [
+      "meltdowns-and-neurodivergence",
+      "double-empathy-problem",
+      "five-senses-autism-adhd",
+      "anxiety-and-neurodivergence"
+    ],
+    "faq": [
+      {
+        "q": "Do autistic people feel empathy?",
+        "a": "Yes. The idea that autistic people lack empathy is a myth. Many autistic people feel others' emotions strongly. Difficulty can come from reading facial expressions or knowing how to respond, not from caring less."
+      },
+      {
+        "q": "What is alexithymia?",
+        "a": "Alexithymia means finding it hard to notice, name or describe your own feelings. It is more common in autistic people, though not universal. Body-based clues, such as a tight chest or hot face, can help a person work out what they feel."
+      },
+      {
+        "q": "Why does my ADHD child go from calm to furious so fast?",
+        "a": "Emotional dysregulation is common in ADHD. Feelings arrive quickly and strongly, and the brakes that slow a reaction work differently. It is not deliberate. Calm, predictable responses and time to cool down usually help more than punishment."
+      },
+      {
+        "q": "What is the double empathy problem?",
+        "a": "It is the idea that misunderstandings between autistic and non-autistic people go both ways. Each group can find the other hard to read. Research suggests autistic people often communicate well with each other."
+      }
     ]
   },
   {
@@ -1097,7 +1377,7 @@
     "group": "emotions",
     "label": "Guide for individuals and families",
     "title": "Meltdowns in autism, ADHD and neurodivergence",
-    "metaTitle": "Autism and ADHD meltdowns: causes, signs and what helps (free worksheets) | ND Resources",
+    "metaTitle": "Autism and ADHD meltdowns: causes and what helps | ND Resources",
     "description": "A plain-language UK guide to meltdowns in autism, ADHD and PDA: meltdown vs tantrum vs shutdown, common causes, early warning signs, what helps before, during and after, and free printable worksheets.",
     "lede": "A meltdown is not bad behaviour. It is what happens when someone is completely overwhelmed. This guide explains the causes, the early signs, and what helps, with free worksheets to print.",
     "checked": "29 November 2026",
@@ -1318,6 +1598,34 @@
           "emotions-face-feelings-fan-flash-cards"
         ]
       }
+    ],
+    "related": [
+      "emotions-autism-adhd",
+      "five-senses-autism-adhd",
+      "movement-and-body-senses",
+      "waiting-for-an-assessment"
+    ],
+    "faq": [
+      {
+        "q": "Is it a meltdown or a tantrum?",
+        "a": "A tantrum is usually aimed at getting something and often stops when the goal is met or nobody is watching. A meltdown is a loss of control when the brain is overwhelmed by stress, sensory input or emotion. It is not chosen, and it does not stop because a reward is offered. Many children have both at different times, so look at what came before."
+      },
+      {
+        "q": "What is the difference between a meltdown and a shutdown?",
+        "a": "Both come from overwhelm. A meltdown is outward: shouting, crying, running or lashing out. A shutdown is inward: going quiet, freezing, not answering or withdrawing. A shutdown can be missed because it looks calm, but the person still needs time, quiet and fewer demands."
+      },
+      {
+        "q": "Can adults have meltdowns?",
+        "a": "Yes. Autistic and ADHD adults can have meltdowns too, often after long periods of masking, sensory overload or exhaustion. They can be very embarrassing and frightening, and they are not a sign of bad character. The same ideas help: notice early signs, reduce demands and plan a way out."
+      },
+      {
+        "q": "How long does a meltdown last?",
+        "a": "It varies from a few minutes to much longer. Recovery often takes longer than the meltdown itself, sometimes the rest of the day. Keep things quiet, low-demand and kind afterwards, and talk about what happened only once everyone is calm."
+      },
+      {
+        "q": "When should I get help for meltdowns?",
+        "a": "Talk to your GP, health visitor, school SENCO or your child's care team if meltdowns are frequent, getting worse, involving injury, or stopping daily life such as school or sleep. Call 999 if anyone is in immediate danger."
+      }
     ]
   },
   {
@@ -1326,7 +1634,7 @@
     "group": "emotions",
     "label": "Guide for children, teens and families",
     "title": "The double empathy problem: understanding each other",
-    "metaTitle": "The double empathy problem explained for children, teens and parents | ND Resources",
+    "metaTitle": "The double empathy problem explained simply | ND Resources",
     "description": "A plain-language UK guide to the double empathy problem in autism and ADHD: a section in simple words for children and teens, and a section for parents on why your child may not seem to see other points of view, with practical tips.",
     "lede": "Misunderstandings between autistic and non-autistic people go both ways. A guide in simple words for children and teens, and for parents wondering why their child may not seem to see someone else’s point of view.",
     "checked": "29 November 2026",
@@ -1449,6 +1757,29 @@
         ],
         "note": "Visual schedules take the guesswork out of what happens next, for everyone."
       }
+    ],
+    "related": [
+      "emotions-autism-adhd",
+      "meltdowns-and-neurodivergence",
+      "five-senses-autism-adhd"
+    ],
+    "faq": [
+      {
+        "q": "Who came up with the double empathy problem?",
+        "a": "The idea was described by autistic researcher Dr Damian Milton in 2012. It says that communication problems between autistic and non-autistic people are shared, not a deficit in the autistic person alone."
+      },
+      {
+        "q": "Is there research behind it?",
+        "a": "Yes. Studies have found that autistic people often share information and build rapport well with other autistic people, while mixed pairs find it harder. The research is still growing, and the guide's Sources section lists key papers."
+      },
+      {
+        "q": "How can I explain it to my child?",
+        "a": "You could say that people with different kinds of brains can find each other confusing, like speaking slightly different languages. Nobody is wrong. Both sides can learn to explain more clearly and check what the other means."
+      },
+      {
+        "q": "How can schools use the double empathy idea?",
+        "a": "By teaching all pupils about different communication styles, not only asking autistic pupils to change. Clear, literal instructions, checking understanding and respecting different ways of socialising help everyone."
+      }
     ]
   },
   {
@@ -1457,7 +1788,7 @@
     "group": "everyday-life",
     "label": "Guide for individuals and families",
     "title": "Executive functioning in ADHD: children, teens and adults",
-    "metaTitle": "Executive functioning in ADHD: what it is and what helps (free worksheets) | ND Resources",
+    "metaTitle": "ADHD executive function: what helps (free worksheets) | ND Resources",
     "description": "A plain-language UK guide to executive functioning and ADHD in children, teenagers and adults: working memory, time blindness, getting started, organisation, practical strategies, school and work support, and free printable worksheets.",
     "lede": "Executive functions help us plan, start, remember and manage time. In ADHD they often work differently. This guide explains what that looks like at each age and what really helps, with free worksheets to print.",
     "checked": "29 November 2026",
@@ -1707,6 +2038,12 @@
         ],
         "note": "Block noise, and let the body move so the brain can focus."
       }
+    ],
+    "related": [
+      "inattentive-adhd",
+      "combined-adhd",
+      "adhd-and-sleep",
+      "meltdowns-and-neurodivergence"
     ]
   },
   {
@@ -1715,7 +2052,7 @@
     "group": "sensory",
     "label": "Guide for individuals and families",
     "title": "Balance, body awareness and body signals: the hidden senses in autism and ADHD",
-    "metaTitle": "Vestibular, proprioception and interoception in autism and ADHD | ND Resources",
+    "metaTitle": "Vestibular, proprioception and interoception in autism | ND Resources",
     "description": "A plain-language UK guide to the vestibular (balance and motion), proprioceptive (body position) and interoceptive (inside body signals) senses in autistic and ADHD children and adults: signs of avoiding and seeking, heavy work, toileting, safety and when to get help.",
     "lede": "Balance, body position and inside signals like hunger and needing the toilet are senses too. Many autistic and ADHD children and adults process them differently. This guide explains what that looks like and what helps.",
     "checked": "29 November 2026",
@@ -1953,6 +2290,11 @@
           "yoga-pretzels-cards"
         ]
       }
+    ],
+    "related": [
+      "five-senses-autism-adhd",
+      "meltdowns-and-neurodivergence",
+      "emotions-autism-adhd"
     ]
   },
   {
@@ -1961,7 +2303,7 @@
     "group": "sensory",
     "label": "Guide for individuals and families",
     "title": "Sound, sight, touch, smell and taste: sensory sensitivities in autism and ADHD",
-    "metaTitle": "Sound, light, touch, smell and food sensitivities in autism and ADHD | ND Resources",
+    "metaTitle": "Sensory sensitivities in autism and ADHD | ND Resources",
     "description": "A plain-language UK guide to auditory, visual, tactile, smell and taste sensitivities in autistic and ADHD children and adults: noise and hand dryers, bright lights, clothing and labels, smells, picky eating and food textures, sensory overload, what helps and when to get help.",
     "lede": "Hand dryers, flickering lights, scratchy labels, strong smells and slimy food can feel overwhelming for many autistic and ADHD children and adults. This guide explains why, what it looks like, and what helps.",
     "checked": "29 November 2026",
@@ -2193,6 +2535,11 @@
           "ark-textured-grabber-sensory-chew"
         ]
       }
+    ],
+    "related": [
+      "movement-and-body-senses",
+      "meltdowns-and-neurodivergence",
+      "adhd-and-sleep"
     ]
   },
   {
@@ -2201,7 +2548,7 @@
     "group": "adhd",
     "label": "Guide for individuals and families",
     "title": "Inattentive ADHD: a guide for children, teens and adults",
-    "metaTitle": "Inattentive ADHD (ADD) in children and adults: signs, girls and women, UK assessment | ND Resources",
+    "metaTitle": "Inattentive ADHD (ADD): signs in children and adults | ND Resources",
     "description": "A plain-language UK guide to inattentive ADHD (ADHD predominantly inattentive presentation, once called ADD) in children, teenagers and adults: the signs at each age, why it is missed in girls and women, daydreaming and laziness myths, overlap with autism, NHS and Right to Choose assessment, and support at school and work.",
     "lede": "Dreamy, forgetful, \"could try harder\"? Inattentive ADHD is the quiet type of ADHD, and it is often missed, especially in girls and women. This guide explains what it is, what it looks like at different ages and how to get help in the UK.",
     "checked": "29 November 2026",
@@ -2426,6 +2773,30 @@
           "galaxy-fidget-cube"
         ]
       }
+    ],
+    "related": [
+      "combined-adhd",
+      "hyperactive-impulsive-adhd",
+      "executive-functioning-adhd",
+      "waiting-for-an-assessment"
+    ],
+    "faq": [
+      {
+        "q": "Is inattentive ADHD the same as ADD?",
+        "a": "Yes. ADD is the older name. Today it is called ADHD, predominantly inattentive presentation. It means the main difficulties are with attention, organisation and finishing tasks, rather than hyperactivity."
+      },
+      {
+        "q": "Why is inattentive ADHD often missed in girls?",
+        "a": "Inattentive signs are quiet. A child who daydreams, loses things and struggles to start work does not disrupt the class, so it is easy to miss. Many girls also work very hard to hide their difficulties. Many are not diagnosed until their teens or adulthood, often after anxiety or burnout."
+      },
+      {
+        "q": "Can you have inattentive ADHD and autism?",
+        "a": "Yes. ADHD and autism often happen together. Since 2013 both can be diagnosed in the same person. If one is diagnosed, it is worth asking whether the other should be considered too."
+      },
+      {
+        "q": "How do I get an assessment for inattentive ADHD in the UK?",
+        "a": "For a child, talk to your GP or the school SENCO, who can refer to the local child and adolescent service or community paediatrics. Adults ask their GP for a referral to the adult ADHD service. In England you may be able to choose a provider under Right to Choose. Waiting lists are often long."
+      }
     ]
   },
   {
@@ -2434,7 +2805,7 @@
     "group": "adhd",
     "label": "Guide for individuals and families",
     "title": "Combined ADHD: a guide for children, teens and adults",
-    "metaTitle": "Combined presentation ADHD in children and adults: signs, daily life and support in the UK | ND Resources",
+    "metaTitle": "Combined type ADHD: signs and support in the UK | ND Resources",
     "description": "A plain-language UK guide to combined presentation ADHD (inattentive and hyperactive-impulsive) in children, teenagers and adults: the signs, tricky times of day, how it changes with age, sleep, big feelings, conditions that often come with ADHD, and support at home, school and work.",
     "lede": "Bouncing around and forgetting what you came in for? Combined ADHD means having both the inattentive and the hyperactive-impulsive sides of ADHD. It is the most common type. This guide explains what it looks like and what helps.",
     "checked": "29 November 2026",
@@ -2674,6 +3045,12 @@
           "myhalos-blackout-sleep-mask"
         ]
       }
+    ],
+    "related": [
+      "inattentive-adhd",
+      "hyperactive-impulsive-adhd",
+      "executive-functioning-adhd",
+      "waiting-for-an-assessment"
     ]
   },
   {
@@ -2682,7 +3059,7 @@
     "group": "adhd",
     "label": "Guide for individuals and families",
     "title": "Hyperactive-impulsive ADHD: a guide for children, teens and adults",
-    "metaTitle": "Hyperactive and impulsive ADHD in children and adults: signs, myths and support in the UK | ND Resources",
+    "metaTitle": "Hyperactive-impulsive ADHD: signs, myths and support | ND Resources",
     "description": "A plain-language UK guide to hyperactive-impulsive ADHD in children, teenagers and adults: the nine signs, how it changes with age, impulsivity and big emotions, myths about naughtiness and sugar, what helps at home, school and work, and assessment and treatment.",
     "lede": "Always on the go, blurting out answers, finding it hard to wait? This guide explains the hyperactive and impulsive side of ADHD, how it changes from childhood to adulthood, and what really helps.",
     "checked": "29 November 2026",
@@ -2911,6 +3288,12 @@
           "2-in-1-morning-bedtime-routine-chart"
         ]
       }
+    ],
+    "related": [
+      "combined-adhd",
+      "inattentive-adhd",
+      "executive-functioning-adhd",
+      "meltdowns-and-neurodivergence"
     ]
   },
   {
@@ -2919,7 +3302,7 @@
     "group": "adhd",
     "label": "Guide for individuals and families",
     "title": "ADHD and sleep: a guide for children, teens and adults",
-    "metaTitle": "ADHD and sleep problems in children and adults: causes, routines and medication (UK) | ND Resources",
+    "metaTitle": "ADHD and sleep problems in children and adults | ND Resources",
     "description": "A plain-language UK guide to ADHD and sleep: why ADHD makes sleep hard (late body clock, racing mind, restlessness, medicine timing), other causes to check for, what helps children and adults, CBT-I, and medication options including melatonin.",
     "lede": "Tired but wide awake? Sleep problems are very common with ADHD. This guide explains why the ADHD brain struggles to switch off, what else to check for, and what helps, from routines and morning light to medication.",
     "checked": "29 November 2026",
@@ -3113,6 +3496,30 @@
           "silentnight-kids-weighted-blanket-3kg",
           "sleepymoon-weighted-shoulder-wrap-1-35kg"
         ]
+      }
+    ],
+    "related": [
+      "five-senses-autism-adhd",
+      "executive-functioning-adhd",
+      "inattentive-adhd",
+      "combined-adhd"
+    ],
+    "faq": [
+      {
+        "q": "Why can't people with ADHD switch off at night?",
+        "a": "Many people with ADHD have a later body clock, so they feel sleepy later. A busy mind, sensitivity to noise or light, and late-evening focus on screens or interests can add to it. ADHD medication can also affect sleep."
+      },
+      {
+        "q": "Is melatonin safe for children with ADHD in the UK?",
+        "a": "In the UK melatonin for children is prescription-only and is usually started by a specialist when good sleep habits have not been enough. Do not give melatonin bought abroad or online without speaking to your child's doctor or pharmacist."
+      },
+      {
+        "q": "Can ADHD medication cause sleep problems?",
+        "a": "Stimulant medication can make it harder to fall asleep, especially if it is taken late in the day. Never change the dose or timing yourself. Talk to the prescriber, who may adjust the timing, the dose or the type of medicine."
+      },
+      {
+        "q": "What helps adults with ADHD sleep better?",
+        "a": "A regular wake-up time, morning daylight, a wind-down routine, keeping the bedroom cool and dark, and parking worries on paper before bed. If sleep problems continue, ask your GP about other causes such as restless legs or sleep apnoea."
       }
     ]
   }
