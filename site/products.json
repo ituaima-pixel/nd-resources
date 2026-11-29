@@ -9665,5 +9665,173 @@
     "coverUrls": [
       "https://images.thenile.io/r1000/9780978590918.jpg"
     ]
+  },
+  {
+    "id": "baxter-turns-down-his-buzz",
+    "kind": "book",
+    "title": "Baxter Turns Down His Buzz",
+    "subtitle": "A Story for Little Kids About ADHD",
+    "author": "James M. Foley",
+    "publisher": "Magination Press",
+    "edition": "2016",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Hyperactive ADHD: books for children",
+    "bestFor": "Children aged 4 to 8",
+    "tags": [
+      "ADHD",
+      "hyperactivity"
+    ],
+    "coverColor": "ochre",
+    "summary": "Picture book about a lively young rabbit who learns ways to turn down his buzz so he can join in a race. With a note for parents.",
+    "isbn": "9781433822681",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1433822687?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781433822681.jpg"
+    ]
+  },
+  {
+    "id": "mrs-gorski-i-think-i-have-the-wiggle-fidgets",
+    "kind": "book",
+    "title": "Mrs. Gorski, I Think I Have the Wiggle Fidgets",
+    "subtitle": "",
+    "author": "Barbara Esham",
+    "publisher": "Sourcebooks",
+    "edition": "2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Hyperactive ADHD: books for children",
+    "bestFor": "Children aged 5 to 9",
+    "tags": [
+      "ADHD",
+      "hyperactivity"
+    ],
+    "coverColor": "mustard",
+    "summary": "Funny story about David, who cannot stop wiggling in class, and the clever idea he and his teacher come up with.",
+    "isbn": "9781492669975",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1492669970?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781492669975.jpg"
+    ]
+  },
+  {
+    "id": "parenting-children-with-adhd",
+    "kind": "book",
+    "title": "Parenting Children with ADHD",
+    "subtitle": "10 Lessons That Medicine Cannot Teach (2nd ed.)",
+    "author": "Vincent J. Monastra",
+    "publisher": "American Psychological Association",
+    "edition": "2014",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Hyperactive ADHD: guides for parents",
+    "bestFor": "Parents and carers of children with ADHD",
+    "tags": [
+      "ADHD",
+      "hyperactivity"
+    ],
+    "coverColor": "teal",
+    "summary": "Practical lessons for parents on routines, rewards, diet, sleep, school and staying calm with a child who has ADHD.",
+    "isbn": "9781433815713",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1433815710?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781433815713.jpg"
+    ]
+  },
+  {
+    "id": "driven-to-distraction",
+    "kind": "book",
+    "title": "Driven to Distraction",
+    "subtitle": "Recognizing and Coping with Attention Deficit Disorder (revised edition)",
+    "author": "Edward M. Hallowell, John J. Ratey",
+    "publisher": "Anchor",
+    "edition": "2011",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults",
+      "parents"
+    ],
+    "topic": "Hyperactive ADHD: adults",
+    "bestFor": "Adults with ADHD and families",
+    "tags": [
+      "ADHD",
+      "hyperactivity"
+    ],
+    "coverColor": "brown",
+    "summary": "Classic, warm book by two doctors with ADHD on recognising it in children and adults and living well with it.",
+    "isbn": "9780307743152",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0307743152?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780307743152.jpg"
+    ]
+  },
+  {
+    "id": "faster-than-normal",
+    "kind": "book",
+    "title": "Faster Than Normal",
+    "subtitle": "Turbocharge Your Focus, Productivity, and Success with the Secrets of the ADHD Brain",
+    "author": "Peter Shankman",
+    "publisher": "TarcherPerigee",
+    "edition": "2017",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Hyperactive ADHD: adults",
+    "bestFor": "Adults with ADHD, especially at work",
+    "tags": [
+      "ADHD",
+      "hyperactivity"
+    ],
+    "coverColor": "ochre",
+    "summary": "Upbeat book by an entrepreneur with ADHD on using exercise, routines and energy to work with a fast brain.",
+    "isbn": "9780143131229",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0143131222?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780143131229.jpg"
+    ]
   }
 ]

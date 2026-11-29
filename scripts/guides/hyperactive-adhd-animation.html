@@ -1,0 +1,62 @@
+<figure class="illus turn-anim"><style>
+.turn-anim{position:relative}
+.turn-anim .hm-toggle{position:absolute;opacity:0;width:1px;height:1px}
+.turn-anim .hm-btn{display:inline-flex;align-items:center;gap:.4rem;margin:.5rem 0 .25rem;padding:.45rem .9rem;border:1px solid var(--line,#c9d6d4);border-radius:999px;background:var(--card,#fffefa);cursor:pointer;font:inherit;font-size:.95rem}
+.turn-anim .hm-toggle:focus-visible+.hm-btn{outline:3px solid #9a6d22;outline-offset:2px}
+.turn-anim .hm-stop,.turn-anim .hm-toggle:checked+.hm-btn .hm-play{display:none}
+.turn-anim .hm-toggle:checked+.hm-btn .hm-stop{display:inline}
+.turn-anim svg{display:block;width:100%;max-width:480px;height:auto}
+.turn-anim .hm-caps{display:grid;max-width:480px;margin-top:.4rem}
+.turn-anim .hm-caps p{grid-area:1/1;margin:0;padding:.55rem .8rem;background:var(--card,#fffefa);border:1px solid var(--line,#c9d6d4);border-radius:10px;font-size:1rem;line-height:1.45;color:var(--ink,#1f2b33)}
+.turn-anim .cap1,.turn-anim .cap2,.turn-anim .cap3,.turn-anim .burst,.turn-anim .arm-up,.turn-anim .ball,.turn-anim .say2,.turn-anim .star{opacity:0}
+.turn-anim .level{transform-box:fill-box;transform-origin:center bottom;transform:scaleY(.3);fill:#2c6a66}
+.turn-anim .hm-toggle:checked~.hm-caps .cap0{animation:hm-off 15s linear both}
+.turn-anim .hm-toggle:checked~.hm-caps .cap1{animation:hm-c1 15s linear both}
+.turn-anim .hm-toggle:checked~.hm-caps .cap2{animation:hm-c2 15s linear both}
+.turn-anim .hm-toggle:checked~.hm-caps .cap3{animation:hm-c3 15s linear both}
+.turn-anim .hm-toggle:checked~svg .level{animation:hm-level 15s ease-in-out both}
+.turn-anim .hm-toggle:checked~svg .burst{animation:hm-burst 15s ease-in-out both}
+.turn-anim .hm-toggle:checked~svg .ball{animation:hm-ball 15s ease-in-out both}
+.turn-anim .hm-toggle:checked~svg .arm-down{animation:hm-down 15s ease-in-out both}
+.turn-anim .hm-toggle:checked~svg .arm-up{animation:hm-up 15s ease-in-out both}
+.turn-anim .hm-toggle:checked~svg .say1{animation:hm-say1 15s ease-in-out both}
+.turn-anim .hm-toggle:checked~svg .say2{animation:hm-say2 15s ease-in-out both}
+.turn-anim .hm-toggle:checked~svg .star{animation:hm-star 15s ease-in-out both}
+@keyframes hm-off{0%,100%{opacity:0}}
+@keyframes hm-c1{0%{opacity:0}3%,30%{opacity:1}33%,100%{opacity:0}}
+@keyframes hm-c2{0%,35%{opacity:0}38%,62%{opacity:1}65%,100%{opacity:0}}
+@keyframes hm-c3{0%,67%{opacity:0}70%,100%{opacity:1}}
+@keyframes hm-level{0%{transform:scaleY(.3);fill:#2c6a66}26%,38%{transform:scaleY(1);fill:#b5523b}58%,100%{transform:scaleY(.45);fill:#2c6a66}}
+@keyframes hm-burst{0%,10%{opacity:0}16%,34%{opacity:1}40%,100%{opacity:0}}
+@keyframes hm-ball{0%,37%{opacity:0}42%,100%{opacity:1}}
+@keyframes hm-down{0%,44%{opacity:1}48%,100%{opacity:0}}
+@keyframes hm-up{0%,44%{opacity:0}48%,100%{opacity:1}}
+@keyframes hm-say1{0%,64%{opacity:1}67%,100%{opacity:0}}
+@keyframes hm-say2{0%,67%{opacity:0}70%,100%{opacity:1}}
+@keyframes hm-star{0%,72%{opacity:0}78%,100%{opacity:1}}
+</style>
+<input type="checkbox" id="hm-play" class="hm-toggle"><label for="hm-play" class="hm-btn"><span class="hm-play">▶ Play the animation (15 seconds, no sound)</span><span class="hm-stop">■ Stop the animation</span></label>
+<svg viewBox="0 0 400 216" role="img" aria-labelledby="hm-t hm-d"><title id="hm-t">Waiting for a turn</title><desc id="hm-d">The teacher asks who can tell me the answer. A child knows it, and an energy meter beside them shoots up into the red as the answer bursts to come out. The child squeezes a ball in one hand and puts the other hand up. The meter comes back down. The teacher says yes, your turn, and a star appears for great waiting.</desc>
+<rect width="400" height="216" rx="16" fill="#f3e6c9"/>
+<path d="M0 196h400v4q0 16-16 16H16q-16 0-16-16z" fill="#eae8df"/>
+<path d="M14 16h158q8 0 8 8v40q0 8-8 8h-118l-16 14v-14h-24q-8 0-8-8v-40q0-8 8-8z" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/>
+<g font-family="Verdana, sans-serif" font-size="12" fill="#1f2b33"><text x="24" y="35" font-weight="bold">Teacher:</text>
+<g class="say1"><text x="24" y="56">Who knows the answer?</text></g><g class="say2"><text x="24" y="56">Yes? Your turn!</text></g></g>
+<rect x="328" y="30" width="56" height="160" rx="10" fill="#fffefa"/>
+<text x="356" y="48" text-anchor="middle" font-family="Verdana, sans-serif" font-size="11" fill="#1f2b33">Energy</text>
+<rect x="346" y="58" width="20" height="120" rx="8" fill="#e6ece9"/>
+<rect class="level" x="346" y="58" width="20" height="120" rx="8"/>
+<g class="burst"><path d="M250 92l8-14 4 14 14-6-8 13 14 5-15 4 6 13-13-7-6 13-3-14-13 3 9-11-10-9 14 0z" fill="#e3b04b" stroke="#b5523b" stroke-width="2"/><text x="258" y="108" text-anchor="middle" font-family="Verdana, sans-serif" font-size="16" font-weight="bold" fill="#b5523b">!</text></g>
+<path d="M160 196v-30q0-22 40-22t40 22v30z" fill="#c7923a"/>
+<circle cx="200" cy="122" r="26" fill="#c7923a"/>
+<g fill="#fffefa"><circle cx="191" cy="117" r="4"/><circle cx="209" cy="117" r="4"/></g><g fill="#1f2b33"><circle cx="191" cy="117" r="2"/><circle cx="209" cy="117" r="2"/></g>
+<path d="M192 130q8 6 16 0" stroke="#fffefa" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<g class="arm-down"><path d="M236 160q16 8 14 26" stroke="#c7923a" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+<g class="arm-up"><path d="M232 152q20-20 22-56" stroke="#c7923a" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="254" cy="92" r="8" fill="#c7923a"/></g>
+<path d="M164 160q-16 8-14 26" stroke="#c7923a" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g class="ball"><circle cx="152" cy="168" r="10" fill="#2c6a66"/></g>
+<rect x="110" y="178" width="180" height="12" rx="3" fill="#6b4a36"/><path d="M122 190v20M278 190v20" stroke="#6b4a36" stroke-width="6" stroke-linecap="round"/>
+<g class="star"><path d="M60 110l8 16 18 2-13 12 4 18-17-9-17 9 4-18-13-12 18-2z" fill="#e3b04b" stroke="#1f2b33" stroke-width="1.5"/></g>
+</svg>
+<div class="hm-caps" aria-hidden="true"><p class="cap0">A child in class, ready for the teacher's question.</p><p class="cap1">They know the answer! The energy shoots up and it wants to burst out right now.</p><p class="cap2">A squeeze of a ball and a hand in the air help them hold on for a moment.</p><p class="cap3">They get their turn, and the teacher notices the great waiting.</p></div>
+<figcaption>Press play to watch a child's energy rise when they know the answer, then come back down as they squeeze a ball and put their hand up to wait for their turn. There is no sound and nothing flashes.</figcaption></figure>
