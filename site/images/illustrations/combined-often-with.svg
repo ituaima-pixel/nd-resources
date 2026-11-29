@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Conditions that often come with ADHD</title><desc id="d">ADHD in a circle in the middle, joined by lines to six other circles: sleep problems, anxiety and low mood, dyslexia and learning differences, coordination difficulties (DCD), autism, and tics.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<g font-family="Verdana, sans-serif" font-size="10" fill="#1f2b33" text-anchor="middle">
+<g stroke="#9fc3c0" stroke-width="3"><path d="M200 120L80 50M200 120L320 50M200 120L60 132M200 120L340 132M200 120L110 202M200 120L290 202"/></g>
+<circle cx="200" cy="120" r="40" fill="#c7923a"/><text x="200" y="125" font-size="14" font-weight="bold" fill="#fffefa">ADHD</text>
+<g fill="#fffefa" stroke="#2c6a66" stroke-width="2"><rect x="22" y="28" width="116" height="44" rx="22"/><rect x="262" y="28" width="116" height="44" rx="22"/><rect x="8" y="110" width="104" height="44" rx="22"/><rect x="288" y="110" width="104" height="44" rx="22"/><rect x="52" y="180" width="116" height="44" rx="22"/><rect x="232" y="180" width="116" height="44" rx="22"/></g>
+<text x="80" y="54">sleep problems</text>
+<text x="320" y="47">anxiety and</text><text x="320" y="61">low mood</text>
+<text x="60" y="129">dyslexia and</text><text x="60" y="143">learning</text>
+<text x="340" y="129">coordination</text><text x="340" y="143">(DCD)</text>
+<text x="110" y="206">autism</text>
+<text x="290" y="206">tics</text>
+</g></svg>
