@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Food chaining: small steps from a safe food</title><desc id="d">Four plates in a row joined by arrows: chips, then potato wedges, then roast potatoes, then mashed potato. Each step changes only one thing, such as shape or texture.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<text x="200" y="32" text-anchor="middle" font-family="Lexend, Verdana, sans-serif" font-size="15" fill="#1f2b33">Food chaining: one small change at a time</text>
+<g fill="#fffefa" stroke="#6b4a36" stroke-width="2"><circle cx="58" cy="110" r="38"/><circle cx="154" cy="110" r="38"/><circle cx="250" cy="110" r="38"/><circle cx="346" cy="110" r="38"/></g>
+<g fill="#e0a73c" stroke="#9a6d22" stroke-width="1.5"><rect x="40" y="98" width="38" height="7" rx="3" transform="rotate(-20 58 102)"/><rect x="38" y="110" width="40" height="7" rx="3" transform="rotate(10 58 114)"/><rect x="44" y="120" width="34" height="7" rx="3"/>
+<path d="M134 118l14-26 6 30z"/><path d="M152 122l14-28 8 28z"/><path d="M140 104l22-8-4 14z"/>
+<ellipse cx="238" cy="104" rx="14" ry="10"/><ellipse cx="262" cy="110" rx="13" ry="10"/><ellipse cx="246" cy="122" rx="12" ry="9"/></g>
+<path d="M322 120q24-24 48 0q-24 10-48 0z" fill="#f6e7b8" stroke="#9a6d22" stroke-width="1.5"/>
+<g fill="none" stroke="#2c6a66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M98 110h16M108 104l6 6-6 6"/><path d="M194 110h16M204 104l6 6-6 6"/><path d="M290 110h16M300 104l6 6-6 6"/></g>
+<g font-family="Lexend, Verdana, sans-serif" font-size="12.5" fill="#1f2b33" text-anchor="middle"><text x="58" y="170">Chips</text><text x="154" y="170">Wedges</text><text x="250" y="170">Roast potato</text><text x="346" y="170">Mash</text></g>
+<g font-family="Verdana, sans-serif" font-size="10" fill="#6b4a36" text-anchor="middle"><text x="58" y="186">safe food</text><text x="154" y="186">new shape</text><text x="250" y="186">softer inside</text><text x="346" y="186">new texture</text></g>
+<text x="200" y="220" text-anchor="middle" font-family="Verdana, sans-serif" font-size="11" fill="#1f2b33">Go at the person's pace. Looking and touching count as progress.</text>
+</svg>

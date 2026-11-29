@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">A sensory kit for going out</title><desc id="d">An open bag with five items around it, each labelled: ear defenders or ear plugs, sunglasses or a cap, a fidget, a safe snack, and a soft hoodie or favourite scarf.</desc>
+<rect width="400" height="240" rx="16" fill="#dcebe9"/>
+<text x="200" y="32" text-anchor="middle" font-family="Lexend, Verdana, sans-serif" font-size="15" fill="#1f2b33">A sensory kit for going out</text>
+<path d="M150 120h100l-10 92h-80z" fill="#e0a73c" stroke="#6b4a36" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M172 120v-16a28 28 0 0 1 56 0v16" fill="none" stroke="#6b4a36" stroke-width="5"/>
+<g fill="none" stroke="#2c6a66" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 84v-8a22 22 0 0 1 44 0v8"/><rect x="40" y="80" width="14" height="22" rx="6" fill="#2c6a66"/><rect x="86" y="80" width="14" height="22" rx="6" fill="#2c6a66"/>
+<circle cx="300" cy="80" r="12"/><circle cx="336" cy="80" r="12"/><path d="M312 80h12M288 76l-10-6M348 76l10-6"/>
+<path d="M50 172c0-12 12-18 20-12s4 20-6 20-14-16 0-22 24 4 20 16"/>
+<path d="M310 160h40l-4 36h-32z"/><path d="M316 172h28"/>
+<path d="M300 66" /></g>
+<path d="M170 176" />
+<g font-family="Verdana, sans-serif" font-size="11" fill="#1f2b33" text-anchor="middle"><text x="70" y="124">ear defenders</text><text x="70" y="138">or ear plugs</text><text x="318" y="110">sunglasses</text><text x="318" y="124">or a cap</text><text x="70" y="206">a fidget</text><text x="330" y="214">a safe snack</text></g>
+<g fill="#fffefa" stroke="#6b4a36" stroke-width="2"><path d="M182 148q18-10 36 0v40h-36z"/></g>
+<text x="200" y="230" text-anchor="middle" font-family="Verdana, sans-serif" font-size="11" fill="#1f2b33">plus a soft layer or a familiar smell, like a favourite scarf</text>
+</svg>

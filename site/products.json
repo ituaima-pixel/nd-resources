@@ -8770,5 +8770,629 @@
     "coverUrls": [
       "https://images.thenile.io/r1000/9781855034716.jpg"
     ]
+  },
+  {
+    "id": "flare-audio-calmer",
+    "kind": "product",
+    "title": "Flare Audio Calmer (soften harsh sounds)",
+    "subtitle": "Flare Audio",
+    "brand": "Flare Audio",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Sound",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "sound"
+    ],
+    "coverColor": "teal",
+    "tile": "earplugs",
+    "summary": "A small UK-made ear insert that softens harsh, high sounds without blocking them, so you can still hear people talk. Some people find everyday noise less tiring with them.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09JWVGP5G?tag=ndresources-21"
+      }
+    ],
+    "note": "Calmer does not reduce volume much, so it is not hearing protection for very loud places."
+  },
+  {
+    "id": "rivbos-kids-polarised-sunglasses-with-strap",
+    "kind": "product",
+    "title": "RIVBOS Kids Polarised Sunglasses with strap",
+    "subtitle": "RIVBOS",
+    "brand": "RIVBOS",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Sight",
+    "bestFor": "Children",
+    "tags": [
+      "sight"
+    ],
+    "coverColor": "teal",
+    "tile": "sunglasses",
+    "summary": "Bendy, polarised sunglasses with a soft strap so they stay on. Cut glare from bright skies, wet roads and shop lights.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09SG7SZY1?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "bloomoak-rose-tinted-light-sensitivity-glasses",
+    "kind": "product",
+    "title": "Bloomoak Rose-Tinted Light Sensitivity Glasses",
+    "subtitle": "Bloomoak",
+    "brand": "Bloomoak",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Sight",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "sight"
+    ],
+    "coverColor": "teal",
+    "tile": "glasses",
+    "summary": "Rose-tinted (FL-41 style) glasses that some people with light sensitivity find make fluorescent and LED lighting easier indoors.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0FB8X2L9Z?tag=ndresources-21"
+      }
+    ],
+    "note": "Research on tinted lenses is limited and mostly about migraine. If light sensitivity is new or severe, see an optician or GP."
+  },
+  {
+    "id": "cnsj-magnetic-fluorescent-light-covers-4-pack",
+    "kind": "product",
+    "title": "Magnetic Fluorescent Light Covers (4 pack, 60 x 60 cm)",
+    "subtitle": "CNSJ",
+    "brand": "CNSJ",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Sight",
+    "bestFor": "Schools, offices and clinics",
+    "tags": [
+      "sight"
+    ],
+    "coverColor": "teal",
+    "tile": "lightcover",
+    "summary": "Fabric covers that stick to 60 x 60 cm ceiling light panels with magnets to soften harsh glare in classrooms, offices and therapy rooms.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0FFG993MP?tag=ndresources-21"
+      }
+    ],
+    "note": "Ask the school, employer or building manager before fitting, and keep covers away from hot bulbs."
+  },
+  {
+    "id": "auxmir-dimmable-touch-bedside-lamp",
+    "kind": "product",
+    "title": "Auxmir Dimmable Touch Bedside Lamp",
+    "subtitle": "Auxmir",
+    "brand": "Auxmir",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Sight",
+    "bestFor": "Children and adults",
+    "tags": [
+      "sight"
+    ],
+    "coverColor": "teal",
+    "tile": "lamp",
+    "summary": "A small rechargeable lamp with five brightness levels and warm and coloured light. Softer than a bright ceiling light for bedrooms and calm corners.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B083DC9J5M?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "lava-lite-original-lava-lamp",
+    "kind": "product",
+    "title": "Lava Lite Original Lava Lamp (14.5 inch)",
+    "subtitle": "Lava Lite",
+    "brand": "Lava Lite",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Sight",
+    "bestFor": "Older children and adults",
+    "tags": [
+      "sight"
+    ],
+    "coverColor": "teal",
+    "tile": "lavalamp",
+    "summary": "Slow, gentle moving light that many people find calming to watch in a dim room.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B000Y9PMO6?tag=ndresources-21"
+      }
+    ],
+    "note": "Gets hot when on: keep out of reach of young children and never move it while warm."
+  },
+  {
+    "id": "smartknitkids-seamless-socks-3-pack",
+    "kind": "product",
+    "title": "SmartKnitKIDS Seamless Sensitivity Socks (3 pack)",
+    "subtitle": "SmartKnitKIDS",
+    "brand": "SmartKnitKIDS",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Touch",
+    "bestFor": "Children",
+    "tags": [
+      "touch"
+    ],
+    "coverColor": "teal",
+    "tile": "socks",
+    "summary": "Seamless socks made for children who can't stand toe seams or bunched fabric. A favourite with occupational therapists.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B097PL5PTW?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "tangle-teezer-original-mini-kids",
+    "kind": "product",
+    "title": "Tangle Teezer Original Mini Detangling Brush",
+    "subtitle": "Tangle Teezer",
+    "brand": "Tangle Teezer",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Touch",
+    "bestFor": "Children",
+    "tags": [
+      "touch"
+    ],
+    "coverColor": "teal",
+    "tile": "brush",
+    "summary": "A small brush with flexible teeth that glides through tangles with less pulling, which can make hair brushing much easier.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B07VB9J4HS?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "kinetic-sand-original-906g",
+    "kind": "product",
+    "title": "Kinetic Sand Original (906 g)",
+    "subtitle": "Kinetic Sand",
+    "brand": "Kinetic Sand",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Touch",
+    "bestFor": "Children aged 3+",
+    "tags": [
+      "touch"
+    ],
+    "coverColor": "teal",
+    "tile": "sandtray",
+    "summary": "Squishy sand that holds its shape and does not stick to hands much. A gentle first step into messy play.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B07VLBWKWQ?tag=ndresources-21"
+      }
+    ],
+    "note": "Supervise young children and keep away from mouths."
+  },
+  {
+    "id": "learning-resources-playfoam-starter-4-pack",
+    "kind": "product",
+    "title": "Learning Resources Playfoam Starter 4-Pack",
+    "subtitle": "Learning Resources",
+    "brand": "Learning Resources",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Touch",
+    "bestFor": "Children aged 3+",
+    "tags": [
+      "touch"
+    ],
+    "coverColor": "teal",
+    "tile": "putty",
+    "summary": "Soft, beady foam that never dries out and does not leave hands sticky. Good for children who find dough or paint too messy.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B00486Y5XA?tag=ndresources-21"
+      }
+    ],
+    "note": "Contains small beads: not for children who put things in their mouth."
+  },
+  {
+    "id": "childs-farm-baby-wash-fragrance-free",
+    "kind": "product",
+    "title": "Childs Farm Baby Wash, Fragrance Free (250 ml)",
+    "subtitle": "Childs Farm",
+    "brand": "Childs Farm",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Smell",
+    "bestFor": "Children and adults",
+    "tags": [
+      "smell"
+    ],
+    "coverColor": "teal",
+    "tile": "wash",
+    "summary": "A gentle wash with no added fragrance. Unscented toiletries can make bath time and bedtime easier for people sensitive to smell.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B071WJNHTC?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "ecover-zero-non-bio-laundry-liquid",
+    "kind": "product",
+    "title": "Ecover Zero Non-Bio Laundry Liquid (fragrance free)",
+    "subtitle": "Ecover",
+    "brand": "Ecover",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Smell",
+    "bestFor": "Families",
+    "tags": [
+      "smell"
+    ],
+    "coverColor": "teal",
+    "tile": "laundry",
+    "summary": "A fragrance-free laundry liquid. Clothes and bedding that smell of nothing much can be easier to wear and sleep in.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CP2V569Y?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "pandaear-divided-suction-plates-3-pack",
+    "kind": "product",
+    "title": "PandaEar Divided Silicone Suction Plates (3 pack)",
+    "subtitle": "PandaEar",
+    "brand": "PandaEar",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Taste and food",
+    "bestFor": "Young children",
+    "tags": [
+      "taste and food"
+    ],
+    "coverColor": "teal",
+    "tile": "plate",
+    "summary": "Plates with separate sections so foods don't touch, and a suction base so they stay put. Helpful for children who need foods kept apart.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09MZ25XXW?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "yumbox-original-bento-lunch-box",
+    "kind": "product",
+    "title": "Yumbox Original Bento Lunch Box (6 compartments)",
+    "subtitle": "Yumbox",
+    "brand": "Yumbox",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Taste and food",
+    "bestFor": "Children",
+    "tags": [
+      "taste and food"
+    ],
+    "coverColor": "teal",
+    "tile": "lunchbox",
+    "summary": "A leakproof lunch box with separate compartments, so safe foods stay apart and nothing goes soggy.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0H1K361NM?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "dr-barmans-superbrush-junior-2-pack",
+    "kind": "product",
+    "title": "Dr Barman's Superbrush Junior, 3-sided (2 pack, ages 6 to 12)",
+    "subtitle": "Dr Barman's",
+    "brand": "Dr Barman's",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Taste and food",
+    "bestFor": "Children aged 6 to 12",
+    "tags": [
+      "taste and food"
+    ],
+    "coverColor": "teal",
+    "tile": "toothbrush",
+    "summary": "A soft three-sided toothbrush that cleans the front, back and top of teeth at once, so brushing takes less time in the mouth.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0D62ZDW98?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "oranurse-unflavoured-toothpaste-1450ppm",
+    "kind": "product",
+    "title": "oraNurse Unflavoured Toothpaste (1450 ppm fluoride, 50 ml)",
+    "subtitle": "oraNurse",
+    "brand": "oraNurse",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Taste and food",
+    "bestFor": "Children aged 3+ and adults",
+    "tags": [
+      "taste and food"
+    ],
+    "coverColor": "teal",
+    "tile": "toothpaste",
+    "summary": "A toothpaste with no mint or fruit flavour and very little foam. Often recommended for people who gag on or refuse ordinary toothpaste.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0085AOSU0?tag=ndresources-21"
+      }
+    ],
+    "note": "Use a smear for under 3s and a pea-sized amount from age 3, as for any fluoride toothpaste. Ask your dentist if unsure."
+  },
+  {
+    "id": "why-does-izzy-cover-her-ears",
+    "kind": "book",
+    "title": "Why Does Izzy Cover Her Ears?",
+    "subtitle": "Dealing with Sensory Overload",
+    "author": "Jennifer Veenendall",
+    "publisher": "AAPC Publishing",
+    "edition": "2009",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Children aged 4 to 8",
+    "tags": [
+      "sensory"
+    ],
+    "coverColor": "teal",
+    "summary": "A picture book about a girl who finds noise, touch and busy places overwhelming, and the simple changes that help her at school.",
+    "isbn": "9781934575468",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1934575461?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781934575468.jpg"
+    ]
+  },
+  {
+    "id": "sensitive-sam",
+    "kind": "book",
+    "title": "Sensitive Sam",
+    "subtitle": "Sam's Sensory Adventure Has a Happy Ending!",
+    "author": "Marla Roth-Fisch",
+    "publisher": "Sensory World",
+    "edition": "2009",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Children aged 4 to 8",
+    "tags": [
+      "sensory"
+    ],
+    "coverColor": "teal",
+    "summary": "A rhyming picture book about a boy who finds haircuts, clothes and food hard, and what changes when his family understands why.",
+    "isbn": "9781932565867",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1932565868?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781932565867.jpg"
+    ]
+  },
+  {
+    "id": "food-refusal-and-avoidant-eating-in-children",
+    "kind": "book",
+    "title": "Food Refusal and Avoidant Eating in Children, including those with Autism Spectrum Conditions",
+    "subtitle": "A Practical Guide for Parents and Professionals",
+    "author": "Gillian Harris, Elizabeth Shea",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "Eating and food",
+    "bestFor": "Parents and professionals",
+    "tags": [
+      "sensory",
+      "eating",
+      "autism"
+    ],
+    "coverColor": "teal",
+    "summary": "A UK guide by a clinical psychologist and a speech and language therapist on sensory-based food refusal, why it happens and how to help step by step.",
+    "isbn": "9781785923180",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1785923188?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781785923180.jpg"
+    ]
+  },
+  {
+    "id": "helping-your-child-with-extreme-picky-eating",
+    "kind": "book",
+    "title": "Helping Your Child with Extreme Picky Eating",
+    "subtitle": "A Step-by-Step Guide for Overcoming Selective Eating, Food Aversion, and Feeding Disorders",
+    "author": "Katja Rowell, Jenny McGlothlin",
+    "publisher": "New Harbinger",
+    "edition": "2015",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Eating and food",
+    "bestFor": "Parents and carers",
+    "tags": [
+      "eating"
+    ],
+    "coverColor": "teal",
+    "summary": "A calm, no-pressure approach to very selective eating from a doctor and a feeding therapist, with practical steps for family meals.",
+    "isbn": "9781626251106",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/162625110X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781626251106.jpg"
+    ]
+  },
+  {
+    "id": "living-sensationally",
+    "kind": "book",
+    "title": "Living Sensationally",
+    "subtitle": "Understanding Your Senses",
+    "author": "Winnie Dunn",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2009",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults",
+      "parents"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Adults and parents",
+    "tags": [
+      "sensory",
+      "adults"
+    ],
+    "coverColor": "teal",
+    "summary": "An easy read by the occupational therapist behind the Sensory Profile, explaining sensory seeking, avoiding and sensitivity patterns in everyday adult life.",
+    "isbn": "9781843109150",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1843109158?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781843109150.jpg"
+    ]
+  },
+  {
+    "id": "sensory-life-on-the-spectrum",
+    "kind": "book",
+    "title": "Sensory: Life on the Spectrum",
+    "subtitle": "An Autistic Comics Anthology",
+    "author": "Bex Ollerton (editor)",
+    "publisher": "Andrews McMeel",
+    "edition": "2022",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "sensory",
+      "autism",
+      "adults"
+    ],
+    "coverColor": "teal",
+    "summary": "Short comics by autistic creators showing what sensory experiences feel like from the inside, the hard parts and the joyful ones.",
+    "isbn": "9781524874766",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1524874760?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781524874766.jpg"
+    ]
   }
 ]
