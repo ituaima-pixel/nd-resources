@@ -690,7 +690,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<div class="buy"><span class="price">' + esc(money(p)) + '</span>' +
           (p.checkoutUrl ? '<a class="btn" href="' + esc(p.checkoutUrl) + '" target="_blank" rel="noopener">Buy and download</a>' : '<button class="btn" id="buy-btn">Buy and download</button>') +
           '<p class="muted" style="font-size:.9rem">Instant download. The file is emailed to you after payment.</p><dl class="facts">' + facts + '</dl></div>') +
-        '<div class="prose"><p>' + esc(p.summary) + '</p>' + (p.note ? '<p class="notice">' + esc(p.note) + '</p>' : "") + (p.description || []).map(function (d) { return "<p>" + esc(d) + "</p>"; }).join("") + '</div>' +
+        '<div class="prose"><p>' + esc(p.summary) + '</p>' + (p.photoSimilar ? '<p class="muted" style="font-size:.9rem">The photo shows a similar product. Check the retailer listing for the exact item.</p>' : "") + (p.note ? '<p class="notice">' + esc(p.note) + '</p>' : "") + (p.description || []).map(function (d) { return "<p>" + esc(d) + "</p>"; }).join("") + '</div>' +
         (p.includes && p.includes.length ? '<div style="display:grid;gap:.75rem"><h2>What is inside</h2>' + list(p.includes) + '</div>' : "") +
         (p.goodFor && p.goodFor.length ? '<div style="display:grid;gap:.75rem"><h2>Useful for</h2>' + list(p.goodFor) + '</div>' : "") +
         '</div></div>';
