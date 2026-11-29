@@ -9833,5 +9833,101 @@
     "coverUrls": [
       "https://images.thenile.io/r1000/9780143131229.jpg"
     ]
+  },
+  {
+    "id": "adhd-what-every-parent-needs-to-know",
+    "kind": "book",
+    "title": "ADHD: What Every Parent Needs to Know",
+    "subtitle": "(3rd ed.)",
+    "author": "American Academy of Pediatrics (Mark L. Wolraich, Joseph F. Hagan Jr, eds)",
+    "publisher": "American Academy of Pediatrics",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Combined ADHD: guides for parents",
+    "bestFor": "Parents and carers",
+    "tags": [
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Clear, trusted guide from paediatricians on what ADHD is, assessment, treatment options and supporting your child at home and school.",
+    "isbn": "9781610022644",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1610022645?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781610022644.jpg"
+    ]
+  },
+  {
+    "id": "superparenting-for-add",
+    "kind": "book",
+    "title": "Superparenting for ADD",
+    "subtitle": "An Innovative Approach to Raising Your Distracted Child",
+    "author": "Edward M. Hallowell, Peter S. Jensen",
+    "publisher": "Ballantine Books",
+    "edition": "2008",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Combined ADHD: guides for parents",
+    "bestFor": "Parents and carers",
+    "tags": [
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Strengths-based parenting book that focuses on connection, play and finding what your child is good at.",
+    "isbn": "9780345497772",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0345497775?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780345497772.jpg"
+    ]
+  },
+  {
+    "id": "the-adhd-effect-on-marriage",
+    "kind": "book",
+    "title": "The ADHD Effect on Marriage",
+    "subtitle": "Understand and Rebuild Your Relationship in Six Steps",
+    "author": "Melissa Orlov",
+    "publisher": "Specialty Press",
+    "edition": "2010",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Combined ADHD: adults and relationships",
+    "bestFor": "Couples where one or both partners have ADHD",
+    "tags": [
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Practical book for couples on how ADHD affects relationships, and steps to rebuild understanding and share the load.",
+    "isbn": "9781886941977",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1886941971?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781886941977.jpg"
+    ]
   }
 ]

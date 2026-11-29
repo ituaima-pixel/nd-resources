@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">My brain's control panel</title><desc id="d">A control panel with two big dials. The first dial, labelled body speed, points to fast. The second dial, labelled attention spotlight, points to wandering. A smiling child stands beside the panel. A note says: you can learn to turn the dials, and grown-ups can help.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#1f2b33">
+<rect x="20" y="24" width="270" height="150" rx="14" fill="#fffefa" stroke="#1f2b33" stroke-width="2"/>
+<text x="155" y="46" text-anchor="middle" font-weight="bold">My brain's control panel</text>
+<path d="M44 132a46 46 0 0 1 92 0" fill="none" stroke="#e6ece9" stroke-width="14"/><path d="M44 132a46 46 0 0 1 23-40" fill="none" stroke="#2c6a66" stroke-width="14"/><path d="M113 92a46 46 0 0 1 23 40" fill="none" stroke="#b5523b" stroke-width="14"/>
+<path d="M90 132l30-26" stroke="#1f2b33" stroke-width="4" stroke-linecap="round"/><circle cx="90" cy="132" r="6" fill="#1f2b33"/>
+<text x="90" y="156" text-anchor="middle" font-weight="bold">Body speed</text><text x="44" y="150" text-anchor="middle" font-size="9">slow</text><text x="138" y="150" text-anchor="middle" font-size="9">fast</text>
+<circle cx="220" cy="112" r="34" fill="#dcebe9" stroke="#1f2b33" stroke-width="2"/>
+<path d="M220 112l-22-30a36 36 0 0 1 44 0z" fill="#e3b04b" opacity=".85"/>
+<circle cx="240" cy="96" r="5" fill="#c7923a"/><circle cx="204" cy="128" r="4" fill="#2c6a66"/><circle cx="232" cy="130" r="3" fill="#b5523b"/>
+<text x="220" y="164" text-anchor="middle" font-weight="bold">Attention spotlight</text>
+<circle cx="340" cy="78" r="22" fill="#c7923a"/><g fill="#fffefa"><circle cx="333" cy="74" r="3"/><circle cx="347" cy="74" r="3"/></g><path d="M332 86q8 6 16 0" stroke="#fffefa" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M312 174v-44q0-26 28-26t28 26v44z" fill="#c7923a"/><path d="M314 124l-20-8" stroke="#c7923a" stroke-width="9" stroke-linecap="round"/>
+<rect x="20" y="186" width="360" height="40" rx="10" fill="#fffefa"/>
+<text x="200" y="202" text-anchor="middle">You can learn to turn the dials,</text><text x="200" y="218" text-anchor="middle">and grown-ups can help.</text>
+</g></svg>
