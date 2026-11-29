@@ -65,6 +65,19 @@ I = {
  "bottle": '<rect x="78" y="74" width="44" height="72" rx="12"/><rect x="88" y="56" width="24" height="18" rx="4"/><path d="M78 92h14M78 108h14M78 124h14"/><path d="M104 96v-6M104 112v-6M104 128v-6"/>',
  "watch": '<rect x="78" y="80" width="44" height="44" rx="12"/><path d="M86 80l4-22h20l4 22M86 124l4 22h20l4-22"/><path d="M100 92v10l8 6"/><path d="M68 92v20M132 92v20"/>',
  "wristband": '<ellipse cx="100" cy="102" rx="38" ry="26"/><ellipse cx="100" cy="102" rx="26" ry="14"/><circle cx="100" cy="76" r="6" fill="currentColor"/>',
+ "sunglasses": '<path d="M52 92h96"/><path d="M58 92c0 18 6 26 18 26s18-8 18-26zM106 92c0 18 6 26 18 26s18-8 18-26z"/><path d="M94 96q6-4 12 0"/><path d="M60 118l-6 14M140 118l6 14"/>',
+ "glasses": '<circle cx="76" cy="104" r="20"/><circle cx="124" cy="104" r="20"/><path d="M96 102q4-4 8 0M56 100l-6-12M144 100l6-12"/>',
+ "lightcover": '<rect x="54" y="62" width="92" height="40" rx="4"/><path d="M62 102c10 14 66 14 76 0"/><path d="M78 118l-6 16M100 120v18M122 118l6 16" stroke-dasharray="3 6"/>',
+ "lamp": '<path d="M74 64h52l12 44H62z"/><path d="M100 108v26M80 140h40"/><path d="M84 86h32" stroke-dasharray="2 6"/>',
+ "lavalamp": '<path d="M86 58h28l14 60H72z"/><path d="M72 118l-6 26h68l-6-26"/><circle cx="96" cy="80" r="6"/><circle cx="106" cy="100" r="8"/>',
+ "brush": '<rect x="66" y="66" width="60" height="44" rx="22"/><path d="M76 78v20M88 78v20M100 78v20M112 78v20"/><path d="M114 108l26 30"/>',
+ "sandtray": '<path d="M56 108h88l-8 30H64z"/><path d="M66 108c6-18 20-28 34-28s28 10 34 28"/><path d="M118 70l14-12"/>',
+ "wash": '<rect x="74" y="78" width="52" height="66" rx="14"/><path d="M90 78V64h20v14M100 64v-8h18"/><path d="M86 108c8 8 20 8 28 0"/>',
+ "laundry": '<rect x="62" y="56" width="76" height="88" rx="10"/><circle cx="100" cy="106" r="24"/><path d="M84 110c10-8 22 8 32 0"/><path d="M72 70h12"/>',
+ "plate": '<circle cx="100" cy="102" r="44"/><path d="M100 58v44M100 102l38 22M100 102l-38 22"/>',
+ "lunchbox": '<rect x="56" y="70" width="88" height="66" rx="10"/><path d="M100 70v66M56 104h44M120 70v66"/>',
+ "toothbrush": '<path d="M60 136l58-58"/><rect x="110" y="56" width="20" height="34" rx="6" transform="rotate(45 120 73)"/><path d="M128 70l8-8M134 76l8-8M122 64l8-8"/>',
+ "toothpaste": '<path d="M60 118l60-40 16 24-60 40z"/><path d="M120 78l10-8 14 20-8 8"/><path d="M78 124l-8-12"/>'
 }
 
 def svg(icon, col):

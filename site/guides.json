@@ -1954,5 +1954,245 @@
         ]
       }
     ]
+  },
+  {
+    "id": "five-senses-autism-adhd",
+    "parent": "families",
+    "group": "sensory",
+    "label": "Guide for individuals and families",
+    "title": "Sound, sight, touch, smell and taste: sensory sensitivities in autism and ADHD",
+    "metaTitle": "Sound, light, touch, smell and food sensitivities in autism and ADHD | ND Resources",
+    "description": "A plain-language UK guide to auditory, visual, tactile, smell and taste sensitivities in autistic and ADHD children and adults: noise and hand dryers, bright lights, clothing and labels, smells, picky eating and food textures, sensory overload, what helps and when to get help.",
+    "lede": "Hand dryers, flickering lights, scratchy labels, strong smells and slimy food can feel overwhelming for many autistic and ADHD children and adults. This guide explains why, what it looks like, and what helps.",
+    "checked": "29 November 2026",
+    "checkedNote": "Based on published research and UK NHS, occupational therapy and Royal College of Psychiatrists guidance, summarised in plain language.",
+    "go": "Read the guide",
+    "summary": [
+      "The brain turns the volume of each sense up or down. In autism and ADHD that volume can be too loud (over-responsive) or too quiet (under-responsive), and most people have a mix.",
+      "Common triggers include loud or sudden noises, bright or flickering lights, clothing textures, strong smells and mixed or slimy food textures.",
+      "Small things add up through the day. Breaks, quiet spaces and simple supports such as ear defenders, sunglasses and soft clothes can stop overload.",
+      "Check hearing, eyesight and teeth first. Get help if eating is very limited, as this can be a sign of ARFID."
+    ],
+    "books": [],
+    "booksHeading": "Books that can help",
+    "booksIntro": "Books from the shop on sensory sensitivities and picky eating. Open a book to see details and buy it on Amazon UK.",
+    "carousel": true,
+    "bookGroups": [
+      {
+        "heading": "Books for children",
+        "note": "Picture books about sound sensitivity and sensory overload.",
+        "ids": [
+          "why-does-izzy-cover-her-ears",
+          "sensitive-sam"
+        ]
+      },
+      {
+        "heading": "For parents and carers",
+        "note": "Understanding sensory differences and supporting eating at home.",
+        "ids": [
+          "raising-a-sensory-smart-child",
+          "the-out-of-sync-child",
+          "helping-your-child-with-extreme-picky-eating",
+          "food-refusal-and-avoidant-eating-in-children"
+        ]
+      },
+      {
+        "heading": "For adults",
+        "note": "Understanding your own sensory world and looking after yourself.",
+        "ids": [
+          "too-loud-too-bright-too-fast-too-tight",
+          "living-sensationally",
+          "sensory-life-on-the-spectrum",
+          "looking-after-your-autistic-self"
+        ]
+      },
+      {
+        "heading": "For school and professionals",
+        "note": "Deeper reading for teachers, therapists and clinicians.",
+        "ids": [
+          "sensory-perceptual-issues-in-autism",
+          "sensory-and-motor-strategies"
+        ]
+      }
+    ],
+    "shopLink": {
+      "url": "/shop/sensory/",
+      "label": "See all sensory products"
+    },
+    "sections": [
+      {
+        "id": "what",
+        "heading": "Five senses, many differences",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/senses-five-overview.svg\" alt=\"Five circles with simple icons: an ear for sound with hand dryers and alarms, an eye for sight with flickering lights and clutter, a hand for touch with labels and seams, a nose for smell with perfume and cleaning products, and a mouth for taste with mixed or slimy textures\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>The five outside senses, and some of the everyday things that can feel too much.</figcaption></figure><p>Hearing, sight, touch, smell and taste bring in information from the world around us. The brain then turns the volume of each one up or down, so we notice what matters and ignore the rest.</p><p>For many autistic and ADHD people, that volume control works differently. A sound, light, texture, smell or taste can feel:</p><ul><li><strong>Too strong (over-responsive)</strong>: it feels loud, painful, disgusting or impossible to ignore, so the person avoids it, covers up, escapes or becomes distressed.</li><li><strong>Too weak (under-responsive)</strong>: it barely registers, so the person may not notice their name being called, mess on their face or a strong smell, or they seek out more of it, such as loud music, strong flavours or touching everything.</li></ul><p>Most people have a mix. Someone can be very sensitive to sound and also crave crunchy, strong-tasting food. The same person can also cope well one day and struggle the next, depending on how tired, anxious, hungry or overloaded they already are.</p><p>These are real differences in how the brain processes sensory information. They are not fussiness, naughtiness or a lack of effort.</p>"
+      },
+      {
+        "id": "sound",
+        "heading": "Sound (auditory)",
+        "html": "<p>Sound sensitivity is one of the most common sensory differences in autism, and many ADHD people describe it too.</p><h3>When sound feels too strong</h3><ul><li>Covering ears, crying, running away or getting angry at sudden or loud noises: hand dryers, fire alarms, sirens, balloons popping, blenders, vacuum cleaners, flushing toilets, dogs barking.</li><li>Finding busy places hard: supermarkets, school halls, canteens, parties, swimming pools and open-plan offices, where many sounds overlap and echo.</li><li>Being distracted or upset by quiet sounds others do not notice, such as a ticking clock, a humming fridge, a buzzing light or someone chewing.</li><li>Struggling to follow speech when there is background noise.</li><li>Avoiding places or events because of how they sound, or being exhausted afterwards.</li></ul><h3>When sound feels too weak (seeking it)</h3><ul><li>Not responding to their name or to instructions, even though hearing is fine.</li><li>Making a lot of noise, humming, singing or talking loudly.</li><li>Turning the TV or music up very loud, or liking noisy places.</li></ul><p class=\"notice\">Always check hearing first. If a child does not respond to sound, or has had lots of ear infections, ask your GP for a hearing test.</p>"
+      },
+      {
+        "id": "sight",
+        "heading": "Sight (visual)",
+        "html": "<h3>When sight feels too strong</h3><ul><li>Squinting, shading the eyes or getting headaches in bright sunlight, under fluorescent or flickering lights, or with screens.</li><li>Finding busy, cluttered or brightly coloured rooms overwhelming, including classroom walls covered in displays.</li><li>Being bothered by certain patterns, stripes or moving things, such as ceiling fans or crowds.</li><li>Losing focus because of things happening in the corner of the eye.</li><li>Avoiding eye contact, which can feel intense or even painful.</li></ul><h3>When sight feels too weak (seeking it)</h3><ul><li>Staring at lights, spinning objects, reflections or moving water.</li><li>Flicking fingers or objects in front of the eyes, or looking at things out of the corner of the eye.</li><li>Finding it hard to spot things in a busy picture or a messy drawer.</li></ul><p class=\"notice\">Check eyesight first. Ask an optician for a free NHS eye test for children under 16.</p>"
+      },
+      {
+        "id": "touch",
+        "heading": "Touch (tactile)",
+        "html": "<h3>When touch feels too strong</h3><ul><li>Clothes feel scratchy or painful: labels, seams in socks, tight waistbands, wool, stiff school uniform or new clothes.</li><li>Hating hair brushing, hair washing, haircuts, nail cutting or having teeth brushed.</li><li>Avoiding messy play: paint, glue, sand, mud or sticky hands. Wanting hands wiped straight away.</li><li>Pulling away from light or unexpected touch, such as a tap on the shoulder or being brushed past in a queue. Firm hugs may feel better than light ones.</li><li>Finding water on the skin hard, such as showers, rain or swimming.</li></ul><h3>When touch feels too weak (seeking it)</h3><ul><li>Touching everything and everyone, or rubbing textures against the skin.</li><li>Not noticing a runny nose, food on the face, cuts or bruises, or being cold.</li><li>Seeking rough play, tight squeezes or chewing clothes and objects.</li></ul><p>Touch differences often show up at dressing, bath time and bedtime, which can make those the hardest parts of the day.</p>"
+      },
+      {
+        "id": "smell",
+        "heading": "Smell (olfactory)",
+        "html": "<h3>When smell feels too strong</h3><ul><li>Gagging, feeling sick or leaving the room because of perfume, aftershave, air fresheners, cleaning products, bins, toilets or other people's food.</li><li>Refusing to go into certain shops, kitchens, canteens or bathrooms.</li><li>Noticing smells long before anyone else, and finding it hard to think about anything else.</li><li>Refusing foods because of how they smell, before even tasting them.</li></ul><h3>When smell feels too weak (seeking it)</h3><ul><li>Sniffing people, food or objects, sometimes in ways that seem unusual to others.</li><li>Not noticing strong or unpleasant smells, such as burning or something gone off.</li></ul>"
+      },
+      {
+        "id": "taste",
+        "heading": "Taste and food texture (gustatory)",
+        "html": "<p>Eating uses almost every sense at once: taste, smell, texture in the mouth, temperature, sound (crunch) and how the food looks. That is why sensory differences so often show up at mealtimes.</p><h3>When taste or texture feels too strong</h3><ul><li>Eating a small list of safe foods, often the same brand, colour or shape: plain, beige, crunchy or smooth foods are common favourites.</li><li>Gagging at certain textures: slimy, lumpy, mushy, stringy or bits in sauces.</li><li>Not coping with mixed textures, such as yoghurt with fruit pieces, stews, casseroles or soup with lumps.</li><li>Needing foods kept apart on the plate, or refusing a food that has touched another.</li><li>Being very sensitive to temperature, or to spicy, sour or bitter tastes.</li><li>Finding toothpaste flavour or tooth brushing very hard.</li></ul><h3>When taste feels too weak (seeking it)</h3><ul><li>Loving very strong flavours: spicy, sour, salty or very crunchy food.</li><li>Overfilling the mouth, or not noticing food left around the mouth.</li><li>Chewing or mouthing non-food items, such as sleeves, pencils or toys.</li></ul><p class=\"notice\">If eating is very limited, see the section on when to get help below. A small number of children and adults have ARFID (avoidant restrictive food intake disorder), which needs professional support.</p>"
+      },
+      {
+        "id": "kids",
+        "heading": "For children and teens: your senses and you",
+        "html": "<div class=\"kid-zone\"><p class=\"kid-intro\">This part is for you. You can read it on your own, or with a grown-up.</p><h3>Your brain has a volume control</h3><p>Your ears, eyes, skin, nose and mouth send messages to your brain all day. Your brain decides how loud each message should be.</p><p>For some people, some messages come through really loud. A hand dryer can feel like a jet plane. A label in your T-shirt can feel like a prickle that never stops. A smell can make you feel sick. For other people, some messages are very quiet, so they want more: louder music, crunchier food, more spinning.</p><p>Lots of people have both. None of this is wrong or naughty. Your brain just does senses in its own way.</p><h3>Things you can try</h3><ul><li><strong>Know your senses.</strong> Make a list of things that feel too much, and things that feel good. Share it with a grown-up you trust.</li><li><strong>Pack a kit.</strong> Ear defenders, sunglasses or a cap, a fidget, a snack you like and a soft hoodie can help when you go out.</li><li><strong>Have a signal.</strong> Agree a word, a card or a thumbs-down with your teacher or family that means \"I need a break\".</li><li><strong>Find a calm spot.</strong> A quiet corner, a den or your bedroom can help your senses turn the volume down.</li><li><strong>Try new foods your way.</strong> You can look, touch, smell or lick a new food without having to eat it. Small steps count.</li></ul></div><figure class=\"illus\"><img src=\"/images/illustrations/senses-going-out-kit.svg\" alt=\"An open bag with five items around it, each labelled: ear defenders or ear plugs, sunglasses or a cap, a fidget, a safe snack, and a soft hoodie or favourite scarf\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>A small kit can make busy places easier. Let the child choose what goes in it.</figcaption></figure>"
+      },
+      {
+        "id": "overload",
+        "heading": "When it all adds up: sensory overload",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/senses-overload-cup.svg\" alt=\"A glass filling with layers labelled itchy jumper, bright lights, noisy lunch hall and strong smell. One last drop, a hand dryer, makes it overflow into a meltdown or shutdown. A tap at the bottom labelled breaks and supports lets some out\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Small things add up through the day. Breaks and supports let some of it out before it overflows.</figcaption></figure><p>Sensory input builds up. An itchy jumper at breakfast, bright lights and noise at school and a strong smell in the lunch hall may each seem manageable. Together they fill the glass. Then something small, like a hand dryer, makes it overflow.</p><p>Overload can look like a <a href=\"/families/meltdowns-and-neurodivergence/\">meltdown</a> (crying, shouting, hitting out, running) or a shutdown (going quiet, freezing, not being able to speak). It is not a choice. Many children hold it together at school and then let it out at home, where they feel safe.</p><p>The short animation below shows how small changes can turn the volume down.</p><figure class=\"illus sense-anim\"><style>\n.sense-anim{position:relative}\n.sense-anim .sa-toggle{position:absolute;opacity:0;width:1px;height:1px}\n.sense-anim .sa-btn{display:inline-flex;align-items:center;gap:.4rem;margin:.5rem 0 .25rem;padding:.45rem .9rem;border:1px solid var(--line,#c9d6d4);border-radius:999px;background:var(--card,#fffefa);cursor:pointer;font:inherit;font-size:.95rem}\n.sense-anim .sa-toggle:focus-visible+.sa-btn{outline:3px solid #9a6d22;outline-offset:2px}\n.sense-anim .sa-stop,.sense-anim .sa-toggle:checked+.sa-btn .sa-play{display:none}\n.sense-anim .sa-toggle:checked+.sa-btn .sa-stop{display:inline}\n.sense-anim svg{display:block;width:100%;max-width:400px;height:auto}\n.sense-anim .bar{transform-box:fill-box;transform-origin:left center;transform:scaleX(.28);fill:#2c6a66}\n.sense-anim .stim{opacity:.15}\n.sense-anim .cap1,.sense-anim .worried{opacity:0}\n.sense-anim .sa-toggle:checked~svg .bar{animation:sa-bar 12s ease-in-out both}\n.sense-anim .sa-toggle:checked~svg .bar.b2{animation-delay:.3s}.sense-anim .sa-toggle:checked~svg .bar.b3{animation-delay:.6s}.sense-anim .sa-toggle:checked~svg .bar.b4{animation-delay:.9s}.sense-anim .sa-toggle:checked~svg .bar.b5{animation-delay:1.2s}\n.sense-anim .sa-toggle:checked~svg .stim{animation:sa-stim 12s ease-in-out both}\n.sense-anim .sa-toggle:checked~svg .support{animation:sa-support 12s ease-in-out both}\n.sense-anim .sa-toggle:checked~svg .cap1,.sense-anim .sa-toggle:checked~svg .worried{animation:sa-first 12s ease-in-out both}\n.sense-anim .sa-toggle:checked~svg .cap2,.sense-anim .sa-toggle:checked~svg .calm{animation:sa-second 12s ease-in-out both}\n@keyframes sa-bar{0%{transform:scaleX(.28);fill:#2c6a66}35%,58%{transform:scaleX(1);fill:#b5523b}85%,100%{transform:scaleX(.28);fill:#2c6a66}}\n@keyframes sa-stim{0%{opacity:0}30%,58%{opacity:1}85%,100%{opacity:.15}}\n@keyframes sa-support{0%,58%{opacity:0}72%,100%{opacity:1}}\n@keyframes sa-first{0%,8%{opacity:0}18%,58%{opacity:1}66%,100%{opacity:0}}\n@keyframes sa-second{0%,60%{opacity:0}72%,100%{opacity:1}}\n</style>\n<input type=\"checkbox\" id=\"sa-play\" class=\"sa-toggle\"><label for=\"sa-play\" class=\"sa-btn\"><span class=\"sa-play\">▶ Play the animation (12 seconds, no sound)</span><span class=\"sa-stop\">■ Stop the animation</span></label>\n<svg viewBox=\"0 0 400 240\" role=\"img\" aria-labelledby=\"sa-t sa-d\"><title id=\"sa-t\">Turning the sensory volume down</title><desc id=\"sa-d\">A person in a busy place. A bright ceiling light, a loud hand dryer and a strong smell make five sense meters rise into the red and the person looks worried. Then they put on ear defenders and a cap and move somewhere calmer. The meters fall back down and they look calm.</desc>\n<rect width=\"400\" height=\"240\" rx=\"16\" fill=\"#dcebe9\"/>\n<rect x=\"276\" y=\"22\" width=\"114\" height=\"196\" rx=\"12\" fill=\"#fffefa\"/>\n<text x=\"333\" y=\"42\" text-anchor=\"middle\" font-family=\"Lexend, Verdana, sans-serif\" font-size=\"12\" fill=\"#1f2b33\">How loud is it?</text>\n<g font-family=\"Verdana, sans-serif\" font-size=\"10.5\" fill=\"#1f2b33\"><text x=\"286\" y=\"68\">Sound</text><text x=\"286\" y=\"100\">Sight</text><text x=\"286\" y=\"132\">Touch</text><text x=\"286\" y=\"164\">Smell</text><text x=\"286\" y=\"196\">Taste</text></g>\n<g fill=\"#e6ece9\"><rect x=\"328\" y=\"59\" width=\"52\" height=\"12\" rx=\"6\"/><rect x=\"328\" y=\"91\" width=\"52\" height=\"12\" rx=\"6\"/><rect x=\"328\" y=\"123\" width=\"52\" height=\"12\" rx=\"6\"/><rect x=\"328\" y=\"155\" width=\"52\" height=\"12\" rx=\"6\"/><rect x=\"328\" y=\"187\" width=\"52\" height=\"12\" rx=\"6\"/></g>\n<rect class=\"bar b1\" x=\"328\" y=\"59\" width=\"52\" height=\"12\" rx=\"6\"/><rect class=\"bar b2\" x=\"328\" y=\"91\" width=\"52\" height=\"12\" rx=\"6\"/><rect class=\"bar b3\" x=\"328\" y=\"123\" width=\"40\" height=\"12\" rx=\"6\"/><rect class=\"bar b4\" x=\"328\" y=\"155\" width=\"52\" height=\"12\" rx=\"6\"/><rect class=\"bar b5\" x=\"328\" y=\"187\" width=\"34\" height=\"12\" rx=\"6\"/>\n<path d=\"M96 14h60l-8 12h-44z\" fill=\"#6b4a36\"/>\n<g class=\"stim\" stroke=\"#e0a73c\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M112 34l-8 14M126 36v16M140 34l8 14\"/></g>\n<rect x=\"222\" y=\"64\" width=\"34\" height=\"46\" rx=\"6\" fill=\"#fffefa\" stroke=\"#6b4a36\" stroke-width=\"2\"/><path d=\"M230 104h18\" stroke=\"#6b4a36\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<g class=\"stim\" fill=\"none\" stroke=\"#b5523b\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M214 80q-8 8 0 16\"/><path d=\"M204 74q-14 14 0 28\"/></g>\n<rect x=\"34\" y=\"150\" width=\"22\" height=\"30\" rx=\"4\" fill=\"#fffefa\" stroke=\"#6b4a36\" stroke-width=\"2\"/><rect x=\"40\" y=\"142\" width=\"10\" height=\"8\" fill=\"#6b4a36\"/>\n<g class=\"stim\" fill=\"none\" stroke=\"#9a6d22\" stroke-width=\"2.5\" stroke-linecap=\"round\"><path d=\"M46 136c-6-6 6-10 0-16s6-10 0-16\"/><path d=\"M60 140c-6-6 6-10 0-16s6-10 0-16\"/></g>\n<path d=\"M98 230v-56q0-28 34-28t34 28v56z\" fill=\"#2c6a66\"/>\n<circle cx=\"132\" cy=\"112\" r=\"30\" fill=\"#2c6a66\"/>\n<g fill=\"#fffefa\"><circle cx=\"122\" cy=\"108\" r=\"3\"/><circle cx=\"142\" cy=\"108\" r=\"3\"/></g>\n<path class=\"calm\" d=\"M123 122q9 6 18 0\" stroke=\"#fffefa\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/>\n<g class=\"worried\" stroke=\"#fffefa\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M124 125q8-6 16 0\"/><path d=\"M117 100l8-3M147 100l-8-3\"/></g>\n<g class=\"support\"><path d=\"M104 108v-6a28 28 0 0 1 56 0v6\" fill=\"none\" stroke=\"#6b4a36\" stroke-width=\"5\"/><rect x=\"96\" y=\"102\" width=\"14\" height=\"24\" rx=\"6\" fill=\"#9a6d22\"/><rect x=\"154\" y=\"102\" width=\"14\" height=\"24\" rx=\"6\" fill=\"#9a6d22\"/><path d=\"M104 92q28-22 56 0z\" fill=\"#b5523b\"/><path d=\"M150 90h26\" stroke=\"#b5523b\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>\n<g font-family=\"Verdana, sans-serif\" font-size=\"11.5\" fill=\"#1f2b33\"><text class=\"cap2\" x=\"14\" y=\"34\">Small changes turn</text><text class=\"cap2\" x=\"14\" y=\"50\">the volume down</text><text class=\"cap1\" x=\"14\" y=\"34\">Bright, loud, smelly:</text><text class=\"cap1\" x=\"14\" y=\"50\">too much at once</text></g>\n</svg>\n<figcaption>Press play to watch the sense meters rise in a busy place, then fall again with ear defenders, a cap and a move to somewhere calmer. There is no sound and nothing flashes.</figcaption></figure><h3>What helps during overload</h3><ul><li>Reduce input: dim lights, turn off noise, move somewhere quieter, and talk less.</li><li>Keep your own voice calm and low, and give time.</li><li>Offer their comfort items: ear defenders, a hood, a weighted lap pad, a favourite toy.</li><li>Do not ask lots of questions or try to reason until they are calm.</li><li>Afterwards, rest. Recovery can take hours.</li></ul>"
+      },
+      {
+        "id": "why",
+        "heading": "What the research says",
+        "html": "<ul><li>Sensory differences are part of the diagnostic criteria for autism. A large review found sensory differences in autistic people across all ages, with over-responsiveness common (Ben-Sasson and colleagues, 2009).</li><li>Sound sensitivity is especially common. A 2021 meta-analysis found that around 4 in 10 autistic people currently have decreased sound tolerance (hyperacusis), and around 6 in 10 have had it at some point in their life (Williams and colleagues, 2021).</li><li>Many ADHD adults report sensory over-responsiveness too, whether or not they are also autistic (Bijlenga and colleagues, 2017).</li><li>Sensory aversion is one of the main drivers of ARFID, which is more common in autistic and ADHD people (Royal College of Psychiatrists).</li></ul><p>Researchers think these differences come from how the brain filters, predicts and pays attention to sensory information. They do not mean the senses themselves are damaged.</p>"
+      },
+      {
+        "id": "quick-guide",
+        "heading": "Quick guide: what can help",
+        "html": "<div class=\"table-wrap\"><table><thead><tr><th>Sense</th><th>Common triggers</th><th>Ideas that can help</th></tr></thead><tbody><tr><td>Sound</td><td>Hand dryers, alarms, crowds, echoey halls, chewing</td><td>Ear defenders or ear plugs for short spells, noise-cancelling headphones, warnings before loud noises, a quieter seat or room, paper towels instead of dryers</td></tr><tr><td>Sight</td><td>Bright or flickering lights, clutter, busy displays</td><td>Sunglasses or a cap, dimmer or warm lighting, fluorescent light covers, a seat facing a plain wall, fewer things on show</td></tr><tr><td>Touch</td><td>Labels, seams, wool, messy play, light touch</td><td>Cut out labels, seamless socks, soft worn-in clothes, warn before touching, firm rather than light touch, tools for messy play</td></tr><tr><td>Smell</td><td>Perfume, cleaning products, food smells, toilets</td><td>Fragrance-free products at home, open windows, eating away from strong smells, a favourite scent on a sleeve or tissue</td></tr><tr><td>Taste and texture</td><td>Slimy, lumpy or mixed foods, strong flavours, toothpaste</td><td>Keep safe foods on the plate, serve foods separately, small steps with new foods, unflavoured or mild toothpaste</td></tr></tbody></table></div><p>A <strong>sensory diary</strong> helps you spot patterns. For a week or two, note what happened before a hard moment: where you were, the noise, light, smells, clothes and food, and how tired or hungry the person was.</p>"
+      },
+      {
+        "id": "food",
+        "heading": "Supporting eating without pressure",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/senses-food-chaining.svg\" alt=\"Four plates in a row joined by arrows: chips, then potato wedges, then roast potatoes, then mashed potato. Each step changes only one thing, such as shape or texture\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Food chaining: start from a food someone already eats and change one small thing at a time.</figcaption></figure><ul><li><strong>Always include a safe food</strong> at every meal, so there is something they can eat.</li><li><strong>Take the pressure off.</strong> Pressure, bribes and battles usually make eating harder. Let them look, touch, smell or lick a new food without needing to eat it.</li><li><strong>Food chaining.</strong> Move from a food they eat to a similar one, changing just one thing: brand, shape, colour, flavour or texture.</li><li><strong>Keep foods apart</strong> if needed, with divided plates, and serve sauces on the side.</li><li><strong>Make mealtimes calm.</strong> A quieter room, no strong cooking smells and no rush can help.</li><li><strong>Do not hide foods inside other foods.</strong> If discovered, it can break trust in safe foods.</li></ul><p>For tooth brushing, try a soft or three-sided brush, unflavoured or mild toothpaste, and let older children brush themselves.</p>"
+      },
+      {
+        "id": "adults",
+        "heading": "Sensory differences in adults",
+        "html": "<p>Many autistic and ADHD adults have spent years coping with sensory overload without knowing why. It can look like tiredness, irritability, headaches, avoiding social events or needing a long time alone after work or shopping.</p><ul><li>Plan for sensory needs: shop at quieter times, use online shopping, wear noise-cancelling headphones or <a href=\"/shop/sensory/\">ear plugs</a> in busy places.</li><li>At work, you can ask for reasonable adjustments, such as a quieter desk, permission to wear headphones, changes to lighting, or working from home some days.</li><li>Choose clothes, toiletries and cleaning products that feel and smell right for you.</li><li>Build in recovery time after busy days.</li><li>If smell or taste differences limit what you eat, or you feel anxious about food, talk to your GP.</li></ul>"
+      },
+      {
+        "id": "school",
+        "heading": "At school or nursery",
+        "html": "<ul><li>Ask for a seat away from doors, windows, noisy heaters and busy displays, facing a plain wall if possible.</li><li>Allow ear defenders or ear plugs in assemblies, the lunch hall and PE, and a quiet place to eat if needed.</li><li>Warn the child before fire drills and bells, and let them leave first or wear ear defenders.</li><li>Allow comfortable uniform: labels cut out, soft polo shirts, trainers, or a PE kit on PE days.</li><li>Offer messy play with tools, gloves or a choice of materials, and do not force it.</li><li>Give regular movement and quiet breaks, and an agreed way to ask for one.</li><li>Ask the school SENCO to include sensory needs in the child's support plan.</li></ul>"
+      },
+      {
+        "id": "help",
+        "heading": "When to get help",
+        "html": "<p><strong>Rule out medical causes first.</strong> Ask for a hearing test if a child does not respond to sound, an eye test if they squint or avoid looking at things, and a dentist check if they have pain when eating or brushing.</p><p>Talk to your GP, health visitor, school SENCO or paediatrician if sensory differences are causing a lot of distress or stopping everyday life, such as dressing, eating, sleep, school or going out. They can refer to an <strong>NHS occupational therapist</strong> for a sensory assessment and plan.</p><p><strong>Get help promptly with eating if:</strong></p><ul><li>someone is losing weight, not growing as expected, or seems unwell or very tired;</li><li>they eat only a very small number of foods, or their list of safe foods is getting smaller;</li><li>they gag, choke or are very frightened of eating;</li><li>they rely on milk or supplement drinks;</li><li>eating is causing a lot of stress or affecting school, work or social life.</li></ul><p>These can be signs of ARFID. Ask your GP about a referral to a dietitian or an eating disorder service.</p><p>If you think you or your child may be autistic or ADHD, see our guides on assessment and screening on the <a href=\"/professionals/\">professionals page</a>.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society. Sensory differences: a guide for all audiences",
+        "url": "https://autism.org.uk/advice-and-guidance/topics/sensory-differences/sensory-differences/all-audiences"
+      },
+      {
+        "title": "Berkshire Healthcare NHS Foundation Trust. Auditory (hearing) system",
+        "url": "https://www.berkshirehealthcare.nhs.uk/advice/sensory-processing/auditory-hearing-system"
+      },
+      {
+        "title": "Berkshire Healthcare NHS Foundation Trust. Visual (sight) system",
+        "url": "https://www.berkshirehealthcare.nhs.uk/advice/sensory-processing/visual-sight-system"
+      },
+      {
+        "title": "Berkshire Healthcare NHS Foundation Trust. Touch (tactile) system",
+        "url": "https://www.berkshirehealthcare.nhs.uk/advice/sensory-processing/touch-tactile-system"
+      },
+      {
+        "title": "The Open University Neurodiversity Toolkit. Understand and support sensory needs",
+        "url": "https://neurodiversity-toolkit.open.ac.uk/understand-sensory-needs.php"
+      },
+      {
+        "title": "Royal College of Psychiatrists. Avoidant restrictive food intake disorder (ARFID)",
+        "url": "https://www.rcpsych.ac.uk/mental-health/mental-illnesses-and-mental-health-problems/avoidant-restrictive-food-intake-disorder-(arfid)"
+      },
+      {
+        "title": "Williams, Suzman and Woynaroski (2021). Prevalence of decreased sound tolerance (hyperacusis) in individuals with autism spectrum disorder: a meta-analysis. Ear and Hearing",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349927/"
+      },
+      {
+        "title": "Ben-Sasson and colleagues (2009). A meta-analysis of sensory modulation symptoms in individuals with autism spectrum disorders. Journal of Autism and Developmental Disorders",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18512135/"
+      },
+      {
+        "title": "Bijlenga, Tjon-Ka-Jie, Schuijers and Kooij (2017). Atypical sensory profiles as core features of adult ADHD, irrespective of autistic symptoms. European Psychiatry",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28371743/"
+      }
+    ],
+    "productsHeading": "Products that can help",
+    "productsIntro": "Everyday items many families and adults find useful. Read the safety notes, and ask an occupational therapist if you are unsure.",
+    "productGroups": [
+      {
+        "heading": "Sound",
+        "note": "Ear defenders for loud moments, ear plugs that let speech through, and headphones for busy places. Use them for short spells rather than all day.",
+        "ids": [
+          "alpine-muffy-kids-ear-defenders-25-db-ages-up-to-16",
+          "3m-peltor-kids-ear-protectors-h510ak",
+          "dr-meter-ear-defenders-for-children-27-4-db",
+          "dr-meter-ear-defenders-for-adults-31-db",
+          "loop-engage-kids-2-ear-plugs-6-12-yrs",
+          "loop-engage-2-ear-plugs",
+          "loop-switch-2-adjustable-ear-plugs",
+          "flare-audio-calmer",
+          "soundcore-anker-space-one-noise-cancelling-headphones",
+          "sony-wh-1000xm5-noise-cancelling-headphones"
+        ]
+      },
+      {
+        "heading": "Sight and light",
+        "note": "Turning down bright, harsh or flickering light.",
+        "ids": [
+          "rivbos-kids-polarised-sunglasses-with-strap",
+          "bloomoak-rose-tinted-light-sensitivity-glasses",
+          "cnsj-magnetic-fluorescent-light-covers-4-pack",
+          "auxmir-dimmable-touch-bedside-lamp",
+          "lava-lite-original-lava-lamp",
+          "myhalos-blackout-sleep-mask",
+          "pop-up-mini-sensory-tent-blackout"
+        ]
+      },
+      {
+        "heading": "Touch",
+        "note": "Gentler clothes and grooming, and messy play that is easier to try.",
+        "ids": [
+          "smartknitkids-seamless-socks-3-pack",
+          "sockshop-kids-bamboo-socks-with-hand-linked-toes",
+          "tangle-teezer-original-mini-kids",
+          "kinetic-sand-original-906g",
+          "learning-resources-playfoam-starter-4-pack",
+          "tangle-jr-fidget"
+        ]
+      },
+      {
+        "heading": "Smell",
+        "note": "Fragrance-free basics for people who find scents overwhelming.",
+        "ids": [
+          "childs-farm-baby-wash-fragrance-free",
+          "ecover-zero-non-bio-laundry-liquid"
+        ]
+      },
+      {
+        "heading": "Taste, food and the mouth",
+        "note": "Keeping foods apart, gentler tooth care, and safe things to chew.",
+        "ids": [
+          "pandaear-divided-suction-plates-3-pack",
+          "yumbox-original-bento-lunch-box",
+          "dr-barmans-superbrush-junior-2-pack",
+          "oranurse-unflavoured-toothpaste-1450ppm",
+          "ark-krypto-bite-chew-necklace",
+          "ark-textured-grabber-sensory-chew"
+        ]
+      }
+    ]
   }
 ]
