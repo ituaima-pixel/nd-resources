@@ -39,7 +39,7 @@ $labels = [
     'name' => 'Name', 'title' => 'Job title', 'profession' => 'Profession', 'register' => 'Register',
     'regnumber' => 'Registration number', 'tier' => 'Plan', 'billing' => 'Billing', 'code' => 'Discount code',
     'conditions' => 'Conditions', 'services' => 'Services', 'ages' => 'Age groups', 'online' => 'Works online',
-    'towns' => 'Towns and regions', 'fees' => 'Fees from', 'waiting' => 'Waiting time', 'funding' => 'Funding',
+    'towns' => 'Towns', 'regions' => 'Regions', 'fees' => 'Fees from', 'waiting' => 'Waiting time', 'funding' => 'Funding',
     'rtc' => 'Right to Choose contract', 'languages' => 'Languages', 'website' => 'Website',
     'email' => 'Email (private, for us)', 'public_email' => 'Public email', 'phone' => 'Public phone',
     'bio' => 'Bio', 'notes' => 'Anything else',

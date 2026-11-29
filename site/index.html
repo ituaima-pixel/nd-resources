@@ -452,6 +452,8 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .dir-badge.featured { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .dir-badge.free { background: none; color: var(--muted); }
 .dir-badge.sample { background: var(--tint-ochre); }
+.dir-badge.owner { background: none; border-style: dashed; text-transform: none; letter-spacing: 0; }
+.dir-profile-head .dir-badge.owner { margin-left: .3rem; }
 .dir-disclaimer { margin: 1.5rem 0; }
 .dir-profile h2 { margin-top: 1.5rem; } .dir-profile .aside h2 { margin-top: 0; }
 .dir-help { margin-top: 2rem; }
@@ -1172,6 +1174,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   function dirBadge(l) {
     return l.tier === "featured" ? '<span class="dir-badge featured">Featured, paid</span>' : l.tier === "basic" ? '<span class="dir-badge free">Free listing</span>' : '<span class="dir-badge">Paid listing</span>';
   }
+  function dirOwner(l) { return l.owner ? '<span class="dir-badge owner">Run by the owner of ND Resources</span>' : ""; }
   function dirInitials(name) { return esc(String(name).replace(/^(Dr|Prof|Mr|Mrs|Ms|Mx|Miss)\.?\s+/i, "").split(/\s+/).slice(0, 2).map(function (w) { return w.charAt(0); }).join("").toUpperCase()); }
   function dirAvatar(l) {
     return l.photo && isPaid(l) ? '<img class="dir-avatar" src="' + esc(l.photo) + '" alt="" loading="lazy" width="72" height="72">' : '<span class="dir-avatar" aria-hidden="true">' + dirInitials(l.name) + '</span>';
@@ -1191,7 +1194,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if (paid && l.feesFrom) meta.push('<span>From &pound;' + esc(Number(l.feesFrom).toLocaleString("en-GB")) + '</span>');
     if (paid && (l.funding || []).indexOf("rtc") > -1) meta.push('<span class="dir-rtc">NHS Right to Choose</span>');
     return '<li class="dir-card' + (l.tier === "featured" ? " is-featured" : "") + '">' + dirAvatar(l) +
-      '<div class="dir-card-body"><div class="dir-card-top">' + dirBadge(l) + (l.sample ? '<span class="dir-badge sample">Sample</span>' : "") + '</div>' +
+      '<div class="dir-card-body"><div class="dir-card-top">' + dirBadge(l) + (l.sample ? '<span class="dir-badge sample">Sample</span>' : "") + dirOwner(l) + '</div>' +
       '<h3><a href="/find-a-clinician/' + esc(l.id) + '/">' + esc(l.name) + '</a></h3><p class="dir-role">' + esc(l.title || dirLabel("profession", l.profession)) + '</p>' +
       '<p class="dir-services">' + esc(dirServices(l).join(" · ")) + '</p>' + (bits.length ? '<p class="muted dir-cond">' + esc(bits.join(" · ")) + '</p>' : "") +
       '<p class="dir-meta">' + meta.join("") + '</p><p class="dir-check"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' + esc(l.register.body) + ' registration checked ' + esc(l.checked) + '</p></div></li>';
@@ -1239,7 +1242,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       '<h3>Registration</h3><div class="f-grid">' + sel("register", "Professional register", regs, true) + inp("regnumber", "Registration or PIN number", "text", true, 'Coaches and tutors: write "none".') + '</div>' +
       '<h3>Your plan</h3><div class="f-grid">' + sel("tier", "Plan", tiers.map(function (t) { return t.name + (t.monthly ? " (£" + t.monthly + " a month)" : " (free)"); }), true) + sel("billing", "Billing, for paid plans", ["Monthly", "Yearly (save 10%)"]) + inp("code", "Discount code", "text", false, "If you have one.", ' autocomplete="off"') + '</div>' +
       '<h3>What you offer</h3>' + checks("conditions", "Conditions you work with", DIR.condition) + checks("services", "Services", DIR.service) + checks("ages", "Age groups", DIR.age) +
-      '<label class="f f-inline"><input type="checkbox" name="online" value="Yes"> I work online (UK-wide)</label><div class="f-grid">' + inp("towns", "Towns where you see people in person", "text", false, "Up to 3, for example: Leeds, York") +
+      '<label class="f f-inline"><input type="checkbox" name="online" value="Yes"> I work online (UK-wide)</label><div class="f-grid">' + inp("towns", "Towns where you see people in person", "text", false, "Up to 3, for example: Leeds, York") + '</div>' + checks("regions", "Regions you cover in person", DIR.where.filter(function (w) { return w[0] !== "online"; })) + '<div class="f-grid">' +
       inp("fees", "Fees from (£)", "text", false, "For example: 950 for an adult autism assessment") + inp("waiting", "Typical waiting time", "text", false, "For example: about 6 weeks") + '</div>' +
       checks("funding", "Funding you accept", DIR.funding) +
       '<div class="f-grid">' + inp("rtc", "If NHS Right to Choose: which NHS contract?", "text", false, "Provider or ICB name") + inp("languages", "Languages", "text", false, "Besides English") + '</div>' +
@@ -1266,8 +1269,10 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   };
 
   pages.clinician = function (id) {
+    if (!clinicians) return '<div class="dir">' + dirCrumbs("Clinician", true) + '<p class="muted" role="status">Loading…</p></div>';
     var l = dirListings().filter(function (x) { return x.id === id; })[0];
     if (!l) return pages.notfound();
+    if (!prerendered || !document.querySelector("link[rel=canonical][href$=\"/find-a-clinician/" + id + "/\"]")) document.title = l.name + " · Find a clinician · ND Resources";
     var paid = isPaid(l), rows = [];
     var row = function (k, v) { if (v && String(v).length) rows.push('<tr><th scope="row">' + k + '</th><td>' + v + '</td></tr>'); };
     row("Profession", esc(l.title || dirLabel("profession", l.profession)));
@@ -1293,20 +1298,20 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if (paid && l.phone) contact.push('<a class="btn btn-quiet" href="tel:' + esc(l.phone.replace(/\s+/g, "")) + '">Call ' + esc(l.phone) + '</a>');
     var team = l.tier === "clinic" && (l.team || []).length ? '<h2>The team</h2><ul class="dir-team">' + l.team.map(function (t) { return '<li><strong>' + esc(t.name) + '</strong><span>' + esc(t.role) + '</span><span class="muted">' + esc(t.register) + '</span></li>'; }).join("") + '</ul>' : "";
     return '<div class="dir dir-profile">' + dirCrumbs(l.name, true) + (l.sample ? '<p class="notice"><strong>Sample listing:</strong> this clinician is made up, to show how a listing looks.</p>' : "") +
-      '<div class="dir-profile-head">' + dirAvatar(l) + '<div>' + dirBadge(l) + '<h1>' + esc(l.name) + '</h1><p class="dir-role">' + esc(l.title || dirLabel("profession", l.profession)) + '</p>' +
+      '<div class="dir-profile-head">' + dirAvatar(l) + '<div>' + dirBadge(l) + dirOwner(l) + '<h1>' + esc(l.name) + '</h1><p class="dir-role">' + esc(l.title || dirLabel("profession", l.profession)) + '</p>' +
       '<p class="dir-check"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14l8-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' + esc(l.register.body) + ' registration checked ' + esc(l.checked) + '</p></div></div>' +
       '<div class="two-col"><div>' + (paid && l.bio ? '<div class="prose"><h2>About</h2><p>' + esc(l.bio) + '</p></div>' : "") + team +
       '<h2>Details</h2><div class="table-wrap"><table class="dir-table"><tbody>' + rows.join("") + '</tbody></table></div></div>' +
       '<aside class="aside" aria-label="Contact"><h2 style="font-size:1.1rem;margin:0">Contact ' + esc(l.name) + '</h2><p class="muted" style="margin:0">You contact the clinician directly. We do not pass on messages or see what you send.</p><div class="dir-contact">' + contact.join("") + '</div></aside></div>' +
       '<p class="notice dir-disclaimer">' + DIR_DISCLAIMER + '</p>' +
-      '<p class="muted" style="font-size:.9rem">Something wrong with this listing? Email <a href="mailto:hello@neurodivergentresources.co.uk?subject=' + encodeURIComponent("Directory listing: " + l.name) + '">hello@neurodivergentresources.co.uk</a> and we will look into it.</p>' +
+      '<p class="muted" style="font-size:.9rem">Is this your listing? <a href="/account.php">Log in to edit it</a>. Something wrong with this listing? Email <a href="mailto:hello@neurodivergentresources.co.uk?subject=' + encodeURIComponent("Directory listing: " + l.name) + '">hello@neurodivergentresources.co.uk</a> and we will look into it.</p>' +
       '<p><a href="/find-a-clinician/">&larr; Back to Find a clinician</a></p></div>';
   };
 
   pages.dirJoin = function () {
     var c = clinicians || {}, tiers = c.tiers || [];
     var regs = [["Doctors: psychiatrists, paediatricians, neurologists, GPs", "GMC (specialist register if they say consultant)"], ["Nurses: mental health, learning disability, children's, adult and specialist nurses, nurse prescribers", "NMC (with V300 annotation if you prescribe)"], ["Pharmacist prescribers", "GPhC"], ["Psychologists, OTs, SLTs, physios, dietitians, arts therapists", "HCPC"], ["Social workers", "Social Work England"], ["Counsellors and psychotherapists", "BACP, UKCP, NCPS or BPC"], ["CBT therapists", "BABCP"], ["Clinics", "CQC registration, plus each clinician's own register"], ["Coaches, tutors and SEN advocates", "No legal register: enhanced DBS if you work with children, qualifications and insurance"]];
-    var steps = [["Apply", "Fill in the application form below. It takes about 10 minutes."], ["We check", "We check your professional register and insurance, usually within 1 working day. You get an email the moment you are approved."], ["Pay", "Once approved, we send you a secure Stripe payment link for your tier. Basic is free, so skip this step."], ["Go live", "Your listing goes live within a working day of payment."], ["Stay in control", "Change your details by email, and change plan or cancel at any time from the link in your Stripe receipt."]];
+    var steps = [["Apply", "Fill in the application form below. It takes about 10 minutes."], ["We check", "We check your professional register and insurance, usually within 1 working day."], ["Go live", "Your listing goes live the moment you are approved, and we email you the link."], ["Pay", "For a paid plan, pay with the secure Stripe link in your approval email. Your listing upgrades automatically within a minute. Basic is free, so skip this step."], ["Stay in control", "Log in with your email any time to edit your listing. Changes go live straight away. Change card or cancel from your Stripe billing page."]];
     var faq = [["Is a listing an endorsement?", "No. Every listing is labelled as paid or free, and families are told we check registration but do not recommend individual clinicians. Our guides never name or link to individual clinicians."], ["Who sees my listing?", "Parents, carers, autistic and ADHD adults and professionals who use ND Resources for UK guides on assessment, ADHD, sensory needs, emotions and more."], ["Do you pass on enquiries?", "No. People contact you directly through your website, email or phone, so we never handle their health information."], ["Can I cancel?", "Yes. Monthly plans cancel at the end of the month. Annual plans can be cancelled for a full refund within 14 days; after that, they run to the end of the year."], ["Do prices include VAT?", "Prices are what you pay. If we become VAT registered, we will tell you before any change."], ["What if my registration lapses?", "We recheck every year. If your registration lapses or is suspended, we take the listing down straight away."]];
     return '<div class="dir">' + dirCrumbs("List your practice", true) +
       '<div class="prose"><span class="label">For clinicians</span><h1>List your practice</h1><p class="lede muted">Reach families and adults looking for autism and ADHD support in the UK. Open to every discipline: assessors, psychiatrists, psychologists, nurse and pharmacist prescribers, OTs, speech and language therapists, therapists, coaches and tutors.</p></div>' +
@@ -1318,7 +1323,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       '<section aria-labelledby="check-h" class="prose"><h2 id="check-h">What we check</h2><p>Every listing, free or paid, is checked against the public register before it goes live and every 12 months after. Your listing shows the date we last checked.</p><div class="table-wrap"><table class="dir-regs"><thead><tr><th>Profession</th><th>We check</th></tr></thead><tbody>' + regs.map(function (r) { return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>'; }).join("") + '</tbody></table></div>' +
       '<p>We also ask everyone for a current professional indemnity insurance certificate. If you say you take NHS Right to Choose referrals, tell us which NHS contract you work under. We refuse or remove listings with lapsed or suspended registration, misleading claims (for example, a "cure") or complaints upheld by a regulator.</p></section>' +
       '<section class="faq prose"><h2>Questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join("") + '</div></section>' +
-      dirForm() + '<p class="muted">Questions first? Email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.</p></div>';
+      dirForm() + '<p class="muted">Already listed? <a href="/account.php">Log in to edit your listing</a>. Questions first? Email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.</p></div>';
   };
 
   pages.dirTerms = function () {
@@ -1368,8 +1373,8 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if ((parts[0] === "books" || parts[0] === "products") && parts[1]) return { page: "product", id: decodeURIComponent(parts[1]), nav: "shop" };
     if (parts.length === 3 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[2]), hub: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts.length === 2 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
-    if (parts[0] === "404" || document.documentElement.hasAttribute("data-not-found")) return { page: "notfound", nav: "" };
     if (parts[0] === "find-a-clinician") return parts[1] === "list-your-practice" ? { page: "dirJoin", nav: "directory" } : parts[1] === "terms" ? { page: "dirTerms", nav: "directory" } : parts[1] ? { page: "clinician", id: decodeURIComponent(parts[1]), nav: "directory" } : { page: "directory", nav: "directory" };
+    if (parts[0] === "404" || document.documentElement.hasAttribute("data-not-found")) return { page: "notfound", nav: "" };
     if (parts[0] === "community" && parts[1] === "privacy") return { page: "communityPrivacy", nav: "community" };
     if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
     return { page: "home", nav: "home" };
@@ -1377,7 +1382,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   function route(keepScroll) {
     var c = current();
     if (firstRoute && c.filter) filter = c.filter;
-    var fresh = !(firstRoute && prerendered) || c.page === "search" || (c.page === "directory" && !!location.search) || (c.page === "shop" && filter !== (c.filter || "all"));
+    var fresh = !(firstRoute && prerendered) || c.page === "search" || (c.page === "directory" && !!location.search) || (c.page === "clinician" && !view.querySelector(".dir-profile")) || (c.page === "shop" && filter !== (c.filter || "all"));
     firstRoute = false;
     var dirFocus = document.activeElement && document.activeElement.closest && document.activeElement.closest("#dir-filters") ? document.activeElement.name : null;
     if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : pages[c.page]();
@@ -1461,12 +1466,16 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     if (dataP) return dataP;
     var v = BUILD.indexOf("__") === 0 ? String(Date.now()) : BUILD;
     var get = function (f, fb) { return fetch("/" + f + "?v=" + v).then(function (r) { return r.json(); }).catch(function () { return fb; }); };
-    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] })])
-      .then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; sIndex = null; route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
+    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; })])
+      .then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; sIndex = null;
+        // Listings published by the server (approved clinicians and their own edits) replace any with the same id
+        var live = (res[5] && res[5].listings) || [], ids = {};
+        live.forEach(function (l) { ids[l.id] = 1; });
+        clinicians.listings = (clinicians.listings || []).filter(function (l) { return !ids[l.id]; }).concat(live); route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
     return dataP;
   }
   window.ndLoadData = loadData;
-  if (!prerendered || location.pathname.indexOf("/search/") === 0 || (location.pathname.indexOf("/find-a-clinician/") === 0 && location.search)) loadData();
+  if (!prerendered || location.pathname.indexOf("/search/") === 0 || location.pathname.indexOf("/find-a-clinician/") === 0) loadData();
   else {
     document.documentElement.setAttribute("data-rendered", "1"); setRails();
     var later = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(function () { loadData(); }, { timeout: 4000 }); };
