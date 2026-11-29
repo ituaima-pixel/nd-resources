@@ -1,0 +1,121 @@
+[
+ {
+  "scene": "intro",
+  "lines": [
+   {
+    "text": "Welcome to the ND Resources community forum!",
+    "say": "Welcome to the N D Resources community forum!"
+   },
+   {
+    "text": "It’s a calm, private place for neurodivergent adults. Let’s see how it works."
+   }
+  ]
+ },
+ {
+  "scene": "signup",
+  "lines": [
+   {
+    "text": "To join, press Join the forum, then Sign up."
+   },
+   {
+    "text": "Add your email, pick a nickname and a password. No real name needed!"
+   }
+  ]
+ },
+ {
+  "scene": "confirm",
+  "lines": [
+   {
+    "text": "Tick the box to say you’re 18 or over and agree to the rules.",
+    "say": "Tick the box to say you’re eighteen or over, and agree to the rules."
+   },
+   {
+    "text": "Then press the link in the email we send you."
+   }
+  ]
+ },
+ {
+  "scene": "approval",
+  "lines": [
+   {
+    "text": "A moderator checks every new account, so there may be a short wait."
+   },
+   {
+    "text": "We’ll email you as soon as you’re in."
+   }
+  ]
+ },
+ {
+  "scene": "starthere",
+  "lines": [
+   {
+    "text": "Begin in Start here. Read the community rules, and see where to get urgent help."
+   }
+  ]
+ },
+ {
+  "scene": "categories",
+  "lines": [
+   {
+    "text": "Open the menu to see categories like Autism, ADHD and Late diagnosis.",
+    "say": "Open the menu to see categories like Autism, A D H D, and Late diagnosis."
+   },
+   {
+    "text": "Parents and carers have their own separate area."
+   }
+  ]
+ },
+ {
+  "scene": "post",
+  "lines": [
+   {
+    "text": "To start a conversation, press New Topic. To answer someone, press Reply."
+   },
+   {
+    "text": "And it’s completely fine to just read until you feel ready."
+   }
+  ]
+ },
+ {
+  "scene": "message",
+  "lines": [
+   {
+    "text": "To talk one to one, select someone’s nickname, then press Message."
+   }
+  ]
+ },
+ {
+  "scene": "flag",
+  "lines": [
+   {
+    "text": "If a post worries you, press the flag, and a moderator will look at it."
+   }
+  ]
+ },
+ {
+  "scene": "crisis",
+  "lines": [
+   {
+    "text": "The forum isn’t watched day and night. If you need help right now:"
+   },
+   {
+    "text": "call Samaritans free on 116 123, text SHOUT to 85258, or call 999 in an emergency.",
+    "say": "call Samaritans free, on one one six, one two three. Text SHOUT to eight five two five eight. Or call nine nine nine in an emergency."
+   }
+  ]
+ },
+ {
+  "scene": "privacy",
+  "lines": [
+   {
+    "text": "Only members can read posts, and your email is never shown."
+   },
+   {
+    "text": "Please don’t share real names, addresses or photos of children."
+   },
+   {
+    "text": "Take your time. We’re so glad you’re here!"
+   }
+  ]
+ }
+]

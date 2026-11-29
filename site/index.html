@@ -133,6 +133,17 @@ section + section { margin-top: 3.5rem; }
 .btn[aria-disabled="true"] { background: var(--sunk); color: var(--muted); cursor: default; }
 .comm-facts { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
 .comm-facts li { background: var(--tint-teal); border-radius: 999px; padding: .3rem .8rem; font-size: .9rem; font-family: var(--font-display); }
+/* Forum how-to video */
+.comm-video { display: grid; gap: 1rem; }
+.comm-video .vid-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: clamp(.5rem, 2vw, 1rem); }
+.comm-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; background: #f5f4ef; }
+.comm-video video::cue { font-family: var(--font-body); font-size: 1.1em; line-height: 1.35; background: rgba(31, 43, 51, .86); color: #fff; }
+.vid-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+.vid-tools button { font: inherit; font-family: var(--font-display); font-size: .95rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: .45rem .9rem; cursor: pointer; }
+.vid-tools button:hover { background: var(--sunk); }
+.vid-tools button[aria-pressed="true"] { background: var(--tint-teal); border-color: var(--accent); }
+.transcript summary { cursor: pointer; font-family: var(--font-display); }
+.transcript ol { margin: .75rem 0 0; padding-left: 1.2rem; display: grid; gap: .5rem; max-width: 70ch; }
 .spaces { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .75rem; list-style: none; margin: 0; padding: 0; }
 .spaces li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem; display: grid; gap: .2rem; }
 .spaces li.sep { background: var(--ochre-soft); }
@@ -619,7 +630,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<ul class="comm-uses"><li>Ask questions and get answers from people who understand</li><li>Share what helps with work, home, sleep or school</li><li>Support others, or just read until you feel ready</li></ul>' +
         '<ul class="comm-facts"><li>Free</li><li>Adults 18+</li><li>Nicknames welcome</li><li>No proof of diagnosis</li><li>Moderated</li><li>Not on Google</li></ul>' +
         '<ol class="comm-steps" aria-label="How joining works"><li><strong>Pick a nickname</strong><span class="muted">No real name needed.</span></li><li><strong>Confirm you are 18+</strong><span class="muted">And agree to the community rules.</span></li><li><strong>Say hello</strong><span class="muted">A moderator welcomes you in.</span></li></ol>' +
-        '<div class="comm-cta">' + (commOpen ? '<a class="btn" href="' + esc(comm.forumUrl) + '" rel="noopener">Join the forum</a>' : '<span class="btn" aria-disabled="true">Forum opening soon</span>') + '<a href="/community/">How the forum works</a></div></div></section>';
+        '<div class="comm-cta">' + (commOpen ? '<a class="btn" href="' + esc(comm.forumUrl) + '" rel="noopener">Join the forum</a>' : '<span class="btn" aria-disabled="true">Forum opening soon</span>') + '<a href="/community/#how-to-video">Watch the short video guide</a></div></div></section>';
       return '<div class="home">' +
         '<section class="home-hero" aria-labelledby="hero-h"><div class="hero-text"><span class="label">Autism, ADHD and neurodivergence</span>' +
           '<h1 id="hero-h">Clear, calm help for neurodivergent people, families and professionals</h1>' +
@@ -710,6 +721,11 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
           '<ul class="comm-facts"><li>Free</li><li>Adults 18+</li><li>Nicknames welcome</li><li>No proof of diagnosis</li><li>Moderated</li><li>Members only, not on Google</li></ul>' +
           '<div class="join-box">' + join + '</div><p class="muted" style="font-size:.9rem;margin-top:.75rem">Read the <a href="/community/privacy/">forum privacy notice</a> before you join.</p></div>' +
           '<figure style="margin:0"><img src="/images/illustrations/community-gathering.svg" alt="" width="480" height="360"></figure></section>' +
+        '<section class="comm-video" id="how-to-video" aria-labelledby="vid-h"><div><h2 id="vid-h">Watch: how to use the forum</h2><p class="muted">A calm, short guide (about 1½ minutes) with a voiceover. Subtitles are on. Nothing flashes, and you can pause or start again at any time.</p></div>' +
+          '<div class="vid-wrap"><video id="forum-video" controls preload="metadata" playsinline poster="/media/forum-how-to-poster.jpg" width="1280" height="720" aria-describedby="vid-desc"><source src="/media/forum-how-to.mp4" type="video/mp4"><track kind="captions" src="/media/forum-how-to.en.vtt" srclang="en-GB" label="English" default></video>' +
+          '<p id="vid-desc" class="sr-only">Simple drawings show each step on a forum page, with a pointer pressing the buttons.</p>' +
+          '<div class="vid-tools"><button type="button" data-vid="play">Play</button><button type="button" data-vid="restart">Start again</button><button type="button" data-vid="cc" aria-pressed="true">Subtitles on</button></div></div>' +
+          '<details class="transcript"><summary>Read the transcript</summary><ol>' + ["Welcome to the ND Resources community forum! It’s a calm, private place for neurodivergent adults. Let’s see how it works.", "To join, press Join the forum, then Sign up. Add your email, pick a nickname and a password. No real name needed!", "Tick the box to say you’re 18 or over and agree to the rules. Then press the link in the email we send you.", "A moderator checks every new account, so there may be a short wait. We’ll email you as soon as you’re in.", "Begin in Start here. Read the community rules, and see where to get urgent help.", "Open the menu to see categories like Autism, ADHD and Late diagnosis. Parents and carers have their own separate area.", "To start a conversation, press New Topic. To answer someone, press Reply. And it’s completely fine to just read until you feel ready.", "To talk one to one, select someone’s nickname, then press Message.", "If a post worries you, press the flag, and a moderator will look at it.", "The forum isn’t watched day and night. If you need help right now: call Samaritans free on 116 123, text SHOUT to 85258, or call 999 in an emergency.", "Only members can read posts, and your email is never shown. Please don’t share real names, addresses or photos of children. Take your time. We’re so glad you’re here!"].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ol></details></section>' +
         '<section><h2>Spaces in the forum</h2><p class="muted" style="margin-bottom:1rem">Talk in the space that fits, or just read until you feel ready.</p><ul class="spaces">' +
           spaces.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span class="muted">' + esc(x[1]) + '</span></li>'; }).join("") +
           '<li class="sep"><strong>Parents and carers</strong><span class="muted">A separate area for parents and carers of neurodivergent children and teens.</span></li></ul></section>' +
@@ -997,9 +1013,25 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   view.addEventListener("click", function (e) {
     var f = e.target.closest("[data-filter]");
     if (f) { filter = f.dataset.filter; try { history.replaceState(null, "", filter === "all" ? "/shop/" : "/shop/" + filter + "/"); } catch (err) {} route(true); var nb = document.getElementById("filter-" + filter); if (nb) nb.focus(); return; }
+    var vb = e.target.closest("[data-vid]");
+    if (vb) {
+      var v = document.getElementById("forum-video"), tk = v && v.textTracks && v.textTracks[0];
+      if (!v) return;
+      if (vb.dataset.vid === "play") { if (v.paused) v.play(); else v.pause(); }
+      if (vb.dataset.vid === "restart") { v.currentTime = 0; v.play(); }
+      if (vb.dataset.vid === "cc" && tk) { var on = tk.mode !== "showing"; tk.mode = on ? "showing" : "hidden"; vb.setAttribute("aria-pressed", String(on)); vb.textContent = on ? "Subtitles on" : "Subtitles off"; }
+      return;
+    }
     if (e.target.closest("#buy-btn")) openModal();
     var rb = e.target.closest("[data-rail]");
     if (rb) { var tr = rb.parentNode.querySelector(".rail-track"); tr.scrollBy({ left: Number(rb.dataset.rail) * tr.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+  });
+
+  ["play", "pause", "ended"].forEach(function (ev) {
+    document.addEventListener(ev, function (e) {
+      if (e.target.id !== "forum-video") return;
+      var b = document.querySelector('[data-vid="play"]'); if (b) b.textContent = e.target.paused ? (e.target.ended ? "Play again" : "Play") : "Pause";
+    }, true);
   });
 
   var modal = document.getElementById("modal"), lastFocus = null;

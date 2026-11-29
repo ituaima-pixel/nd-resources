@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Forum how-to animation</title>
+<!-- Original illustrations for the "How to use the forum" video.
+     render.cjs loads this page, sets window.TIMING (from voice.py's timing.json),
+     calls window.render(t) for every frame and screenshots #stage.
+     Open it in a browser with ?play to watch it with the voiceover. -->
+<style>
+  html, body { margin: 0; background: #f5f4ef; }
+  #stage { display: block; width: 1280px; height: 720px; }
+  text { font-family: "Atkinson Hyperlegible", Verdana, sans-serif; fill: #1f2b33; }
+  .h { font-family: "Lexend", "Segoe UI", sans-serif; font-weight: 700; }
+  .m { fill: #55626a; }
+  .w { fill: #ffffff; }
+</style>
+</head>
+<body>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"></svg>
+<script>
+(function () {
+var C = { bg: '#f5f4ef', surface: '#fffefa', sunk: '#eae8df', ink: '#1f2b33', muted: '#55626a', line: '#d6d3c7',
+  accent: '#2c6a66', ochre: '#b9852c', ochreSoft: '#f3e6c9', teal: '#dcebe9', tintBrown: '#ecdfd5',
+  mustard: '#c7923a', brown: '#6b4a36', sage: '#9fc3c0', sage2: '#6fa39e', skin1: '#ecdfd5', skin2: '#c9a88f', skin3: '#8a6a55' };
+var FORUM = 'forum.neurodivergentresources.co.uk';
+var svg = document.getElementById('stage');
+
+function clamp(x, a, b) { a = a === undefined ? 0 : a; b = b === undefined ? 1 : b; return Math.max(a, Math.min(b, x)); }
+function ease(x) { x = clamp(x); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+function ramp(u, a, d) { return ease((u - a) / (d || .5)); }
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function txt(x, y, s, size, extra) { return '<text x="' + x + '" y="' + y + '" font-size="' + size + '" ' + (extra || '') + '>' + esc(s) + '</text>'; }
+function el(id) { return document.getElementById(id); }
+function op(id, v) { var e = el(id); if (e) e.setAttribute('opacity', clamp(v).toFixed(3)); }
+function tr(id, x, y, s) { var e = el(id); if (e) e.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')' + (s !== undefined ? ' scale(' + s.toFixed(3) + ')' : '')); }
+function show(id, u, a, d, dy) { var k = ramp(u, a, d || .5); op(id, k); tr(id, 0, (1 - k) * (dy === undefined ? 14 : dy)); return k; }
+function hide(id, u, a, d) { var e = el(id); if (!e) return; var cur = parseFloat(e.getAttribute('opacity') || 1); op(id, cur * (1 - ramp(u, a, d || .4))); }
+function typed(id, s, u, a, cps) { var n = Math.floor(clamp((u - a) * (cps || 14), 0, s.length)); var e = el(id); if (e) e.textContent = s.slice(0, n); }
+
+/* ---------- shared drawing pieces ---------- */
+function person(x, y, body, head, s, extra) {
+  s = s || 1;
+  return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')" stroke="#1f2b33" stroke-width="1.5" stroke-linejoin="round">' +
+    '<path d="M-24 60v-46a24 24 0 0 1 48 0v46z" fill="' + body + '"/>' +
+    '<circle cx="0" cy="-26" r="18" fill="' + head + '"/>' + (extra || '') + '</g>';
+}
+function avatar(x, y, r, fill, letter) {
+  return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + fill + '"/>' +
+    '<text x="' + x + '" y="' + (y + r * .36) + '" font-size="' + (r * 1.05) + '" text-anchor="middle" class="h w">' + letter + '</text>';
+}
+function btn(x, y, w, h, label, fill, id, size) {
+  return '<g' + (id ? ' id="' + id + '"' : '') + '><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + (h / 2.6) + '" fill="' + (fill || C.accent) + '"/>' +
+    '<text x="' + (x + w / 2) + '" y="' + (y + h / 2 + (size || 17) * .36) + '" font-size="' + (size || 17) + '" text-anchor="middle" font-weight="700" class="w">' + esc(label) + '</text></g>';
+}
+function lines(x, y, ws, gap, col) { var s = ''; ws.forEach(function (w, i) { s += '<rect x="' + x + '" y="' + (y + i * (gap || 18)) + '" width="' + w + '" height="9" rx="4.5" fill="' + (col || C.line) + '"/>'; }); return s; }
+/* the browser window everything happens in */
+var FX = 200, FY = 100, FW = 880, FH = 470;
+function frame(id, url, header) {
+  return '<g>' +
+    '<rect x="' + (FX + 6) + '" y="' + (FY + 10) + '" width="' + FW + '" height="' + FH + '" rx="18" fill="#1f2b33" opacity=".08"/>' +
+    '<rect x="' + FX + '" y="' + FY + '" width="' + FW + '" height="' + FH + '" rx="18" fill="' + C.surface + '" stroke="' + C.line + '" stroke-width="2"/>' +
+    '<path d="M' + FX + ' ' + (FY + 18) + 'a18 18 0 0 1 18-18h' + (FW - 36) + 'a18 18 0 0 1 18 18v26h-' + FW + 'z" fill="' + C.sunk + '"/>' +
+    '<circle cx="' + (FX + 24) + '" cy="' + (FY + 22) + '" r="6" fill="#d9a955"/><circle cx="' + (FX + 44) + '" cy="' + (FY + 22) + '" r="6" fill="' + C.sage + '"/><circle cx="' + (FX + 64) + '" cy="' + (FY + 22) + '" r="6" fill="' + C.line + '"/>' +
+    '<rect x="' + (FX + 100) + '" y="' + (FY + 9) + '" width="' + (FW - 200) + '" height="26" rx="13" fill="' + C.surface + '"/>' +
+    '<path d="M' + (FX + 116) + ' ' + (FY + 21) + 'v-3a4 4 0 0 1 8 0v3" fill="none" stroke="' + C.muted + '" stroke-width="1.6"/><rect x="' + (FX + 114) + '" y="' + (FY + 20) + '" width="12" height="9" rx="2" fill="' + C.muted + '"/>' +
+    '<text id="' + id + '-url" x="' + (FX + 134) + '" y="' + (FY + 28) + '" font-size="14" class="m">' + esc(url) + '</text>' +
+    (header === false ? '' : forumHeader(id)) + '</g>';
+}
+function forumHeader(id) {
+  var y = FY + 44;
+  return '<rect x="' + FX + '" y="' + y + '" width="' + FW + '" height="58" fill="' + C.surface + '"/><path d="M' + FX + ' ' + (y + 58) + 'h' + FW + '" stroke="' + C.line + '" stroke-width="2"/>' +
+    '<g id="' + id + '-burger"><path d="M' + (FX + 26) + ' ' + (y + 21) + 'h22M' + (FX + 26) + ' ' + (y + 29) + 'h22M' + (FX + 26) + ' ' + (y + 37) + 'h22" stroke="' + C.ink + '" stroke-width="3" stroke-linecap="round"/></g>' +
+    '<path d="M' + (FX + 66) + ' ' + (y + 16) + 'h30a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8h-18l-9 7v-7h-3a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8z" fill="' + C.accent + '"/>' +
+    '<circle cx="' + (FX + 76) + '" cy="' + (y + 30) + '" r="2.6" fill="#fff"/><circle cx="' + (FX + 85) + '" cy="' + (y + 30) + '" r="2.6" fill="#fff"/><circle cx="' + (FX + 94) + '" cy="' + (y + 30) + '" r="2.6" fill="#fff"/>' +
+    txt(FX + 118, y + 36, 'ND Resources Community', 21, 'class="h"');
+}
+var CY = FY + 102; // top of window content
+function card(x, y, w, h, fill, stroke) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="14" fill="' + (fill || C.surface) + '" stroke="' + (stroke || C.line) + '" stroke-width="2"/>'; }
+function tick(x, y, s, col) { return '<path d="M' + x + ' ' + y + 'l' + (6 * s) + ' ' + (6 * s) + 'l' + (12 * s) + '-' + (13 * s) + '" fill="none" stroke="' + (col || '#fff') + '" stroke-width="' + (3.5 * s) + '" stroke-linecap="round" stroke-linejoin="round"/>'; }
+function envelope(x, y, s, id) {
+  return '<g id="' + id + '" transform="translate(' + x + ' ' + y + ')"><g transform="scale(' + s + ')">' +
+    '<rect x="-60" y="-40" width="120" height="80" rx="10" fill="' + C.ochreSoft + '" stroke="' + C.ink + '" stroke-width="2"/>' +
+    '<path d="M-58 -36l58 44 58-44" fill="none" stroke="' + C.ink + '" stroke-width="2" stroke-linejoin="round"/></g></g>';
+}
+function shield(x, y, s, col) {
+  return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><path d="M0-30l26 10v16c0 18-12 30-26 36-14-6-26-18-26-36v-16z" fill="' + (col || C.accent) + '" stroke="#1f2b33" stroke-width="1.5"/>' + tick(-10, 0, 1.1) + '</g>';
+}
+function heart(x, y, s, col) { return '<path transform="translate(' + x + ' ' + y + ') scale(' + s + ')" d="M0 8c-6-6-16-10-16-19 0-6 5-10 10-10 3 0 5 2 6 4 1-2 3-4 6-4 5 0 10 4 10 10 0 9-10 13-16 19z" fill="' + (col || C.mustard) + '"/>'; }
+function flagIcon(x, y, s, col) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><path d="M-7 12v-26" stroke="' + (col || C.muted) + '" stroke-width="2.6" stroke-linecap="round"/><path d="M-7-14h15l-3 6 3 6h-15z" fill="' + (col || C.muted) + '"/></g>'; }
+function lock(x, y, s, col) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><path d="M-10-4v-8a10 10 0 0 1 20 0v8" fill="none" stroke="' + (col || C.ink) + '" stroke-width="4"/><rect x="-15" y="-5" width="30" height="24" rx="5" fill="' + (col || C.ink) + '"/><circle cx="0" cy="6" r="3.5" fill="#fff"/></g>'; }
+function hi(id, x, y, w, h, col) { return '<rect id="' + id + '" x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="10" fill="none" stroke="' + (col || C.ochre) + '" stroke-width="3.5" opacity="0"/>'; }
+
+/* ---------- scenes ---------- */
+var STEP = { signup: 'Step 1 of 8  ·  Sign up', confirm: 'Step 2 of 8  ·  Confirm', approval: 'Step 3 of 8  ·  Approval', starthere: 'Step 4 of 8  ·  Start here',
+  categories: 'Step 5 of 8  ·  Find your space', post: 'Step 6 of 8  ·  Post and reply', message: 'Step 7 of 8  ·  Private messages', flag: 'Step 8 of 8  ·  Report a worry',
+  crisis: 'Urgent help', privacy: 'Your privacy' };
+
+var S = {};
+
+S.intro = {
+  svg: function (p) {
+    return '<g id="' + p + 'bgs"><circle cx="1090" cy="150" r="70" fill="' + C.ochreSoft + '"/><circle cx="1090" cy="150" r="44" fill="#e7c98c"/>' +
+      '<path d="M0 560q320-70 640-20t640-10V720H0z" fill="' + C.sage + '"/><path d="M0 620q340-50 660 0t620-10V720H0z" fill="' + C.sage2 + '"/></g>' +
+      '<g id="' + p + 't1">' + txt(110, 200, 'ND Resources', 26, 'class="h" style="fill:' + C.accent + '"') + '</g>' +
+      '<g id="' + p + 't2">' + txt(110, 268, 'How to use our', 54, 'class="h"') + txt(110, 334, 'community forum', 54, 'class="h"') + '</g>' +
+      '<g id="' + p + 't3">' + txt(112, 392, 'A calm, private place for neurodivergent adults', 24, 'class="m"') + '</g>' +
+      '<g id="' + p + 'ppl"><ellipse cx="900" cy="470" rx="190" ry="44" fill="' + C.brown + '"/><ellipse cx="900" cy="460" rx="190" ry="44" fill="' + C.mustard + '"/>' +
+        person(730, 400, C.accent, C.skin1, 1.25) + person(840, 372, C.surface, C.skin2, 1.1, '<path d="M-20-34a20 20 0 0 1 40 0" fill="none" stroke="#1f2b33" stroke-width="4"/><rect x="-25" y="-38" width="9" height="16" rx="4" fill="' + C.ochre + '"/><rect x="16" y="-38" width="9" height="16" rx="4" fill="' + C.ochre + '"/>') +
+        person(960, 372, C.brown, C.skin1, 1.1) + person(1070, 400, C.mustard, C.skin3, 1.25) + '</g>' +
+      '<g id="' + p + 'b1">' + bubble(760, 300, heart(0, 2, 1.1, C.mustard)) + '</g>' +
+      '<g id="' + p + 'b2">' + bubble(900, 262, '<text x="0" y="9" font-size="26" text-anchor="middle" class="h">?</text>') + '</g>' +
+      '<g id="' + p + 'b3">' + bubble(1040, 300, '<circle cx="-10" cy="0" r="3.5" fill="#1f2b33"/><circle cx="0" cy="0" r="3.5" fill="#1f2b33"/><circle cx="10" cy="0" r="3.5" fill="#1f2b33"/>') + '</g>';
+  },
+  update: function (p, u, c) {
+    show(p + 't1', u, .1, .7); show(p + 't2', u, .4, .8); show(p + 't3', u, c[1] - .2, .8);
+    show(p + 'ppl', u, .7, 1, 20);
+    [['b1', 1.8], ['b2', 2.6], ['b3', 3.4]].forEach(function (b, i) {
+      var k = ramp(u, b[1], .6); op(p + b[0], k); var bob = Math.sin((u - b[1]) * 1.2 + i) * 3 * k; tr(p + b[0], 0, (1 - k) * 12 + bob);
+    });
+  }
+};
+function bubble(x, y, inner) {
+  return '<g transform="translate(' + x + ' ' + y + ')"><path d="M-34-26h68a12 12 0 0 1 12 12v28a12 12 0 0 1-12 12h-26l-12 12-4-12h-26a12 12 0 0 1-12-12v-28a12 12 0 0 1 12-12z" fill="' + C.surface + '" stroke="#1f2b33" stroke-width="1.5"/>' + inner + '</g>';
+}
+
+S.signup = {
+  svg: function (p) {
+    var s = frame(p, 'neurodivergentresources.co.uk/community', false);
+    // our website's community page
+    s += '<g id="' + p + 'site">' + '<rect x="' + FX + '" y="' + (FY + 44) + '" width="' + FW + '" height="' + (FH - 44) + '" fill="' + C.bg + '"/>' +
+      txt(FX + 50, FY + 110, 'ND Resources', 20, 'class="h" style="fill:' + C.accent + '"') +
+      txt(FX + 50, FY + 180, 'A calm, private place to talk', 34, 'class="h"') +
+      lines(FX + 52, FY + 210, [460, 400, 300], 20) + btn(FX + 52, FY + 290, 210, 52, 'Join the forum', C.accent, p + 'join', 19) +
+      person(FX + 690, FY + 320, C.accent, C.skin2, 1.3) + person(FX + 780, FY + 340, C.mustard, C.skin1, 1.1) + '</g>';
+    // forum welcome page
+    s += '<g id="' + p + 'forum" opacity="0">' + forumHeader(p + 'f') +
+      txt(FX + 610, FY + 82, 'Log in', 17, 'class="m"') + btn(FX + 700, FY + 58, 140, 40, 'Sign up', C.accent, p + 'signbtn') +
+      txt(FX + 50, CY + 80, 'Welcome to ND Resources Community', 28, 'class="h"') + lines(FX + 52, CY + 112, [520, 460, 380], 20) +
+      card(FX + 50, CY + 190, 780, 150, C.teal, C.teal) + lines(FX + 80, CY + 225, [300, 360, 240], 22, '#b9d6d2') + '</g>';
+    // sign-up form
+    s += '<g id="' + p + 'form" opacity="0"><rect x="' + FX + '" y="' + (FY + 102) + '" width="' + FW + '" height="' + (FH - 102) + '" fill="#1f2b33" opacity=".18"/>' +
+      card(FX + 230, CY + 14, 420, 340) + txt(FX + 260, CY + 56, 'Create your account', 24, 'class="h"') +
+      field(p, 'email', FX + 260, CY + 76, 'Email', 'Never shown to other members') +
+      field(p, 'nick', FX + 260, CY + 166, 'Nickname', 'Doesn’t need to be your real name') +
+      field(p, 'pass', FX + 260, CY + 256, 'Password', '') + '</g>';
+    return s;
+  },
+  update: function (p, u, c) {
+    var swap = ramp(u, 1.7, .5); op(p + 'site', 1 - swap); op(p + 'forum', swap);
+    el(p + '-url').textContent = u < 1.9 ? 'neurodivergentresources.co.uk/community' : FORUM;
+    op(p + 'form', ramp(u, c[1] - .3, .5));
+    typed(p + 'email-v', 'you@example.com', u, c[1] + .1, 16);
+    typed(p + 'nick-v', 'quietfox', u, c[1] + 1.6, 9);
+    typed(p + 'pass-v', '••••••••••', u, c[1] + 3.0, 14);
+    return { path: [[0, 760, 560], [.6, 760, 560], [1.2, FX + 157, FY + 316], [1.9, FX + 157, FY + 316], [2.3, FX + 770, FY + 78], [2.9, FX + 770, FY + 78], [c[1] + .2, FX + 600, CY + 140], [c[1] + 1.4, FX + 600, CY + 228]], press: [1.3, 2.4], hideAfter: c[1] + 4.2 };
+  }
+};
+function field(p, id, x, y, label, hint) {
+  return txt(x, y + 20, label, 16, 'font-weight="700"') + '<rect x="' + x + '" y="' + (y + 30) + '" width="360" height="38" rx="8" fill="' + C.bg + '" stroke="' + C.line + '" stroke-width="2"/>' +
+    '<text id="' + p + id + '-v" x="' + (x + 14) + '" y="' + (y + 55) + '" font-size="17"></text>' + (hint ? txt(x, y + 86, hint, 13.5, 'class="m"') : '');
+}
+
+S.confirm = {
+  svg: function (p) {
+    var s = frame(p, FORUM) + '<g id="' + p + 'form"><rect x="' + FX + '" y="' + (FY + 102) + '" width="' + FW + '" height="' + (FH - 102) + '" fill="#1f2b33" opacity=".18"/>' +
+      card(FX + 200, CY + 30, 480, 300) + txt(FX + 230, CY + 72, 'Create your account', 24, 'class="h"') +
+      '<rect x="' + (FX + 232) + '" y="' + (CY + 104) + '" width="30" height="30" rx="7" fill="' + C.surface + '" stroke="' + C.ink + '" stroke-width="2.5"/>' +
+      '<g id="' + p + 'chk" opacity="0"><rect x="' + (FX + 232) + '" y="' + (CY + 104) + '" width="30" height="30" rx="7" fill="' + C.accent + '"/>' + tick(FX + 239, CY + 119, .95) + '</g>' +
+      txt(FX + 278, CY + 118, 'I am 18 or over, and I agree to the', 17) + txt(FX + 278, CY + 140, 'community rules and privacy notice.', 17) +
+      hi(p + 'chkhi', FX + 222, CY + 94, 420, 58) +
+      btn(FX + 230, CY + 196, 200, 48, 'Create account', C.accent, p + 'create') + '</g>' +
+      '<g id="' + p + 'mail" opacity="0"><rect x="' + FX + '" y="' + (FY + 44) + '" width="' + FW + '" height="' + (FH - 44) + '" fill="' + C.bg + '"/>' +
+      card(FX + 70, FY + 70, 230, 380, C.surface) + lines(FX + 95, FY + 110, [170, 130, 150, 120, 160], 30) +
+      '<rect x="' + (FX + 88) + '" y="' + (FY + 94) + '" width="194" height="34" rx="8" fill="' + C.teal + '"/>' + txt(FX + 100, FY + 117, 'ND Resources', 15, 'font-weight="700"') +
+      card(FX + 330, FY + 70, 500, 380) + envelope(FX + 420, FY + 150, .7, p + 'env') +
+      txt(FX + 490, FY + 145, 'Confirm your new account', 22, 'class="h"') + txt(FX + 490, FY + 172, 'from ND Resources Community', 15, 'class="m"') +
+      lines(FX + 370, FY + 230, [420, 380, 300], 22) + btn(FX + 370, FY + 330, 220, 50, 'Activate account', C.accent, p + 'act') + '</g>';
+    return s;
+  },
+  update: function (p, u, c) {
+    op(p + 'chk', ramp(u, 1.5, .3));
+    var h = ramp(u, .9, .4) * (1 - ramp(u, 2.6, .5)); op(p + 'chkhi', h);
+    var m = ramp(u, c[1] - .2, .5); op(p + 'form', 1 - m); op(p + 'mail', m);
+    el(p + '-url').textContent = u < c[1] ? FORUM : 'Your email inbox';
+    return { path: [[0, FX + 600, CY + 228], [.6, FX + 600, CY + 228], [1.2, FX + 247, CY + 119], [1.7, FX + 247, CY + 119], [2.5, FX + 330, CY + 220], [c[1] + .4, FX + 330, CY + 220], [c[1] + 1.3, FX + 480, FY + 355]], press: [1.4, 2.8, c[1] + 1.5] };
+  }
+};
+
+S.approval = {
+  svg: function (p) {
+    return frame(p, FORUM) +
+      card(FX + 60, CY + 30, 760, 300, C.surface) +
+      person(FX + 190, CY + 200, C.accent, C.skin3, 1.6) + shield(FX + 235, CY + 225, .9, C.mustard) +
+      '<g id="' + p + 'glass" transform="translate(' + (FX + 680) + ' ' + (CY + 150) + ')"><g id="' + p + 'glassr">' +
+        '<path d="M-30-50h60M-30 50h60" stroke="' + C.brown + '" stroke-width="6" stroke-linecap="round"/>' +
+        '<path d="M-24-46c0 26 20 34 20 46s-20 20-20 46h48c0-26-20-34-20-46s20-20 20-46z" fill="' + C.surface + '" stroke="#1f2b33" stroke-width="2"/>' +
+        '<path d="M-14 40q14-14 28 0v6h-28z" fill="' + C.mustard + '"/><path d="M-14-36h28q-14 18-14 26q0-8-14-26z" fill="' + C.mustard + '"/></g></g>' +
+      txt(FX + 320, CY + 120, 'Thanks for joining!', 30, 'class="h"') + txt(FX + 320, CY + 160, 'A moderator will look at your', 19, 'class="m"') + txt(FX + 320, CY + 186, 'account soon. We’ll email you.', 19, 'class="m"') +
+      '<g id="' + p + 'note" opacity="0">' + card(FX + 440, CY + 210, 400, 100, C.teal, C.accent) + '<circle cx="' + (FX + 492) + '" cy="' + (CY + 260) + '" r="24" fill="' + C.accent + '"/>' + tick(FX + 481, CY + 260, 1) +
+        txt(FX + 530, CY + 252, 'You’re in!', 22, 'class="h"') + txt(FX + 530, CY + 280, 'Your account is approved.', 17) + '</g>';
+  },
+  update: function (p, u, c) {
+    // hourglass turns over gently every 3 seconds
+    var cyc = u % 3, a = 180 * ease((cyc - 2.2) / .8) + 180 * Math.floor(u / 3);
+    el(p + 'glassr').setAttribute('transform', 'rotate(' + a.toFixed(1) + ')');
+    show(p + 'note', u, c[1] - .2, .6, 20);
+  }
+};
+
+S.starthere = {
+  svg: function (p) {
+    var cats = [['Start here', C.ochre, 'Rules and how the forum works'], ['Introductions', C.accent, 'Say hello'], ['Autism', C.sage2, 'For autistic adults'], ['ADHD', C.mustard, 'For ADHD adults']];
+    var s = frame(p, FORUM) + '<g id="' + p + 'list">' + txt(FX + 40, CY + 44, 'Categories', 22, 'class="h"');
+    cats.forEach(function (k, i) {
+      var y = CY + 64 + i * 72;
+      s += card(FX + 40, y, 800, 60) + '<rect x="' + (FX + 40) + '" y="' + y + '" width="10" height="60" rx="4" fill="' + k[1] + '"/>' + txt(FX + 70, y + 27, k[0], 19, 'font-weight="700"') + txt(FX + 70, y + 49, k[2], 15, 'class="m"');
+    });
+    s += '<g transform="translate(' + (FX + 805) + ' ' + (CY + 94) + ') rotate(35)"><circle r="7" fill="' + C.ochre + '"/><path d="M0 6v12" stroke="' + C.ochre + '" stroke-width="3"/></g>' + hi(p + 'h0', FX + 34, CY + 58, 812, 72) + '</g>';
+    s += '<g id="' + p + 'topics" opacity="0">' + txt(FX + 40, CY + 44, 'Start here', 22, 'class="h"') +
+      card(FX + 40, CY + 66, 800, 80) + txt(FX + 70, CY + 100, 'Community rules (please read)', 20, 'font-weight="700"') + txt(FX + 70, CY + 126, 'Pinned · How we keep this a kind, safe place', 15, 'class="m"') +
+      card(FX + 40, CY + 160, 800, 80, C.ochreSoft, C.ochreSoft) + heart(FX + 74, CY + 202, 1, C.ochre) + txt(FX + 100, CY + 194, 'Need help right now?', 20, 'font-weight="700"') + txt(FX + 100, CY + 220, 'Pinned · Where to get urgent support', 15, 'class="m"') +
+      card(FX + 40, CY + 254, 800, 80) + txt(FX + 70, CY + 288, 'Privacy notice', 20, 'font-weight="700"') + txt(FX + 70, CY + 314, 'Pinned · How we look after your information', 15, 'class="m"') +
+      hi(p + 'h1', FX + 34, CY + 60, 812, 92) + hi(p + 'h2', FX + 34, CY + 154, 812, 92) + '</g>';
+    return s;
+  },
+  update: function (p, u, c, d) {
+    op(p + 'h0', ramp(u, .3, .4));
+    var sw = ramp(u, 1.4, .5); op(p + 'list', 1 - sw); op(p + 'topics', sw);
+    op(p + 'h1', ramp(u, 2.0, .4) * (1 - ramp(u, 3.4, .4))); op(p + 'h2', ramp(u, 3.6, .4));
+    return { path: [[0, FX + 480, CY + 290], [.4, FX + 480, CY + 290], [1.0, FX + 300, CY + 95]], press: [1.1], hideAfter: 2.0 };
+  }
+};
+
+S.categories = {
+  svg: function (p) {
+    var cats = ['Start here', 'Introductions', 'Autism', 'ADHD', 'AuDHD', 'Late diagnosis', 'Work and study', 'Everyday life', 'Off-topic'];
+    var s = frame(p, FORUM) + hi(p + 'bh', FX + 16, FY + 58, 42, 30, C.ochre) +
+      card(FX + 300, CY + 30, 540, 300, C.sunk, C.sunk) + lines(FX + 330, CY + 70, [400, 460, 360, 420, 300, 380, 440, 340, 400], 26, '#d9d6cb') +
+      '<g id="' + p + 'side"><rect x="' + FX + '" y="' + CY + '" width="270" height="' + (FH - 102 - 18) + '" fill="' + C.surface + '"/><path d="M' + (FX + 270) + ' ' + CY + 'v' + (FH - 120) + '" stroke="' + C.line + '" stroke-width="2"/>' +
+      txt(FX + 26, CY + 30, 'CATEGORIES', 13, 'class="m" font-weight="700" letter-spacing="1.5"');
+    var dots = [C.ochre, C.accent, C.sage2, C.mustard, C.brown, C.accent, C.sage2, C.mustard, C.line];
+    cats.forEach(function (k, i) {
+      var y = CY + 44 + i * 30;
+      s += '<g id="' + p + 'c' + i + '"><rect x="' + (FX + 26) + '" y="' + (y + 5) + '" width="12" height="12" rx="3" fill="' + dots[i] + '"/>' + txt(FX + 48, y + 16, k, 17) + '</g>';
+    });
+    s += '<path d="M' + (FX + 22) + ' ' + (CY + 322) + 'h228" stroke="' + C.line + '" stroke-width="2" stroke-dasharray="4 5"/>' +
+      '<g id="' + p + 'par"><rect x="' + (FX + 16) + '" y="' + (CY + 330) + '" width="240" height="0" fill="none"/><rect x="' + (FX + 26) + '" y="' + (CY + 337) + '" width="12" height="12" rx="3" fill="' + C.ochre + '"/>' + txt(FX + 48, CY + 348, 'Parents and carers', 17, 'font-weight="700"') + '</g>' +
+      hi(p + 'h2', FX + 16, CY + 44 + 2 * 30, 120, 26) + hi(p + 'h3', FX + 16, CY + 44 + 3 * 30, 100, 26) + hi(p + 'h5', FX + 16, CY + 44 + 5 * 30, 160, 26) + hi(p + 'hp', FX + 16, CY + 328, 230, 30) + '</g>' +
+      '<g id="' + p + 'pc" opacity="0">' + card(FX + 310, CY + 60, 510, 240, C.ochreSoft, C.ochre) +
+        person(FX + 400, CY + 210, C.accent, C.skin2, 1.15) + person(FX + 460, CY + 236, C.mustard, C.skin1, .75) +
+        txt(FX + 510, CY + 130, 'Parents and carers', 26, 'class="h"') + txt(FX + 510, CY + 166, 'A separate area for parents', 17) + txt(FX + 510, CY + 190, 'and carers of neurodivergent', 17) + txt(FX + 510, CY + 214, 'children and teens.', 17) + '</g>';
+    return s;
+  },
+  update: function (p, u, c, d) {
+    op(p + 'bh', ramp(u, .2, .3) * (1 - ramp(u, 1.2, .4)));
+    var k = ramp(u, 1.0, .6); el(p + 'side').setAttribute('transform', 'translate(' + (-290 * (1 - k)).toFixed(1) + ' 0)'); op(p + 'side', k);
+    for (var i = 0; i < 9; i++) op(p + 'c' + i, ramp(u, 1.2 + i * .1, .3));
+    op(p + 'par', ramp(u, 2.2, .3));
+    var c0e = c[1] - .5; // end of first line, roughly
+    function pulse(id, a, b) { op(id, ramp(u, a, .3) * (1 - ramp(u, b, .3))); }
+    pulse(p + 'h2', c0e * .55, c0e * .55 + 1.2); pulse(p + 'h3', c0e * .68, c0e * .68 + 1.2); pulse(p + 'h5', c0e * .82, c0e * .82 + 1.4);
+    op(p + 'hp', ramp(u, c[1], .4)); show(p + 'pc', u, c[1] + .3, .6, 16);
+    return { path: [[0, FX + 400, CY + 300], [.2, FX + 400, CY + 300], [.7, FX + 37, FY + 73]], press: [.8], hideAfter: 1.6 };
+  }
+};
+
+S.post = {
+  svg: function (p) {
+    var s = frame(p, FORUM) + btn(FX + 700, FY + 58, 150, 40, '+ New Topic', C.accent, p + 'nt') +
+      '<g id="' + p + 'feed">' + txt(FX + 40, CY + 44, 'Everyday life', 22, 'class="h"') +
+      card(FX + 40, CY + 64, 800, 130) + avatar(FX + 80, CY + 104, 20, C.brown, 'S') + txt(FX + 114, CY + 98, 'sunnyhedgehog', 16, 'font-weight="700"') + txt(FX + 114, CY + 118, '2 hours ago', 13, 'class="m"') +
+        txt(FX + 70, CY + 158, 'Does anyone have tips for noisy supermarkets?', 18) + btn(FX + 724, CY + 150, 100, 34, 'Reply', C.accent, p + 'reply', 15) +
+      '<g id="' + p + 'rep" opacity="0">' + card(FX + 100, CY + 208, 740, 92, C.teal, C.teal) + avatar(FX + 138, CY + 244, 18, C.accent, 'Q') + txt(FX + 168, CY + 240, 'quietfox', 15, 'font-weight="700"') +
+        '<text id="' + p + 'rept" x="' + (FX + 168) + '" y="' + (CY + 270) + '" font-size="17"></text></g></g>' +
+      '<g id="' + p + 'comp" opacity="0"><rect x="' + (FX + 2) + '" y="' + (CY + 120) + '" width="' + (FW - 4) + '" height="228" fill="' + C.surface + '" stroke="' + C.accent + '" stroke-width="3"/>' +
+        txt(FX + 30, CY + 154, 'Create a new topic', 18, 'class="h"') +
+        '<rect x="' + (FX + 30) + '" y="' + (CY + 168) + '" width="520" height="38" rx="8" fill="' + C.bg + '" stroke="' + C.line + '" stroke-width="2"/><text id="' + p + 'title" x="' + (FX + 44) + '" y="' + (CY + 193) + '" font-size="17"></text>' +
+        '<rect x="' + (FX + 566) + '" y="' + (CY + 168) + '" width="200" height="38" rx="8" fill="' + C.ochreSoft + '"/><rect x="' + (FX + 580) + '" y="' + (CY + 181) + '" width="12" height="12" rx="3" fill="' + C.mustard + '"/>' + txt(FX + 602, CY + 193, 'Everyday life', 16) +
+        '<rect x="' + (FX + 30) + '" y="' + (CY + 218) + '" width="736" height="90" rx="8" fill="' + C.bg + '" stroke="' + C.line + '" stroke-width="2"/><g id="' + p + 'body">' + lines(FX + 46, CY + 236, [520, 600, 380], 20) + '</g></g>' +
+      '<g id="' + p + 'read" opacity="0">' + card(FX + 520, CY + 100, 320, 220, C.ochreSoft, C.ochre) +
+        person(FX + 600, CY + 250, C.accent, C.skin1, 1.1, '<path d="M14 6h16v18h-16z" fill="' + C.surface + '"/><path d="M30 10h5a4 4 0 0 1 0 8h-5" fill="none" stroke="#1f2b33" stroke-width="1.5"/>') +
+        txt(FX + 660, CY + 170, 'Just reading', 21, 'class="h"') + txt(FX + 660, CY + 198, 'is welcome too.', 17) + '</g>';
+    return s;
+  },
+  update: function (p, u, c, d) {
+    var r = c[1] * .52; // second half of the first line: "To answer someone, press Reply"
+    var comp = ramp(u, 1.1, .5) * (1 - ramp(u, r - .3, .5)); op(p + 'comp', comp); el(p + 'comp').setAttribute('transform', 'translate(0 ' + (30 * (1 - ramp(u, 1.1, .5))).toFixed(1) + ')');
+    op(p + 'feed', 1 - comp * .9);
+    typed(p + 'title', 'Tips for noisy supermarkets?', u, 1.5, 16);
+    var bk = ramp(u, 2.6, .8); el(p + 'body').setAttribute('opacity', bk);
+    show(p + 'rep', u, r + 1.2, .5); typed(p + 'rept', 'Ear defenders and going early help me a lot!', u, r + 1.4, 22);
+    show(p + 'read', u, c[1] - .1, .6, 16);
+    return { path: [[0, FX + 500, CY + 260], [.2, FX + 500, CY + 260], [.8, FX + 775, FY + 78], [r, FX + 775, FY + 78], [r + .7, FX + 774, CY + 167]], press: [.9, r + .8], hideAfter: c[1] - .2 };
+  }
+};
+
+S.message = {
+  svg: function (p) {
+    return frame(p, FORUM) +
+      card(FX + 40, CY + 30, 800, 130) + avatar(FX + 80, CY + 72, 22, C.accent, 'Q') + '<text id="' + p + 'nick" x="' + (FX + 116) + '" y="' + (CY + 68) + '" font-size="17" font-weight="700" style="fill:' + C.accent + '">quietfox</text>' + txt(FX + 116, CY + 90, '1 hour ago', 13, 'class="m"') +
+        txt(FX + 70, CY + 130, 'Ear defenders and going early help me a lot!', 18) + hi(p + 'nh', FX + 108, CY + 50, 90, 26) +
+      '<g id="' + p + 'ucard" opacity="0">' + card(FX + 140, CY + 90, 380, 190) + '<rect x="' + (FX + 140) + '" y="' + (CY + 90) + '" width="380" height="60" rx="14" fill="' + C.teal + '"/>' + avatar(FX + 200, CY + 150, 36, C.accent, 'Q') +
+        txt(FX + 250, CY + 186, 'quietfox', 22, 'class="h"') + txt(FX + 250, CY + 210, 'Member', 15, 'class="m"') + btn(FX + 170, CY + 226, 150, 40, 'Message', C.accent, p + 'msg') + '</g>' +
+      '<g id="' + p + 'pm" opacity="0">' + card(FX + 450, CY + 120, 390, 220, C.surface, C.accent) + lock(FX + 486, CY + 156, .8, C.accent) + txt(FX + 506, CY + 162, 'Private message', 19, 'class="h"') +
+        '<path d="M' + (FX + 480) + ' ' + (CY + 190) + 'h240a12 12 0 0 1 12 12v24a12 12 0 0 1-12 12h-240z" fill="' + C.teal + '"/>' + txt(FX + 494, CY + 220, 'Hi! Thank you, that helps.', 16) +
+        '<g id="' + p + 'pm2" opacity="0"><path d="M' + (FX + 560) + ' ' + (CY + 252) + 'h250v48h-238a12 12 0 0 1-12-12z" fill="' + C.ochreSoft + '"/>' + txt(FX + 576, CY + 282, 'You’re welcome :)', 16) + '</g></g>';
+  },
+  update: function (p, u, c, d) {
+    op(p + 'nh', ramp(u, .7, .3) * (1 - ramp(u, 1.6, .3)));
+    show(p + 'ucard', u, 1.2, .5);
+    show(p + 'pm', u, 2.9, .5); show(p + 'pm2', u, 3.6, .5, 8);
+    return { path: [[0, FX + 500, CY + 300], [.2, FX + 500, CY + 300], [.8, FX + 150, CY + 63], [1.6, FX + 150, CY + 63], [2.2, FX + 245, CY + 246]], press: [.9, 2.4], hideAfter: 3.0 };
+  }
+};
+
+S.flag = {
+  svg: function (p) {
+    return frame(p, FORUM) +
+      card(FX + 40, CY + 30, 800, 170) + avatar(FX + 80, CY + 72, 22, C.brown, 'M') + txt(FX + 116, CY + 68, 'member123', 17, 'font-weight="700"') + txt(FX + 116, CY + 90, '20 minutes ago', 13, 'class="m"') +
+        lines(FX + 70, CY + 116, [560, 480], 22) +
+        heart(FX + 640, CY + 168, .8, C.muted) + '<path d="M' + (FX + 686) + ' ' + (CY + 164) + 'a6 6 0 0 1 6-6h6m4 8a6 6 0 0 1-6 6h-6m-2-6h10" fill="none" stroke="' + C.muted + '" stroke-width="2.4" stroke-linecap="round"/>' +
+        '<g id="' + p + 'fl">' + flagIcon(FX + 742, CY + 168, 1, C.muted) + '</g><g id="' + p + 'fla" opacity="0">' + flagIcon(FX + 742, CY + 168, 1, C.ochre) + '</g>' +
+        '<circle cx="' + (FX + 784) + '" cy="' + (CY + 166) + '" r="2.6" fill="' + C.muted + '"/><circle cx="' + (FX + 794) + '" cy="' + (CY + 166) + '" r="2.6" fill="' + C.muted + '"/><circle cx="' + (FX + 804) + '" cy="' + (CY + 166) + '" r="2.6" fill="' + C.muted + '"/>' +
+        hi(p + 'fh', FX + 718, CY + 140, 50, 50) +
+      '<g id="' + p + 'dlg" opacity="0">' + card(FX + 170, CY + 214, 540, 150, C.surface, C.accent) + shield(FX + 236, CY + 290, 1.1, C.accent) +
+        txt(FX + 290, CY + 272, 'Thanks for letting us know.', 22, 'class="h"') + txt(FX + 290, CY + 304, 'A moderator will take a look.', 18) + txt(FX + 290, CY + 330, 'Only moderators see who reported.', 15, 'class="m"') + '</g>';
+  },
+  update: function (p, u, c, d) {
+    op(p + 'fh', ramp(u, .8, .3) * (1 - ramp(u, 2.0, .3))); op(p + 'fla', ramp(u, 1.5, .3));
+    show(p + 'dlg', u, 2.0, .5, 16);
+    return { path: [[0, FX + 500, CY + 320], [.3, FX + 500, CY + 320], [1.2, FX + 746, CY + 166]], press: [1.4], hideAfter: 2.4 };
+  }
+};
+
+S.crisis = {
+  svg: function (p) {
+    var rows = [['Samaritans', 'Call free on 116 123, any time', C.accent], ['Shout', 'Text SHOUT to 85258, any time', C.mustard], ['Emergency', 'Call 999 if a life is in danger', C.brown]];
+    var s = '<g id="' + p + 'top">' + '<circle cx="230" cy="190" r="62" fill="' + C.ochreSoft + '"/>' + heart(230, 196, 2.6, C.ochre) +
+      txt(330, 180, 'Need help right now?', 46, 'class="h"') + txt(332, 222, 'The forum isn’t watched day and night.', 24, 'class="m"') + '</g>';
+    rows.forEach(function (r, i) {
+      var y = 290 + i * 98;
+      s += '<g id="' + p + 'r' + i + '" opacity="0">' + card(170, y, 940, 82) + '<rect x="170" y="' + y + '" width="14" height="82" rx="6" fill="' + r[2] + '"/>' +
+        txt(214, y + 50, r[0], 28, 'class="h"') + txt(470, y + 50, r[1], 27) + '</g>' + hi(p + 'h' + i, 162, y - 8, 956, 98, r[2]);
+    });
+    return s;
+  },
+  update: function (p, u, c, d) {
+    show(p + 'top', u, .1, .6);
+    var L = d - c[1] - 1.0; // length of the numbers line
+    [0, .38, .7].forEach(function (f, i) { show(p + 'r' + i, u, c[1] + f * L - .1, .5); op(p + 'h' + i, ramp(u, c[1] + f * L, .4) * (1 - ramp(u, c[1] + f * L + L * .3, .4))); });
+  }
+};
+
+S.privacy = {
+  svg: function (p) {
+    var s = '<g id="' + p + 'a">' + '<circle cx="330" cy="270" r="110" fill="' + C.teal + '"/>' + lock(330, 262, 3, C.accent) +
+      txt(500, 230, 'Members only', 44, 'class="h"') + txt(502, 272, 'Only signed-in members can read posts.', 24, 'class="m"') +
+      card(500, 310, 470, 70) + txt(526, 354, 'Email:', 22, 'font-weight="700"') + txt(606, 354, '•••••••@•••••.••', 24, 'class="m"') +
+      '<g transform="translate(920 345)"><path d="M-18 0q18-18 36 0q-18 18-36 0z" fill="none" stroke="' + C.muted + '" stroke-width="2.5"/><circle r="5" fill="' + C.muted + '"/><path d="M-16 14l32-28" stroke="' + C.muted + '" stroke-width="2.5" stroke-linecap="round"/></g></g>';
+    var tiles = [['Real names', 'badge'], ['Addresses', 'house'], ['Photos of children', 'photo']];
+    s += '<g id="' + p + 'b" opacity="0">' + txt(640, 170, 'Please don’t share', 40, 'class="h" text-anchor="middle"');
+    tiles.forEach(function (t, i) {
+      var x = 210 + i * 300, icon;
+      if (t[1] === 'badge') icon = '<rect x="-46" y="-30" width="92" height="60" rx="10" fill="' + C.ochreSoft + '" stroke="#1f2b33" stroke-width="2"/><circle cx="-22" cy="-4" r="11" fill="' + C.skin2 + '"/><path d="M0-8h30M0 6h22" stroke="#1f2b33" stroke-width="3" stroke-linecap="round"/>';
+      else if (t[1] === 'house') icon = '<path d="M-40 0l40-34 40 34v34h-80z" fill="' + C.tintBrown + '" stroke="#1f2b33" stroke-width="2" stroke-linejoin="round"/><rect x="-10" y="8" width="20" height="26" fill="' + C.brown + '"/>';
+      else icon = '<rect x="-44" y="-32" width="88" height="64" rx="8" fill="' + C.teal + '" stroke="#1f2b33" stroke-width="2"/><circle cx="0" cy="-6" r="11" fill="' + C.skin1 + '"/><path d="M-18 24a18 16 0 0 1 36 0" fill="' + C.mustard + '"/>';
+      s += '<g id="' + p + 't' + i + '" opacity="0">' + card(x, 220, 260, 230) + '<g transform="translate(' + (x + 130) + ' 320)">' + icon +
+        '<circle cx="46" cy="-36" r="18" fill="' + C.surface + '" stroke="' + C.ochre + '" stroke-width="3"/><path d="M34-48l24 24" stroke="' + C.ochre + '" stroke-width="3" stroke-linecap="round"/></g>' +
+        txt(x + 130, 420, t[0], 22, 'class="h" text-anchor="middle"') + '</g>';
+    });
+    s += '</g><g id="' + p + 'c" opacity="0"><path d="M0 560q320-70 640-20t640-10V720H0z" fill="' + C.sage + '"/><path d="M0 620q340-50 660 0t620-10V720H0z" fill="' + C.sage2 + '"/>' +
+      txt(640, 200, 'Take your time.', 52, 'class="h" text-anchor="middle"') + txt(640, 262, 'We’re glad you’re here.', 40, 'class="h" text-anchor="middle" style="fill:' + C.accent + '"') +
+      txt(640, 316, FORUM, 24, 'class="m" text-anchor="middle"') +
+      '<g id="' + p + 'hand"><path d="M820 498q26-10 34-52" stroke="#1f2b33" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M820 498q26-10 34-52" stroke="' + C.brown + '" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="855" cy="440" r="9" fill="' + C.skin1 + '" stroke="#1f2b33" stroke-width="1.5"/></g>' +
+      '<g id="' + p + 'wave">' + person(480, 470, C.accent, C.skin1, 1.2) + person(580, 450, C.mustard, C.skin3, 1.05) + person(700, 450, C.surface, C.skin2, 1.05) + person(800, 470, C.brown, C.skin1, 1.2) + '</g></g>';
+    return s;
+  },
+  update: function (p, u, c, d) {
+    var a = ramp(u, 0, .6) * (1 - ramp(u, c[1] - .4, .5)); op(p + 'a', a);
+    var b = ramp(u, c[1] - .2, .5) * (1 - ramp(u, c[2] - .4, .5)); op(p + 'b', b);
+    for (var i = 0; i < 3; i++) show(p + 't' + i, u, c[1] + .2 + i * .9, .5);
+    show(p + 'c', u, c[2] - .2, .7, 10);
+    var w = Math.sin(Math.max(0, u - c[2]) * 2.2) * 12; el(p + 'hand').setAttribute('transform', 'rotate(' + w.toFixed(1) + ' 820 498)');
+  }
+};
+
+/* ---------- build ---------- */
+var CUR = '<g id="cur" opacity="0"><circle id="ring" r="10" fill="none" stroke="' + C.ochre + '" stroke-width="3" opacity="0"/>' +
+  '<g id="arrow"><path d="M0 0l0 26 7-6 5 11 5-2-5-11 9-1z" fill="#fff" stroke="#1f2b33" stroke-width="2" stroke-linejoin="round"/></g></g>';
+var order = [];
+function build(T) {
+  var out = '<rect width="1280" height="720" fill="' + C.bg + '"/>';
+  T.scenes.forEach(function (sc, i) { var p = 's' + i + '_'; order.push({ k: sc.scene, p: p, start: i === 0 ? 0 : sc.start, end: sc.end, cues: sc.cues.map(function (q) { return q.start - (i === 0 ? 0 : sc.start); }) }); out += '<g id="' + p + 'root" opacity="0">' + S[sc.scene].svg(p) + '</g>'; });
+  out += '<g id="step" opacity="0"><rect x="60" y="34" rx="18" height="38" width="320" fill="' + C.teal + '"/><text id="stept" x="80" y="59" font-size="18" font-weight="700" style="fill:' + C.accent + '"></text></g>';
+  out += CUR;
+  svg.innerHTML = out;
+}
+var FADE = .5, lastStep = '';
+function cursorAt(spec, u) {
+  var cur = el('cur'); if (!spec || !spec.path) { cur.setAttribute('opacity', 0); return; }
+  var P = spec.path, x = P[0][1], y = P[0][2];
+  for (var i = 1; i < P.length; i++) { if (u >= P[i][0]) { x = P[i][1]; y = P[i][2]; } else { var k = ease((u - P[i - 1][0]) / (P[i][0] - P[i - 1][0])); x = P[i - 1][1] + (P[i][1] - P[i - 1][1]) * k; y = P[i - 1][2] + (P[i][2] - P[i - 1][2]) * k; break; } }
+  var o = ramp(u, .1, .4) * (spec.hideAfter ? 1 - ramp(u, spec.hideAfter, .4) : 1);
+  var press = 0, ringK = -1;
+  (spec.press || []).forEach(function (t) { var dt = u - t; if (dt > -.15 && dt < .25) press = 1; if (dt >= 0 && dt < .7) ringK = dt / .7; });
+  cur.setAttribute('opacity', o.toFixed(3)); cur.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')');
+  el('arrow').setAttribute('transform', 'scale(' + (press ? .88 : 1) + ')');
+  var ring = el('ring'); if (ringK >= 0) { ring.setAttribute('r', (10 + 22 * ringK).toFixed(1)); ring.setAttribute('opacity', (.7 * (1 - ringK)).toFixed(3)); } else ring.setAttribute('opacity', 0);
+}
+window.render = function (t) {
+  var curSpec = null, curU = 0, stepTxt = '', stepO = 0;
+  order.forEach(function (o, i) {
+    var dur = o.end - o.start;
+    var inK = i === 0 ? 1 : ramp(t, o.start - FADE / 2, FADE), outK = i === order.length - 1 ? 1 : 1 - ramp(t, o.end - FADE / 2, FADE);
+    var vis = Math.min(inK, outK);
+    el(o.p + 'root').setAttribute('opacity', vis.toFixed(3));
+    el(o.p + 'root').setAttribute('display', vis <= 0.001 ? 'none' : 'inline');
+    if (vis > 0.001) {
+      var u = clamp(t - o.start, 0, dur + FADE);
+      var spec = S[o.k].update(o.p, u, o.cues, dur);
+      if (t >= o.start && t < o.end) { curSpec = spec; curU = u; if (STEP[o.k]) { stepTxt = STEP[o.k]; stepO = vis; } }
+    }
+  });
+  cursorAt(curSpec, curU);
+  if (stepTxt) { if (stepTxt !== lastStep) { el('stept').textContent = stepTxt; lastStep = stepTxt; var w = el('stept').getComputedTextLength(); el('step').firstChild.setAttribute('width', (w + 40).toFixed(0)); } }
+  el('step').setAttribute('opacity', stepTxt ? '1' : '0');
+};
+window.setup = function (T) { build(T); window.render(0); };
+// ?play: watch with the voiceover (expects timing.json and voice audio next to this file)
+if (/[?&]play/.test(location.search)) {
+  fetch('timing.json').then(function (r) { return r.json(); }).then(function (T) {
+    window.setup(T);
+    var a = new Audio(new URLSearchParams(location.search).get('audio') || 'voice.wav');
+    document.body.insertAdjacentHTML('beforeend', '<p><button id="pl">Play</button></p>');
+    el('pl').onclick = function () { a.paused ? a.play() : a.pause(); };
+    (function loop() { window.render(a.currentTime); requestAnimationFrame(loop); })();
+  });
+}
+})();
+</script>
+</body>
+</html>
