@@ -89,9 +89,33 @@ function dir_page(string $title, string $html): void {
     header('Content-Type: text/html; charset=utf-8');
     header('Cache-Control: no-store');
     header('X-Robots-Tag: noindex');
-    echo "<!doctype html><html lang=en-GB><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex><title>" . htmlspecialchars($title) . " | ND Resources</title>"
-       . "<style>body{font-family:Verdana,sans-serif;max-width:44rem;margin:2rem auto;padding:0 16px;line-height:1.6;color:#1f2b33;background:#f5f4ef}h1{font-size:1.5rem}table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #d6d3c7;padding:.4rem .6rem;text-align:left;vertical-align:top}th{width:35%}button,.btn{font:inherit;padding:.7rem 1.2rem;border-radius:8px;border:0;background:#2c6a66;color:#fff;cursor:pointer;text-decoration:none;display:inline-block}.quiet{background:#fff;color:#1f2b33;border:1px solid #d6d3c7}textarea{width:100%;font:inherit;box-sizing:border-box}.note{background:#fbf1d9;padding:.8rem 1rem;border-radius:8px}form{margin:1rem 0}</style>"
-       . "<body>$html</body></html>";
+    $mark = '<svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="var(--accent)"/><path d="M7 17c3-6 11-6 14 0" stroke="var(--accent-ink)" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="14" cy="10" r="2.2" fill="var(--accent-ink)"/></svg>';
+    echo "<!doctype html><html lang=en-GB><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex><title>" . htmlspecialchars($title) . " | ND Resources</title>"
+       . "<link rel=icon href='/favicon.svg' type='image/svg+xml'><style>"
+       . "@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-400.woff2) format('woff2')}"
+       . "@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-display:swap;src:url(/fonts/atkinson-hyperlegible-700.woff2) format('woff2')}"
+       . "@font-face{font-family:'Lexend';font-weight:400 600;font-display:swap;src:url(/fonts/lexend.woff2) format('woff2')}"
+       . ":root{--bg:#f5f4ef;--surface:#fffefa;--sunk:#eae8df;--ink:#1f2b33;--muted:#55626a;--line:#d6d3c7;--accent:#2c6a66;--accent-ink:#fff;--notice:#fbf1d9;--ok:#dcebe9;--display:'Lexend','Segoe UI',system-ui,sans-serif;--body:'Atkinson Hyperlegible',Verdana,'Segoe UI',system-ui,sans-serif}"
+       . "@media (prefers-color-scheme:dark){:root{--bg:#171c1f;--surface:#1f262a;--sunk:#12171a;--ink:#e9ece8;--muted:#a7b2b5;--line:#33403f;--accent:#7cc2bc;--accent-ink:#0f1a19;--notice:#2f2a1c;--ok:#1d3533}}"
+       . "*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 var(--body)}a{color:var(--accent);text-underline-offset:.15em}"
+       . ".top{background:var(--surface);border-bottom:1px solid var(--line)}.top .in,.main,.foot .in{max-width:46rem;margin:0 auto;padding:0 16px}"
+       . ".top .in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}.brand{display:flex;align-items:center;gap:.6rem;font:600 1.15rem var(--display);color:var(--ink);text-decoration:none}.top nav a{font-family:var(--display);font-size:.95rem}"
+       . ".main{padding-top:2rem;padding-bottom:3rem;width:100%;flex:1}h1,h2{font-family:var(--display);font-weight:600;line-height:1.25}h1{font-size:1.8rem;margin:0 0 1rem}h2{font-size:1.3rem;margin:2.2rem 0 .4rem}"
+       . "p{margin:0 0 1rem}small,.muted{color:var(--muted);font-size:.92rem}"
+       . "table{border-collapse:collapse;width:100%;background:var(--surface);margin:0 0 1rem;border-radius:10px;overflow:hidden}td,th{border:1px solid var(--line);padding:.55rem .8rem;text-align:left;vertical-align:top}th{width:35%;font-weight:700}"
+       . "button,.btn{font:600 1rem var(--display);padding:.75rem 1.3rem;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer;text-decoration:none;display:inline-block;line-height:1.2}.quiet{background:var(--surface);color:var(--ink);border-color:var(--line)}"
+       . ".note,.ok{padding:.85rem 1rem;border-radius:10px;margin:0 0 1rem}.note{background:var(--notice)}.ok{background:var(--ok)}"
+       . ".row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:0 0 1rem}.row p{margin:0}"
+       . "form{margin:1rem 0}label.f{display:block;margin:0 0 1.2rem}label.f>span{display:block;font-weight:700;margin-bottom:.3rem}label.f small{display:block;margin-top:.3rem}"
+       . "input[type=text],input[type=email],input[type=url],input[type=tel],textarea{width:100%;font:inherit;color:var(--ink);padding:.6rem .75rem;border:1px solid var(--line);border-radius:8px;background:var(--surface)}input[type=file]{display:block;font:inherit;max-width:100%}"
+       . "input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}"
+       . "fieldset{border:1px solid var(--line);border-radius:10px;margin:0 0 1.2rem;padding:.8rem 1rem 1rem;background:var(--surface);display:grid;grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr));gap:.45rem 1rem}fieldset legend{font-weight:700;padding:0 .3rem}"
+       . "label.c{display:flex;align-items:flex-start;gap:.5rem;line-height:1.35}label.c input{margin:.15rem 0 0;flex:none;width:1.1rem;height:1.1rem;accent-color:var(--accent)}"
+       . ".photo{display:flex;align-items:center;gap:1rem;margin:.3rem 0 .6rem}.photo img{border-radius:50%;object-fit:cover}"
+       . ".foot{border-top:1px solid var(--line);background:var(--surface);padding:1.4rem 0}.foot .in{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.92rem;color:var(--muted)}"
+       . "</style></head><body><header class=top><div class=in><a class=brand href='/'>$mark<span>ND Resources</span></a><nav aria-label='Directory'><a href='/find-a-clinician/'>Find a clinician</a></nav></div></header>"
+       . "<main class=main id=content>$html</main>"
+       . "<footer class=foot><div class=in><span>&copy; " . date('Y') . " ND Resources</span><a href='/find-a-clinician/'>Find a clinician</a><a href='/find-a-clinician/terms/'>Directory terms</a><a href='/privacy/'>Privacy</a><a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a></div></footer></body></html>";
     exit;
 }
 
