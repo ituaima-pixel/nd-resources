@@ -6319,7 +6319,8 @@
         "url": "https://www.amazon.co.uk/dp/B00NEZRS12?tag=ndresources-21"
       }
     ],
-    "note": "Check chews often and replace them when worn or damaged. Supervise younger children."
+    "note": "Check chews often and replace them when worn or damaged. Supervise younger children.",
+    "photo": true
   },
   {
     "id": "tangle-jr-fidget",
@@ -6930,7 +6931,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07NWWK2NM?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "feelings-wheel-10-6-inch-large",
@@ -7086,7 +7088,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0DHVQ18QQ?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "really-good-conversations-for-kids-1",
@@ -7112,7 +7115,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0BTXQ6S4H?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "lumie-bodyclock-spark-100-wake-up-light",
