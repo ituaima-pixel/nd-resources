@@ -1,0 +1,141 @@
+[
+ {
+  "id": "my-wandering-dreaming-mind",
+  "title": "My Wandering Dreaming Mind",
+  "author": "Merriam Sarcia Saunders",
+  "isbn": "9781433831836",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781433831836.jpg",
+    "bytes": 194727
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781433831836.jpg",
+    "bytes": 226173
+   }
+  ]
+ },
+ {
+  "id": "charlie-are-you-daydreaming-again",
+  "title": "Charlie, Are You Daydreaming Again?",
+  "author": "Fabian Grolimund",
+  "isbn": "9780889376359",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9780889376359.jpg",
+    "bytes": 307137
+   }
+  ]
+ },
+ {
+  "id": "my-amazing-adhd-brain",
+  "title": "My Amazing ADHD Brain",
+  "author": "Emily Snape",
+  "isbn": "9781837991266",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781837991266.jpg",
+    "bytes": 209808
+   }
+  ]
+ },
+ {
+  "id": "the-adhd-workbook-for-teen-girls",
+  "title": "The ADHD Workbook for Teen Girls",
+  "author": "Catherine J. Mutti-Driscoll",
+  "isbn": "9781648482809",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781648482809.jpg",
+    "bytes": 106304
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781648482809.jpg",
+    "bytes": 101464
+   }
+  ]
+ },
+ {
+  "id": "understanding-girls-with-adhd",
+  "title": "Understanding Girls with ADHD",
+  "author": "Kathleen G. Nadeau, Ellen Littman, Patricia O. Quinn",
+  "isbn": "9780971460973",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9780971460973.jpg",
+    "bytes": 107453
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9780971460973-L.jpg?default=false",
+    "bytes": 41757
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9780971460973.jpg",
+    "bytes": 122939
+   }
+  ]
+ },
+ {
+  "id": "adhd-girls-to-women",
+  "title": "ADHD Girls to Women",
+  "author": "Lotta Borg Skoglund",
+  "isbn": "9781805010548",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781805010548.jpg",
+    "bytes": 129824
+   }
+  ]
+ },
+ {
+  "id": "the-queen-of-distraction",
+  "title": "The Queen of Distraction",
+  "author": "Terry Matlen",
+  "isbn": "9781626250895",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9781626250895.jpg",
+    "bytes": 113234
+   },
+   {
+    "src": "ol",
+    "url": "https://covers.openlibrary.org/b/isbn/9781626250895-L.jpg?default=false",
+    "bytes": 52940
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9781626250895.jpg",
+    "bytes": 22120
+   }
+  ]
+ },
+ {
+  "id": "women-with-attention-deficit-disorder",
+  "title": "Women with Attention Deficit Disorder",
+  "author": "Sari Solden",
+  "isbn": "9780978590918",
+  "hits": [
+   {
+    "src": "nile",
+    "url": "https://images.thenile.io/r1000/9780978590918.jpg",
+    "bytes": 208254
+   },
+   {
+    "src": "bookshop",
+    "url": "https://images-us.bookshop.org/ingram/9780978590918.jpg",
+    "bytes": 205062
+   }
+  ]
+ }
+]
