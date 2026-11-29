@@ -372,8 +372,8 @@ S.privacy = {
     s += '</g><g id="' + p + 'c" opacity="0"><path d="M0 560q320-70 640-20t640-10V720H0z" fill="' + C.sage + '"/><path d="M0 620q340-50 660 0t620-10V720H0z" fill="' + C.sage2 + '"/>' +
       txt(640, 200, 'Take your time.', 52, 'class="h" text-anchor="middle"') + txt(640, 262, 'We’re glad you’re here.', 40, 'class="h" text-anchor="middle" style="fill:' + C.accent + '"') +
       txt(640, 316, FORUM, 24, 'class="m" text-anchor="middle"') +
-      '<g id="' + p + 'wave">' + person(480, 470, C.accent, C.skin1, 1.2) + person(580, 450, C.mustard, C.skin3, 1.05) + person(700, 450, C.surface, C.skin2, 1.05) + person(800, 470, C.brown, C.skin1, 1.2) + '</g>' +
-      '<g id="' + p + 'hand"><path d="M818 448q22-14 26-44" stroke="#1f2b33" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="844" cy="400" r="9" fill="' + C.skin1 + '" stroke="#1f2b33" stroke-width="1.5"/></g></g>';
+      '<g id="' + p + 'hand"><path d="M820 498q26-10 34-52" stroke="#1f2b33" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M820 498q26-10 34-52" stroke="' + C.brown + '" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="855" cy="440" r="9" fill="' + C.skin1 + '" stroke="#1f2b33" stroke-width="1.5"/></g>' +
+      '<g id="' + p + 'wave">' + person(480, 470, C.accent, C.skin1, 1.2) + person(580, 450, C.mustard, C.skin3, 1.05) + person(700, 450, C.surface, C.skin2, 1.05) + person(800, 470, C.brown, C.skin1, 1.2) + '</g></g>';
     return s;
   },
   update: function (p, u, c, d) {
@@ -381,7 +381,7 @@ S.privacy = {
     var b = ramp(u, c[1] - .2, .5) * (1 - ramp(u, c[2] - .4, .5)); op(p + 'b', b);
     for (var i = 0; i < 3; i++) show(p + 't' + i, u, c[1] + .2 + i * .9, .5);
     show(p + 'c', u, c[2] - .2, .7, 10);
-    var w = Math.sin(Math.max(0, u - c[2]) * 2.2) * 12; el(p + 'hand').setAttribute('transform', 'rotate(' + w.toFixed(1) + ' 822 448)');
+    var w = Math.sin(Math.max(0, u - c[2]) * 2.2) * 12; el(p + 'hand').setAttribute('transform', 'rotate(' + w.toFixed(1) + ' 820 498)');
   }
 };
 
