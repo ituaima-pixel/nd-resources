@@ -1234,5 +1234,115 @@
         "url": "https://www.pdasociety.org.uk/wp-content/uploads/2025/06/Helpful-approaches-for-parents-and-carers-updated.pdf"
       }
     ]
+  },
+  {
+    "id": "double-empathy-problem",
+    "parent": "families",
+    "group": "emotions",
+    "label": "Guide for children, teens and families",
+    "title": "The double empathy problem: understanding each other",
+    "metaTitle": "The double empathy problem explained for children, teens and parents | ND Resources",
+    "description": "A plain-language UK guide to the double empathy problem in autism and ADHD: a section in simple words for children and teens, and a section for parents on why your child may not seem to see other points of view, with practical tips.",
+    "lede": "Misunderstandings between autistic and non-autistic people go both ways. A guide in simple words for children and teens, and for parents wondering why their child may not seem to see someone else’s point of view.",
+    "checked": "29 November 2026",
+    "checkedNote": "Based on published research, summarised in plain language.",
+    "go": "Read the guide",
+    "summary": [
+      "The double empathy problem means misunderstandings between autistic and non-autistic people come from both sides, not just from the autistic person.",
+      "Autistic people often understand each other well. The hardest part is communicating across different styles.",
+      "A child who seems not to see your point of view may be reading different signals, overloaded, or showing care in their own way.",
+      "The fix is two-way: explain the hidden rules, say what you mean, learn your child’s signals, and help others understand them too."
+    ],
+    "books": [],
+    "booksHeading": "Books that can help",
+    "booksIntro": "Books from the shop on understanding autistic communication and connecting with your child. Open a book to see details and buy it on Amazon UK.",
+    "carousel": true,
+    "bookGroups": [
+      {
+        "heading": "For parents and carers",
+        "note": "Understanding how your child communicates, and connecting on their terms.",
+        "ids": [
+          "uniquely-human",
+          "connecting-and-communicating-with-your-autistic-child",
+          "declarative-language-handbook",
+          "the-autistic-brain",
+          "low-demand-parenting",
+          "explaining-audhd"
+        ]
+      },
+      {
+        "heading": "Autistic voices and identity",
+        "note": "Lived experience of being misunderstood, masking and finding your people. Some are best for older teens and adults.",
+        "ids": [
+          "autism-identity-and-me",
+          "unmasking-autism",
+          "taking-off-the-mask",
+          "girl-unmasked",
+          "the-neurodiversity-reader"
+        ]
+      }
+    ],
+    "shopLink": {
+      "url": "/shop/parents/",
+      "label": "See all books for parents and carers"
+    },
+    "sections": [
+      {
+        "id": "what",
+        "heading": "What is the double empathy problem?",
+        "html": "<p>For a long time, people said that autistic people “lack empathy” or cannot see things from someone else’s point of view. The <strong>double empathy problem</strong> turns this around. It was first described in 2012 by Damian Milton, an autistic researcher in the UK.</p><p>The idea is simple: when two people experience the world very differently, <strong>both</strong> of them find it hard to understand the other. An autistic person may find a non-autistic person hard to read. But the non-autistic person also finds the autistic person hard to read. The problem sits in the gap between them, not inside one person.</p><figure class=\"illus\"><img src=\"/images/illustrations/double-empathy-bridge.svg\" alt=\"Two people on either side of a gap, one speaking in squares and the other in waves, with a bridge between them\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Two different ways of communicating. Understanding gets built from both sides.</figcaption></figure><p>This matters because if we think the problem belongs only to the child, we try to “fix” the child. If we see it as a two-way mismatch, everyone can learn, and the child is far less likely to feel that something is wrong with them.</p><p>The double empathy problem is most often talked about in autism, but the same mismatch can happen with ADHD and other kinds of neurodivergence. For how emotions and empathy work more generally, see our guide to <a href=\"/families/emotions-autism-adhd/\">understanding emotions in autism and ADHD</a>.</p>"
+      },
+      {
+        "id": "kids",
+        "heading": "For children and teens: when people don’t get each other",
+        "html": "<div class=\"kid-zone\"><p class=\"kid-intro\">This part is for you. You can read it on your own, or with a grown-up.</p><h3>Have you ever felt like this?</h3><ul><li>People say you are being rude, but you were just being honest.</li><li>Someone gets cross that you are not looking at them, even though you are listening really hard.</li><li>People say things they don’t mean, like “I could eat a horse”, and you are not sure if it is a joke.</li><li>You feel left out of a group, but with certain friends everything feels easy.</li></ul><h3>Here is the secret</h3><p>It is not just you. Different brains talk in different ways. It is a bit like two people speaking different languages. You find their way confusing, and they find <strong>your</strong> way confusing too.</p><p>Scientists have tested this. When people with the same kind of brain talk together, things often go smoothly. When people with different kinds of brain talk, both sides miss things. Nobody is doing it wrong. They are just doing it differently.</p><figure class=\"illus\"><img src=\"/images/illustrations/double-empathy-misreadings.svg\" alt=\"Left: a child looks away to listen and an adult wonders if they are listening. Right: an adult says lovely weather in the rain and the child is confused\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Mix-ups happen both ways. Sometimes you are misread, and sometimes other people say things that are hard to work out.</figcaption></figure><h3>You are not broken</h3><p>You can care a lot about other people, even if you show it in your own way. Maybe you help fix a problem, share something you love, or give someone space. That is caring too.</p><h3>Things you can say</h3><ul><li>“I’m listening, I just listen better when I don’t look at faces.”</li><li>“Do you mean that for real, or is it a joke?”</li><li>“Can you say that in a different way?”</li><li>“I need a minute to think before I answer.”</li><li>“I didn’t mean to upset you. Can you tell me what went wrong?”</li></ul><h3>Things that can help</h3><ul><li><strong>Find your people.</strong> Friends who think like you, or who share your interests, can feel much easier to be around. Clubs for things you love are a great place to start.</li><li><strong>Ask a grown-up to help explain.</strong> A parent, teacher or friend can be a “translator” both ways.</li><li><strong>Rest after socialising.</strong> Working hard to understand people is tiring. Quiet time afterwards is OK.</li><li><strong>You don’t have to pretend.</strong> Hiding who you are all the time (called masking) is exhausting. It is fine to be yourself.</li></ul></div>"
+      },
+      {
+        "id": "parents-why",
+        "heading": "For parents: why your child may not seem to see your point of view",
+        "html": "<p>Many parents worry that their child “doesn’t see things from anyone else’s perspective”. You may have been told this in an assessment report, or noticed it with siblings, friends or at school. It can be painful to watch, and easy to read as selfishness or not caring.</p><p>The double empathy problem offers another way to see it. Your child may be just as good at understanding people who think like them. What is hard is reading <strong>signals from people whose communication works differently</strong>: tone of voice, facial expressions, hints, sarcasm, small talk and unwritten rules. And at the same time, the people around your child are often misreading them.</p><p>There are some real reasons your child may find other people’s points of view harder to work out:</p><ul><li><strong>Different signals.</strong> Most people rely on faces, tone and hints. Your child may say exactly what they mean, and expect others to do the same.</li><li><strong>Alexithymia.</strong> Some autistic people find it hard to notice and name feelings, both their own and other people’s. That is not the same as not caring.</li><li><strong>Overload.</strong> When a child is stressed or overwhelmed, there is little room left to think about anyone else. This is true for everyone, but autistic children and children with ADHD often reach overload faster.</li><li><strong>ADHD.</strong> With ADHD, the problem is often not understanding but timing: interrupting, missing a cue while distracted, or acting before thinking. Many children with ADHD understand perfectly well afterwards.</li><li><strong>Feeling too much.</strong> Some children feel other people’s distress so strongly that they freeze, laugh nervously or walk away. That can look like not caring when it is the opposite.</li></ul><h3>What you might see, and what may be going on</h3><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"What you might see and what may be going on\"><table class=\"wide\"><thead><tr><th scope=\"col\">What you might see</th><th scope=\"col\">What may be going on</th><th scope=\"col\">The two-way view</th></tr></thead><tbody><tr><th scope=\"row\">Doesn’t look at you when you talk</th><td>Eye contact can be uncomfortable or distracting. Many autistic people listen better when not looking at a face.</td><td>Looking away is not ignoring. Agree another sign of listening.</td></tr><tr><th scope=\"row\">Blunt or “rude” comments</th><td>Saying what is true matters more than softening it. Hints and white lies may not make sense.</td><td>Honesty is a strength. Explain why the words hurt, without shaming.</td></tr><tr><th scope=\"row\">Talks at length about their interest</th><td>Sharing an interest is often how they connect and show they like you.</td><td>Join in for a while, then show how to take turns.</td></tr><tr><th scope=\"row\">Doesn’t comfort a crying sibling</th><td>Doesn’t know what to do, feels overwhelmed, or prefers practical help.</td><td>Give a simple script, and notice the ways they do help.</td></tr><tr><th scope=\"row\">Takes things literally</th><td>Idioms, sarcasm and “Can you…?” questions are easy to misread.</td><td>Say what you mean. This helps everyone.</td></tr><tr><th scope=\"row\">Keeps interrupting (often ADHD)</th><td>Afraid of losing the thought, or missing the pause.</td><td>Agree a signal for “hold that thought”.</td></tr></tbody></table></div><p class=\"notice\">None of this means your child cannot learn about other people’s feelings. It means learning works best when it goes both ways, and when your child is calm and not ashamed.</p>"
+      },
+      {
+        "id": "research",
+        "heading": "What the research shows",
+        "html": "<p>Research over the past ten years has backed up Milton’s idea:</p><ul><li><strong>Passing on a story.</strong> In a 2020 study led by Catherine Crompton, people passed a story along a chain, like the game of telephone. Chains of autistic people passed on as much detail as chains of non-autistic people. In mixed chains, much more detail was lost.</li><li><strong>Feeling at ease.</strong> In a linked study, autistic pairs and non-autistic pairs both said they felt good rapport with each other. Mixed pairs felt less rapport, and people watching the videos saw the same thing.</li><li><strong>First impressions.</strong> A 2017 study by Noah Sasson and colleagues found that non-autistic adults made less positive first impressions of autistic people from a few seconds of video, and were less keen to talk to them. When people only read a transcript of what was said, the difference disappeared. This suggests the bias was about communication style, not about what autistic people actually said.</li><li><strong>Reading each other.</strong> Studies reviewed by Peter Mitchell and colleagues in 2021 show that non-autistic people often struggle to read autistic people’s faces and feelings, just as autistic people can struggle the other way.</li></ul><figure class=\"illus\"><img src=\"/images/illustrations/double-empathy-chain.svg\" alt=\"Two rows of people passing a story along. In the top row all details get through. In the mixed row, details are lost at each step\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>When people communicate in the same way, a story gets through. In mixed groups, details get lost. Based on Crompton and colleagues (2020).</figcaption></figure><p>Researchers also link the double empathy problem to loneliness, bullying and masking. When autistic people are often misunderstood, they may try to hide who they are, which is exhausting and is linked to anxiety and burnout.</p>"
+      },
+      {
+        "id": "tips",
+        "heading": "Practical tips for parents and carers",
+        "html": "<h3>At home</h3><ul><li><strong>Be a translator, both ways.</strong> Explain other people to your child (“When Grandma said that, she was joking”), and explain your child to other people (“Sam isn’t ignoring you. Looking away helps Sam listen”).</li><li><strong>Make the hidden rules visible.</strong> Explain the why, not just the what: “People say ‘how are you?’ as a greeting. They usually expect ‘fine, thanks’, not the full answer.”</li><li><strong>Say what you mean.</strong> Swap “Can you tidy up?” for “Please put the Lego in the box now.” Mention when you are joking.</li><li><strong>Ask before assuming.</strong> If something your child says sounds unkind, ask “What did you mean by that?” before reacting. Often the meaning was different.</li><li><strong>Talk about feelings when calm.</strong> Stories, films and cartoons are a low-pressure way to wonder together: “Why do you think she did that?”</li><li><strong>Name your own feelings out loud.</strong> “I’m frustrated because we’re late, not because of you.” This shows how feelings and reasons link.</li><li><strong>Value their ways of caring.</strong> Fixing something, sharing a fact, or sitting nearby can all be empathy. Point it out when you see it.</li><li><strong>Don’t force eye contact or masking.</strong> Teaching a child to look “normal” can come at a high cost. Aim for being understood, not for hiding.</li><li><strong>Help them find their people.</strong> Time with other neurodivergent children, or with others who share their interests, can build confidence and friendships.</li></ul><h3>With brothers, sisters and friends</h3><ul><li>Explain, in simple words, that their sibling communicates differently, and that it goes both ways.</li><li>Give everyone a few shared phrases, like “Is that a joke?” or “I need space.”</li><li>Repair together after a mix-up, without blame: “You both misunderstood each other.”</li></ul><h3>With school</h3><ul><li>Share what helps your child communicate, and what can be misread, such as looking away or blunt answers.</li><li>Ask whether staff and classmates learn about different ways of communicating, rather than only teaching your child to fit in.</li><li>The school SENCo can help add this to your child’s support plan.</li></ul>"
+      },
+      {
+        "id": "help",
+        "heading": "When to get more help",
+        "html": "<p>Talk to your GP, school SENCo or your child’s care team if your child is often left out or bullied, seems very lonely, is masking to the point of exhaustion, or is struggling with anxiety, low mood or not wanting to go to school. A speech and language therapist who works in a neurodiversity-affirming way can help the whole family communicate more easily. For meltdowns caused by overload, see our <a href=\"/families/meltdowns-and-neurodivergence/\">guide to meltdowns</a>.</p><p class=\"notice\">If you are worried about someone’s safety right now, call 999. For urgent medical advice call NHS 111. Children and young people can talk to Childline free on 0800 1111, and anyone can call Samaritans free on 116 123.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society. The double empathy problem",
+        "url": "https://www.autism.org.uk/advice-and-guidance/professional-practice/double-empathy"
+      },
+      {
+        "title": "Milton (2012). On the ontological status of autistic people: the ‘double empathy problem’. Disability & Society, 27(6), 883–887",
+        "url": "https://doi.org/10.1080/09687599.2012.710008"
+      },
+      {
+        "title": "Crompton et al. (2020). Autistic peer-to-peer information transfer is highly effective. Autism, 24(7), 1704–1712",
+        "url": "https://doi.org/10.1177/1362361320919286"
+      },
+      {
+        "title": "Crompton et al. (2020). Neurotype-matching, but not being autistic, influences self and observer ratings of interpersonal rapport. Frontiers in Psychology, 11, 586171",
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.586171/full"
+      },
+      {
+        "title": "Sasson et al. (2017). Neurotypical peers are less willing to interact with those with autism based on thin slice judgments. Scientific Reports, 7, 40700",
+        "url": "https://www.nature.com/articles/srep40700"
+      },
+      {
+        "title": "Mitchell, Sheppard and Cassidy (2021). Autism and the double empathy problem: implications for development and mental health. British Journal of Developmental Psychology, 39(1), 1–18",
+        "url": "https://nottingham-repository.worktribe.com/output/4871895"
+      }
+    ]
   }
 ]
