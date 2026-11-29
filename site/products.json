@@ -4250,5 +4250,867 @@
       "https://covers.openlibrary.org/b/isbn/9780312571399-L.jpg?default=false",
       "https://i.ebayimg.com/images/g/KYQAAeSwp~dnxMba/s-l1600.jpg"
     ]
+  },
+  {
+    "id": "managing-meltdowns",
+    "kind": "book",
+    "title": "Managing Meltdowns",
+    "subtitle": "Using the S.C.A.R.E.D. Calming Technique with Children and Adults with Autism",
+    "author": "Deborah Lipsky, Hope Richards",
+    "publisher": "Jessica Kingsley",
+    "edition": "2009",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals",
+      "adults"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents, carers and support staff",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Step-by-step calming technique for meltdowns, co-written by an autistic author. One of very few books purely on meltdowns.",
+    "isbn": "9781843109082",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1843109085?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781843109082-original.jpg?v=1770365943",
+      "https://uk.jkp.com/cdn/shop/products/9781843109082-original.jpg",
+      "https://images.thenile.io/r1000/9781843109082.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781843109082-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781843109082.jpg"
+    ]
+  },
+  {
+    "id": "no-more-meltdowns",
+    "kind": "book",
+    "title": "No More Meltdowns",
+    "subtitle": "Positive Strategies for Managing and Preventing Out-of-Control Behavior",
+    "author": "Jed Baker",
+    "publisher": "Future Horizons",
+    "edition": "2008",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Four-step plan to calm meltdowns in the moment and prevent them.",
+    "isbn": "9781932565621",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1932565620?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781932565621.jpg",
+      "https://i5.walmartimages.com/seo/No-More-Meltdowns-Positive-Strategies-for-Managing-and-Preventing-Out-Of-Control-Behavior-Paperback-9781932565621_822d7f57-51e1-4ec0-972f-5ae4497efbae.dac9503effd05f63ce00d273528fd0e3.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
+      "https://covers.openlibrary.org/b/isbn/9781932565621-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781932565621.jpg"
+    ]
+  },
+  {
+    "id": "the-explosive-child",
+    "kind": "book",
+    "title": "The Explosive Child",
+    "subtitle": "A New Approach for Understanding and Parenting Easily Frustrated, Chronically Inflexible Children (6th ed.)",
+    "author": "Ross W. Greene",
+    "publisher": "Harper Paperbacks",
+    "edition": "2021, 6th ed.",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "Collaborative and Proactive Solutions: outbursts come from lagging skills, solved together with the child.",
+    "isbn": "9780063092464",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0063092468?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780063092464.jpg",
+      "https://covers.openlibrary.org/b/isbn/9780063092464-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9780063092464.jpg"
+    ]
+  },
+  {
+    "id": "raising-human-beings",
+    "kind": "book",
+    "title": "Raising Human Beings",
+    "subtitle": "Creating a Collaborative Partnership with Your Child",
+    "author": "Ross W. Greene",
+    "publisher": "Scribner",
+    "edition": "2017",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Everyday parenting using Collaborative and Proactive Solutions.",
+    "isbn": "9781476723761",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1476723761?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781476723761.jpg",
+      "https://i5.walmartimages.com/seo/Raising-Human-Beings-Creating-a-Collaborative-Partnership-with-Your-Child-Paperback-9781476723761_c28cfc1a-e29e-4e92-8e48-65ec1a14b51d_1.83a98fbf34bb91b193b70bf76064ce86.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
+      "https://covers.openlibrary.org/b/isbn/9781476723761-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781476723761.jpg"
+    ]
+  },
+  {
+    "id": "raising-kids-with-big-baffling-behaviors",
+    "kind": "book",
+    "title": "Raising Kids with Big, Baffling Behaviors",
+    "subtitle": "Brain-Body-Sensory Strategies That Really Work",
+    "author": "Robyn Gobbel",
+    "publisher": "Jessica Kingsley",
+    "edition": "2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Treats behaviour as a dysregulated nervous system; focuses on co-regulation.",
+    "isbn": "9781839974281",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1839974281?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781839974281-original.jpg",
+      "https://images.thenile.io/r1000/9781839974281.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781839974281-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781839974281.jpg"
+    ]
+  },
+  {
+    "id": "beyond-behaviors",
+    "kind": "book",
+    "title": "Beyond Behaviors",
+    "subtitle": "Using Brain Science and Compassion to Understand and Solve Children's Behavioral Challenges",
+    "author": "Mona Delahooke",
+    "publisher": "PESI Publishing",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals",
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Clinicians, teachers and parents",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "Separates stress responses from deliberate behaviour; widely used by clinicians.",
+    "isbn": "9781683731191",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1683731190?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781683731191.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781683731191-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781683731191.jpg"
+    ]
+  },
+  {
+    "id": "brain-body-parenting",
+    "kind": "book",
+    "title": "Brain-Body Parenting",
+    "subtitle": "How to Stop Managing Behaviour and Start Raising Joyful, Resilient Kids",
+    "author": "Mona Delahooke",
+    "publisher": "Sheldon Press",
+    "edition": "2022",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Parent version of Beyond Behaviors: reading behaviour through the body and nervous system.",
+    "isbn": "9781529398854",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1529398851?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://files.plytix.com/api/v1.1/rn/public_files/pim/assets/3e/1e/de/64/64de1e3e6974570001d45a2c/images/2f/61/21/66/6621612f4d8f8419f6be41dc/6002088_6002088_none_base_6ab513ca.png/6002088_6002088_none_base_6ab513ca.png?s=1000x1000&t=PNG",
+      "https://images.thenile.io/r1000/9781529398854.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781529398854-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781529398854.jpg"
+    ]
+  },
+  {
+    "id": "help-your-child-deal-with-stress-and-thrive",
+    "kind": "book",
+    "title": "Help Your Child Deal With Stress – and Thrive",
+    "subtitle": "The Transformative Power of Self-Reg",
+    "author": "Stuart Shanker",
+    "publisher": "Yellow Kite",
+    "edition": "2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "UK edition of Self-Reg: five steps to spot and lower stressors before they escalate.",
+    "isbn": "9781444788709",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1444788701?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://hachette.imgix.net/books/9781444788709.jpg?auto=compress&w=440",
+      "https://images.thenile.io/r1000/9781444788709.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781444788709-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781444788709.jpg"
+    ]
+  },
+  {
+    "id": "the-zones-of-regulation",
+    "kind": "book",
+    "title": "The Zones of Regulation",
+    "subtitle": "A Curriculum Designed to Foster Self-Regulation and Emotional Control",
+    "author": "Leah M. Kuypers",
+    "publisher": "Think Social Publishing",
+    "edition": "2011",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Teachers and therapists",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "The four-colour zones curriculum used in many UK schools.",
+    "isbn": "9780982523162",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0982523165?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780982523162.jpg",
+      "https://covers.openlibrary.org/b/isbn/9780982523162-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9780982523162.jpg"
+    ]
+  },
+  {
+    "id": "low-demand-parenting",
+    "kind": "book",
+    "title": "Low-Demand Parenting",
+    "subtitle": "Dropping Demands, Restoring Calm, and Finding Connection with Your Uniquely Wired Child",
+    "author": "Amanda Diekman",
+    "publisher": "Jessica Kingsley",
+    "edition": "2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "PDA",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Lowering demands to cut anxiety and meltdowns in PDA, autistic and ADHD children.",
+    "isbn": "9781839977688",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/183997768X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781839977688-original.jpg",
+      "https://images.thenile.io/r1000/9781839977688.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781839977688-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781839977688.jpg"
+    ]
+  },
+  {
+    "id": "the-family-experience-of-pda",
+    "kind": "book",
+    "title": "The Family Experience of PDA",
+    "subtitle": "An Illustrated Guide to Pathological Demand Avoidance",
+    "author": "Eliza Fricker",
+    "publisher": "Jessica Kingsley",
+    "edition": "2021",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "PDA",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Illustrated, UK family view of living with PDA.",
+    "isbn": "9781787756779",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1787756777?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781787756779-original.jpg",
+      "https://images.thenile.io/r1000/9781787756779.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781787756779-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781787756779.jpg"
+    ]
+  },
+  {
+    "id": "cant-not-wont",
+    "kind": "book",
+    "title": "Can't Not Won't",
+    "subtitle": "A Story About a Child Who Couldn't Go to School",
+    "author": "Eliza Fricker",
+    "publisher": "Jessica Kingsley",
+    "edition": "2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "PDA",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "School attendance difficulty linked to anxiety, demands and shutdown.",
+    "isbn": "9781839975202",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1839975202?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781839975202-original.jpg",
+      "https://images.thenile.io/r1000/9781839975202.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781839975202-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781839975202.jpg"
+    ]
+  },
+  {
+    "id": "can-i-tell-you-about-pda",
+    "kind": "book",
+    "title": "Can I tell you about Pathological Demand Avoidance syndrome?",
+    "subtitle": "A guide for friends, family and professionals",
+    "author": "Ruth Fidler, Phil Christie",
+    "publisher": "Jessica Kingsley",
+    "edition": "2015",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "PDA",
+    "bestFor": "Children, families and schools",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Short illustrated book told by a child with PDA, for friends, family and school.",
+    "isbn": "9781849055130",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1849055130?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781849055130-original.jpg",
+      "https://images.thenile.io/r1000/9781849055130.jpg",
+      "https://sensorysmart.co.uk/cdn/shop/products/can-i-tell-you-about-pathological-demand-avoidance-syndrome-pda-7164-p_384x384.jpg?v=1673431587",
+      "https://covers.openlibrary.org/b/isbn/9781849055130-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781849055130.jpg"
+    ]
+  },
+  {
+    "id": "pda-by-pdaers",
+    "kind": "book",
+    "title": "PDA by PDAers",
+    "subtitle": "From Anxiety to Avoidance and Masking to Meltdowns",
+    "author": "Sally Cat",
+    "publisher": "Jessica Kingsley",
+    "edition": "2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults",
+      "parents"
+    ],
+    "topic": "PDA",
+    "bestFor": "Adults and families",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Adults with PDA describe masking and meltdowns in their own words.",
+    "isbn": "9781785925368",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1785925369?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781785925368-original.jpg",
+      "https://images.thenile.io/r1000/9781785925368.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781785925368-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781785925368.jpg"
+    ]
+  },
+  {
+    "id": "the-pda-paradox",
+    "kind": "book",
+    "title": "The PDA Paradox",
+    "subtitle": "The Highs and Lows of My Life on a Little-Known Part of the Autism Spectrum",
+    "author": "Harry Thompson",
+    "publisher": "Jessica Kingsley",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Lived experience",
+    "bestFor": "Adults and families",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "Memoir by a UK writer with PDA.",
+    "isbn": "9781785926754",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1785926756?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781785926754-original.jpg",
+      "https://images.thenile.io/r1000/9781785926754.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781785926754-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781785926754.jpg"
+    ]
+  },
+  {
+    "id": "declarative-language-handbook",
+    "kind": "book",
+    "title": "Declarative Language Handbook",
+    "subtitle": "Using a Thoughtful Language Style to Help Kids with Social Learning Challenges Feel Competent, Connected, and Understood",
+    "author": "Linda K. Murphy",
+    "publisher": "Linda K. Murphy (self-published)",
+    "edition": "2020",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "PDA",
+    "bestFor": "Parents, teachers and therapists",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Swapping questions and commands for 'sharing' language to lower demand pressure.",
+    "isbn": "9781734516203",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1734516208?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781734516203.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781734516203-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781734516203.jpg"
+    ]
+  },
+  {
+    "id": "your-child-is-not-broken",
+    "kind": "book",
+    "title": "Your Child Is Not Broken",
+    "subtitle": "Parent Your Neurodivergent Child Without Losing Your Marbles",
+    "author": "Heidi Mavir",
+    "publisher": "Bluebird (Pan Macmillan)",
+    "edition": "2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Frank UK parent guide covering meltdowns, school and support systems.",
+    "isbn": "9781035030576",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1035030578?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781035030576.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781035030576-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781035030576.jpg"
+    ]
+  },
+  {
+    "id": "what-your-adhd-child-wishes-you-knew",
+    "kind": "book",
+    "title": "What Your ADHD Child Wishes You Knew",
+    "subtitle": "Working Together to Empower Kids for Success in School and Life",
+    "author": "Sharon Saline",
+    "publisher": "Swift Press",
+    "edition": "2024",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "ADHD children's own voices on emotional regulation and cooperation.",
+    "isbn": "9781800754652",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1800754655?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781800754652.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781800754652-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781800754652.jpg"
+    ]
+  },
+  {
+    "id": "the-out-of-sync-child",
+    "kind": "book",
+    "title": "The Out-of-Sync Child",
+    "subtitle": "Recognizing and Coping with Sensory Processing Differences (3rd ed.)",
+    "author": "Carol Stock Kranowitz",
+    "publisher": "TarcherPerigee",
+    "edition": "2022, 3rd ed.",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents",
+      "professionals"
+    ],
+    "topic": "Sensory & occupational therapy",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Classic guide to sensory processing differences and their effect on behaviour.",
+    "isbn": "9780593419410",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0593419413?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780593419410.jpg",
+      "https://covers.openlibrary.org/b/isbn/9780593419410-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9780593419410.jpg"
+    ]
+  },
+  {
+    "id": "unmasking-autism",
+    "kind": "book",
+    "title": "Unmasking Autism",
+    "subtitle": "The Power of Embracing Our Hidden Neurodiversity",
+    "author": "Devon Price",
+    "publisher": "Monoray",
+    "edition": "2025 paperback",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Masking",
+    "bestFor": "Autistic adults",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Why autistic people mask, what it costs and how to unmask.",
+    "isbn": "9781800960565",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1800960565?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781800960565.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781800960565-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781800960565.jpg"
+    ]
+  },
+  {
+    "id": "taking-off-the-mask",
+    "kind": "book",
+    "title": "Taking Off the Mask",
+    "subtitle": "Practical Exercises to Help Understand and Minimise the Effects of Autistic Camouflaging",
+    "author": "Hannah Louise Belcher",
+    "publisher": "Jessica Kingsley",
+    "edition": "2022",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Masking",
+    "bestFor": "Autistic adults",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "ACT-based workbook for autistic adults on reducing masking.",
+    "isbn": "9781787755895",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1787755894?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781787755895-original.jpg",
+      "https://images.thenile.io/r1000/9781787755895.jpg",
+      "https://cdn.ecommercedns.uk/files/3/255153/5/38171545/9781787755895.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781787755895-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781787755895.jpg"
+    ]
+  },
+  {
+    "id": "the-red-beast",
+    "kind": "book",
+    "title": "The Red Beast",
+    "subtitle": "Helping Children on the Autism Spectrum to Cope with Angry Feelings (2nd ed.)",
+    "author": "K.I. Al-Ghani",
+    "publisher": "Jessica Kingsley",
+    "edition": "2022, 2nd ed. (hardback)",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children"
+    ],
+    "topic": "Feelings: books for children",
+    "bestFor": "Children",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Picture-book story about calming angry feelings, for autistic children.",
+    "isbn": "9781839972751",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1839972750?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781839972751-original.jpg?v=1771056596",
+      "https://uk.jkp.com/cdn/shop/products/9781839972751-original.jpg",
+      "https://images.thenile.io/r1000/9781839972751.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781839972751-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781839972751.jpg"
+    ]
+  },
+  {
+    "id": "when-my-worries-get-too-big",
+    "kind": "book",
+    "title": "When My Worries Get Too Big!",
+    "subtitle": "A Relaxation Book for Children Who Live with Anxiety",
+    "author": "Kari Dunn Buron",
+    "publisher": "5 Point Scale (self-published)",
+    "edition": "2022, 2nd ed.",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children"
+    ],
+    "topic": "Feelings: books for children",
+    "bestFor": "Children",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Simple 5-point scale story for noticing rising worry and calming down.",
+    "isbn": "9781737671558",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1737671557?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781737671558.jpg",
+      "https://i5.walmartimages.com/seo/When-My-Worries-Get-Too-Big-A-Relaxation-Book-for-Children-Who-Live-with-Anxiety-Paperback-9781737671558_d0ab803a-5622-4c7a-a787-4c9ae966e6b8.4a431986574b62a64556ad677c4c54fb.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
+      "https://covers.openlibrary.org/b/isbn/9781737671558-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781737671558.jpg"
+    ]
+  },
+  {
+    "id": "starving-the-anger-gremlin",
+    "kind": "book",
+    "title": "Starving the Anger Gremlin",
+    "subtitle": "A Cognitive Behavioural Therapy Workbook on Anger Management for Young People",
+    "author": "Kate Collins-Donnelly",
+    "publisher": "Jessica Kingsley",
+    "edition": "2012",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children"
+    ],
+    "topic": "Feelings: books for children",
+    "bestFor": "Young people aged 10+",
+    "tags": [],
+    "coverColor": "brown",
+    "summary": "CBT workbook for ages 10+ on understanding and managing anger.",
+    "isbn": "9781849052863",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1849052867?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://uk.jkp.com/cdn/shop/products/9781849052863-original.jpg",
+      "https://images.thenile.io/r1000/9781849052863.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781849052863-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781849052863.jpg"
+    ]
+  },
+  {
+    "id": "a-volcano-in-my-tummy",
+    "kind": "book",
+    "title": "A Volcano in My Tummy",
+    "subtitle": "Helping Children to Handle Anger",
+    "author": "Eliane Whitehouse, Warwick Pudney",
+    "publisher": "New Society Publishers",
+    "edition": "1996",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Feelings: books for children",
+    "bestFor": "Children, parents and teachers",
+    "tags": [],
+    "coverColor": "teal",
+    "summary": "Games and activities to help children aged 6 to 15 express anger safely.",
+    "isbn": "9780865713499",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0865713499?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780865713499.jpg",
+      "https://covers.openlibrary.org/b/isbn/9780865713499-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9780865713499.jpg"
+    ]
+  },
+  {
+    "id": "the-whole-brain-child",
+    "kind": "book",
+    "title": "The Whole-Brain Child",
+    "subtitle": "12 Proven Strategies to Nurture Your Child's Developing Mind",
+    "author": "Daniel J. Siegel, Tina Payne Bryson",
+    "publisher": "Robinson",
+    "edition": "2012",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Meltdowns and emotional regulation",
+    "bestFor": "Parents and carers",
+    "tags": [],
+    "coverColor": "mustard",
+    "summary": "Popular general parenting book (not neurodivergence-specific) on calming big feelings.",
+    "isbn": "9781780338378",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1780338376?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781780338378.jpg",
+      "https://covers.openlibrary.org/b/isbn/9781780338378-L.jpg?default=false",
+      "https://images-us.bookshop.org/ingram/9781780338378.jpg"
+    ]
   }
 ]

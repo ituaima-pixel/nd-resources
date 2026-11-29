@@ -1075,43 +1075,72 @@
     ],
     "books": [],
     "booksHeading": "Books that can help",
-    "booksIntro": "Books from the shop on regulation, sensory needs, demand avoidance and supporting children through distress. Open a book to see details and buy it on Amazon UK.",
+    "booksIntro": "Books from the shop on meltdowns, regulation, demand avoidance and masking. Open a book to see details and buy it on Amazon UK.",
     "carousel": true,
     "bookGroups": [
       {
-        "heading": "For parents and carers",
-        "note": "Understanding distress and building calm at home.",
+        "heading": "Understanding meltdowns and big feelings",
+        "note": "For parents and carers: why meltdowns happen and how to help, before, during and after.",
         "ids": [
+          "managing-meltdowns",
+          "no-more-meltdowns",
+          "the-explosive-child",
+          "raising-kids-with-big-baffling-behaviors",
+          "your-child-is-not-broken",
+          "brain-body-parenting",
+          "help-your-child-deal-with-stress-and-thrive",
+          "what-your-adhd-child-wishes-you-knew",
           "connecting-and-communicating-with-your-autistic-child",
-          "uniquely-human",
+          "uniquely-human"
+        ]
+      },
+      {
+        "heading": "PDA and demand avoidance",
+        "note": "Lowering demands and pressure, which often means fewer meltdowns.",
+        "ids": [
+          "low-demand-parenting",
+          "the-family-experience-of-pda",
+          "can-i-tell-you-about-pda",
+          "declarative-language-handbook",
+          "cant-not-wont",
           "understanding-pathological-demand-avoidance-syndrome-in-chil",
-          "the-parents-guide-to-managing-anxiety-in-children-with-autis",
-          "10-steps-to-reducing-your-child-s-anxiety-on-the-autism-spec",
-          "explaining-audhd",
-          "helping-autistic-teens-to-manage-their-anxiety"
+          "collaborative-approaches-to-learning-for-pupils-with-pda"
+        ]
+      },
+      {
+        "heading": "Books for children",
+        "note": "Stories and workbooks to help children understand angry, worried and big feelings.",
+        "ids": [
+          "the-red-beast",
+          "when-my-worries-get-too-big",
+          "a-volcano-in-my-tummy",
+          "starving-the-anger-gremlin",
+          "the-incredible-5-point-scale"
         ]
       },
       {
         "heading": "For school and professionals",
-        "note": "Collaborative, low-demand and sensory approaches.",
+        "note": "Regulation, sensory and collaborative approaches.",
         "ids": [
+          "beyond-behaviors",
+          "the-zones-of-regulation",
           "lost-at-school",
-          "collaborative-approaches-to-learning-for-pupils-with-pda",
-          "the-incredible-5-point-scale",
+          "the-out-of-sync-child",
           "interoception",
           "sensory-perceptual-issues-in-autism",
-          "managing-adhd-in-school",
-          "executive-skills-in-children-and-adolescents"
+          "managing-adhd-in-school"
         ]
       },
       {
-        "heading": "Lived experience and masking",
-        "note": "Autistic and ADHD voices, including on masking and burnout.",
+        "heading": "Masking and lived experience",
+        "note": "Autistic, ADHD and PDA voices on masking, meltdowns and burnout.",
         "ids": [
+          "unmasking-autism",
+          "taking-off-the-mask",
+          "pda-by-pdaers",
+          "the-pda-paradox",
           "girl-unmasked",
-          "women-and-girls-on-the-autism-spectrum",
-          "understanding-adhd-in-girls-and-women",
-          "the-autistic-brain"
+          "women-and-girls-on-the-autism-spectrum"
         ]
       }
     ],
