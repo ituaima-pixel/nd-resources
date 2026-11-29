@@ -989,7 +989,7 @@
       {
         "id": "myths",
         "heading": "Myths and facts",
-        "html": "<p>Some people still believe that autistic people have no feelings, or that they cannot care about others. This belief is wrong, and it can hurt. It can lead to autistic children being misunderstood at school, and autistic adults being left out or not believed when they are struggling.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Myths and facts about emotions\"><table class=\"wide\"><thead><tr><th scope=\"col\">Myth</th><th scope=\"col\">What the research shows</th></tr></thead><tbody><tr><th scope=\"row\">Autistic people don’t have feelings.</th><td>Autistic people feel the full range of emotions, often very strongly. What can differ is noticing, naming or showing those feelings.</td></tr><tr><th scope=\"row\">Autistic people lack empathy.</th><td>Many autistic people care deeply and can feel others’ emotions intensely. Difficulties tend to be in reading unfamiliar signals or knowing what to say, not in caring.</td></tr><tr><th scope=\"row\">If someone looks calm, they are fine.</th><td>A neutral face or flat voice does not mean no feeling. Many people mask distress, or show it later, at home.</td></tr><tr><th scope=\"row\">People with ADHD overreact on purpose.</th><td>Emotions can rise fast and feel huge with ADHD. This is linked to how the brain regulates emotion, not to choice or poor parenting.</td></tr><tr><th scope=\"row\">Meltdowns are tantrums.</th><td>A meltdown is an overwhelmed nervous system, not a way to get something. It needs calm and safety, not consequences.</td></tr></tbody></table></div>"
+        "html": "<p>Some people still believe that autistic people have no feelings, or that they cannot care about others. This belief is wrong, and it can hurt. It can lead to autistic children being misunderstood at school, and autistic adults being left out or not believed when they are struggling.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Myths and facts about emotions\"><table class=\"wide\"><thead><tr><th scope=\"col\">Myth</th><th scope=\"col\">What the research shows</th></tr></thead><tbody><tr><th scope=\"row\">Autistic people don’t have feelings.</th><td>Autistic people feel the full range of emotions, often very strongly. What can differ is noticing, naming or showing those feelings.</td></tr><tr><th scope=\"row\">Autistic people lack empathy.</th><td>Many autistic people care deeply and can feel others’ emotions intensely. Difficulties tend to be in reading unfamiliar signals or knowing what to say, not in caring.</td></tr><tr><th scope=\"row\">If someone looks calm, they are fine.</th><td>A neutral face or flat voice does not mean no feeling. Many people mask distress, or show it later, at home.</td></tr><tr><th scope=\"row\">People with ADHD overreact on purpose.</th><td>Emotions can rise fast and feel huge with ADHD. This is linked to how the brain regulates emotion, not to choice or poor parenting.</td></tr><tr><th scope=\"row\">Meltdowns are tantrums.</th><td>A meltdown is an overwhelmed nervous system, not a way to get something. It needs calm and safety, not consequences. See our <a href=\"/families/meltdowns-and-neurodivergence/\">guide to meltdowns</a>.</td></tr></tbody></table></div>"
       },
       {
         "id": "alexithymia",
@@ -1049,5 +1049,161 @@
       }
     ],
     "checkedNote": "Based on published research, summarised in plain language."
+  },
+  {
+    "id": "meltdowns-and-neurodivergence",
+    "parent": "families",
+    "group": "emotions",
+    "label": "Guide for individuals and families",
+    "title": "Meltdowns in autism, ADHD and neurodivergence",
+    "metaTitle": "Autism and ADHD meltdowns: causes, signs and what helps (free worksheets) | ND Resources",
+    "description": "A plain-language UK guide to meltdowns in autism, ADHD and PDA: meltdown vs tantrum vs shutdown, common causes, early warning signs, what helps before, during and after, and free printable worksheets.",
+    "lede": "A meltdown is not bad behaviour. It is what happens when someone is completely overwhelmed. This guide explains the causes, the early signs, and what helps, with free worksheets to print.",
+    "checked": "29 November 2026",
+    "checkedNote": "Based on published research and UK guidance, summarised in plain language.",
+    "go": "Read the guide and get the worksheets",
+    "download": {
+      "url": "/downloads/meltdown-worksheets-pack.pdf",
+      "label": "Download the free worksheets (PDF)",
+      "note": "4 printable sheets. Free, no sign-up"
+    },
+    "summary": [
+      "A meltdown is an involuntary response to being overwhelmed. It is not a tantrum and not a choice.",
+      "Meltdowns usually come from stress that builds up over time: sensory overload, demands, change, masking, tiredness and hard-to-read feelings.",
+      "Shutdowns are the quiet version: the person withdraws, freezes or stops talking.",
+      "Most help happens when calm: spotting early signs, reducing load, and agreeing a calm plan. During a meltdown, focus on safety, quiet and fewer words."
+    ],
+    "books": [],
+    "booksHeading": "Books that can help",
+    "booksIntro": "Books from the shop on regulation, sensory needs, demand avoidance and supporting children through distress. Open a book to see details and buy it on Amazon UK.",
+    "carousel": true,
+    "bookGroups": [
+      {
+        "heading": "For parents and carers",
+        "note": "Understanding distress and building calm at home.",
+        "ids": [
+          "connecting-and-communicating-with-your-autistic-child",
+          "uniquely-human",
+          "understanding-pathological-demand-avoidance-syndrome-in-chil",
+          "the-parents-guide-to-managing-anxiety-in-children-with-autis",
+          "10-steps-to-reducing-your-child-s-anxiety-on-the-autism-spec",
+          "explaining-audhd",
+          "helping-autistic-teens-to-manage-their-anxiety"
+        ]
+      },
+      {
+        "heading": "For school and professionals",
+        "note": "Collaborative, low-demand and sensory approaches.",
+        "ids": [
+          "lost-at-school",
+          "collaborative-approaches-to-learning-for-pupils-with-pda",
+          "the-incredible-5-point-scale",
+          "interoception",
+          "sensory-perceptual-issues-in-autism",
+          "managing-adhd-in-school",
+          "executive-skills-in-children-and-adolescents"
+        ]
+      },
+      {
+        "heading": "Lived experience and masking",
+        "note": "Autistic and ADHD voices, including on masking and burnout.",
+        "ids": [
+          "girl-unmasked",
+          "women-and-girls-on-the-autism-spectrum",
+          "understanding-adhd-in-girls-and-women",
+          "the-autistic-brain"
+        ]
+      }
+    ],
+    "shopLink": {
+      "url": "/shop/parents/",
+      "label": "See all books for parents and carers"
+    },
+    "sections": [
+      {
+        "id": "what",
+        "heading": "What is a meltdown?",
+        "html": "<p>A <strong>meltdown</strong> is an intense response to feeling completely overwhelmed. The National Autistic Society describes it as “an intense response to an overwhelming situation” and is clear that it “is not the same as a temper tantrum. It is not bad or naughty behaviour.”</p><p>During a meltdown the person temporarily loses control of what they say and do. It can look like shouting, crying, screaming, running away, hitting out, throwing things or hurting themselves. Some people describe it as their brain being flooded, or as a pressure that has to come out.</p><p>Meltdowns are most often talked about in autism, but they also happen with ADHD, pathological demand avoidance (PDA, also called a persistent drive for autonomy), sensory processing differences, Tourette syndrome, foetal alcohol spectrum disorder, and in people who are anxious or traumatised. They happen to <strong>adults</strong> as well as children. Many adults have learned to hold them in until they are alone.</p><p>In a 2023 study of 32 autistic adults, Laura Foran Lewis and Kailey Stevens found people described feeling overwhelmed by sensory, social and emotional input, feeling extreme emotion, losing the ability to think logically, struggling to keep control, and feeling “not themselves”. Many said the meltdown was a release of built-up pressure, and they tried hard to keep others safe.</p>"
+      },
+      {
+        "id": "compare",
+        "heading": "Meltdown, tantrum or shutdown?",
+        "html": "<p>These can look similar from the outside, but they are different, and they need different responses. A child can have tantrums and meltdowns at different times. The table is a rough guide, not a test.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Meltdown, tantrum and shutdown compared\"><table class=\"wide\"><thead><tr><th scope=\"col\"></th><th scope=\"col\">Meltdown</th><th scope=\"col\">Tantrum</th><th scope=\"col\">Shutdown</th></tr></thead><tbody><tr><th scope=\"row\">What it is</th><td>Overload: the nervous system is overwhelmed.</td><td>Frustration about not getting something. A normal part of early childhood.</td><td>Overload turned inwards: the person withdraws and switches off.</td></tr><tr><th scope=\"row\">In control?</th><td>No. The person cannot simply stop.</td><td>Partly. The child is still checking how others react.</td><td>No. Speaking or moving may become very hard.</td></tr><tr><th scope=\"row\">Audience</th><td>Happens whether or not anyone is watching, often in private.</td><td>Often stops if nobody is watching or the goal is met.</td><td>Often goes unnoticed because it is quiet.</td></tr><tr><th scope=\"row\">Getting what they want</th><td>Does not end it.</td><td>Usually ends it.</td><td>Does not end it.</td></tr><tr><th scope=\"row\">What it looks like</th><td>Crying, shouting, running, lashing out, self-injury.</td><td>Crying, shouting, stamping, bargaining.</td><td>Going silent, freezing, staring, hiding, sleeping, not answering.</td></tr><tr><th scope=\"row\">Afterwards</th><td>Exhausted, embarrassed, sometimes little memory of it. Needs rest.</td><td>Recovers quickly once calm.</td><td>Drained and slow. May need hours or days.</td></tr><tr><th scope=\"row\">What helps</th><td>Safety, quiet, fewer words, time.</td><td>Calm, consistent boundaries.</td><td>Space, no pressure to talk, gentle presence.</td></tr></tbody></table></div><p>Autistic young people in a 2021 study by Jane Phung and colleagues described meltdowns as “feeling out of control” and shutdowns as “feeling frozen”. Both come from the same place: too much, for too long.</p>"
+      },
+      {
+        "id": "causes",
+        "heading": "What causes meltdowns?",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/stress-bucket.svg\" alt=\"Small stresses pour into a bucket that is almost overflowing, while taps at the bottom let stress out\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>The stress bucket: many small things add up. When the bucket overflows, even something tiny can trigger a meltdown.</figcaption></figure><p>A meltdown is rarely caused by one thing. It usually comes from stress that has been building up, sometimes all day or all week. The final “trigger” can look small, like the wrong cup or a change of plan, but it is the drop that makes the bucket overflow. Common causes include:</p><h3>Sensory overload</h3><p>Many autistic people and people with ADHD experience sound, light, smell, touch, taste and movement more intensely. A noisy classroom, a busy supermarket, scratchy clothes or strong smells can fill the bucket fast. Some people also have trouble filtering out background noise, so everything arrives at once.</p><h3>Demands and loss of control</h3><p>Being asked to do things, especially lots of things, quickly, or without a choice, can feel threatening. This is very strong in people with a <strong>PDA profile</strong>, where everyday demands (even ones they want to do) can trigger high anxiety. Feeling trapped, rushed or not listened to raises the risk of a meltdown.</p><h3>Change, uncertainty and transitions</h3><p>Unexpected changes, waiting, moving from one activity to another, a supply teacher, a cancelled plan or a holiday can all be hard. Not knowing what will happen next uses a lot of energy.</p><h3>Masking and the after-school collapse</h3><p><strong>Masking</strong> (or camouflaging) means hiding or holding in your natural reactions to fit in. In a 2017 study of 92 adults, Laura Hull and colleagues found autistic people described masking as exhausting, with many saying they needed time alone to recover afterwards.</p><p>Many children mask at school, so teachers say they are “fine”, and then fall apart at home. This is sometimes called <strong>after-school restraint collapse</strong>. It does not mean the problem is at home. It usually means home is where the child feels safe enough to let go.</p><h3>Hard-to-read body signals and feelings</h3><p>Some people find it hard to notice hunger, thirst, tiredness, pain or needing the toilet (this is called <strong>interoception</strong>), or to name their feelings (<strong>alexithymia</strong>). If you cannot tell that you are getting stressed, you cannot ask for help early, so distress can seem to come “out of nowhere”. Read more in our guide <a href=\"/families/emotions-autism-adhd/\">Understanding emotions in autism and ADHD</a>.</p><h3>ADHD and big emotions</h3><p>ADHD affects how the brain manages emotions as well as attention. A 2014 review by Philip Shaw and colleagues found emotional dysregulation in about 25% to 45% of children and 30% to 70% of adults with ADHD. Emotions can rise very fast, feel huge and take longer to settle. Frustration, boredom, waiting, feeling criticised or rejected, and the end of something enjoyable (such as screen time) are common triggers.</p><h3>Communication</h3><p>Not being understood, or not being able to explain what is wrong, is exhausting and frightening. This is especially true for people who speak few words, or who lose speech when stressed.</p><h3>Body basics</h3><p>Tiredness, hunger, illness, pain, poor sleep, medication changes, periods and hormones all make the bucket fuller before the day has even started. Puberty and menopause can make meltdowns more frequent for a while.</p>"
+      },
+      {
+        "id": "signs",
+        "heading": "Spotting the early signs",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/meltdown-stages.svg\" alt=\"A curve rising from calm through rumble to a peak, then slowly falling through a long recovery\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>The stages of a meltdown. The best time to help is in the rumble stage, before the peak.</figcaption></figure><p>Many meltdowns have a build-up, sometimes called the <strong>rumble stage</strong>. Signs are different for each person, so it helps to watch, write them down and agree them together. Common ones include:</p><ul><li>more stimming, pacing, rocking or fidgeting, or stimming stopping altogether</li><li>going very quiet, or talking louder and faster</li><li>repeating the same question, or asking to leave</li><li>covering ears or eyes, hiding under a hood</li><li>snapping, refusing, arguing, saying “I don’t care”</li><li>a red face, sweating, clenched hands, tummy ache or headache</li><li>not answering, or answers getting shorter</li></ul><p>Our free <a href=\"/downloads/early-warning-signs.pdf\" download>early warning signs worksheet</a> uses green, amber and red to record what you notice and what helps at each stage.</p>"
+      },
+      {
+        "id": "before",
+        "heading": "What helps before a meltdown",
+        "html": "<p>The most useful work happens when things are calm. The aim is not to stop all distress, but to keep the bucket from getting too full.</p><ul><li><strong>Keep a diary for a few weeks.</strong> Note what happened before, how full the day was, and what helped. Patterns often show up: a time of day, a place, a type of demand, or tiredness.</li><li><strong>Lower the sensory load.</strong> Ear defenders, sunglasses, soft clothes, a hood, quieter times for shopping, a seat near the door.</li><li><strong>Make things predictable.</strong> Use visual timetables, countdowns and timers. Warn about changes early, and explain what will happen next.</li><li><strong>Reduce and soften demands.</strong> Offer choices, cut what is not essential, use “I wonder if…” instead of instructions. This matters most for PDA.</li><li><strong>Build in recovery time.</strong> A quiet hour after school or work, before homework, questions or chores.</li><li><strong>Protect the basics.</strong> Regular food and drink, sleep and movement.</li><li><strong>Agree a way to ask for a break.</strong> A word, a card or a hand signal that always works, with no questions asked.</li><li><strong>Make a calm plan together.</strong> Write down what helps, what does not, and who can help.</li><li><strong>Reduce the need to mask.</strong> Let people stim, rest and be themselves at home.</li></ul>"
+      },
+      {
+        "id": "during",
+        "heading": "What helps during a meltdown",
+        "html": "<p>During a meltdown the thinking part of the brain is offline. Reasoning, consequences and lots of questions will not help, and can make it worse. Focus on safety and calm.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"What to do and avoid during a meltdown\"><table><thead><tr><th scope=\"col\">Try to</th><th scope=\"col\">Try to avoid</th></tr></thead><tbody><tr><th scope=\"row\">Stay calm and nearby, if that helps them.</th><td>Raising your voice, or showing anger.</td></tr><tr><th scope=\"row\">Use very few words, said slowly and quietly.</th><td>Questions, reasoning or explaining.</td></tr><tr><th scope=\"row\">Reduce noise, light and people. Ask others to move away.</th><td>Crowding around, or having an audience.</td></tr><tr><th scope=\"row\">Keep everyone safe: move objects, give space.</th><td>Touching or holding, unless you know they find this calming.</td></tr><tr><th scope=\"row\">Offer a comfort item, a drink, or the calm place.</th><td>Threats, punishments or rewards in the moment.</td></tr><tr><th scope=\"row\">Wait. Let it pass.</th><td>Demanding eye contact or an apology.</td></tr></tbody></table></div><p>If you are the one having the meltdown, it is OK to leave, to put headphones on, or to say “I need to be alone”. Planning a script in advance, such as “I’m overloaded and need ten minutes”, can make this easier.</p><p class=\"notice\">If anyone is in danger, put safety first. In an emergency call 999.</p>"
+      },
+      {
+        "id": "after",
+        "heading": "What helps after a meltdown",
+        "html": "<ul><li><strong>Allow time to recover.</strong> Recovery can take hours, sometimes a day or more. Expect tiredness, a headache, shame or low mood.</li><li><strong>Offer comfort, not consequences.</strong> A meltdown is not a choice, so punishing it does not teach anything. Make it clear the person is not in trouble and is still loved.</li><li><strong>Look after basic needs.</strong> Food, water, sleep, quiet.</li><li><strong>Talk later, and only if they want to.</strong> Some people prefer drawing, writing or a worksheet to talking. Keep it about understanding, not blame: “What was too much today?”</li><li><strong>Repair together.</strong> If something was broken or someone was hurt, sort it out calmly once everyone is settled.</li><li><strong>Look after yourself.</strong> Supporting meltdowns is hard. It is fine to feel shaken and to ask for help.</li></ul>"
+      },
+      {
+        "id": "school",
+        "heading": "Meltdowns and school or work",
+        "html": "<p>Share the calm plan and early warning signs with school or college. In England, the special educational needs co-ordinator (SENCo) can help put adjustments in place, such as a quiet space, an exit card, movement breaks, warnings before changes, or reduced homework. Many children who “hold it together” at school still need support, because the cost shows at home.</p><p>Adults can ask for <strong>reasonable adjustments</strong> at work under the Equality Act 2010, for example a quieter desk, flexible hours, written instructions, or permission to take short breaks.</p>"
+      },
+      {
+        "id": "downloads",
+        "heading": "Free downloads",
+        "html": "<p>Original worksheets you can print, fill in and share with family, school or professionals. Free, no sign-up.</p><ul><li><a href=\"/downloads/meltdown-triggers-diary.pdf\" download><strong>Meltdown and shutdown diary</strong></a> (PDF): spot patterns over 2 to 4 weeks.</li><li><a href=\"/downloads/early-warning-signs.pdf\" download><strong>My early warning signs</strong></a> (PDF): green, amber and red stages, with what helps at each.</li><li><a href=\"/downloads/calm-plan.pdf\" download><strong>My calm plan</strong></a> (PDF): what helps, what does not, and who to ask.</li><li><a href=\"/downloads/stress-bucket.pdf\" download><strong>My stress bucket</strong></a> (PDF): what fills it up and what lets it out.</li><li><a href=\"/downloads/meltdown-worksheets-pack.pdf\" download><strong>All four worksheets in one pack</strong></a> (PDF).</li></ul><h3>Free guides from trusted organisations</h3><ul><li><a href=\"https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences\" target=\"_blank\" rel=\"noopener\">Meltdowns: a guide for all audiences</a> (National Autistic Society)</li><li><a href=\"https://www.nhs.uk/conditions/autism/supporting-a-child/\" target=\"_blank\" rel=\"noopener\">Supporting an autistic child</a> (NHS)</li><li><a href=\"https://www.pdasociety.org.uk/wp-content/uploads/2025/06/Helpful-approaches-for-parents-and-carers-updated.pdf\" target=\"_blank\" rel=\"noopener\">Helpful approaches for parents and carers</a> (PDA Society, PDF)</li><li><a href=\"https://training.pdasociety.org.uk/what-helps-guides/understanding-and-supporting-distressed-behaviours-in-pdaers/\" target=\"_blank\" rel=\"noopener\">Understanding and supporting distressed behaviours</a> (PDA Society)</li><li><a href=\"https://www.aspect.org.au/resources/research-unpacked-meltdowns\" target=\"_blank\" rel=\"noopener\">Research unpacked: meltdowns</a> (Autism Spectrum Australia, a plain-language summary of the Lewis and Stevens study)</li></ul><h3>Free research to read</h3><ul><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8595127/\" target=\"_blank\" rel=\"noopener\">What I wish you knew: insights on burnout, inertia, meltdown and shutdown from autistic youth</a> (Phung and colleagues, 2021, open access)</li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5509825/\" target=\"_blank\" rel=\"noopener\">“Putting on my best normal”: social camouflaging in adults with autism</a> (Hull and colleagues, 2017, open access)</li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/\" target=\"_blank\" rel=\"noopener\">Emotion dysregulation in ADHD</a> (Shaw and colleagues, 2014, free full text)</li></ul>"
+      },
+      {
+        "id": "help",
+        "heading": "When to get more help",
+        "html": "<p>Talk to your GP, health visitor, school SENCo or your child’s care team if meltdowns are getting more frequent or more intense, if someone is getting hurt, if there is regular self-injury, or if you or your child are struggling with low mood, burnout or not going to school. An occupational therapist can help with sensory needs, and some areas have parent support programmes after an autism or ADHD diagnosis.</p><p class=\"notice\">If you are worried about someone’s safety right now, call 999. For urgent medical advice call NHS 111. For emotional support any time, call Samaritans free on 116 123.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society. Meltdowns: a guide for all audiences",
+        "url": "https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences"
+      },
+      {
+        "title": "NHS. Supporting an autistic child",
+        "url": "https://www.nhs.uk/conditions/autism/supporting-a-child/"
+      },
+      {
+        "title": "Lewis and Stevens (2023). The lived experience of meltdowns for autistic adults. Autism, 27(6), 1817–1825",
+        "url": "https://doi.org/10.1177/13623613221145783"
+      },
+      {
+        "title": "Phung, Penner, Pirlot and Welch (2021). What I wish you knew: insights on burnout, inertia, meltdown, and shutdown from autistic youth. Frontiers in Psychology, 12, 741421",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8595127/"
+      },
+      {
+        "title": "Hull et al. (2017). “Putting on my best normal”: social camouflaging in adults with autism spectrum conditions. Journal of Autism and Developmental Disorders, 47, 2519–2534",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5509825/"
+      },
+      {
+        "title": "Shaw, Stringaris, Nigg and Leibenluft (2014). Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 171(3), 276–293",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/"
+      },
+      {
+        "title": "Kinnaird, Stewart and Tchanturia (2019). Investigating alexithymia in autism: a systematic review and meta-analysis. European Psychiatry, 55, 80–89",
+        "url": "https://doi.org/10.1016/j.eurpsy.2018.09.004"
+      },
+      {
+        "title": "PDA Society. Helpful approaches for parents and carers",
+        "url": "https://www.pdasociety.org.uk/wp-content/uploads/2025/06/Helpful-approaches-for-parents-and-carers-updated.pdf"
+      }
+    ]
   }
 ]
