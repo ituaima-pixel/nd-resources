@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">Now and not now</title><desc id="d">A timeline. The present, labelled now, is big and bright. Everything later, such as homework due Friday, a dentist appointment and a birthday next month, fades into a pale area labelled not now. A visual timer and a calendar pull future events back into view.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fffefa" stop-opacity="1"/><stop offset="1" stop-color="#fffefa" stop-opacity=".15"/></linearGradient></defs>
+<g font-family="Verdana, sans-serif" font-size="11" fill="#1f2b33">
+<rect x="20" y="58" width="360" height="74" rx="12" fill="url(#fade)" stroke="#d6c7a3"/>
+<circle cx="70" cy="95" r="34" fill="#e3b04b" stroke="#6b4a36" stroke-width="2.5"/>
+<text x="70" y="100" text-anchor="middle" font-size="15" font-weight="bold">NOW</text>
+<path d="M108 95h262" stroke="#55626a" stroke-width="2" stroke-dasharray="4 6"/>
+<g opacity=".85"><rect x="124" y="74" width="92" height="22" rx="11" fill="#fffefa" stroke="#6b4a36"/><text x="170" y="89" text-anchor="middle" font-size="10">homework: Fri</text></g>
+<g opacity=".55"><rect x="226" y="98" width="70" height="22" rx="11" fill="#fffefa" stroke="#6b4a36"/><text x="261" y="113" text-anchor="middle" font-size="10">dentist</text></g>
+<g opacity=".3"><rect x="300" y="72" width="70" height="22" rx="11" fill="#fffefa" stroke="#6b4a36"/><text x="335" y="87" text-anchor="middle" font-size="10">birthday</text></g>
+<text x="300" y="50" text-anchor="middle" fill="#55626a">“not now” (fades away)</text>
+<circle cx="120" cy="186" r="30" fill="#fffefa" stroke="#1f2b33" stroke-width="2.5"/>
+<path d="M120 186V158A28 28 0 0 1 146 196z" fill="#b5523b" opacity=".85"/>
+<circle cx="120" cy="186" r="3" fill="#1f2b33"/>
+<text x="120" y="232" text-anchor="middle" font-size="10">visual timer</text>
+<rect x="250" y="160" width="62" height="54" rx="6" fill="#fffefa" stroke="#1f2b33" stroke-width="2.5"/>
+<rect x="250" y="160" width="62" height="14" rx="4" fill="#2c6a66"/>
+<g fill="#d6c7a3"><rect x="258" y="180" width="10" height="8"/><rect x="274" y="180" width="10" height="8"/><rect x="290" y="180" width="10" height="8"/><rect x="258" y="194" width="10" height="8"/><rect x="290" y="194" width="10" height="8"/></g>
+<rect x="274" y="194" width="10" height="8" fill="#b5523b"/>
+<text x="281" y="232" text-anchor="middle" font-size="10">calendar</text>
+<g stroke="#2c6a66" stroke-width="3" fill="none" stroke-linecap="round"><path d="M160 176q20-30 40-46"/><path d="M196 124l6 6-9 2"/><path d="M246 168q-6-24 0-40"/><path d="M240 132l6-5 4 8"/></g>
+<text x="200" y="160" text-anchor="middle" font-size="9.5" fill="#2c6a66">tools bring</text><text x="200" y="172" text-anchor="middle" font-size="9.5" fill="#2c6a66">“later” closer</text>
+</g></svg>

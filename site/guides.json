@@ -1344,5 +1344,205 @@
         "url": "https://nottingham-repository.worktribe.com/output/4871895"
       }
     ]
+  },
+  {
+    "id": "executive-functioning-adhd",
+    "parent": "families",
+    "group": "everyday-life",
+    "label": "Guide for individuals and families",
+    "title": "Executive functioning in ADHD: children, teens and adults",
+    "metaTitle": "Executive functioning in ADHD: what it is and what helps (free worksheets) | ND Resources",
+    "description": "A plain-language UK guide to executive functioning and ADHD in children, teenagers and adults: working memory, time blindness, getting started, organisation, practical strategies, school and work support, and free printable worksheets.",
+    "lede": "Executive functions help us plan, start, remember and manage time. In ADHD they often work differently. This guide explains what that looks like at each age and what really helps, with free worksheets to print.",
+    "checked": "29 November 2026",
+    "checkedNote": "Based on published research and UK guidance, summarised in plain language.",
+    "go": "Read the guide and get the worksheets",
+    "download": {
+      "url": "/downloads/executive-function-worksheets-pack.pdf",
+      "label": "Download the free worksheets (PDF)",
+      "note": "4 printable sheets. Free, no sign-up"
+    },
+    "summary": [
+      "Executive functions are the brain's management skills: working memory, stopping to think, flexible thinking, planning, getting started, organising, time and emotions.",
+      "In ADHD these skills are often harder, especially working memory and sensing time. It is about doing what you know, not knowing what to do.",
+      "It is not laziness. Interest and urgency switch the ADHD brain on; boring, unclear or far-off tasks do not.",
+      "What helps most is changing the setup: put things outside your head, make time visible, break tasks down, and give support at the moment it is needed."
+    ],
+    "books": [],
+    "booksHeading": "Books that can help",
+    "booksIntro": "Books from the shop on executive function and ADHD. Open a book to see details and buy it on Amazon UK.",
+    "carousel": true,
+    "bookGroups": [
+      {
+        "heading": "For parents and carers",
+        "note": "Understanding executive skills and ADHD, and building them step by step at home.",
+        "ids": [
+          "smart-but-scattered",
+          "late-lost-and-unprepared",
+          "taking-charge-of-adhd",
+          "12-principles-for-raising-a-child-with-adhd",
+          "smart-but-scattered-teens",
+          "what-your-adhd-child-wishes-you-knew",
+          "adhd-2-0"
+        ]
+      },
+      {
+        "heading": "Books for children and teens",
+        "note": "Picture books, guides and workbooks to help young people understand ADHD and get organised.",
+        "ids": [
+          "my-whirling-twirling-motor",
+          "all-dogs-have-adhd",
+          "can-i-tell-you-about-adhd",
+          "the-survival-guide-for-kids-with-adhd",
+          "thriving-with-adhd-workbook-for-kids",
+          "executive-functioning-workbook-for-teens",
+          "the-adhd-workbook-for-teens"
+        ]
+      },
+      {
+        "heading": "For adults with ADHD",
+        "note": "Practical, shame-free help with time, organisation, motivation and emotions.",
+        "ids": [
+          "taking-charge-of-adult-adhd",
+          "how-to-adhd",
+          "smart-but-scattered-guide-to-success",
+          "adhd-an-a-z",
+          "your-brains-not-broken",
+          "a-radical-guide-for-women-with-adhd",
+          "order-from-chaos",
+          "organizing-solutions-for-people-with-adhd",
+          "adhd-is-awesome"
+        ]
+      },
+      {
+        "heading": "For school and professionals",
+        "note": "Teaching and coaching executive skills, and the research behind them.",
+        "ids": [
+          "coaching-students-with-executive-skills-challenges",
+          "executive-function-skills-in-the-classroom",
+          "executive-function-in-the-classroom",
+          "executive-skills-in-children-and-adolescents",
+          "managing-adhd-in-school",
+          "executive-function-in-education",
+          "executive-functions-barkley"
+        ]
+      }
+    ],
+    "shopLink": {
+      "url": "/shop/parents/",
+      "label": "See all books for parents and carers"
+    },
+    "sections": [
+      {
+        "id": "what",
+        "heading": "What is executive functioning?",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/ef-management-team.svg\" alt=\"A head with a small control desk inside, linked to labels for working memory, getting started, planning, organising, time sense, emotions, flexible thinking and stop and think\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Executive functions work like the brain's management team: they help us plan, start, keep track and adjust.</figcaption></figure><p><strong>Executive functions</strong> are the thinking skills we use to manage ourselves: to plan, get started, keep things in mind, stay on track, manage feelings and change course when needed. They are often described as the brain's management team, or its air traffic control.</p><p>In a widely used review, Adele Diamond (2013) describes three core executive functions:</p><ul><li><strong>Working memory</strong>: holding information in mind while you use it, such as remembering a list of instructions or the question while you work out the answer.</li><li><strong>Inhibitory control</strong>: being able to stop and think, resist distractions and not act on the first impulse.</li><li><strong>Cognitive flexibility</strong>: switching between tasks, seeing things another way and coping when plans change.</li></ul><p>These core skills build into the everyday ones people notice most: <strong>getting started</strong> on tasks, <strong>planning and prioritising</strong>, <strong>organising</strong> things and spaces, <strong>managing time</strong>, <strong>controlling emotions</strong>, <strong>keeping attention</strong> on dull tasks and <strong>checking your own work</strong>.</p><p>Executive functions keep developing through childhood and the teenage years, and are not fully mature until the mid-twenties. Everyone has strengths and weak spots. Executive function has nothing to do with intelligence: very bright people can find these skills very hard.</p>"
+      },
+      {
+        "id": "adhd",
+        "heading": "Executive functioning and ADHD",
+        "html": "<p>Many researchers see ADHD as, at heart, a difference in self-regulation and executive function. The psychologist Russell Barkley describes it as a problem of <strong>doing what you know</strong>, not knowing what to do. A child can tell you every step of getting ready for school and still not manage it in the moment. An adult can know a bill is due and still not pay it.</p><p>Some things research has found:</p><ul><li><strong>It varies a lot from person to person.</strong> A large 2005 review by Erik Willcutt and colleagues found that people with ADHD, as a group, have weaker executive function on tests. But not everyone with ADHD does, and test results do not always match everyday life. A person can do well in a quiet test room and still struggle at home, school or work.</li><li><strong>Working memory is often affected.</strong> Reviews have found working memory difficulties in both children and adults with ADHD. This is why instructions, plans and good intentions can slip out of mind.</li><li><strong>Time can feel different.</strong> Studies of children and teenagers with ADHD find they often have more trouble judging and estimating time. Many people describe only two times: <em>now</em> and <em>not now</em>. This is sometimes called <strong>time blindness</strong>.</li><li><strong>Brain development can run a little later.</strong> A 2007 brain imaging study led by Philip Shaw found that in children with ADHD, the outer layer of the brain reached its peak thickness about three years later than in other children, especially in areas linked to planning and attention. The pattern was the same, just later. Some clinicians use a rough rule of thumb that a child with ADHD may manage self-organisation more like a younger child, so they need more support for longer.</li><li><strong>Emotions are part of it.</strong> Managing feelings is an executive skill too. See our guides on <a href=\"/families/emotions-autism-adhd/\">understanding emotions</a> and <a href=\"/families/meltdowns-and-neurodivergence/\">meltdowns</a>.</li></ul><p>Executive function differences are also common in autism, and many people are both autistic and ADHD (sometimes called AuDHD). In autism, flexible thinking and coping with change are often hardest. The strategies in this guide help with both.</p>"
+      },
+      {
+        "id": "looks-like",
+        "heading": "What it can look like at different ages",
+        "html": "<p>The table shows common examples. Nobody has all of them, and many people without ADHD have some. It is a guide to spotting patterns, not a test.</p><div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Executive function difficulties in children, teenagers and adults\"><table class=\"wide\"><thead><tr><th scope=\"col\">Skill</th><th scope=\"col\">Children</th><th scope=\"col\">Teenagers</th><th scope=\"col\">Adults</th></tr></thead><tbody><tr><th scope=\"row\">Working memory</th><td>Forgets the second and third parts of an instruction. Goes upstairs and forgets why.</td><td>Forgets homework, kit and messages. Loses track mid-sentence.</td><td>Forgets appointments, tasks and what someone just said. Many open tabs, real and mental.</td></tr><tr><th scope=\"row\">Getting started</th><td>Needs many reminders to begin, even for simple jobs.</td><td>Leaves work to the last minute, then works in a panic.</td><td>Puts off boring or unclear tasks for weeks, even important ones (often called ADHD paralysis).</td></tr><tr><th scope=\"row\">Planning and prioritising</th><td>Does not know where to begin with a bigger task.</td><td>Struggles with projects, revision and coursework with several steps.</td><td>Busy all day but the important things do not get done.</td></tr><tr><th scope=\"row\">Organising</th><td>Messy bag, bedroom and drawers. Loses things.</td><td>Loses phone, keys, bus pass. Notes everywhere.</td><td>Piles of paperwork, lost documents, late bills.</td></tr><tr><th scope=\"row\">Time</th><td>No idea how long things take. Always “five more minutes”.</td><td>Late, misjudges travel and study time.</td><td>Chronic lateness, missed deadlines, overbooking the day.</td></tr><tr><th scope=\"row\">Stop and think</th><td>Blurts out, grabs, finds waiting very hard.</td><td>Acts on impulse, risk-taking, impulse spending.</td><td>Interrupts, says yes to too much, impulse buys.</td></tr><tr><th scope=\"row\">Emotions</th><td>Big, fast feelings. Hard to calm down.</td><td>Quick frustration, strong reaction to criticism.</td><td>Irritability, overwhelm, rejection hurts deeply.</td></tr><tr><th scope=\"row\">Flexible thinking</th><td>Gets stuck on one way of doing things.</td><td>Hard to change plans or try another method.</td><td>Hard to switch tasks or stop when hyperfocused.</td></tr><tr><th scope=\"row\">Keeping going and checking</th><td>Starts lots of things, finishes few. Careless mistakes.</td><td>Loses focus on dull work, does not check it.</td><td>Unfinished projects, errors in routine work.</td></tr></tbody></table></div>"
+      },
+      {
+        "id": "not-lazy",
+        "heading": "It is not laziness",
+        "html": "<p>People with executive function difficulties are often told they are lazy, careless or not trying. This is usually wrong, and it hurts. Many children and adults with ADHD try much harder than others to get the same things done.</p><ul><li><strong>It is inconsistent.</strong> Someone may focus for hours on something they love, or manage brilliantly in a crisis, then be unable to start a simple form. This is not choice. Interest, urgency, novelty and challenge switch the ADHD brain on. Boring, unclear or far-off tasks do not.</li><li><strong>Effort is not the missing piece.</strong> Telling someone to “try harder” or “just remember” does not work, because the problem is the system, not the will. Changing the setup works better.</li><li><strong>Shame makes it worse.</strong> Years of criticism can lead to anxiety, low self-esteem and avoidance, which make starting even harder. Many adults, especially women diagnosed later, describe masking these struggles for years.</li></ul><p>A kinder and more useful question is: <em>what would make this easier?</em></p>"
+      },
+      {
+        "id": "what-helps",
+        "heading": "What helps: the big ideas",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/ef-outside-brain.svg\" alt=\"A head with arrows going out to checklists, timers, a launch pad by the door, a calendar, sticky notes and a body double\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Put it outside your head: tools and people can do some of the work that working memory and time sense find hard.</figcaption></figure><p>The same principles help at every age. Barkley stresses that help works best at the <strong>point of performance</strong>: the place and moment where the task happens, not in a talk beforehand.</p><ul><li><strong>Put it outside your head.</strong> Use lists, pictures, alarms, calendars, labels and sticky notes, so memory does not have to hold everything.</li><li><strong>Make time visible.</strong> Use clocks with hands, visual timers and countdowns. Write how long things really take.</li><li><strong>Break it down.</strong> Big tasks become small, clear steps. Make the first step tiny: “open the laptop”, not “write the essay”.</li><li><strong>Make it interesting or urgent.</strong> Add music, a race against a timer, a reward, a deadline that is close, or someone to work alongside.</li><li><strong>Change the setting, not the person.</strong> A place for everything near where it is used. Fewer things. Fewer steps. Fewer decisions.</li><li><strong>Same time, same way.</strong> Routines save brain power, because things that happen automatically do not need executive function.</li><li><strong>Support first, then fade.</strong> Give as much help as needed, then slowly hand over. This is called <strong>scaffolding</strong>.</li><li><strong>Work with strengths.</strong> Creativity, energy, curiosity and hyperfocus are real assets. Build plans around them.</li><li><strong>Look after the basics.</strong> Sleep, food, movement and less stress all make executive function easier. Tiredness makes it much harder.</li></ul>"
+      },
+      {
+        "id": "children",
+        "heading": "Helping children at home",
+        "html": "<ul><li><strong>Picture or word checklists</strong> for the morning, after school and bedtime. Point to the list instead of repeating yourself. Our free <a href=\"/downloads/routine-checklist.pdf\" download>routine checklist</a> can help.</li><li><strong>One instruction at a time.</strong> Get their attention first, keep it short, and ask them to say it back.</li><li><strong>Visual timers and countdowns</strong> for transitions: “when the red has gone, it is time for shoes”.</li><li><strong>A launch pad</strong> by the door for bag, coat, shoes and PE kit. Pack the night before.</li><li><strong>“First, then”</strong>: “first reading, then Lego”. Rewards work best when they come quickly and are small and frequent.</li><li><strong>Homework in short chunks</strong> with movement breaks. Sit nearby, or work alongside them. Let them stand, fidget or listen to music if it helps.</li><li><strong>Notice and praise</strong> what goes well, straight away and specifically: “you got your shoes on before the timer finished”.</li><li><strong>Talk out loud</strong> about how you plan: “I have three jobs, I will do the quick one first”. Children learn executive skills by watching and copying.</li><li><strong>Games build skills</strong> in a fun way: memory games, Simon says, card and board games, building, cooking together and pretend play.</li><li><strong>Stay connected.</strong> When a child is told off all day, their stress rises and their skills fall. Protect time that is just for fun together.</li></ul><p>The Harvard Center on the Developing Child has a free <a href=\"https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf\" target=\"_blank\" rel=\"noopener\">guide to games and activities</a> that build executive skills at each age, from babies to teenagers.</p>"
+      },
+      {
+        "id": "teens",
+        "heading": "Helping teenagers",
+        "html": "<p>Teenagers are expected to organise themselves more just when school gets harder and they want less help from parents. Teens with ADHD often need support for longer than their friends.</p><ul><li><strong>Move from manager to coach.</strong> Ask rather than tell: “what is your plan for tonight?”, “what might get in the way?”. Agree systems together.</li><li><strong>Use their phone.</strong> Calendar alerts, alarms with labels (“leave for bus NOW”), photo of the homework board, reminder apps.</li><li><strong>Plan backwards</strong> from deadlines and exams. Our <a href=\"/downloads/break-it-down-planner.pdf\" download>break it down planner</a> splits a big task into steps with dates.</li><li><strong>Check in briefly, often</strong>, rather than one long talk. A five-minute Sunday plan for the week helps many teens.</li><li><strong>Work with school.</strong> Ask for homework to be written down or posted online, a key adult to check in with, and copies of notes.</li><li><strong>Protect sleep.</strong> Late nights on screens make the next day much harder.</li><li><strong>Hand over in steps.</strong> More independence as each skill becomes reliable, and a safety net when it slips.</li></ul>"
+      },
+      {
+        "id": "adults",
+        "heading": "For adults with ADHD",
+        "html": "<figure class=\"illus\"><img src=\"/images/illustrations/ef-now-not-now.svg\" alt=\"A timeline where NOW is big and bright and future events fade away, with a visual timer and calendar pulling later events closer\" width=\"400\" height=\"240\" loading=\"lazy\"><figcaption>Now and not now: future tasks can feel unreal until they are urgent. Timers and calendars bring them closer.</figcaption></figure><p>Many adults find out about executive function only after a diagnosis, sometimes after years of feeling disorganised or “not good enough”. These ideas are a menu: pick one or two, not all of them.</p><h3>Time and memory</h3><ul><li>One calendar for everything, with alerts set early enough to get ready and travel.</li><li>If it is not written down, it does not exist. Capture tasks the moment you think of them, in one place.</li><li>Time how long common jobs really take, then plan with real times. Add a buffer.</li><li>Use alarms for transitions, not just start times: “start wrapping up”.</li></ul><h3>Getting started</h3><ul><li>Make the first step tiny and physical: “put the form on the table”.</li><li>Use a short timer: “I will do just 10 minutes”. Starting is often the hardest part.</li><li><strong>Body doubling</strong>: working alongside someone, in person or online. There is little research on it yet, but many adults with ADHD find it helps them start and keep going.</li><li>Pair boring jobs with something enjoyable: a podcast, music, a nice drink.</li></ul><h3>Home and money</h3><ul><li>A home for keys, wallet and phone right by the door.</li><li>Open storage, clear boxes and labels, so things are visible.</li><li>Automate what you can: direct debits, standing orders, repeat prescriptions, online food orders.</li><li>Fewer decisions: simple meal plans, a “work uniform”.</li></ul><h3>Feelings and energy</h3><ul><li>Expect inconsistency, and plan for low days.</li><li>Notice when you are overloaded and drop what is not essential.</li><li>Be kind to yourself. Shame drains the energy you need to get things done.</li></ul>"
+      },
+      {
+        "id": "school-work",
+        "heading": "Support at school, college and work",
+        "html": "<p><strong>At school</strong>, children do not need a diagnosis to get help. Talk to the class teacher or SENCo about SEN support. Useful adjustments include instructions written down as well as spoken, tasks broken into steps, checklists on the desk, extra time to organise, movement breaks, a seat away from distractions, and a key adult to help with planning. If needs are high, you can ask about an Education, Health and Care needs assessment (EHC needs assessment) in England, or the equivalent elsewhere in the UK.</p><p><strong>At college or university</strong>, ask the disability or student support service. Students in England may be able to get Disabled Students’ Allowance for things like study skills support and assistive technology.</p><p><strong>At work</strong>, ADHD can count as a disability under the Equality Act 2010, which means employers must make reasonable adjustments. Examples include written instructions and clear priorities, a quieter workspace or headphones, flexible hours, regular short check-ins with a manager, and software for reminders and planning. The government’s <a href=\"https://www.gov.uk/access-to-work\" target=\"_blank\" rel=\"noopener\">Access to Work</a> scheme can pay for support such as coaching and equipment.</p>"
+      },
+      {
+        "id": "treatment",
+        "heading": "Medication, coaching and brain training",
+        "html": "<p><strong>Medication.</strong> UK NICE guidance recommends medication as one treatment option for ADHD in children over 5 and adults. Many people find it helps with focus, impulse control and getting started. Medication does not teach skills or build systems, so most people still benefit from the strategies above. Talk to your GP or ADHD service about what is right for you.</p><p><strong>Talking therapies and coaching.</strong> Parent training programmes are recommended in UK guidance for parents of children with ADHD. For adults, NICE suggests psychological support such as cognitive behavioural therapy (CBT) where it fits. ADHD coaching focuses on practical systems and accountability. Coaching is not regulated in the UK, so ask about training and experience.</p><p><strong>Brain-training apps.</strong> Computer games that train working memory are often marketed for ADHD. A 2015 review by Samuele Cortese and colleagues found they improved the trained skill, but had limited effects on ADHD symptoms in daily life. Changing the environment and building routines usually helps more.</p>"
+      },
+      {
+        "id": "downloads",
+        "heading": "Free downloads",
+        "html": "<p>Original worksheets you can print, fill in and share with family, school or work. Free, no sign-up.</p><ul><li><a href=\"/downloads/executive-function-profile.pdf\" download><strong>My executive function profile</strong></a> (PDF): strengths, struggles and what helps, skill by skill.</li><li><a href=\"/downloads/routine-checklist.pdf\" download><strong>My routine checklist</strong></a> (PDF): morning, after school or work, and bedtime, with a week of tick boxes.</li><li><a href=\"/downloads/break-it-down-planner.pdf\" download><strong>Break it down planner</strong></a> (PDF): turn a big task into small steps, with time guesses to check against.</li><li><a href=\"/downloads/weekly-plan.pdf\" download><strong>My week on one page</strong></a> (PDF): fixed things, deadlines and the top three for the week.</li><li><a href=\"/downloads/executive-function-worksheets-pack.pdf\" download><strong>All four worksheets in one pack</strong></a> (PDF).</li></ul><h3>Free guides from trusted organisations</h3><ul><li><a href=\"https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/living-with/\" target=\"_blank\" rel=\"noopener\">Living with ADHD</a> (NHS)</li><li><a href=\"https://www.nhs.uk/conditions/adhd-adults/\" target=\"_blank\" rel=\"noopener\">ADHD in adults</a> (NHS)</li><li><a href=\"https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf\" target=\"_blank\" rel=\"noopener\">Activities to build executive function skills, from infancy to adolescence</a> (Harvard Center on the Developing Child, PDF)</li><li><a href=\"https://developingchild.harvard.edu/guide/what-is-executive-function/\" target=\"_blank\" rel=\"noopener\">What is executive function?</a> (Harvard Center on the Developing Child)</li><li><a href=\"https://www.understood.org/en/articles/types-of-executive-function-skills\" target=\"_blank\" rel=\"noopener\">The 3 areas of executive function</a> (Understood)</li><li><a href=\"https://adhdfoundation.org.uk/resources/\" target=\"_blank\" rel=\"noopener\">Resources for families, schools and adults</a> (ADHD Foundation Neurodiversity Charity)</li><li><a href=\"https://www.gov.uk/access-to-work\" target=\"_blank\" rel=\"noopener\">Access to Work</a> (GOV.UK)</li><li><a href=\"https://www.nice.org.uk/guidance/ng87\" target=\"_blank\" rel=\"noopener\">ADHD: diagnosis and management, NG87</a> (NICE)</li></ul><h3>Free research to read</h3><ul><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4084861/\" target=\"_blank\" rel=\"noopener\">Executive functions</a> (Diamond, 2013, free full text)</li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/\" target=\"_blank\" rel=\"noopener\">ADHD is characterized by a delay in cortical maturation</a> (Shaw and colleagues, 2007, free full text)</li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4382075/\" target=\"_blank\" rel=\"noopener\">Cognitive training for ADHD: meta-analysis</a> (Cortese and colleagues, 2015, free full text)</li></ul>"
+      },
+      {
+        "id": "help",
+        "heading": "When to get more help",
+        "html": "<p>Talk to your GP, your child’s school SENCo or health visitor if executive function difficulties are causing real problems at school, work or home, if you think you or your child might have ADHD, or if things have got harder recently. Difficulties with focus and organisation can also come from anxiety, low mood, poor sleep, hearing or vision problems and other health conditions, so it is worth checking. If you are on a waiting list for an ADHD assessment, you can still ask school or work for support now.</p><p class=\"notice\">If you are worried about someone’s safety right now, call 999. For urgent medical advice call NHS 111. For emotional support any time, call Samaritans free on 116 123.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Diamond (2013). Executive functions. Annual Review of Psychology, 64, 135–168",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4084861/"
+      },
+      {
+        "title": "Willcutt, Doyle, Nigg, Faraone and Pennington (2005). Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review. Biological Psychiatry, 57(11), 1336–1346",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15950006/"
+      },
+      {
+        "title": "Shaw et al. (2007). Attention-deficit/hyperactivity disorder is characterized by a delay in cortical maturation. PNAS, 104(49), 19649–19654",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/"
+      },
+      {
+        "title": "Martinussen, Hayden, Hogg-Johnson and Tannock (2005). A meta-analysis of working memory impairments in children with ADHD. JAACAP, 44(4), 377–384",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15782085/"
+      },
+      {
+        "title": "Alderson, Kasper, Hudec and Patros (2013). ADHD and working memory in adults: a meta-analytic review. Neuropsychology, 27(3), 287–302",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23688211/"
+      },
+      {
+        "title": "Zheng, Wang, Chen et al. (2022). Time perception deficits in children and adolescents with ADHD: a meta-analysis. Journal of Attention Disorders, 26(2), 267–281",
+        "url": "https://doi.org/10.1177/1087054720978557"
+      },
+      {
+        "title": "Cortese et al. (2015). Cognitive training for ADHD: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials. JAACAP, 54(3), 164–174",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382075/"
+      },
+      {
+        "title": "Barkley (2012). Executive Functions: What They Are, How They Work, and Why They Evolved. Guilford Press",
+        "url": "https://www.guilford.com/books/Executive-Functions/Russell-Barkley/9781462545933"
+      },
+      {
+        "title": "NICE (2018, updated 2019). Attention deficit hyperactivity disorder: diagnosis and management (NG87)",
+        "url": "https://www.nice.org.uk/guidance/ng87"
+      },
+      {
+        "title": "NHS. Living with ADHD",
+        "url": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/living-with/"
+      },
+      {
+        "title": "Harvard Center on the Developing Child. Enhancing and practicing executive function skills with children from infancy to adolescence",
+        "url": "https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf"
+      },
+      {
+        "title": "GOV.UK. Access to Work",
+        "url": "https://www.gov.uk/access-to-work"
+      }
+    ]
   }
 ]

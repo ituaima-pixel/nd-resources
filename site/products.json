@@ -5121,5 +5121,905 @@
       "https://covers.openlibrary.org/b/isbn/9781780338378-L.jpg?default=false",
       "https://images-us.bookshop.org/ingram/9781780338378.jpg"
     ]
+  },
+  {
+    "id": "smart-but-scattered",
+    "kind": "book",
+    "title": "Smart but Scattered",
+    "subtitle": "The Revolutionary Executive Skills Approach to Helping Kids Reach Their Potential",
+    "author": "Peg Dawson, Richard Guare, Colin Guare",
+    "publisher": "Guilford Press",
+    "edition": "2nd edition, 2025",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Executive function: guides for parents",
+    "bestFor": "Parents of children aged 4 to 13",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "The best-known parent guide to executive skills. Helps you find your child's strengths and weak spots and build skills step by step with everyday routines.",
+    "isbn": "9781462554591",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462554598?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462554591.jpg"
+    ]
+  },
+  {
+    "id": "smart-but-scattered-teens",
+    "kind": "book",
+    "title": "Smart but Scattered Teens",
+    "subtitle": "The \"Executive Skills\" Program for Helping Teens Reach Their Potential",
+    "author": "Richard Guare, Peg Dawson, Colin Guare",
+    "publisher": "Guilford Press",
+    "edition": "2013",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Executive function: guides for parents",
+    "bestFor": "Parents of teenagers",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "The teen version of Smart but Scattered: building planning, time management and self-control while giving teenagers more independence.",
+    "isbn": "9781609182298",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1609182294?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781609182298.jpg"
+    ]
+  },
+  {
+    "id": "late-lost-and-unprepared",
+    "kind": "book",
+    "title": "Late, Lost, and Unprepared",
+    "subtitle": "A Parents' Guide to Helping Children with Executive Functioning",
+    "author": "Joyce Cooper-Kahn, Laurie Dietzel",
+    "publisher": "Routledge",
+    "edition": "2nd edition, 2024",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Executive function: guides for parents",
+    "bestFor": "Parents and teachers",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Practical, warm guide to helping disorganised children at home and school, with tools for getting started, planning and organising.",
+    "isbn": "9781032507835",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1032507837?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781032507835.jpg"
+    ]
+  },
+  {
+    "id": "taking-charge-of-adhd",
+    "kind": "book",
+    "title": "Taking Charge of ADHD",
+    "subtitle": "The Complete, Authoritative Guide for Parents",
+    "author": "Russell A. Barkley",
+    "publisher": "Guilford Press",
+    "edition": "4th edition, 2020",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Executive function: guides for parents",
+    "bestFor": "Parents of children with ADHD",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Classic parent guide to ADHD, explaining it as a problem of self-regulation and executive function, with a step-by-step behaviour plan.",
+    "isbn": "9781462542673",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462542670?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462542673.jpg"
+    ]
+  },
+  {
+    "id": "12-principles-for-raising-a-child-with-adhd",
+    "kind": "book",
+    "title": "12 Principles for Raising a Child with ADHD",
+    "subtitle": "",
+    "author": "Russell A. Barkley",
+    "publisher": "Guilford Press",
+    "edition": "2020",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Executive function: guides for parents",
+    "bestFor": "Parents of children with ADHD",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Short, readable summary of Barkley's key ideas: make time, rules and motivation visible and external.",
+    "isbn": "9781462542550",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462542557?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462542550.jpg"
+    ]
+  },
+  {
+    "id": "all-dogs-have-adhd",
+    "kind": "book",
+    "title": "All Dogs Have ADHD",
+    "subtitle": "",
+    "author": "Kathy Hoopmann",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "Revised edition, 2020",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Executive function: books for children",
+    "bestFor": "Children aged 5 and up",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Photo book that explains ADHD through the antics of dogs. Light-hearted and positive.",
+    "isbn": "9781787756601",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1787756602?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781787756601.jpg"
+    ]
+  },
+  {
+    "id": "can-i-tell-you-about-adhd",
+    "kind": "book",
+    "title": "Can I tell you about ADHD?",
+    "subtitle": "A guide for friends, family and professionals",
+    "author": "Susan Yarney",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2013",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Executive function: books for children",
+    "bestFor": "Children aged 7 to 15",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "UK book in which Henry explains what ADHD is like and how others can help. Good for siblings and classmates too.",
+    "isbn": "9781849053594",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1849053596?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781849053594.jpg"
+    ]
+  },
+  {
+    "id": "my-whirling-twirling-motor",
+    "kind": "book",
+    "title": "My Whirling, Twirling Motor",
+    "subtitle": "",
+    "author": "Merriam Sarcia Saunders",
+    "publisher": "Magination Press",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Executive function: books for children",
+    "bestFor": "Children aged 4 to 8",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Picture book about a boy whose busy 'motor' gets him into trouble, and the good things his mum notices about him.",
+    "isbn": "9781433829369",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1433829363?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781433829369.jpg"
+    ]
+  },
+  {
+    "id": "the-survival-guide-for-kids-with-adhd",
+    "kind": "book",
+    "title": "The Survival Guide for Kids with ADHD",
+    "subtitle": "",
+    "author": "John F. Taylor",
+    "publisher": "Free Spirit Publishing",
+    "edition": "3rd edition, 2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Executive function: books for children",
+    "bestFor": "Children aged 8 to 12",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Friendly guide for children: what ADHD is, and tips for school, home, friendships and feelings.",
+    "isbn": "9798885549622",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "query": "9798885549622"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9798885549622.jpg"
+    ]
+  },
+  {
+    "id": "thriving-with-adhd-workbook-for-kids",
+    "kind": "book",
+    "title": "Thriving with ADHD Workbook for Kids",
+    "subtitle": "60 Fun Activities to Help Children Self-Regulate, Focus, and Succeed",
+    "author": "Kelli Miller",
+    "publisher": "Rockridge Press",
+    "edition": "2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Executive function: books for children",
+    "bestFor": "Children aged 8 to 12",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Activity workbook for focus, organisation, emotions and friendships.",
+    "isbn": "9781641520416",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1641520418?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781641520416.jpg"
+    ]
+  },
+  {
+    "id": "executive-functioning-workbook-for-teens",
+    "kind": "book",
+    "title": "The Executive Functioning Workbook for Teens",
+    "subtitle": "Help for Unprepared, Late, and Scattered Teens",
+    "author": "Sharon A. Hansen",
+    "publisher": "Instant Help Books",
+    "edition": "2013",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Executive function: books for teens",
+    "bestFor": "Teenagers aged 13 and up",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Short activities for teens to build organisation, time management, planning and focus.",
+    "isbn": "9781608826568",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1608826562?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781608826568.jpg"
+    ]
+  },
+  {
+    "id": "the-adhd-workbook-for-teens",
+    "kind": "book",
+    "title": "The ADHD Workbook for Teens",
+    "subtitle": "Activities to Help You Gain Motivation and Confidence",
+    "author": "Lara Honos-Webb",
+    "publisher": "Instant Help Books",
+    "edition": "2010",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Executive function: books for teens",
+    "bestFor": "Teenagers",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Strengths-based workbook to help teens understand ADHD and manage school, focus and feelings.",
+    "isbn": "9781572248656",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1572248653?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781572248656.jpg"
+    ]
+  },
+  {
+    "id": "taking-charge-of-adult-adhd",
+    "kind": "book",
+    "title": "Taking Charge of Adult ADHD",
+    "subtitle": "Proven Strategies to Succeed at Work, at Home, and in Relationships",
+    "author": "Russell A. Barkley",
+    "publisher": "Guilford Press",
+    "edition": "2nd edition, 2021",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults with ADHD",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Barkley's self-help guide for adults, built around his executive function model, with practical rules for time, organisation and motivation.",
+    "isbn": "9781462546855",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462546854?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462546855.jpg"
+    ]
+  },
+  {
+    "id": "smart-but-scattered-guide-to-success",
+    "kind": "book",
+    "title": "The Smart but Scattered Guide to Success",
+    "subtitle": "How to Use Your Brain's Executive Skills to Keep Up, Stay Calm, and Get Organized at Work and at Home",
+    "author": "Peg Dawson, Richard Guare",
+    "publisher": "Guilford Press",
+    "edition": "2016",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults who struggle with organisation",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Adult version of Smart but Scattered: find your executive skill strengths and weaknesses and choose jobs and strategies that fit.",
+    "isbn": "9781462516964",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462516963?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462516964.jpg"
+    ]
+  },
+  {
+    "id": "how-to-adhd",
+    "kind": "book",
+    "title": "How to ADHD",
+    "subtitle": "An Insider's Guide to Working with Your Brain (Not Against It)",
+    "author": "Jessica McCabe",
+    "publisher": "Bonnier/Profile (UK)",
+    "edition": "2024",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults with ADHD",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "From the creator of the How to ADHD YouTube channel. Lived experience plus research on focus, time, motivation and emotions.",
+    "isbn": "9781805221258",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1805221256?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781805221258.jpg"
+    ]
+  },
+  {
+    "id": "adhd-2-0",
+    "kind": "book",
+    "title": "ADHD 2.0",
+    "subtitle": "New Science and Essential Strategies for Thriving with Distraction, from Childhood through Adulthood",
+    "author": "Edward M. Hallowell, John J. Ratey",
+    "publisher": "Ballantine (UK edition)",
+    "edition": "2021",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults",
+      "parents"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults and parents",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Upbeat, strengths-focused overview of ADHD with practical lifestyle strategies.",
+    "isbn": "9781399813280",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1399813285?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781399813280.jpg"
+    ]
+  },
+  {
+    "id": "your-brains-not-broken",
+    "kind": "book",
+    "title": "Your Brain's Not Broken",
+    "subtitle": "Strategies for Navigating Your Emotions and Life with ADHD",
+    "author": "Tamara Rosier",
+    "publisher": "Revell",
+    "edition": "2021",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults with ADHD",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Focuses on the 'interest-based' ADHD brain, emotions and motivation, with practical tools.",
+    "isbn": "9780800739423",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0800739426?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780800739423.jpg"
+    ],
+    "note": "Published by a Christian publisher; content is mostly secular."
+  },
+  {
+    "id": "adhd-an-a-z",
+    "kind": "book",
+    "title": "ADHD an A-Z",
+    "subtitle": "Figuring it Out Step by Step",
+    "author": "Leanne Maskell",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2022",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults, especially newly diagnosed",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "UK ADHD coach's A to Z of life with adult ADHD, including UK workplace rights and Access to Work.",
+    "isbn": "9781839973857",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1839973854?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781839973857.jpg"
+    ]
+  },
+  {
+    "id": "a-radical-guide-for-women-with-adhd",
+    "kind": "book",
+    "title": "A Radical Guide for Women with ADHD",
+    "subtitle": "Embrace Neurodiversity, Live Boldly, and Break Through Barriers",
+    "author": "Sari Solden, Michelle Frank",
+    "publisher": "New Harbinger",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Women with ADHD",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Helps women let go of shame about executive function struggles and build a life that fits their brain.",
+    "isbn": "9781684032617",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/168403261X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781684032617.jpg"
+    ]
+  },
+  {
+    "id": "order-from-chaos",
+    "kind": "book",
+    "title": "Order from Chaos",
+    "subtitle": "The Everyday Grind of Staying Organized with Adult ADHD",
+    "author": "Jaclyn Paul",
+    "publisher": "Self-published",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults with ADHD",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Down-to-earth guide to building systems for home, money and time, written by someone with ADHD.",
+    "isbn": "9780578578873",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0578578875?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780578578873.jpg"
+    ]
+  },
+  {
+    "id": "organizing-solutions-for-people-with-adhd",
+    "kind": "book",
+    "title": "Organizing Solutions for People with ADHD",
+    "subtitle": "Tips and Tools to Help You Take Charge of Your Life and Get Organized",
+    "author": "Susan C. Pinsky",
+    "publisher": "Fair Winds Press",
+    "edition": "2nd edition, 2012",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults and families",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Simple, realistic home organising ideas designed for ADHD brains: fewer steps, less stuff.",
+    "isbn": "9781592335121",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1592335128?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781592335121.jpg"
+    ]
+  },
+  {
+    "id": "adhd-is-awesome",
+    "kind": "book",
+    "title": "ADHD Is Awesome",
+    "subtitle": "A Guide to (Mostly) Thriving with ADHD",
+    "author": "Penn Holderness, Kim Holderness",
+    "publisher": "Harper Horizon",
+    "edition": "2024",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "ADHD and executive function: adults",
+    "bestFor": "Adults with ADHD and partners",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Funny, honest book by a married couple, one with ADHD, about living and working with it.",
+    "isbn": "9781400338610",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1400338611?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781400338610.jpg"
+    ]
+  },
+  {
+    "id": "executive-functions-barkley",
+    "kind": "book",
+    "title": "Executive Functions",
+    "subtitle": "What They Are, How They Work, and Why They Evolved",
+    "author": "Russell A. Barkley",
+    "publisher": "Guilford Press",
+    "edition": "2012 (paperback 2020)",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals"
+    ],
+    "topic": "Executive function: school and professionals",
+    "bestFor": "Clinicians and researchers",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Barkley's theory of executive function as self-regulation, and what it means for assessment and treatment.",
+    "isbn": "9781462545933",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462545939?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462545933.jpg"
+    ]
+  },
+  {
+    "id": "coaching-students-with-executive-skills-challenges",
+    "kind": "book",
+    "title": "Coaching Students with Executive Skills Challenges",
+    "subtitle": "",
+    "author": "Peg Dawson, Richard Guare",
+    "publisher": "Guilford Press",
+    "edition": "2nd edition, 2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals"
+    ],
+    "topic": "Executive function: school and professionals",
+    "bestFor": "Teachers, SENCOs and coaches",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Step-by-step coaching model for school-aged students, with forms and session plans.",
+    "isbn": "9781462552191",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462552196?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462552191.jpg"
+    ]
+  },
+  {
+    "id": "executive-function-skills-in-the-classroom",
+    "kind": "book",
+    "title": "Executive Function Skills in the Classroom",
+    "subtitle": "Overcoming Barriers, Building Strategies",
+    "author": "Laurie Faith, Carol-Anne Bush, Peg Dawson",
+    "publisher": "Guilford Press",
+    "edition": "2022",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals"
+    ],
+    "topic": "Executive function: school and professionals",
+    "bestFor": "Teachers",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "teal",
+    "summary": "Whole-class approach to teaching executive function strategies, with reproducible materials.",
+    "isbn": "9781462548927",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/146254892X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462548927.jpg"
+    ]
+  },
+  {
+    "id": "executive-function-in-the-classroom",
+    "kind": "book",
+    "title": "Executive Function in the Classroom",
+    "subtitle": "Practical Strategies for Improving Performance and Enhancing Skills for All Students",
+    "author": "Christopher Kaufman",
+    "publisher": "Brookes Publishing",
+    "edition": "2010",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals"
+    ],
+    "topic": "Executive function: school and professionals",
+    "bestFor": "Teachers and SENCOs",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "mustard",
+    "summary": "Clear explanation of executive function for educators, with practical classroom strategies.",
+    "isbn": "9781598570946",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1598570943?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781598570946.jpg"
+    ]
+  },
+  {
+    "id": "executive-function-in-education",
+    "kind": "book",
+    "title": "Executive Function in Education",
+    "subtitle": "From Theory to Practice",
+    "author": "Lynn Meltzer (ed.)",
+    "publisher": "Guilford Press",
+    "edition": "2nd edition, 2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals"
+    ],
+    "topic": "Executive function: school and professionals",
+    "bestFor": "Educators, psychologists, researchers",
+    "tags": [
+      "executive function",
+      "ADHD"
+    ],
+    "coverColor": "brown",
+    "summary": "Edited volume linking executive function research to teaching, assessment and intervention.",
+    "isbn": "9781462534531",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1462534538?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781462534531.jpg"
+    ]
   }
 ]

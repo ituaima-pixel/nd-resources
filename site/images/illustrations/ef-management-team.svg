@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="t d"><title id="t">The brain's management team</title><desc id="d">A head in profile with a small control desk inside. Around it are labels for the main executive skills: working memory, getting started, planning, organising, time, emotions, flexible thinking and stopping to think.</desc>
+<rect width="400" height="240" rx="16" fill="#f3e6c9"/>
+<g font-family="Verdana, sans-serif" font-size="10.5" fill="#1f2b33">
+<path d="M150 210v-30c-26-8-42-34-40-64 3-42 38-72 82-72 46 0 80 32 80 74 0 16-4 26-10 34l14 22c3 5 0 9-6 9h-10v14c0 8-6 13-14 13h-22v0" fill="#fffefa" stroke="#1f2b33" stroke-width="3" stroke-linejoin="round"/>
+<rect x="152" y="94" width="78" height="44" rx="8" fill="#2c6a66"/>
+<g fill="#fffefa"><circle cx="168" cy="108" r="6"/><circle cx="190" cy="108" r="6"/><circle cx="212" cy="108" r="6"/></g>
+<g stroke="#2c6a66" stroke-width="2.5" stroke-linecap="round"><path d="M168 108l3-4"/><path d="M190 108l-4-2"/><path d="M212 108l2 5"/></g>
+<g fill="#e3b04b"><rect x="160" y="122" width="14" height="8" rx="2"/><rect x="180" y="122" width="14" height="8" rx="2"/><rect x="200" y="122" width="22" height="8" rx="2"/></g>
+<rect x="160" y="138" width="62" height="10" rx="3" fill="#6b4a36"/>
+<g fill="#fffefa" stroke="#6b4a36" stroke-width="1.6">
+<rect x="10" y="18" width="112" height="24" rx="12"/><rect x="10" y="62" width="96" height="24" rx="12"/><rect x="10" y="106" width="86" height="24" rx="12"/><rect x="10" y="150" width="88" height="24" rx="12"/>
+<rect x="282" y="18" width="108" height="24" rx="12"/><rect x="300" y="62" width="90" height="24" rx="12"/><rect x="282" y="150" width="108" height="24" rx="12"/><rect x="270" y="194" width="120" height="24" rx="12"/>
+</g>
+<text x="66" y="34" text-anchor="middle">working memory</text><text x="58" y="78" text-anchor="middle">getting started</text><text x="53" y="122" text-anchor="middle">planning</text><text x="54" y="166" text-anchor="middle">organising</text>
+<text x="336" y="34" text-anchor="middle">time sense</text><text x="345" y="78" text-anchor="middle">emotions</text><text x="336" y="166" text-anchor="middle">flexible thinking</text><text x="330" y="210" text-anchor="middle">stop and think</text>
+<g stroke="#2c6a66" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round" fill="none"><path d="M122 30l34 64"/><path d="M106 74l46 28"/><path d="M96 118h56"/><path d="M98 162l54-24"/><path d="M282 30l-52 64"/><path d="M300 74l-70 26"/><path d="M282 162l-52-26"/><path d="M270 206l-40-68"/></g>
+<text x="191" y="86" text-anchor="middle" font-size="9.5" fill="#55626a">the control desk</text>
+</g></svg>
