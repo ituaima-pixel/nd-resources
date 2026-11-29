@@ -3,11 +3,11 @@
   "scene": "intro",
   "lines": [
    {
-    "text": "Welcome to the ND Resources community forum.",
-    "say": "Welcome to the N D Resources community forum."
+    "text": "Welcome to the ND Resources community forum!",
+    "say": "Welcome to the N D Resources community forum!"
    },
    {
-    "text": "It’s a calm, private place for neurodivergent adults. Here’s how it works."
+    "text": "It’s a calm, private place for neurodivergent adults. Let’s see how it works."
    }
   ]
  },
@@ -18,7 +18,7 @@
     "text": "To join, press Join the forum, then Sign up."
    },
    {
-    "text": "Add your email, choose a nickname and a password. No real name needed."
+    "text": "Add your email, pick a nickname and a password. No real name needed!"
    }
   ]
  },
@@ -41,7 +41,7 @@
     "text": "A moderator checks every new account, so there may be a short wait."
    },
    {
-    "text": "We’ll email you when you’re in."
+    "text": "We’ll email you as soon as you’re in."
    }
   ]
  },
@@ -72,7 +72,7 @@
     "text": "To start a conversation, press New Topic. To answer someone, press Reply."
    },
    {
-    "text": "It’s fine to just read until you feel ready."
+    "text": "And it’s completely fine to just read until you feel ready."
    }
   ]
  },
@@ -114,7 +114,7 @@
     "text": "Please don’t share real names, addresses or photos of children."
    },
    {
-    "text": "Take your time. We’re glad you’re here."
+    "text": "Take your time. We’re so glad you’re here!"
    }
   ]
  }

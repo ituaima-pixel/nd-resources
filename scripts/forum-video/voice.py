@@ -1,5 +1,7 @@
-"""Make the forum how-to voiceover with Kokoro (open-source, Apache 2.0), British voice bf_emma.
-Usage: python3 voice.py <model_dir> <out_dir>
+"""Make the forum how-to voiceover and captions.
+Usage: python3 voice.py <model_dir> <out_dir>           (Kokoro, open-source, British voice bf_emma)
+   or: python3 voice.py --clips <clips_dir> <out_dir>   (ready-made clips 01.mp3 ... NN.mp3, one per script line,
+       e.g. Microsoft neural voices made with edge-tts; needs ffmpeg)
 model_dir holds kokoro-v1.0.onnx and voices-v1.0.bin from
 https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
 Writes voice.wav, timing.json (cue start/end per line) and captions.vtt."""
@@ -10,9 +12,17 @@ from kokoro_onnx import Kokoro
 HERE = os.path.dirname(os.path.abspath(__file__))
 model_dir, out = sys.argv[1], sys.argv[2]
 VOICE, SPEED = "bf_emma", 0.95
-LINE_GAP, SCENE_GAP, LEAD_IN, TAIL = 0.35, 0.9, 1.0, 2.0
+LINE_GAP, SCENE_GAP, LEAD_IN, TAIL = 0.3, 0.75, 0.8, 2.0
 
-k = Kokoro(os.path.join(model_dir, "kokoro-v1.0.onnx"), os.path.join(model_dir, "voices-v1.0.bin"))
+CLIPS = None
+if model_dir == "--clips":
+    CLIPS, out = sys.argv[2], sys.argv[3]
+    import subprocess
+    def clip(n):
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", os.path.join(CLIPS, f"{n:02d}.mp3"), "-f", "f32le", "-ac", "1", "-ar", "24000", "-"], capture_output=True, check=True).stdout
+        return np.frombuffer(raw, dtype=np.float32), 24000
+else:
+    k = Kokoro(os.path.join(model_dir, "kokoro-v1.0.onnx"), os.path.join(model_dir, "voices-v1.0.bin"))
 script = json.load(open(os.path.join(HERE, "script.json")))
 sr = 24000
 parts = [np.zeros(int(LEAD_IN * sr), dtype=np.float32)]
@@ -22,7 +32,8 @@ for si, scene in enumerate(script):
     s_start = t
     cues = []
     for li, line in enumerate(scene["lines"]):
-        audio, r = k.create(line.get("say", line["text"]), voice=VOICE, speed=SPEED, lang="en-gb")
+        n_line = sum(len(x["lines"]) for x in script[:si]) + li + 1
+        audio, r = clip(n_line) if CLIPS else k.create(line.get("say", line["text"]), voice=VOICE, speed=SPEED, lang="en-gb")
         assert r == sr
         audio = np.asarray(audio, dtype=np.float32)
         # trim near-silence at ends so cue times are tight
