@@ -29,6 +29,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($app['status'] ?? 'new') === 'new'
 
         if (!empty($app['featuredUntil'])) {
             $money = "Your Featured listing is free until " . dir_nice_date($app['featuredUntil']) . ". After that it moves to a free Basic listing, unless you choose to renew Featured. We will email you 14 days and 3 days before it ends, with how to renew.";
+        } elseif ($offer) {
+            $money = "Your $plan listing is free, with no end date.";
         } elseif ($plan === 'Basic') {
             $money = "Your Basic listing is free.";
         } elseif (!empty(DIR_PAY_LINKS[$plan])) {
