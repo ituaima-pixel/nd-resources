@@ -35,6 +35,8 @@ jobs:
 
       - name: Build a page for every book and section (for search engines)
         run: |
+          # Clinician listings published on the server since the last deploy also get their own page
+          curl -sf --max-time 30 "https://www.neurodivergentresources.co.uk/directory-listings.json?ci=$GITHUB_RUN_ID" -o scripts/.live-listings.json || echo "::notice::No live directory listings downloaded"
           npm install --no-save --no-package-lock --silent playwright-core@1.49.1
           CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" node scripts/build_pages.cjs
           python3 -m pip install --quiet --user --break-system-packages pillow && python3 scripts/optimise_images.py public/images || echo "::warning::Cover images were not shrunk"
@@ -108,6 +110,19 @@ jobs:
             echo "::error::The new .htaccess rules caused a server error, so the previous rules were restored"
             exit 1
           fi
+
+      - name: Save the Stripe webhook secret on the server (outside public_html)
+        if: steps.check.outputs.ready == 'true'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+          STRIPE_WEBHOOK_SECRET: ${{ secrets.STRIPE_WEBHOOK_SECRET }}
+        run: |
+          if [ -z "$STRIPE_WEBHOOK_SECRET" ]; then echo "::notice::STRIPE_WEBHOOK_SECRET is not set, so payments can't update listings yet."; exit 0; fi
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          printf '%s' "$STRIPE_WEBHOOK_SECRET" | ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../directory-applications && chmod 700 $P/../directory-applications && umask 077 && cat > $P/../directory-applications/stripe-webhook-secret && echo 'Stripe secret saved'"
 
       - name: Send directory reminder emails (free Featured offers ending)
         if: steps.check.outputs.ready == 'true'

@@ -29,8 +29,21 @@ const readJson = (f) => JSON.parse(fs.readFileSync(path.join(SRC, f), "utf8"));
 const products = readJson("products.json");
 const guides = fs.existsSync(path.join(SRC, "guides.json")) ? readJson("guides.json") : [];
 const dirData = fs.existsSync(path.join(SRC, "clinicians.json")) ? readJson("clinicians.json") : { listings: [] };
-const listings = (dirData.listings || []).filter((l) => !l.sample || dirData.showSamples);
+// Listings the website publishes itself (approved clinicians and their edits). The deploy downloads the live copy
+// to scripts/.live-listings.json so each listing gets its own ready-made page. It is never uploaded back.
+const LIVE_FILE = path.join(__dirname, ".live-listings.json");
+let liveListings = [];
+try { liveListings = JSON.parse(fs.readFileSync(LIVE_FILE, "utf8")).listings || []; } catch (e) { /* none yet, or the download failed */ }
+const liveIds = new Set(liveListings.map((l) => l.id));
+const listings = (dirData.listings || []).filter((l) => (!l.sample || dirData.showSamples) && !liveIds.has(l.id)).concat(liveListings);
 const template = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
+// The directory's lists (professions, conditions, services, regions...) live in index.html as "var DIR = {...};".
+// Save them as directory-taxonomy.json so the server scripts (apply.php, account.php) use exactly the same lists.
+const DIR_TAXONOMY = (() => {
+  const m = template.match(/var DIR = (\{[\s\S]*?\n  \});/);
+  if (!m) throw new Error("Could not find the directory lists (var DIR) in index.html");
+  return require("vm").runInNewContext("(" + m[1] + ")");
+})();
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const clip = (s, n = 158) => { s = String(s || "").replace(/\s+/g, " ").trim(); if (s.length <= n) return s; const cut = s.slice(0, n - 1); return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "…"; };
@@ -294,6 +307,10 @@ function serve() {
 (async () => {
   fs.rmSync(OUT, { recursive: true, force: true });
   copyDir(SRC, OUT);
+  fs.writeFileSync(path.join(OUT, "directory-taxonomy.json"), JSON.stringify(DIR_TAXONOMY));
+  // Only while drawing the pages: the server's own directory-listings.json must never be overwritten by a deploy
+  const liveOut = path.join(OUT, "directory-listings.json");
+  fs.writeFileSync(liveOut, JSON.stringify({ listings: liveListings }));
   const server = await serve();
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
@@ -327,6 +344,7 @@ function serve() {
   }
   await browser.close();
   server.close();
+  fs.rmSync(liveOut, { force: true });
   if (errors.length) throw new Error("Script errors while building pages:\n" + errors.join("\n"));
 
   for (const [pg, html] of out) {

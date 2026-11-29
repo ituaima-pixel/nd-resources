@@ -1,0 +1,110 @@
+<?php
+// Find a clinician: Stripe tells this page when a clinician pays, changes plan or cancels.
+// The payment links carry ?client_reference_id=<listing id>, so a finished checkout names its listing.
+// Events for anything else in the Stripe account (other websites, other products) are ignored.
+
+declare(strict_types=1);
+require __DIR__ . '/directory-lib.php';
+header('Content-Type: text/plain; charset=utf-8');
+header('Cache-Control: no-store');
+
+function done(int $code, string $msg): void { http_response_code($code); echo $msg, "\n"; exit; }
+
+$body = (string)file_get_contents('php://input');
+$secret = dir_stripe_secret();
+if ($secret === '') done(503, 'Webhook secret not set yet');
+
+// Check the Stripe-Signature header (t=timestamp, v1=HMAC-SHA256 of "timestamp.body")
+$sig = (string)($_SERVER['HTTP_STRIPE_SIGNATURE'] ?? '');
+$ts = 0; $v1 = [];
+foreach (explode(',', $sig) as $part) {
+    [$k, $v] = array_pad(explode('=', trim($part), 2), 2, '');
+    if ($k === 't') $ts = (int)$v;
+    if ($k === 'v1') $v1[] = $v;
+}
+$expected = hash_hmac('sha256', $ts . '.' . $body, $secret);
+$ok = false;
+foreach ($v1 as $s) if (hash_equals($expected, $s)) $ok = true;
+if (!$ok || abs(time() - $ts) > 600) done(400, 'Bad signature');
+
+$event = json_decode($body, true);
+$type = $event['type'] ?? '';
+$obj = $event['data']['object'] ?? [];
+
+function by_subscription(string $sub): ?array {
+    if ($sub === '') return null;
+    foreach (dir_listings_all() as $r) if (($r['stripe']['subscription'] ?? '') === $sub) return $r;
+    return null;
+}
+function set_tier(array &$rec, string $tier): void {
+    $rec['listing']['tier'] = $tier;
+    if ($tier !== 'featured' || !empty($rec['stripe']['active'])) unset($rec['listing']['featuredUntil']);
+}
+function first_name(array $rec): string { return preg_replace('/[\r\n]+/', ' ', (string)$rec['listing']['name']); }
+function sign_off(): string { return "\nND Resources\nOne Medic Ltd, trading as ND Resources\n"; }
+
+if ($type === 'checkout.session.completed') {
+    $rec = dir_listing_load((string)($obj['client_reference_id'] ?? ''));
+    if (!$rec) done(200, 'Not a directory payment');
+    $paid = dir_plan_from_amount((int)($obj['amount_total'] ?? -1));
+    if (!$paid) {
+        dir_mail(DIR_TO, "Check payment: {$rec['listing']['name']}", "Stripe says {$rec['listing']['name']} paid " . number_format(((int)($obj['amount_total'] ?? 0)) / 100, 2) . " GBP, which doesn't match a directory plan. Their listing was not changed. Please check it in Stripe.\n");
+        done(200, 'Unknown amount');
+    }
+    [$plan, $billing] = $paid;
+    $rec['stripe'] = ['customer' => (string)($obj['customer'] ?? ''), 'subscription' => (string)($obj['subscription'] ?? ''), 'plan' => $plan, 'billing' => $billing, 'active' => true, 'since' => gmdate('Y-m-d')];
+    set_tier($rec, strtolower($plan));
+    dir_listing_save($rec);
+    dir_publish();
+    $url = DIR_SITE . "/find-a-clinician/{$rec['id']}/";
+    dir_mail($rec['email'], "Your $plan listing is live: Find a clinician",
+        "Dear " . first_name($rec) . ",\n\nThank you for your payment. Your listing now shows as $plan: $url\n\n"
+        . "To change your details, log in at " . DIR_SITE . "/account.php\n"
+        . (DIR_PORTAL_LINK ? "To change your card, see receipts or cancel, use Stripe's billing page: " . DIR_PORTAL_LINK . "\n" : '') . sign_off());
+    dir_mail(DIR_TO, "Paid: {$rec['listing']['name']} ($plan, $billing)", "{$rec['listing']['name']} paid for $plan ($billing). Their listing now shows as $plan: $url\n");
+    done(200, 'Listing upgraded');
+}
+
+if ($type === 'customer.subscription.updated' || $type === 'customer.subscription.deleted') {
+    $rec = by_subscription((string)($obj['id'] ?? ''));
+    if (!$rec) done(200, 'Not a directory subscription');
+    $status = (string)($obj['status'] ?? '');
+    $url = DIR_SITE . "/find-a-clinician/{$rec['id']}/";
+    if ($type === 'customer.subscription.deleted' || in_array($status, ['canceled', 'unpaid', 'incomplete_expired'], true)) {
+        if (empty($rec['stripe']['active'])) done(200, 'Already ended');
+        $rec['stripe']['active'] = false;
+        $rec['stripe']['ended'] = gmdate('Y-m-d');
+        set_tier($rec, 'basic');
+        dir_listing_save($rec);
+        dir_publish();
+        dir_mail($rec['email'], 'Your paid listing has ended: Find a clinician',
+            "Dear " . first_name($rec) . ",\n\nYour {$rec['stripe']['plan']} plan has ended. Your listing is still live as a free Basic listing: $url\n\n"
+            . "To go back to a paid plan, see " . DIR_SITE . "/find-a-clinician/list-your-practice/ or just reply to this email.\n" . sign_off());
+        dir_mail(DIR_TO, "Subscription ended: {$rec['listing']['name']}", "{$rec['listing']['name']}'s {$rec['stripe']['plan']} subscription ended. Their listing now shows as Basic automatically: $url\n");
+        done(200, 'Listing moved to Basic');
+    }
+    if (in_array($status, ['active', 'trialing'], true)) {
+        $item = $obj['items']['data'][0]['price'] ?? [];
+        $paid = dir_plan_from_amount((int)($item['unit_amount'] ?? -1));
+        if ($paid && ($paid[0] !== ($rec['stripe']['plan'] ?? '') || empty($rec['stripe']['active']))) {
+            [$plan, $billing] = $paid;
+            $rec['stripe'] = array_merge($rec['stripe'], ['plan' => $plan, 'billing' => $billing, 'active' => true]);
+            set_tier($rec, strtolower($plan));
+            dir_listing_save($rec);
+            dir_publish();
+            dir_mail(DIR_TO, "Plan changed: {$rec['listing']['name']} ($plan)", "{$rec['listing']['name']} is now on $plan ($billing): $url\n");
+            done(200, 'Plan updated');
+        }
+    }
+    done(200, 'No change');
+}
+
+if ($type === 'invoice.payment_failed') {
+    $sub = (string)($obj['subscription'] ?? ($obj['parent']['subscription_details']['subscription'] ?? ''));
+    $rec = by_subscription($sub);
+    if (!$rec) done(200, 'Not a directory subscription');
+    dir_mail(DIR_TO, "Payment failed: {$rec['listing']['name']}", "A payment for {$rec['listing']['name']}'s {$rec['stripe']['plan']} listing failed. Stripe will retry and email them. If it keeps failing, Stripe cancels the subscription and the listing moves to Basic automatically. Nothing to do unless you want to contact them.\n");
+    done(200, 'Noted');
+}
+
+done(200, 'Ignored');
