@@ -277,6 +277,16 @@ section + section { margin-top: 3.5rem; }
 .urgent { border-left: 4px solid var(--ochre); background: var(--ochre-soft); padding: 1rem 1.1rem; border-radius: 0 var(--radius) var(--radius) 0; }
 .two-col { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
 .aside { display: grid; gap: 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; }
+.side-cats { display: grid; gap: .5rem; }
+.side-cats ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.side-cats a { display: flex; align-items: center; gap: .7rem; padding: .45rem .55rem; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: var(--ink); background: var(--bg); }
+.side-cats a:hover { border-color: var(--accent); }
+.side-cats a:hover strong { color: var(--accent); text-decoration: underline; }
+.side-cats .cat-icon { width: 34px; height: 34px; border-radius: 9px; }
+.side-cats .cat-icon svg { width: 20px; height: 20px; }
+.side-cats strong { display: block; font-size: .95rem; line-height: 1.3; }
+.side-cats .n { display: block; font-size: .8rem; color: var(--muted); }
+.aside .btn { justify-self: start; }
 
 /* Guides */
 .guide-head { display: grid; gap: 1rem; margin-bottom: 2rem; max-width: 46rem; }
@@ -610,26 +620,24 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     },
     families: function () {
       var r = resources ? resources.families : [];
-      var prods = productsFor("families");
       return '<div class="res-intro"><span class="label">Resources</span><h1>For you and your family</h1><p class="prose muted">Whether you have just been diagnosed, are waiting for an assessment, or are supporting someone you love, these are good places to start. All links are free and open in a new tab.</p></div>' +
         [["adhd-h", "ADHD", "adhd"], ["emotions-h", "Emotions and communication", "emotions"], ["everyday-h", "Everyday life", "everyday-life"], ["sensory-h", "Sensory", "sensory"]].map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
         '<h2 id="free-links" class="sr-only">Free trusted links</h2><div class="two-col"><div>' + r.map(function (g) { return '<section class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</section>'; }).join("") + '</div>' +
         '<aside class="aside" aria-label="Help now and downloads"><div class="urgent"><h3>Need help now?</h3><p>In an emergency call 999. For emotional support any time, call Samaritans free on <strong>116 123</strong>.</p></div>' +
-        (prods.length ? '<h3>Books for families</h3>' + prods.map(function (p) { return '<a href="/books/' + esc(p.id) + '/">' + esc(p.title) + '</a>'; }).join("<br>") + '<a href="/shop/">Visit the shop</a>' : "") + '</aside></div>';
+        sideCats("Books for families", ["parents", "adults", "children", "pda"], "Helpful products", ["sensory", "executive-function", "emotions-communication", "sleep", "focus-work"]) + '</aside></div>';
     },
     professionals: function () {
       var r = resources ? resources.professionals : [];
       var pr = resources ? resources.principles : [];
-      var prods = productsFor("professionals");
       return '<div class="res-intro"><span class="label">Resources</span><h1>For professionals</h1><p class="prose muted">For teachers, SENCOs, clinicians, therapists and support workers. Guidance is UK-focused.</p></div>' +
         [["guides-h", "Guides for professionals", ""], ["assess-h", "Assessment and screening tools", "assessment"], ["cooc-h", "Co-occurring conditions", "co-occurring"]].map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "professionals" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
         '<section><h2 style="margin-bottom:1rem">Six habits of neuro-affirming practice</h2><ul class="principles">' + pr.map(function (p) { return '<li><h3>' + esc(p.title) + '</h3><p class="muted">' + esc(p.text) + '</p></li>'; }).join("") + '</ul></section>' +
         '<section><div class="two-col"><div>' + r.map(function (g) { return '<div class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</div>'; }).join("") + '</div>' +
-        '<aside class="aside" aria-label="Books for professionals"><h3>Books for professionals</h3>' + (prods.length ? prods.map(function (p) { return '<a href="/books/' + esc(p.id) + '/">' + esc(p.title) + '</a>'; }).join("<br>") : '<p class="muted">Coming soon.</p>') + '<p class="muted" style="font-size:.9rem">Ask about licences for whole schools or services.</p></aside></div></section>';
+        '<aside class="aside" aria-label="Books and tools for professionals">' + sideCats("Books for professionals", ["professionals", "prescribing", "ocd", "tics", "pda"], "Tools for your work", ["professional-tools", "sensory", "executive-function"]) + '<p class="muted" style="font-size:.9rem">Ask about licences for whole schools or services.</p></aside></div></section>';
     },
     about: function () {
       return '<div class="prose"><span class="label">About</span><h1>About ND Resources</h1>' +
@@ -723,6 +731,18 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   };
   var SHOP_LIST = [["parents", "Parents and carers", "parents", "teal"], ["adults", "Autistic and ADHD adults", "adults", "ochre"], ["children", "For children and teens", "children", "brown"], ["professionals", "Professionals", "professionals2", "teal"], ["prescribing", "Prescribing medication", "prescribing", "ochre"], ["ocd", "OCD", "ocd", "brown"], ["tics", "Tics and Tourette", "tics", "teal"], ["pda", "PDA", "pda", "ochre"]];
   var ITEM_LIST = [["sensory", "Sensory and calm tools", "sensory", "teal"], ["executive-function", "Executive function aids", "timer", "ochre"], ["emotions-communication", "Emotions and communication", "feelings", "brown"], ["sleep", "Sleep and comfort", "sleep", "teal"], ["focus-work", "Focus and work", "focus", "ochre"], ["professional-tools", "Tools for professionals", "kit", "brown"]];
+
+  // Compact category tiles for the side column of the families and professionals pages
+  function sideCats(h1, ids1, h2, ids2) {
+    var all = SHOP_LIST.concat(ITEM_LIST);
+    var block = function (h, ids, unit) {
+      var cs = ids.map(function (id) { return all.filter(function (c) { return c[0] === id; })[0]; }).filter(function (c) { return c && productsFor(c[0]).length; });
+      return cs.length ? '<div class="side-cats"><h3>' + h + '</h3><ul>' + cs.map(function (c) { var n = productsFor(c[0]).length;
+        return '<li><a href="/shop/' + c[0] + '/"><span class="cat-icon" style="--tile:var(--tint-' + c[3] + ')">' + (ICON[c[2]] || ICON.shop) + '</span><span><strong>' + esc(c[1]) + '</strong><span class="n">' + n + ' ' + unit + (n === 1 ? "" : "s") + '</span></span></a></li>';
+      }).join("") + '</ul></div>' : "";
+    };
+    return block(h1, ids1, "book") + block(h2, ids2, "product") + '<a class="btn btn-alt" href="/shop/">Visit the shop</a>';
+  }
   function clip(t, n) { t = String(t || ""); if (t.length <= n) return t; t = t.slice(0, n - 1); return t.slice(0, t.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "…"; }
 
   // Site search: guides, books, section pages and free links, all searched in the browser
