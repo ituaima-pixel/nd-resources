@@ -713,16 +713,22 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<p><a href="/community/">&larr; Back to Community</a></p></div>';
     },
     about: function () {
+      var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
       return '<div class="prose"><span class="label">About</span><h1>About ND Resources</h1>' +
-        '<p>ND Resources brings trusted information about neurodivergence together in one place, so you don\'t have to search for it.</p>' +
-        '<p>It is for everyone touched by autism, ADHD and related conditions:</p>' +
-        '<ul><li><strong>Neurodivergent people</strong>, with help for everyday life and work.</li>' +
-        '<li><strong>Families and carers</strong>, with clear explanations and places to turn for support.</li>' +
-        '<li><strong>Practitioners</strong>, with professional guides, assessment and screening tools, and recommended reading.</li></ul>' +
-        '<p>We explain what you need to know in plain language: what things mean, what to do next, and where to find more help.</p>' +
-        '<p>ND Resources is part of an organisation that supports neurodivergent people, families and the professionals who work with them.</p>' +
-        '<h2>Books and links</h2><p>We recommend books we think are useful. Book links go to Amazon UK. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. Other links go to free, trusted sources and open in a new tab.</p>' +
-        '<h2>Accessibility</h2><p>The site works with a keyboard and screen readers and follows your device\'s light or dark setting. Comfort settings at the top of every page give you larger text, more spacing and softer colours.</p></div>';
+        '<p class="lede muted">Clear, calm information about autism, ADHD and neurodivergence, all in one place, so you don\'t have to search for it.</p>' +
+        '<h2>Who we are</h2><p>ND Resources is run by <strong>One Medic Ltd</strong>, a UK company trading as ND Resources, registered with the Information Commissioner\'s Office (ICO registration number ZB860289). We are based in the UK and write for a UK audience, so our guides follow the NHS, NICE and UK law.</p>' +
+        '<h2>Who the site is for</h2>' +
+        '<ul><li><strong>Neurodivergent people</strong>, with help for everyday life, work and wellbeing.</li>' +
+        '<li><strong>Families and carers</strong>, with plain-language guides on emotions, meltdowns, sensory needs, ADHD and sleep, plus free worksheets.</li>' +
+        '<li><strong>Professionals</strong>, with career guides, assessment and screening tools, and guides to conditions that often come together, such as OCD, anxiety and tics.</li></ul>' +
+        '<h2>How we write our guides</h2><p>We explain what things mean, what to do next and where to find more help. We base our guides on NHS and NICE guidance and published research, and we link to the original source so you can check it. We use neuro-affirming language and respect each person\'s own words for themselves. We never host copyrighted assessment or screening tools: we link to the official publisher instead.</p>' +
+        '<h2>Not medical advice</h2><p>Our guides are general information. They are not a diagnosis and do not replace advice from your GP, prescriber, care team or other professional who knows you. If you are worried about yourself or someone you care for, talk to them.</p>' +
+        '<p class="notice">In an emergency call 999. For emotional support at any time, call Samaritans free on <strong>116 123</strong>.</p>' +
+        '<h2>How the site is paid for</h2><p>ND Resources is free to use. We recommend books and everyday products we think are genuinely useful. Their links go to Amazon UK, and as an Amazon Associate we earn from qualifying purchases. This costs you nothing extra and never changes what we recommend. Other links go to free, trusted sources and open in a new tab.</p>' +
+        '<h2>Community forum</h2><p>Our free, moderated <a href="/community/">community forum</a> is a private place for neurodivergent adults, with a separate area for parents and carers. Read how we look after your information in the <a href="/community/privacy/">forum privacy notice</a>.</p>' +
+        '<h2>Accessibility</h2><p>The site works with a keyboard and screen readers and follows your device\'s light or dark setting. Comfort settings at the top of every page give you larger text, more spacing and softer colours. If something is hard to use, please tell us.</p>' +
+        '<h2>Contact us</h2><p>We would love to hear from you, whether you have spotted a mistake, want to suggest a book or resource, or have a question about the site. Email ' + mail + '.</p>' +
+        '<p class="muted" style="font-size:.9rem">We cannot give personal medical advice by email.</p></div>';
     },
     guide: function (id, parent, hub) {
       var g = guides.filter(function (x) { return x.id === id && x.parent === parent && (x.hub || "") === (hub || ""); })[0];
