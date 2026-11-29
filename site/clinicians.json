@@ -1,0 +1,90 @@
+{
+  "showSamples": false,
+  "applyUrl": "",
+  "applyEmail": "hello@neurodivergentresources.co.uk",
+  "launchOffer": { "on": true, "places": 25, "text": "Founding offer: the first 25 clinicians we approve get Featured free for 3 months, then choose any tier or stay on Basic for free." },
+  "tiers": [
+    { "id": "basic", "name": "Basic", "monthly": 0, "annual": 0, "features": ["Name, profession and register check", "Town, region or online", "Up to 3 services", "Link to your website"], "note": "Free. Shown after paid listings." },
+    { "id": "standard", "name": "Standard", "monthly": 15, "annual": 150, "features": ["Everything in Basic", "Photo and full profile (up to 150 words)", "Fees, waiting time and funding, including NHS Right to Choose", "All conditions, services and age groups", "Email, phone and up to 3 locations"] },
+    { "id": "featured", "name": "Featured", "monthly": 35, "annual": 350, "features": ["Everything in Standard", "Top of results for your filters", "\"Featured\" badge, marked as paid", "Monthly views and clicks report"], "highlight": true },
+    { "id": "clinic", "name": "Clinic", "monthly": 60, "annual": 600, "features": ["One clinic page", "Up to 10 clinicians, each with a Standard listing", "Clinic logo and team list"] }
+  ],
+  "listings": [
+    {
+      "id": "sample-rowan-example", "sample": true, "tier": "featured",
+      "name": "Dr Rowan Example", "title": "Clinical psychologist",
+      "profession": "psychologist",
+      "register": { "body": "HCPC", "number": "PYL00000", "url": "" },
+      "checked": "November 2026",
+      "bio": "This is a sample listing to show how the directory looks. Rowan is a made-up clinical psychologist who offers autism assessments for teenagers and adults, with a focus on late-diagnosed women and people who mask. Assessments use a neuro-affirming approach and include a written report and a follow-up session.",
+      "conditions": ["autism", "adhd", "anxiety"],
+      "services": ["assessment", "therapy"],
+      "ages": ["teens", "adults"],
+      "online": true,
+      "locations": [{ "town": "Leeds", "region": "yorkshire" }],
+      "feesFrom": 1450, "feesNote": "Adult autism assessment",
+      "waiting": "About 6 weeks",
+      "funding": ["private", "insurance"],
+      "languages": ["English"],
+      "extras": ["evenings"],
+      "website": "https://example.com", "email": "rowan@example.com", "phone": ""
+    },
+    {
+      "id": "sample-priya-sample", "sample": true, "tier": "standard",
+      "name": "Priya Sample", "title": "ADHD nurse prescriber",
+      "profession": "nurse-prescriber",
+      "register": { "body": "NMC", "number": "00X0000X", "url": "" },
+      "checked": "November 2026",
+      "bio": "This is a sample listing to show how the directory looks. Priya is a made-up mental health nurse and independent prescriber (V300) who offers ADHD medication titration and reviews for adults, working under an NHS Right to Choose contract as well as privately.",
+      "conditions": ["adhd"],
+      "services": ["medication", "assessment"],
+      "ages": ["adults"],
+      "online": true,
+      "locations": [],
+      "feesFrom": 195, "feesNote": "Titration appointment",
+      "waiting": "About 3 months (Right to Choose)",
+      "funding": ["private", "rtc"],
+      "languages": ["English", "Gujarati"],
+      "extras": [],
+      "website": "https://example.com", "email": "priya@example.com", "phone": ""
+    },
+    {
+      "id": "sample-example-speech-therapy", "sample": true, "tier": "basic",
+      "name": "Example Speech Therapy", "title": "Speech and language therapist",
+      "profession": "slt",
+      "register": { "body": "HCPC", "number": "SL00000", "url": "" },
+      "checked": "November 2026",
+      "conditions": ["autism"],
+      "services": ["speech", "school"],
+      "ages": ["under5", "children"],
+      "online": false,
+      "locations": [{ "town": "Bristol", "region": "south-west" }],
+      "website": "https://example.com"
+    },
+    {
+      "id": "sample-sample-clinic", "sample": true, "tier": "clinic",
+      "name": "Sample Neurodevelopmental Clinic", "title": "Multidisciplinary clinic",
+      "profession": "clinic",
+      "register": { "body": "CQC", "number": "1-000000000", "url": "" },
+      "checked": "November 2026",
+      "bio": "This is a sample listing to show how a clinic page looks. The made-up clinic offers autism and ADHD assessments for children and young people, with a team of a paediatrician, a clinical psychologist and a speech and language therapist, plus sensory OT support after diagnosis.",
+      "team": [
+        { "name": "Dr A. Example", "role": "Consultant paediatrician", "register": "GMC 0000000" },
+        { "name": "B. Example", "role": "Clinical psychologist", "register": "HCPC PYL00000" },
+        { "name": "C. Example", "role": "Speech and language therapist", "register": "HCPC SL00000" },
+        { "name": "D. Example", "role": "Occupational therapist", "register": "HCPC OT00000" }
+      ],
+      "conditions": ["autism", "adhd", "sensory"],
+      "services": ["assessment", "sensory", "speech", "school"],
+      "ages": ["under5", "children", "teens"],
+      "online": true,
+      "locations": [{ "town": "Manchester", "region": "north-west" }],
+      "feesFrom": 2200, "feesNote": "Child autism assessment",
+      "waiting": "About 10 weeks",
+      "funding": ["private", "la"],
+      "languages": ["English", "Urdu"],
+      "extras": ["weekends", "access"],
+      "website": "https://example.com", "email": "hello@example.com", "phone": "0161 000 0000"
+    }
+  ]
+}
