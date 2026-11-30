@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "editions": {
+    "family": {
+      "subject": "Welcome to our first newsletter: masking, meltdowns and ADHD",
+      "preheader": "New plain-language guides, free worksheets and a forum for people who get it.",
+      "kicker": "1 December 2026",
+      "heading": "Hello, and welcome",
+      "intro": [
+        "Thank you for joining the very first ND Resources newsletter. Twice a month we will share new guides, free worksheets, books we recommend and news from our community, all written in plain, calm language.",
+        "This first issue rounds up what is already on the site, so you can find the guides that fit you or your family."
+      ],
+      "sections": [
+        {
+          "heading": "New guides",
+          "items": [
+            { "title": "Masking or learning social skills? Knowing the difference", "url": "/families/masking-or-social-skills/", "image": "/images/share/families-masking-or-social-skills.jpg", "text": "Where the line sits between learning a useful skill and hiding who you are, why masking can affect mental health, and how to support children and teens.", "cta": "Read the guide" },
+            { "title": "Waiting for an autism or ADHD assessment: what you can do now", "url": "/families/waiting-for-an-assessment/", "image": "/images/share/families-waiting-for-an-assessment.jpg", "text": "Waiting lists can be long. Here is the support you can ask for now, without a diagnosis, at home, at school and at work.", "cta": "Read the guide" },
+            { "title": "Private autism assessments: will your GP and the NHS accept the diagnosis?", "url": "/families/private-autism-assessment/", "image": "/images/share/families-private-autism-assessment.jpg", "text": "What makes a good private report, the questions to ask before you book, and how ADHD shared care works.", "cta": "Read the guide" }
+          ]
+        },
+        {
+          "heading": "Emotions and meltdowns",
+          "items": [
+            { "title": "Meltdowns in autism, ADHD and neurodivergence", "url": "/families/meltdowns-and-neurodivergence/", "image": "/images/share/families-meltdowns-and-neurodivergence.jpg", "text": "Why meltdowns happen, the early signs, what helps in the moment and afterwards, and four <strong>free printable worksheets</strong>, including a calm plan and a stress bucket.", "cta": "Read the guide" },
+            { "title": "The double empathy problem: understanding each other", "url": "/families/double-empathy-problem/", "text": "Why misunderstandings between autistic and non-autistic people go both ways, with a section written for children and teens.", "cta": "Read the guide" }
+          ]
+        },
+        {
+          "heading": "ADHD",
+          "items": [
+            { "title": "Inattentive, hyperactive-impulsive and combined ADHD", "url": "/families/inattentive-adhd/", "image": "/images/share/families-inattentive-adhd.jpg", "text": "Three guides to how each type of ADHD shows up in children, teens and adults, plus a guide to [ADHD and sleep](/families/adhd-and-sleep/) and one on [executive functioning](/families/executive-functioning-adhd/) with free planners.", "cta": "Start with inattentive ADHD" }
+          ]
+        },
+        {
+          "heading": "Our community",
+          "items": [
+            { "title": "Talk to people who get it", "url": "/community/", "text": "Our free, private and moderated forum for neurodivergent adults, with a separate area for parents and carers. Nicknames welcome, and no proof of diagnosis needed.", "cta": "Join the forum" },
+            { "title": "Find a clinician", "url": "/find-a-clinician/", "text": "Our new UK directory of autism and ADHD clinicians. We check every clinician's professional registration before they are listed.", "cta": "Search the directory" }
+          ]
+        }
+      ],
+      "closing": "Is there a topic you would like us to write about? Just reply to this email and tell us. We read every message."
+    },
+    "pro": {
+      "subject": "Welcome: assessor careers, screening tools and Find a clinician",
+      "preheader": "UK career guides, assessment and screening tools, and a free directory listing offer.",
+      "kicker": "1 December 2026",
+      "heading": "Hello, and welcome",
+      "intro": [
+        "Thank you for joining the ND Resources newsletter for professionals. Twice a month we will share new guides, assessment and screening updates, books for your practice and news about Find a clinician.",
+        "This first issue rounds up what is already on the site for assessors, clinicians, prescribers, teachers and support workers."
+      ],
+      "sections": [
+        {
+          "heading": "Career guides",
+          "items": [
+            { "title": "Becoming an autism assessor in the UK", "url": "/professionals/autism-assessors/", "image": "/images/share/professionals-autism-assessors.jpg", "text": "Routes in, training, ADOS-2 and ADI-R, supervision, and NHS and private pay.", "cta": "Read the guide" },
+            { "title": "Becoming an ADHD assessor in the UK", "url": "/professionals/adhd-assessors/", "text": "Who can diagnose ADHD, the training and tools involved, NICE NG87, and what the work pays.", "cta": "Read the guide" },
+            { "title": "Becoming a non-medical prescriber", "url": "/professionals/non-medical-prescriber/", "text": "The V300 explained step by step, with a <strong>free printable checklist</strong> and recommended books.", "cta": "Read the guide" }
+          ]
+        },
+        {
+          "heading": "Assessment and screening tools",
+          "items": [
+            { "title": "Screening tools for autism and ADHD", "url": "/professionals/screening-tools/", "image": "/images/share/professionals-screening-tools.jpg", "text": "Which screening tools to use for children and adults, with links to the official sources, the Coventry Grid, and research on late-diagnosed women.", "cta": "See the tools" },
+            { "title": "ADOS-2 vs online observations", "url": "/professionals/child-assessment/ados-2-and-online-observations/", "text": "What each approach can and cannot tell you, including Modules 3 and 4 for teens and adults.", "cta": "Read the article" }
+          ]
+        },
+        {
+          "heading": "Co-occurring conditions",
+          "items": [
+            { "title": "OCD, anxiety and tics alongside autism and ADHD", "url": "/professionals/ocd-and-neurodivergence/", "image": "/images/share/professionals-ocd-and-neurodivergence.jpg", "text": "Differential diagnosis tables and screening tools for [OCD](/professionals/ocd-and-neurodivergence/), [anxiety](/professionals/anxiety-and-neurodivergence/) and [tics and Tourette syndrome](/professionals/tics-and-neurodivergence/).", "cta": "Read the OCD guide" }
+          ]
+        },
+        {
+          "heading": "Find a clinician",
+          "items": [
+            { "title": "List your practice: 3 months of Featured free", "url": "/find-a-clinician/list-your-practice/", "text": "Our new UK directory helps autistic and ADHD adults and families find registered clinicians. Basic listings are free. Use the code <strong>FEATURED-ZJ6H85</strong> when you apply to get 3 months of Featured free.", "cta": "List your practice" }
+          ]
+        },
+        {
+          "heading": "Books for your practice",
+          "items": [
+            { "title": "Books we recommend for professionals", "url": "/shop/professionals/", "text": "Assessment, diagnosis, therapy and neuro-affirming practice, plus a shelf for [prescribers](/shop/prescribing/).", "cta": "Browse the books" }
+          ]
+        }
+      ],
+      "closing": "Is there a guide that would help your practice? Reply to this email and tell us. We read every message."
+    }
+  }
+}

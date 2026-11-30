@@ -147,13 +147,13 @@ function nl_welcome_email(array $sub): array {
     $topics = implode(' and ', array_map(fn($i) => strtolower(NL_INTEREST_LABELS[$i]), $sub['interests']));
     $unsub = nl_unsub_link($sub['email']);
     $text = "Hello,\n\nThank you for joining the ND Resources newsletter. You chose: $topics.\n\n"
-          . "What to expect: about one email a month, with new guides, free worksheets, books we recommend and news from our community forum and clinician directory. No spam, and we never sell or share your email address.\n\n"
+          . "What to expect: two emails a month, with new guides, free worksheets, books we recommend and news from our community forum and clinician directory. No spam, and we never sell or share your email address.\n\n"
           . "While you wait for the first one, here are some places to start:\n\n"
           . implode("\n\n", array_map(fn($l) => "{$l[0]}\n{$l[2]}\n{$l[1]}", $links))
           . "\n\nWe are not able to give personal medical advice by email. If you are worried about yourself or someone you care for, talk to your GP. In a crisis, call NHS 111, Samaritans on 116 123, or 999.\n\n"
           . "Warm wishes,\nND Resources\n\nTo stop getting these emails, open: $unsub\n";
     $html = nl_html('<p style="margin:0 0 12px">Hello,</p><p style="margin:0 0 12px">Thank you for joining the ND Resources newsletter. You chose: <strong>' . htmlspecialchars($topics) . '</strong>.</p>'
-          . '<p style="margin:0 0 12px"><strong>What to expect:</strong> about one email a month, with new guides, free worksheets, books we recommend and news from our community forum and clinician directory. No spam, and we never sell or share your email address.</p>'
+          . '<p style="margin:0 0 12px"><strong>What to expect:</strong> two emails a month, with new guides, free worksheets, books we recommend and news from our community forum and clinician directory. No spam, and we never sell or share your email address.</p>'
           . '<p style="margin:16px 0 8px">While you wait for the first one, here are some places to start:</p><ul style="padding-left:20px;margin:0 0 12px">'
           . implode('', array_map(fn($l) => '<li style="margin:0 0 10px"><a href="' . $l[1] . '" style="color:#2c6a66;font-weight:bold">' . htmlspecialchars($l[0]) . '</a><br><span style="color:#55626a">' . htmlspecialchars($l[2]) . '</span></li>', $links))
           . '</ul><p style="margin:0 0 12px;font-size:14px;color:#55626a">We are not able to give personal medical advice by email. If you are worried about yourself or someone you care for, talk to your GP. In a crisis, call NHS 111, Samaritans on 116 123, or 999.</p>'
@@ -230,7 +230,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         nl_write($sf, $sub);
         @unlink($pf);
         if (!$old) { [$subj, $text, $html] = nl_welcome_email($sub); nl_mail($sub['email'], $subj, $text, $html); }
-        nl_page('You are signed up', '<h1>Thank you, you are signed up</h1><p>' . ($old ? 'We have updated your choices.' : 'We have sent you a short welcome email.') . ' You will get about one email a month. You can leave at any time with the link at the bottom of every email.</p>'
+        nl_page('You are signed up', '<h1>Thank you, you are signed up</h1><p>' . ($old ? 'We have updated your choices.' : 'We have sent you a short welcome email.') . ' You will get two emails a month. You can leave at any time with the link at the bottom of every email.</p>'
             . '<p><a class=btn href="/">Back to ND Resources</a></p><p class=muted>Read how we look after your email address in our <a href="/privacy/#newsletter">privacy notice</a>.</p>');
     }
     if (isset($_GET['unsub'])) {
