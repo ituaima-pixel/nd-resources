@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d"><title id="t">Be a body detective</title><desc id="d">A big magnifying glass looks at a tummy with a knot in it. Three clue cards say: My body: hot face, tight tummy, fast heart. My thoughts: too much, I want to go. What I do: flap or fidget more, hide, get shouty.</desc>
+<rect width="480" height="300" rx="24" fill="#eae8df"/>
+<text x="24" y="34" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#2c6a66">Be a body detective</text>
+<circle cx="112" cy="150" r="74" fill="#fffefa" stroke="#2c6a66" stroke-width="10"/>
+<path d="M164 204l52 52" stroke="#6b4a32" stroke-width="18" stroke-linecap="round"/>
+<ellipse cx="112" cy="150" rx="44" ry="38" fill="#e2b98e"/>
+<path d="M88 150q12-16 24 0t24 0 M92 160q10 10 20 0t20 0" stroke="#b5523b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M112 110l-4-10 M126 112l3-10 M98 112l-5-8" stroke="#b5523b" stroke-width="2.4" stroke-linecap="round"/>
+<g font-family="Atkinson Hyperlegible, Verdana, sans-serif" font-size="11" fill="#1f2b33">
+<rect x="236" y="54" width="226" height="68" rx="10" fill="#fffefa" stroke="#4f8a5b" stroke-width="2"/>
+<text x="250" y="76" font-family="Lexend, sans-serif" font-size="12.5" font-weight="600" fill="#3d6f47">My body</text>
+<text x="250" y="94">hot face, tight tummy,</text><text x="250" y="110">fast heart</text>
+<rect x="236" y="132" width="226" height="68" rx="10" fill="#fffefa" stroke="#c7923a" stroke-width="2"/>
+<text x="250" y="154" font-family="Lexend, sans-serif" font-size="12.5" font-weight="600" fill="#8a5f17">My thoughts</text>
+<text x="250" y="172">“Too much!”</text><text x="250" y="188">“I want to go.”</text>
+<rect x="236" y="210" width="226" height="68" rx="10" fill="#fffefa" stroke="#4b6f99" stroke-width="2"/>
+<text x="250" y="232" font-family="Lexend, sans-serif" font-size="12.5" font-weight="600" fill="#38557a">What I do</text>
+<text x="250" y="250">flap or fidget more, hide,</text><text x="250" y="266">get shouty</text>
+</g>
+</svg>
