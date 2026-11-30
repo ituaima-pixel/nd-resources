@@ -1,0 +1,60 @@
+name: Newsletter
+
+# Drafts: pushing an issue file (newsletters/YYYY-MM-DD.json) to any branch except main creates or updates
+# the Brevo campaign drafts and emails a test copy to hello@. Nothing goes to subscribers.
+# Sending: only by hand (Actions > Newsletter > Run workflow, action "send"), after Elina approves the test copy.
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["newsletters/*.json", "scripts/newsletter/**"]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "draft (make drafts and a test copy) or send (send to subscribers)"
+        required: true
+        default: draft
+        type: choice
+        options: [draft, send]
+      issue:
+        description: "Issue date, e.g. 2026-12-01"
+        required: true
+      send_at:
+        description: "Optional, for send: schedule time, e.g. 2026-12-01T09:00:00Z (empty = send now)"
+        required: false
+
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
+
+jobs:
+  newsletter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Draft issues from this push
+        if: github.event_name == 'push'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          today=$(date -u +%F)
+          for f in newsletters/*.json; do
+            d=$(basename "$f" .json)
+            # Only issues for today or later, so old issues are never touched
+            if [[ "$d" > "$today" || "$d" == "$today" ]]; then node scripts/newsletter/newsletter.cjs draft "$f"; fi
+          done
+      - name: Draft one issue
+        if: github.event_name == 'workflow_dispatch' && inputs.action == 'draft'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          ISSUE: ${{ inputs.issue }}
+        run: node scripts/newsletter/newsletter.cjs draft "newsletters/$ISSUE.json"
+      - name: Send to subscribers
+        if: github.event_name == 'workflow_dispatch' && inputs.action == 'send'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          ISSUE: ${{ inputs.issue }}
+          SEND_AT: ${{ inputs.send_at }}
+        run: node scripts/newsletter/newsletter.cjs send "$ISSUE" "$SEND_AT"

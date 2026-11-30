@@ -650,7 +650,7 @@ footer .news-foot p { margin: 0; }
 <footer>
   <div class="wrap">
     <section class="news-foot" aria-labelledby="news-foot-h">
-      <div><h2 id="news-foot-h">Get our free newsletter</h2><p class="muted">New guides, free worksheets, books we recommend and community news. About one email a month.</p></div>
+      <div><h2 id="news-foot-h">Get our free newsletter</h2><p class="muted">New guides, free worksheets, books we recommend and community news. Two emails a month.</p></div>
       <form class="news-form" action="/subscribe.php" method="post" data-news novalidate>
         <input type="hidden" name="source" value="/">
         <label class="news-email" for="news-foot-email">Your email address</label>
@@ -846,9 +846,9 @@ footer .news-foot p { margin: 0; }
               '<button class="btn" type="submit">Search clinicians</button></form>' +
             '<ul class="comm-facts"><li>Registration checked</li><li>Free to use</li><li>Paid listings always marked</li></ul></div></div></div></section>';
       var newsSec = '<section class="news-box" id="newsletter" aria-labelledby="hnews-h"><figure><img src="/images/illustrations/newsletter-letter.svg" alt="" loading="lazy" width="480" height="360"></figure>' +
-        '<div class="news-text"><span class="label">Free newsletter</span><h2 id="hnews-h">Calm, useful news, once a month</h2>' +
+        '<div class="news-text"><span class="label">Free newsletter</span><h2 id="hnews-h">Calm, useful news, twice a month</h2>' +
         '<p>New guides and free worksheets, books we recommend, and news from our forum and clinician directory. Pick what suits you.</p>' +
-        '<ul class="news-perks"><li>Free</li><li>About once a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("hnews", ["family"]) + '</div></section>';
+        '<ul class="news-perks"><li>Free</li><li>Twice a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("hnews", ["family"]) + '</div></section>';
       return '<div class="home">' +
         '<section class="home-hero" aria-labelledby="hero-h"><div class="hero-text"><span class="label">Autism, ADHD and neurodivergence</span>' +
           '<h1 id="hero-h">Clear, calm help for neurodivergent people, families and professionals</h1>' +
@@ -984,13 +984,13 @@ footer .news-foot p { margin: 0; }
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/ Newsletter</span></p>' +
         '<section class="news-box" aria-labelledby="news-h" style="margin-top:1rem"><figure><img src="/images/illustrations/newsletter-letter.svg" alt="" width="480" height="360"></figure>' +
         '<div class="news-text"><span class="label">Free newsletter</span><h1 id="news-h" style="margin:0">The ND Resources newsletter</h1>' +
-        '<p class="lede">Calm, useful news about autism, ADHD and neurodivergence, about once a month.</p>' +
-        '<ul class="news-perks"><li>Free</li><li>About once a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("pnews", ["family"]) + '</div></section>' +
+        '<p class="lede">Calm, useful news about autism, ADHD and neurodivergence, twice a month.</p>' +
+        '<ul class="news-perks"><li>Free</li><li>Twice a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("pnews", ["family"]) + '</div></section>' +
         '<div class="prose" style="margin-top:2rem"><h2>What you get</h2><ul>' +
           '<li><strong>Families and everyday life:</strong> new plain-language guides, free worksheets, books and products we recommend, and news from our community forum. For neurodivergent adults, parents and carers.</li>' +
           '<li><strong>Professionals:</strong> new career guides, assessment and screening updates, books for your practice and news about Find a clinician. For assessors, clinicians, prescribers, teachers and support workers.</li></ul>' +
         '<p>Tick one or both. We never sell or share your email address, and we never send adverts from other companies.</p>' +
-        '<h2>How it works</h2><ol><li>Enter your email address and choose your topics.</li><li>We send you an email with a link. Click it to confirm. This stops anyone signing you up without asking.</li><li>We send you a short welcome email, then about one newsletter a month.</li></ol>' +
+        '<h2>How it works</h2><ol><li>Enter your email address and choose your topics.</li><li>We send you an email with a link. Click it to confirm. This stops anyone signing you up without asking.</li><li>We send you a short welcome email, then a newsletter twice a month.</li></ol>' +
         '<p>Every email has a link at the bottom to leave. Read how we look after your email address in our <a href="/privacy/#newsletter">privacy notice</a>.</p></div>';
     },
     privacy: function () {
@@ -1067,7 +1067,7 @@ footer .news-foot p { margin: 0; }
             '<p class="muted" style="font-size:.85rem">Product pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
           (faq.length ? '<section class="guide-sec faq" id="questions" aria-labelledby="questions-h"><h2 id="questions-h">Common questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div></section>' : "") +
           (rel.length ? '<section class="guide-sec see-also" id="related" aria-labelledby="related-h" style="max-width:none"><h2 id="related-h">Related guides</h2><div class="features">' + rel.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
-          '<section class="news-box slim" aria-labelledby="gnews-h"><div class="news-text"><h2 id="gnews-h">Want more guides like this?</h2><p class="muted">Get our free newsletter: new guides, free worksheets and books we recommend, about once a month.</p>' + newsForm("gnews", g.parent === "professionals" ? ["pro"] : ["family"]) + '</div></section>' +
+          '<section class="news-box slim" aria-labelledby="gnews-h"><div class="news-text"><h2 id="gnews-h">Want more guides like this?</h2><p class="muted">Get our free newsletter: new guides, free worksheets and books we recommend, twice a month.</p>' + newsForm("gnews", g.parent === "professionals" ? ["pro"] : ["family"]) + '</div></section>' +
           (srcs.length ? '<section class="guide-sec" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p class="muted">This guide summarises the sources below in our own words. Links open in a new tab.</p>' + resList(srcs) +
           (g.parent === "families" ? '<p class="notice">This guide is general information, not medical advice. If you are worried about yourself or someone you care for, talk to your GP or care team.</p></section>' : '<p class="notice">This guide is general information to help you plan, not clinical, legal or careers advice. Follow your professional body, your employer and current NICE guidance.</p></section>') : '<section class="guide-sec"><p class="notice">This page is general information, not clinical advice. Follow your professional body, your employer and current NICE guidance.</p></section>') +
         '</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><ol>' + secs.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + esc(s.heading) + '</a></li>'; }).join("") + '</ol></nav></div>';
@@ -1237,7 +1237,7 @@ footer .news-foot p { margin: 0; }
       '<div class="news-row"><input type="email" id="' + idp + '-email" name="email" autocomplete="email" required><button class="btn" type="submit">' + (btnLabel || "Sign up free") + '</button></div>' +
       '<fieldset class="news-topics"><legend>Send me news for</legend>' + box("family", "Families and everyday life") + box("pro", "Professionals") + '</fieldset>' +
       '<div class="hp" aria-hidden="true"><label>Leave this empty <input name="website_url" tabindex="-1" autocomplete="off"></label></div>' +
-      '<p class="news-note">About one email a month. We email you a link to confirm, and you can leave at any time. <a href="/privacy/#newsletter">How we use your email</a></p>' +
+      '<p class="news-note">Two emails a month. We email you a link to confirm, and you can leave at any time. <a href="/privacy/#newsletter">How we use your email</a></p>' +
       '<p class="news-msg" role="status" aria-live="polite"></p></form>';
   }
   document.addEventListener("submit", function (e) {
