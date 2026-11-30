@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d"><title id="t">How ADHD shared care works</title><desc id="d">On the left, the ADHD specialist starts the medicine and finds the right dose. On the right, the GP takes over repeat prescriptions and routine checks. A bridge labelled shared care agreement joins them. A sign on the bridge says the GP can say yes or no. Underneath: if the GP says no, you keep getting prescriptions from the specialist, or ask for a referral to an NHS service.</desc>
+<rect width="480" height="300" rx="24" fill="#eae8df"/>
+<text x="24" y="34" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#2c6a66">How ADHD shared care works</text>
+<rect x="0" y="178" width="480" height="40" fill="#dcebe9"/>
+<path d="M0 196 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#fffefa" stroke-width="2"/>
+<g><rect x="24" y="78" width="120" height="100" rx="6" fill="#2c6a66"/><path d="M18 82 L84 50 L150 82 Z" fill="#245652"/><rect x="66" y="136" width="36" height="42" rx="4" fill="#dcebe9"/><rect x="38" y="96" width="24" height="22" rx="3" fill="#dcebe9"/><rect x="106" y="96" width="24" height="22" rx="3" fill="#dcebe9"/></g>
+<g><rect x="336" y="78" width="120" height="100" rx="6" fill="#b9852c"/><path d="M330 82 L396 50 L462 82 Z" fill="#9a6e22"/><rect x="378" y="136" width="36" height="42" rx="4" fill="#f3e6c9"/><rect x="350" y="96" width="24" height="22" rx="3" fill="#f3e6c9"/><rect x="418" y="96" width="24" height="22" rx="3" fill="#f3e6c9"/><rect x="390" y="92" width="12" height="32" rx="2" fill="#fffefa"/><rect x="380" y="102" width="32" height="12" rx="2" fill="#fffefa"/></g>
+<path d="M144 172 Q240 112 336 172" fill="none" stroke="#1f2b33" stroke-width="5"/>
+<path d="M144 172 L336 172" stroke="#1f2b33" stroke-width="5"/>
+<g stroke="#1f2b33" stroke-width="2"><line x1="176" y1="151" x2="176" y2="172"/><line x1="208" y1="138" x2="208" y2="172"/><line x1="240" y1="134" x2="240" y2="172"/><line x1="272" y1="138" x2="272" y2="172"/><line x1="304" y1="151" x2="304" y2="172"/></g>
+<g transform="translate(240 96)"><rect x="-74" y="-16" width="148" height="30" rx="8" fill="#fffefa" stroke="#b9852c" stroke-width="2"/><text y="4" text-anchor="middle" font-family="Atkinson Hyperlegible, sans-serif" font-size="12" font-weight="700" fill="#1f2b33">GP can say yes or no</text><rect x="-2" y="14" width="4" height="22" fill="#b9852c"/></g>
+<text x="240" y="194" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" font-weight="600" fill="#1f2b33">Shared care agreement</text>
+<g font-family="Atkinson Hyperlegible, sans-serif" fill="#1f2b33" text-anchor="middle">
+<text x="84" y="238" font-size="13" font-weight="700">ADHD specialist</text><text x="84" y="254" font-size="12">Starts medicine,</text><text x="84" y="269" font-size="12">finds the right dose</text>
+<text x="396" y="238" font-size="13" font-weight="700">Your GP</text><text x="396" y="254" font-size="12">Repeat prescriptions</text><text x="396" y="269" font-size="12">and routine checks</text>
+<text x="240" y="244" font-size="12">If the GP says no: the specialist</text><text x="240" y="259" font-size="12">keeps prescribing, or you ask for</text><text x="240" y="274" font-size="12">an NHS referral</text>
+</g>
+</svg>

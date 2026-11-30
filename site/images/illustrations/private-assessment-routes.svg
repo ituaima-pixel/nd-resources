@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d"><title id="t">Three routes to an autism assessment</title><desc id="d">Three paths start from the same place. The first is the local NHS service: free, but often a long wait. The second is NHS Right to Choose, in England only: free and NHS-funded, often a shorter wait. The third is a private assessment: you pay, and it is usually quickest. All three lead to a report, which you then share with your GP, school or council.</desc>
+<rect width="480" height="300" rx="24" fill="#eae8df"/>
+<text x="24" y="34" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#2c6a66">Three routes to an assessment</text>
+<g fill="none" stroke-linecap="round">
+<path d="M64 160 C 110 160, 110 86, 160 86 L 300 86 C 340 86, 340 160, 372 160" stroke="#d6d3c7" stroke-width="18"/>
+<path d="M64 160 L 372 160" stroke="#d6d3c7" stroke-width="18"/>
+<path d="M64 160 C 110 160, 110 234, 160 234 L 300 234 C 340 234, 340 160, 372 160" stroke="#d6d3c7" stroke-width="18"/>
+<path d="M64 160 C 110 160, 110 86, 160 86 L 300 86 C 340 86, 340 160, 372 160 M64 160 L 372 160 M64 160 C 110 160, 110 234, 160 234 L 300 234 C 340 234, 340 160, 372 160" stroke="#fffefa" stroke-width="2.5" stroke-dasharray="8 10"/>
+</g>
+<circle cx="52" cy="160" r="22" fill="#2c6a66"/><circle cx="52" cy="153" r="7" fill="#fffefa"/><path d="M40 172 a12 10 0 0 1 24 0" fill="#fffefa"/>
+<g font-family="Atkinson Hyperlegible, sans-serif" text-anchor="middle" fill="#1f2b33">
+<g transform="translate(230 62)"><rect x="-82" y="-4" width="164" height="46" rx="10" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/><text y="14" font-size="13" font-weight="700">Local NHS service</text><text y="31" font-size="12">Free · often a long wait</text></g>
+<g transform="translate(230 136)"><rect x="-100" y="-4" width="200" height="46" rx="10" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/><text y="14" font-size="13" font-weight="700">Right to Choose (England)</text><text y="31" font-size="12">Free, NHS-funded · often shorter</text></g>
+<g transform="translate(230 210)"><rect x="-82" y="-4" width="164" height="46" rx="10" fill="#f3e6c9" stroke="#b9852c" stroke-width="2"/><text y="14" font-size="13" font-weight="700">Private</text><text y="31" font-size="12">You pay · usually quickest</text></g>
+</g>
+<g transform="translate(372 118)"><rect width="62" height="84" rx="6" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/><rect x="10" y="14" width="42" height="5" rx="2" fill="#2c6a66"/><rect x="10" y="28" width="36" height="4" rx="2" fill="#c9c5b7"/><rect x="10" y="38" width="40" height="4" rx="2" fill="#c9c5b7"/><rect x="10" y="48" width="30" height="4" rx="2" fill="#c9c5b7"/><path d="M14 64 l6 6 l12 -12" fill="none" stroke="#b9852c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="403" y="220" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#1f2b33">Report</text>
+<text x="403" y="246" text-anchor="middle" font-family="Atkinson Hyperlegible, sans-serif" font-size="12" fill="#1f2b33">Share with GP,</text>
+<text x="403" y="261" text-anchor="middle" font-family="Atkinson Hyperlegible, sans-serif" font-size="12" fill="#1f2b33">school, council</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d"><title id="t">What NHS services look for in a private report</title><desc id="d">A clipboard holds a report with six ticked items: done by a team of registered professionals; a full developmental history; observation, in person or online; information from school or others; other explanations considered; and a clear outcome with recommendations. A magnifying glass beside it is labelled GP and NHS service check.</desc>
+<rect width="480" height="300" rx="24" fill="#eae8df"/>
+<text x="24" y="34" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#2c6a66">What a good report shows</text>
+<rect x="40" y="52" width="290" height="232" rx="12" fill="#b9852c"/>
+<rect x="52" y="64" width="266" height="210" rx="6" fill="#fffefa"/>
+<rect x="150" y="44" width="70" height="20" rx="6" fill="#2c6a66"/>
+<g font-family="Atkinson Hyperlegible, sans-serif" font-size="13" fill="#1f2b33">
+<g transform="translate(70 92)"><rect x="-2" y="-12" width="16" height="16" rx="3" fill="#dcebe9"/><path d="M1 -4 l4 4 l8 -9" fill="none" stroke="#2c6a66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="24">A team of registered professionals</text></g>
+<g transform="translate(70 124)"><rect x="-2" y="-12" width="16" height="16" rx="3" fill="#dcebe9"/><path d="M1 -4 l4 4 l8 -9" fill="none" stroke="#2c6a66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="24">A full developmental history</text></g>
+<g transform="translate(70 156)"><rect x="-2" y="-12" width="16" height="16" rx="3" fill="#dcebe9"/><path d="M1 -4 l4 4 l8 -9" fill="none" stroke="#2c6a66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="24">Observation, in person or online</text></g>
+<g transform="translate(70 188)"><rect x="-2" y="-12" width="16" height="16" rx="3" fill="#dcebe9"/><path d="M1 -4 l4 4 l8 -9" fill="none" stroke="#2c6a66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="24">Information from school or others</text></g>
+<g transform="translate(70 220)"><rect x="-2" y="-12" width="16" height="16" rx="3" fill="#dcebe9"/><path d="M1 -4 l4 4 l8 -9" fill="none" stroke="#2c6a66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="24">Other explanations considered</text></g>
+<g transform="translate(70 252)"><rect x="-2" y="-12" width="16" height="16" rx="3" fill="#dcebe9"/><path d="M1 -4 l4 4 l8 -9" fill="none" stroke="#2c6a66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="24">Clear outcome and next steps</text></g>
+</g>
+<g transform="translate(398 150)"><circle r="40" fill="#dcebe9" stroke="#2c6a66" stroke-width="8"/><circle r="40" fill="none" stroke="#fffefa" stroke-width="2" opacity=".6"/><rect x="26" y="26" width="16" height="44" rx="7" transform="rotate(-45 26 26)" fill="#2c6a66"/></g>
+<text x="398" y="236" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#1f2b33">GP and NHS</text>
+<text x="398" y="253" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#1f2b33">service check</text>
+</svg>
