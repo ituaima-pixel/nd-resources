@@ -200,6 +200,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         header('Content-Type: text/plain; charset=utf-8');
         header('Cache-Control: no-store');
         if (nl_api_key() === '') { echo "Brevo key not set yet\n"; exit; }
+        // One light call every day (the deploy runs this daily), so Brevo never retires the key for 90 days unused
+        [$alive] = nl_brevo('GET', '/contacts/lists?limit=1&offset=0');
+        echo $alive === 200 ? "Brevo key works\n" : "Brevo key problem (HTTP $alive), see newsletter/brevo-errors.log\n";
         $done = 0; $left = 0;
         foreach (glob(nl_store('subscribers') . '/*.json') ?: [] as $f) {
             $s = nl_read($f);
