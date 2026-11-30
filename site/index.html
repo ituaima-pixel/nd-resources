@@ -98,7 +98,13 @@ nav.main a:hover { background: var(--sunk); }
 nav.main a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
 .comfort-btn { font: inherit; font-family: var(--font-display); font-size: .9rem; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: .4rem .75rem; cursor: pointer; }
 .comfort-btn:hover { background: var(--sunk); }
-@media (max-width: 1340px) { #comfort-toggle .hide-sm { display: none; } }
+/* Slim bar above the main menu (Comfort settings) */
+.util { background: var(--sunk); border-bottom: 1px solid var(--line); }
+.util .wrap { display: flex; justify-content: flex-end; padding-block: .2rem; }
+.util-btn { font: inherit; font-family: var(--font-display); font-size: .85rem; display: inline-flex; align-items: center; gap: .4rem; background: transparent; color: var(--ink); border: 0; border-radius: 6px; padding: .25rem .5rem; cursor: pointer; }
+.util-btn:hover { background: var(--surface); }
+.util-btn[aria-expanded="true"] { background: var(--accent); color: var(--accent-ink); }
+.util-btn svg { width: 1rem; height: 1rem; flex: none; }
 @media (min-width: 761px) and (max-width: 1440px) { nav.main a { padding-inline: .35rem; font-size: .88rem; } }
 
 /* Comfort panel */
@@ -293,11 +299,6 @@ section + section { margin-top: 3.5rem; }
 .sr-list .thumb svg { width: 22px; height: 22px; }
 .sr-more { font: inherit; font-family: var(--font-display); font-size: .92rem; background: none; border: 0; color: var(--accent); text-decoration: underline; cursor: pointer; padding: .4rem 0; }
 .home-hero .search-results { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; max-height: 26rem; overflow-y: auto; }
-.search-panel { background: var(--sunk); border-bottom: 1px solid var(--line); }
-.search-panel .wrap { padding-block: 1rem 1.25rem; max-width: 760px; }
-.search-panel .search-results { margin-top: .75rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; max-height: 60vh; overflow-y: auto; }
-.search-btn { display: inline-flex; align-items: center; gap: .4rem; }
-.search-btn svg { width: 1rem; height: 1rem; }
 @media (max-width: 900px) { .routes { grid-template-columns: 1fr; } }
 @media (max-width: 760px) {
   .home-hero { grid-template-columns: minmax(0, 1fr); }
@@ -569,6 +570,12 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 
 <a class="skip" href="#content" id="skip">Skip to content</a>
 
+<div class="util">
+  <div class="wrap">
+    <button class="util-btn" id="comfort-toggle" aria-expanded="false" aria-controls="comfort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span>Comfort settings<span class="hide-sm">: text size, spacing and colours</span></span></button>
+  </div>
+</div>
+
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/" aria-label="ND Resources, home">
@@ -585,14 +592,8 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         <li><a href="/about/" data-nav="about">About</a></li>
       </ul>
     </nav>
-    <button class="comfort-btn search-btn" id="search-toggle" aria-expanded="false" aria-controls="search-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Search</button>
-    <button class="comfort-btn" id="comfort-toggle" aria-expanded="false" aria-controls="comfort">Comfort<span class="hide-sm"> settings</span></button>
   </div>
 </header>
-
-<div class="search-panel" id="search-panel" hidden>
-  <div class="wrap" id="search-panel-inner"></div>
-</div>
 
 <div class="comfort" id="comfort" hidden>
   <div class="wrap">
@@ -1159,18 +1160,6 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     var c = e.target.closest && e.target.closest(".chip[data-q]"); if (!c) return;
     var f = c.closest(".site-search"); f.q.value = c.dataset.q; renderSearch(f); f.q.focus();
   });
-  document.addEventListener("keydown", function (e) {
-    if (e.key !== "Escape") return;
-    var f = e.target.closest && e.target.closest(".site-search");
-    if (f && f.dataset.where === "panel") { closeSearchPanel(); }
-  });
-  var sp = document.getElementById("search-panel"), stg = document.getElementById("search-toggle");
-  function closeSearchPanel() { sp.hidden = true; stg.setAttribute("aria-expanded", "false"); stg.focus(); }
-  stg.addEventListener("click", function () {
-    if (!sp.hidden) return closeSearchPanel();
-    if (!sp.firstElementChild.firstChild) sp.firstElementChild.innerHTML = searchBox("panel", "", false);
-    sp.hidden = false; stg.setAttribute("aria-expanded", "true"); sp.querySelector("input").focus();
-  });
   function guideUrl(g) { return "/" + esc(g.parent) + "/" + (g.hub ? esc(g.hub) + "/" : "") + esc(g.id) + "/"; }
   function setRails() {
     view.querySelectorAll(".rail-track").forEach(function (tr) {
@@ -1583,7 +1572,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
     document.documentElement.setAttribute("data-rendered", "1"); setRails();
     var later = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(function () { loadData(); }, { timeout: 4000 }); };
     if (document.readyState === "complete") later(); else window.addEventListener("load", later);
-    ["focusin", "pointerdown", "keydown"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest(".site-search, #search-toggle, [data-filter], #topic-filter, #dir-filters")) loadData(); }, true); });
+    ["focusin", "pointerdown", "keydown"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest(".site-search, [data-filter], #topic-filter, #dir-filters")) loadData(); }, true); });
   }
 })();
 </script>
