@@ -28,6 +28,9 @@ try { ({ chromium } = require("playwright-core")); } catch (e) { ({ chromium } =
 const readJson = (f) => JSON.parse(fs.readFileSync(path.join(SRC, f), "utf8"));
 const products = readJson("products.json");
 const guides = fs.existsSync(path.join(SRC, "guides.json")) ? readJson("guides.json") : [];
+// News posts (site/news.json). Only "published" posts get a page; drafts wait for approval. Newest first.
+const news = (fs.existsSync(path.join(SRC, "news.json")) ? readJson("news.json") : []).filter((n) => n.status === "published").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+const NEWS_CATS = { nhs: "NHS and assessments", policy: "Government and policy", research: "Research", education: "Education and SEND", work: "Work and benefits", community: "Community and events" };
 const dirData = fs.existsSync(path.join(SRC, "clinicians.json")) ? readJson("clinicians.json") : { listings: [] };
 // Listings the website publishes itself (approved clinicians and their edits). The deploy downloads the live copy
 // to scripts/.live-listings.json so each listing gets its own ready-made page. It is never uploaded back.
@@ -170,6 +173,17 @@ const pages = [
     };
   }),
   {
+    url: "/news/", title: "Autism and ADHD news (UK) | ND Resources", lastmod: news[0] && news[0].date,
+    description: "UK news about autism, ADHD and neurodivergence: NHS services and assessments, government plans, SEND, work and benefits, and research, explained in plain language with sources.",
+    ld: [crumbs([["Home", "/"], ["News", "/news/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "ND Resources news", itemListElement: news.map((n, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/news/${encodeURIComponent(n.id)}/`, name: n.title })) }],
+  },
+  ...news.map((n) => {
+    const url = `/news/${encodeURIComponent(n.id)}/`;
+    const lastmod = n.updated || n.date;
+    const article = { "@context": "https://schema.org", "@type": "NewsArticle", headline: n.title, description: n.summary, url: ORIGIN + url, mainEntityOfPage: ORIGIN + url, inLanguage: "en-GB", datePublished: n.date, dateModified: lastmod, articleSection: NEWS_CATS[n.category] || "News", author: { "@type": "Organization", name: "ND Resources team", url: ORIGIN + "/about/#how-we-check" }, publisher: { "@id": ORIGIN + "/#org" }, isPartOf: { "@id": ORIGIN + "/#site" }, citation: (n.sources || []).map((x) => x.url), image: ORIGIN + `/images/share/${("news/" + n.id).replace(/[^a-z0-9]+/gi, "-")}.jpg` };
+    return { url, lastmod, news: n, type: "article", title: fitTitle([`${n.metaTitle || n.title} | ${SITE_NAME}`, n.metaTitle || n.title]), description: clip(n.summary), ld: [article, crumbs([["Home", "/"], ["News", "/news/"], [n.title, url]])] };
+  }),
+  {
     url: "/about/", title: "About ND Resources: who we are and how to contact us",
     description: "ND Resources is run by One Medic Ltd in the UK. Who we are, how we write our guides, how the site is paid for, and how to contact us.",
     ld: [crumbs([["Home", "/"], ["About", "/about/"]]), { "@context": "https://schema.org", "@graph": [ORG, { "@type": "AboutPage", "@id": ORIGIN + "/about/#page", url: ORIGIN + "/about/", name: "About ND Resources", inLanguage: "en-GB", about: { "@id": ORIGIN + "/#org" }, publisher: { "@id": ORIGIN + "/#org" } }] }],
@@ -225,9 +239,9 @@ for (const pg of pages) {
   const g = guides.find((x) => pg.url.endsWith(`/${encodeURIComponent(x.id)}/`) && pg.url.startsWith(`/${x.parent}/`));
   const firstArt = g ? ((g.sections || []).map((x) => x.html).join(" ").match(/\/images\/illustrations\/([a-z0-9-]+)\.svg/) || [])[1] : null;
   pg.shareImage = `/images/share/${slugOf(pg.url)}.jpg`;
-  pg.shareHeading = g ? g.title : pg.title.replace(/ \| ND Resources$/, "");
-  pg.shareLabel = g ? g.label : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : pg.url.startsWith("/find-a-clinician") ? "Clinician directory" : "ND Resources";
-  pg.shareArt = firstArt || (pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : pg.url.startsWith("/find-a-clinician") ? "clinic" : null);
+  pg.shareHeading = g ? g.title : pg.news ? pg.news.title : pg.title.replace(/ \| ND Resources$/, "");
+  pg.shareLabel = g ? g.label : pg.news ? "News: " + (NEWS_CATS[pg.news.category] || "UK") : pg.url === "/news/" ? "News" : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : pg.url.startsWith("/find-a-clinician") ? "Clinician directory" : "ND Resources";
+  pg.shareArt = firstArt || (pg.news ? pg.news.image || null : pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : pg.url.startsWith("/find-a-clinician") ? "clinic" : null);
   pg.shareAlt = `${pg.shareHeading}, from ND Resources`;
   if (!pg.shareArt && pg.url.startsWith("/shop/")) {
     const cid = pg.url.split("/")[2];
@@ -266,7 +280,9 @@ function headTags(pg) {
     pg.notFound ? "" : `<link rel="canonical" href="${esc(canonical)}">`,
     `<meta property="og:site_name" content="${SITE_NAME}">`,
     `<meta property="og:locale" content="en_GB">`,
-    `<meta property="og:type" content="${pg.type === "book" ? "book" : "website"}">`,
+    `<meta property="og:type" content="${pg.type === "book" ? "book" : pg.type === "article" ? "article" : "website"}">`,
+    pg.news ? `<meta property="article:published_time" content="${esc(pg.news.date)}">\n<meta property="article:section" content="${esc(NEWS_CATS[pg.news.category] || "News")}">` : "",
+    pg.url.startsWith("/news/") ? `<link rel="alternate" type="application/rss+xml" title="ND Resources news" href="${ORIGIN}/news/feed.xml">` : "",
     `<meta property="og:title" content="${esc(pg.title)}">`,
     `<meta property="og:description" content="${esc(pg.description)}">`,
     pg.notFound ? "" : `<meta property="og:url" content="${esc(canonical)}">`,
@@ -312,6 +328,8 @@ function serve() {
 (async () => {
   fs.rmSync(OUT, { recursive: true, force: true });
   copyDir(SRC, OUT);
+  // Drafts stay private: the public news.json only holds published posts
+  fs.writeFileSync(path.join(OUT, "news.json"), JSON.stringify(news));
   fs.writeFileSync(path.join(OUT, "directory-taxonomy.json"), JSON.stringify(DIR_TAXONOMY));
   // Only while drawing the pages: the server's own directory-listings.json must never be overwritten by a deploy
   const liveOut = path.join(OUT, "directory-listings.json");
@@ -361,10 +379,19 @@ function serve() {
 
   // Last-changed dates: a guide's "last checked" date; the home page and section pages take their newest guide's date
   const latest = (list) => list.map((g) => isoDate(g.checked)).filter(Boolean).sort().pop();
-  const lastmodOf = (pg) => pg.lastmod || (pg.url === "/" ? latest(guides) : pg.url === "/families/" ? latest(guides.filter((g) => g.parent === "families")) : pg.url === "/professionals/" ? latest(guides.filter((g) => g.parent === "professionals")) : undefined);
+  const lastmodOf = (pg) => pg.lastmod || (pg.url === "/" ? [latest(guides), news[0] && news[0].date].filter(Boolean).sort().pop() : pg.url === "/families/" ? latest(guides.filter((g) => g.parent === "families")) : pg.url === "/professionals/" ? latest(guides.filter((g) => g.parent === "professionals")) : undefined);
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     pages.filter((pg) => !pg.noindex).map((pg) => `  <url><loc>${esc(ORIGIN + pg.url)}</loc>${lastmodOf(pg) ? `<lastmod>${lastmodOf(pg)}</lastmod>` : ""}</url>`).join("\n") + "\n</urlset>\n");
+  // News feed (RSS) for feed readers and the newsletter
+  const rfc822 = (d) => new Date(d + "T08:00:00Z").toUTCString();
+  fs.mkdirSync(path.join(OUT, "news"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, "news", "feed.xml"),
+    '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n' +
+    `  <title>ND Resources news</title>\n  <link>${ORIGIN}/news/</link>\n  <atom:link href="${ORIGIN}/news/feed.xml" rel="self" type="application/rss+xml"/>\n  <description>UK news about autism, ADHD and neurodivergence, explained in plain language.</description>\n  <language>en-gb</language>\n` +
+    (news[0] ? `  <lastBuildDate>${rfc822(news[0].updated || news[0].date)}</lastBuildDate>\n` : "") +
+    news.slice(0, 30).map((n) => `  <item>\n    <title>${esc(n.title)}</title>\n    <link>${ORIGIN}/news/${encodeURIComponent(n.id)}/</link>\n    <guid isPermaLink="true">${ORIGIN}/news/${encodeURIComponent(n.id)}/</guid>\n    <pubDate>${rfc822(n.date)}</pubDate>\n    <category>${esc(NEWS_CATS[n.category] || "News")}</category>\n    <description>${esc(n.summary)}</description>\n  </item>`).join("\n") +
+    "\n</channel>\n</rss>\n");
   fs.writeFileSync(path.join(OUT, "robots.txt"),
     "User-agent: *\nAllow: /\nDisallow: /old-wordpress/\n\nSitemap: " + ORIGIN + "/sitemap.xml\n");
 
