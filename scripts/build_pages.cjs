@@ -131,6 +131,11 @@ const pages = [
     ld: [crumbs([["Home", "/"], ["Community", "/community/"], ["Privacy notice", "/community/privacy/"]])],
   },
   {
+    url: "/newsletter/", title: "Free autism and ADHD newsletter | ND Resources",
+    description: "Sign up to the free ND Resources newsletter: new autism and ADHD guides, free worksheets, recommended books and community news, about once a month. Families or professionals.",
+    ld: [crumbs([["Home", "/"], ["Newsletter", "/newsletter/"]])],
+  },
+  {
     url: "/privacy/", title: "Privacy and cookies | ND Resources",
     description: "How ND Resources looks after your information: no accounts, no tracking cookies, comfort settings kept on your device, and your rights under UK GDPR.",
     ld: [crumbs([["Home", "/"], ["Privacy and cookies", "/privacy/"]])],

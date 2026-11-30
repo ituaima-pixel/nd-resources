@@ -552,7 +552,37 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .f-checks label { display: flex; gap: .5rem; align-items: flex-start; font-size: .95rem; }
 .dir-form input[type=file] { font: inherit; font-size: .9rem; max-width: 100%; }
 .dir-form .f-inline { margin: .25rem 0 1rem; }
-.dir-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.dir-form .hp, .news-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* Newsletter sign-up (footer, home page, end of guides, /newsletter/) */
+.news-form { display: grid; gap: .75rem; max-width: 36rem; }
+.news-form label.news-email { font-family: var(--font-display); font-weight: 600; }
+.news-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.news-row input[type="email"] { flex: 1 1 14rem; min-width: 0; font: inherit; color: var(--ink); background: var(--surface); padding: .7rem .8rem; border: 1px solid var(--line); border-radius: 8px; }
+.news-row input[type="email"]:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.news-row .btn { flex: 0 0 auto; }
+.news-topics { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+.news-topics legend { padding: 0; margin-bottom: .35rem; font-size: .95rem; color: var(--muted); }
+.news-topics label { display: flex; align-items: center; gap: .45rem; }
+.news-topics input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--accent); }
+.news-note { margin: 0; font-size: .9rem; color: var(--muted); }
+.news-msg { margin: 0; font-family: var(--font-display); }
+.news-msg:empty { display: none; }
+.news-msg.err { color: #9b2c1f; }
+.news-done { margin: 0; padding: .85rem 1rem; border-radius: 10px; background: var(--tint-teal); font-family: var(--font-display); }
+.news-box { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem; align-items: center; background: var(--tint-ochre); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.25rem, 4vw, 2.5rem); scroll-margin-top: 9rem; }
+.news-box figure { margin: 0; }
+.news-box img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.news-box .news-text { display: grid; gap: .85rem; justify-items: start; }
+.news-box h2 { font-size: calc(1.6rem * var(--step)); margin: 0; }
+.news-box .news-row input[type="email"] { background: var(--surface); }
+.news-box.slim { grid-template-columns: minmax(0, 1fr); background: var(--tint-teal); margin: 2.5rem 0 1rem; }
+.news-box.slim h2 { font-size: calc(1.3rem * var(--step)); }
+.news-perks { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.news-perks li { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: .2rem .75rem; font-size: .9rem; }
+footer .news-foot { flex: 1 1 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 1rem 2rem; align-items: start; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 1rem; }
+footer .news-foot h2 { font-size: calc(1.15rem * var(--step)); margin: 0 0 .35rem; }
+footer .news-foot p { margin: 0; }
+@media (max-width: 760px) { .news-box { grid-template-columns: minmax(0, 1fr); } .news-box figure { max-width: 360px; order: -1; } .news-box h2 { font-size: calc(1.35rem * var(--step)); } footer .news-foot { grid-template-columns: minmax(0, 1fr); } }
 .dir-form-msg { margin: .5rem 0 0; font-family: var(--font-display); }
 .dir-form-msg:empty { display: none; }
 .dir-form-msg.err { color: #9b2c1f; }
@@ -619,6 +649,18 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 
 <footer>
   <div class="wrap">
+    <section class="news-foot" aria-labelledby="news-foot-h">
+      <div><h2 id="news-foot-h">Get our free newsletter</h2><p class="muted">New guides, free worksheets, books we recommend and community news. About one email a month.</p></div>
+      <form class="news-form" action="/subscribe.php" method="post" data-news novalidate>
+        <input type="hidden" name="source" value="/">
+        <label class="news-email" for="news-foot-email">Your email address</label>
+        <div class="news-row"><input type="email" id="news-foot-email" name="email" autocomplete="email" required><button class="btn" type="submit">Sign up free</button></div>
+        <fieldset class="news-topics"><legend>Send me news for</legend><label><input type="checkbox" name="interests[]" value="family" checked> Families and everyday life</label><label><input type="checkbox" name="interests[]" value="pro"> Professionals</label></fieldset>
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website_url" tabindex="-1" autocomplete="off"></label></div>
+        <p class="news-note">We email you a link to confirm. Leave at any time. <a href="/privacy/#newsletter">How we use your email</a></p>
+        <p class="news-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
     <p>&copy; <span id="year"></span> ND Resources. Clear, calm guides and recommended books about autism and ADHD. As an Amazon Associate I earn from qualifying purchases.</p>
     <ul>
       <li><a href="/shop/">Shop</a></li>
@@ -626,6 +668,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
       <li><a href="/professionals/">For professionals</a></li>
       <li><a href="/find-a-clinician/">Find a clinician</a></li>
       <li><a href="/community/">Community</a></li>
+      <li><a href="/newsletter/">Newsletter</a></li>
       <li><a href="/about/">About</a></li>
       <li><a href="/privacy/">Privacy and cookies</a></li>
       <li><a href="/search/">Search</a></li>
@@ -802,6 +845,10 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
             '<form class="hd-quick" action="/find-a-clinician/" method="get" data-dirquick>' + dirSel("condition", "Condition") + dirSel("service", "Service", ["assessment", "medication", "therapy", "sensory", "speech", "coaching", "school"]) + dirSel("where", "Where") +
               '<button class="btn" type="submit">Search clinicians</button></form>' +
             '<ul class="comm-facts"><li>Registration checked</li><li>Free to use</li><li>Paid listings always marked</li></ul></div></div></div></section>';
+      var newsSec = '<section class="news-box" id="newsletter" aria-labelledby="hnews-h"><figure><img src="/images/illustrations/newsletter-letter.svg" alt="" loading="lazy" width="480" height="360"></figure>' +
+        '<div class="news-text"><span class="label">Free newsletter</span><h2 id="hnews-h">Calm, useful news, once a month</h2>' +
+        '<p>New guides and free worksheets, books we recommend, and news from our forum and clinician directory. Pick what suits you.</p>' +
+        '<ul class="news-perks"><li>Free</li><li>About once a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("hnews", ["family"]) + '</div></section>';
       return '<div class="home">' +
         '<section class="home-hero" aria-labelledby="hero-h"><div class="hero-text"><span class="label">Autism, ADHD and neurodivergence</span>' +
           '<h1 id="hero-h">Clear, calm help for neurodivergent people, families and professionals</h1>' +
@@ -824,7 +871,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
             (icats.length ? '<li class="sub">Products</li>' + icats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") : "") + '</ul>' +
             '<a class="btn btn-alt" href="/shop/">Browse the shop</a></div>' +
         '</div></section>' +
-        dirSec + commSec +
+        dirSec + commSec + newsSec +
         (featured.length ? '<section aria-labelledby="feat-h"><div class="sec-head"><h2 id="feat-h">Popular guides</h2><a href="/families/">All family guides</a></div><div class="gcards">' + featured.map(function (g) {
           return '<a class="gcard" href="' + guideUrl(g) + '"><img src="/images/illustrations/' + art[g.id] + '.svg" alt="" loading="lazy" width="400" height="240"><div class="gcard-body"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(clip(g.lede, 140)) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></div></a>';
         }).join("") + '</div></section>' : "") +
@@ -933,17 +980,35 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
         '<p class="lede muted">The link may be old or mistyped. Try searching, or start from one of these pages.</p></div><div style="max-width:760px;margin:1.5rem 0">' + searchBox("page", "", true) + '</div>' +
         '<div class="prose"><ul><li><a href="/">Home</a></li><li><a href="/families/">For you and your family</a>: guides on emotions, meltdowns, sensory needs, ADHD and sleep</li><li><a href="/professionals/">For professionals</a>: career guides, assessment and screening tools</li><li><a href="/shop/">Shop</a>: recommended books and everyday products</li><li><a href="/community/">Community forum</a></li></ul></div>';
     },
+    newsletter: function () {
+      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/ Newsletter</span></p>' +
+        '<section class="news-box" aria-labelledby="news-h" style="margin-top:1rem"><figure><img src="/images/illustrations/newsletter-letter.svg" alt="" width="480" height="360"></figure>' +
+        '<div class="news-text"><span class="label">Free newsletter</span><h1 id="news-h" style="margin:0">The ND Resources newsletter</h1>' +
+        '<p class="lede">Calm, useful news about autism, ADHD and neurodivergence, about once a month.</p>' +
+        '<ul class="news-perks"><li>Free</li><li>About once a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("pnews", ["family"]) + '</div></section>' +
+        '<div class="prose" style="margin-top:2rem"><h2>What you get</h2><ul>' +
+          '<li><strong>Families and everyday life:</strong> new plain-language guides, free worksheets, books and products we recommend, and news from our community forum. For neurodivergent adults, parents and carers.</li>' +
+          '<li><strong>Professionals:</strong> new career guides, assessment and screening updates, books for your practice and news about Find a clinician. For assessors, clinicians, prescribers, teachers and support workers.</li></ul>' +
+        '<p>Tick one or both. We never sell or share your email address, and we never send adverts from other companies.</p>' +
+        '<h2>How it works</h2><ol><li>Enter your email address and choose your topics.</li><li>We send you an email with a link. Click it to confirm. This stops anyone signing you up without asking.</li><li>We send you a short welcome email, then about one newsletter a month.</li></ol>' +
+        '<p>Every email has a link at the bottom to leave. Read how we look after your email address in our <a href="/privacy/#newsletter">privacy notice</a>.</p></div>';
+    },
     privacy: function () {
       var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/ Privacy and cookies</span></p>' +
-        '<div class="prose"><span class="label">Privacy</span><h1>Privacy and cookies</h1><p class="lede muted">How we look after your information when you use this website. Last updated 29 November 2026.</p>' +
-        '<h2>The short version</h2><ul><li>You can use the whole site without an account or giving us any personal details.</li><li>We do not use analytics, advertising or tracking cookies.</li><li>Your comfort settings are saved only in your own browser.</li><li>When you follow a link to Amazon or another site, that site\'s own privacy policy applies.</li></ul>' +
+        '<div class="prose"><span class="label">Privacy</span><h1>Privacy and cookies</h1><p class="lede muted">How we look after your information when you use this website. Last updated 30 November 2026.</p>' +
+        '<h2>The short version</h2><ul><li>You can use the whole site without an account or giving us any personal details.</li><li>If you sign up to our free newsletter, we use your email address only to send it, and you can leave at any time.</li><li>We do not use analytics, advertising or tracking cookies.</li><li>Your comfort settings are saved only in your own browser.</li><li>When you follow a link to Amazon or another site, that site\'s own privacy policy applies.</li></ul>' +
         '<h2>Who we are</h2><p>This website is run by One Medic Ltd, trading as ND Resources, which is the data controller for it. We are registered with the Information Commissioner\'s Office (registration number ZB860289). Contact: ' + mail + '.</p>' +
         '<h2>What we collect</h2><ul><li><strong>Server logs:</strong> like every website, our hosting company (SiteGround) records technical details of each visit, such as your IP address, browser type, the page requested and the time. These logs keep the site secure and working, and are kept for a limited time. Our legal basis is our legitimate interest in running a secure website.</li>' +
         '<li><strong>Emails you send us:</strong> if you email us, we use your email address and message only to reply, and keep them for as long as needed to deal with your message. Our legal basis is our legitimate interest in answering you.</li></ul>' +
         '<h2>Cookies and storage on your device</h2><p>This site does not set cookies. If you change Comfort settings (text size, spacing or softer colours), your choice is saved in your browser\'s local storage so it is remembered next time. It never leaves your device, and you can clear it in your browser settings. Fonts, images and videos are served from our own website.</p>' +
         '<h2>Links to Amazon and other sites</h2><p>Book and product links go to Amazon UK. As an Amazon Associate we earn from qualifying purchases. When you click a link, Amazon may set its own cookies to record that you came from our site, under Amazon\'s own privacy notice. We do not receive your name or what else you buy. Free resource links go to other organisations, whose own privacy policies apply.</p>' +
         '<h2>Clinician directory</h2><p>If you use Find a clinician, you contact clinicians directly through their own website, email or phone. We do not see or keep what you send them. If you are a clinician who applies to be listed, we use the details you send to check your registration and to publish and bill your listing (our legal basis is our contract with you, or for free listings our legitimate interest and your consent). Listing details are public by design. Payments are processed by Stripe under its own privacy notice. We keep refused applications for 6 months and delete listing data within 30 days of a listing ending, except billing records we must keep by law. See the <a href="/find-a-clinician/terms/">directory terms</a>.</p>' +
+        '<h2 id="newsletter">Newsletter</h2><p>If you sign up to our free newsletter, we keep your email address, the topics you chose (families and everyday life, professionals, or both), the page you signed up on, and when you signed up and confirmed. We use them only to send you the newsletter and a welcome email. Our legal basis is your consent.</p>' +
+        '<ul><li><strong>Double opt-in:</strong> we send you an email with a link to confirm. If you do not click it within 7 days, we delete your sign-up.</li>' +
+        '<li><strong>Who sends it:</strong> we use Brevo (Sendinblue SAS, an EU company in France) to store the mailing list and send the emails, under a data processing agreement. Brevo may record whether an email was opened or a link was clicked, so we can see which topics are useful. We never sell or share your email address with anyone else.</li>' +
+        '<li><strong>Leaving:</strong> every email has a link to leave the newsletter. You can also email ' + mail + '. We then stop emailing you and remove you from our lists. Brevo keeps a record that you left so you are never emailed again by mistake.</li>' +
+        '<li><strong>How long we keep it:</strong> until you leave, or after 2 years without any opened emails, when we remove you.</li></ul>' +
         '<h2>Community forum</h2><p>The community forum is a separate service with its own sign-up. Read the <a href="/community/privacy/">forum privacy notice</a>.</p>' +
         '<h2>Your rights</h2><p>Under UK GDPR you can ask to see, correct or delete personal information we hold about you, or object to how we use it. Email ' + mail + ' and we will reply within one month. If you are unhappy with how we handle your information, you can complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner\'s Office</a>.</p>' +
         '<h2>Changes</h2><p>We will update this page if anything changes, and show the date at the top.</p></div>';
@@ -1002,6 +1067,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
             '<p class="muted" style="font-size:.85rem">Product pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
           (faq.length ? '<section class="guide-sec faq" id="questions" aria-labelledby="questions-h"><h2 id="questions-h">Common questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div></section>' : "") +
           (rel.length ? '<section class="guide-sec see-also" id="related" aria-labelledby="related-h" style="max-width:none"><h2 id="related-h">Related guides</h2><div class="features">' + rel.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
+          '<section class="news-box slim" aria-labelledby="gnews-h"><div class="news-text"><h2 id="gnews-h">Want more guides like this?</h2><p class="muted">Get our free newsletter: new guides, free worksheets and books we recommend, about once a month.</p>' + newsForm("gnews", g.parent === "professionals" ? ["pro"] : ["family"]) + '</div></section>' +
           (srcs.length ? '<section class="guide-sec" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p class="muted">This guide summarises the sources below in our own words. Links open in a new tab.</p>' + resList(srcs) +
           (g.parent === "families" ? '<p class="notice">This guide is general information, not medical advice. If you are worried about yourself or someone you care for, talk to your GP or care team.</p></section>' : '<p class="notice">This guide is general information to help you plan, not clinical, legal or careers advice. Follow your professional body, your employer and current NICE guidance.</p></section>') : '<section class="guide-sec"><p class="notice">This page is general information, not clinical advice. Follow your professional body, your employer and current NICE guidance.</p></section>') +
         '</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><ol>' + secs.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + esc(s.heading) + '</a></li>'; }).join("") + '</ol></nav></div>';
@@ -1161,6 +1227,35 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
   document.addEventListener("click", function (e) {
     var c = e.target.closest && e.target.closest(".chip[data-q]"); if (!c) return;
     var f = c.closest(".site-search"); f.q.value = c.dataset.q; renderSearch(f); f.q.focus();
+  });
+  // Newsletter sign-up form. pre: which topics start ticked ("family", "pro" or both). Posts to /subscribe.php (double opt-in).
+  function newsForm(idp, pre, btnLabel) {
+    pre = pre || ["family"];
+    var box = function (v, label) { return '<label><input type="checkbox" name="interests[]" value="' + v + '"' + (pre.indexOf(v) > -1 ? " checked" : "") + '> ' + label + '</label>'; };
+    return '<form class="news-form" action="/subscribe.php" method="post" data-news novalidate><input type="hidden" name="source" value="/">' +
+      '<label class="news-email" for="' + idp + '-email">Your email address</label>' +
+      '<div class="news-row"><input type="email" id="' + idp + '-email" name="email" autocomplete="email" required><button class="btn" type="submit">' + (btnLabel || "Sign up free") + '</button></div>' +
+      '<fieldset class="news-topics"><legend>Send me news for</legend>' + box("family", "Families and everyday life") + box("pro", "Professionals") + '</fieldset>' +
+      '<div class="hp" aria-hidden="true"><label>Leave this empty <input name="website_url" tabindex="-1" autocomplete="off"></label></div>' +
+      '<p class="news-note">About one email a month. We email you a link to confirm, and you can leave at any time. <a href="/privacy/#newsletter">How we use your email</a></p>' +
+      '<p class="news-msg" role="status" aria-live="polite"></p></form>';
+  }
+  document.addEventListener("submit", function (e) {
+    var f = e.target; if (!f.hasAttribute || !f.hasAttribute("data-news")) return;
+    e.preventDefault();
+    var msg = f.querySelector(".news-msg"), btn = f.querySelector('button[type="submit"]'), label = btn.textContent;
+    var em = f.email.value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { msg.className = "news-msg err"; msg.textContent = "Please enter your email address, for example name@example.co.uk."; f.email.focus(); return; }
+    if (!f.querySelector('input[name="interests[]"]:checked')) { msg.className = "news-msg err"; msg.textContent = "Please tick at least one topic."; f.querySelector('input[name="interests[]"]').focus(); return; }
+    f.source.value = location.pathname;
+    btn.disabled = true; btn.textContent = "Sending…"; msg.className = "news-msg"; msg.textContent = "";
+    fetch("/subscribe.php", { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.ok) { f.outerHTML = '<p class="news-done" role="status" tabindex="-1">' + esc(res.message) + '</p>'; }
+        else { msg.className = "news-msg err"; msg.textContent = res.message; btn.disabled = false; btn.textContent = label; }
+      })
+      .catch(function () { msg.className = "news-msg err"; msg.innerHTML = 'Sorry, something went wrong. Please try again, or email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.'; btn.disabled = false; btn.textContent = label; });
   });
   function guideUrl(g) { return "/" + esc(g.parent) + "/" + (g.hub ? esc(g.hub) + "/" : "") + esc(g.id) + "/"; }
   function setRails() {

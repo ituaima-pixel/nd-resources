@@ -124,6 +124,21 @@ jobs:
           P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
           printf '%s' "$STRIPE_WEBHOOK_SECRET" | ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../directory-applications && chmod 700 $P/../directory-applications && umask 077 && cat > $P/../directory-applications/stripe-webhook-secret && echo 'Stripe secret saved'"
 
+      - name: Save the Brevo newsletter key on the server (outside public_html)
+        if: steps.check.outputs.ready == 'true'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          if [ -z "$BREVO_API_KEY" ]; then echo "::notice::BREVO_API_KEY is not set, so newsletter sign-ups are kept on the server until it is."; exit 0; fi
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          printf '%s' "$BREVO_API_KEY" | ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../newsletter && chmod 700 $P/../newsletter && umask 077 && cat > $P/../newsletter/brevo-api-key && echo 'Brevo key saved'"
+          # Send anyone who confirmed before the key was set to Brevo
+          curl -sS --max-time 60 "https://www.neurodivergentresources.co.uk/subscribe.php?sync=1&ci=$GITHUB_RUN_ID" || echo "::warning::Newsletter sync could not be triggered"
+
       - name: Send directory reminder emails (free Featured offers ending)
         if: steps.check.outputs.ready == 'true'
         run: curl -sS --max-time 60 "https://www.neurodivergentresources.co.uk/notify.php?ci=$GITHUB_RUN_ID" || echo "::warning::Reminder emails could not be triggered"
