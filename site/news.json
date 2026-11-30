@@ -1,0 +1,51 @@
+[
+  {
+    "id": "independent-review-adhd-autism-final-report",
+    "status": "published",
+    "date": "2026-11-30",
+    "category": "nhs",
+    "audience": ["families", "professionals"],
+    "title": "Government review of ADHD and autism: what the final report says",
+    "summary": "The independent review of mental health conditions, ADHD and autism says support should follow need, not wait for a diagnosis. What it found and what it could mean for you.",
+    "lede": "An independent review for the Department of Health and Social Care has published its final report on mental health conditions, ADHD and autism in England. Its main message: help should be based on what a person needs, and should not have to wait for a diagnosis.",
+    "points": [
+      "The review was chaired by Professor Peter Fonagy and published by the Department of Health and Social Care in October 2026.",
+      "It found more than 560,000 open ADHD referrals and more than 254,000 open autism referrals at the end of 2025.",
+      "It says it cannot conclude that overdiagnosis is happening at scale.",
+      "It recommends a \"needs-led plus diagnosis\" system: diagnosis still matters, but support should start before, during and after an assessment.",
+      "These are recommendations to the government. Nothing changes for you yet."
+    ],
+    "sections": [
+      {
+        "id": "what-happened",
+        "heading": "What happened",
+        "html": "<p>In December 2025 the government asked Professor Peter Fonagy to lead an independent review into why more people are seeking help for mental health conditions, ADHD and autism, and how well they are supported. Professor Sir Simon Wessely and Professor Gillian Baird were vice-chairs. An interim report came out in June 2026, and the final report was published on GOV.UK in October 2026, with an easy read version.</p><p>The review covers children, young people and adults in England.</p>"
+      },
+      {
+        "id": "what-it-found",
+        "heading": "What it found",
+        "html": "<ul><li><strong>Waiting lists are very long.</strong> Monthly ADHD referrals rose from about 5,000 in 2019 to about 17,000 in 2024. By the end of 2025 there were more than 560,000 open ADHD referrals and more than 254,000 open autism referrals, and over 90% of people waiting for an autism assessment had waited longer than 13 weeks.</li><li><strong>Waiting causes harm.</strong> The report says the longer people wait, the more likely their difficulties are to get worse.</li><li><strong>More diagnoses, but not proof of overdiagnosis.</strong> Recorded diagnoses in children have risen sharply. The review says the true number of people with these conditions looks broadly stable, but there is no recent England-wide survey, and it \"cannot conclude that overdiagnosis is occurring at scale\".</li><li><strong>A lot of NHS assessment is done by independent providers.</strong> They carry out more than half of NHS-funded ADHD assessments and more than a third of autism assessments.</li><li><strong>Diagnosis has become a gateway.</strong> Families often feel they need a diagnosis to get help at school (including an EHCP), at work or from benefits. The report says \"a diagnosis is not in itself an outcome\".</li></ul>"
+      },
+      {
+        "id": "what-it-recommends",
+        "heading": "What it recommends",
+        "html": "<p>The report makes 10 recommendations. The ones most likely to matter to autistic and ADHD people and families are:</p><ul><li><strong>Support based on need.</strong> Move from a system that depends on diagnosis to a \"needs-led plus diagnosis\" system, with help available before, during and after an assessment.</li><li><strong>A review of waiting lists.</strong> A clinically led review of ADHD and autism waiting lists, with support offered while people wait. The report says no one should be taken off a waiting list without being connected to help.</li><li><strong>Joined-up local services</strong> that work from childhood into adulthood, close to home.</li><li><strong>Tighter rules for assessments.</strong> All ADHD and autism diagnostic assessments would become activity regulated by the Care Quality Commission (CQC), and NHS-funded assessments could no longer be advertised directly to the public.</li><li><strong>Better information</strong>, including a national information campaign and a trusted online platform that does not require a diagnosis.</li><li><strong>A cross-government mental health strategy</strong> with actions for the next 12 to 24 months and a 10-year plan.</li></ul>"
+      },
+      {
+        "id": "what-it-means",
+        "heading": "What it means for you",
+        "html": "<h3>If you are waiting for an assessment</h3><p>Nothing changes today. Your place on the waiting list and your rights, including <strong>Right to Choose</strong> in England, stay the same. The review backs the idea that you should get help while you wait, so it is worth asking your GP or school what support is available now. Our guide <a href=\"/families/waiting-for-an-assessment/\">Waiting for an assessment</a> has practical ideas.</p><h3>If you are a parent</h3><p>Schools and councils should already support needs without a diagnosis. You can ask for an EHC needs assessment without one. The review's message may make that easier to point to.</p><h3>If you are a professional</h3><p>Watch for changes to commissioning, CQC regulation of assessments and NICE guidance. If you work for or with an independent provider, the proposed ban on direct advertising of NHS-funded assessments and CQC registration could affect you.</p>"
+      },
+      {
+        "id": "what-next",
+        "heading": "What happens next",
+        "html": "<p>This is an independent review, not government policy. The government has not yet said which recommendations it will accept. We will update this page when it responds.</p>"
+      }
+    ],
+    "sources": [
+      { "title": "GOV.UK (Department of Health and Social Care). Independent review into mental health conditions, ADHD and autism: executive summary", "url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report/independent-review-into-mental-health-conditions-adhd-and-autism-executive-summary" },
+      { "title": "GOV.UK. Independent review into mental health conditions, ADHD and autism (all reports, including easy read)", "url": "https://www.gov.uk/government/collections/independent-review-into-mental-health-conditions-adhd-and-autism" }
+    ],
+    "related": ["waiting-for-an-assessment", "private-autism-assessment"]
+  }
+]

@@ -553,6 +553,20 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .dir-form input[type=file] { font: inherit; font-size: .9rem; max-width: 100%; }
 .dir-form .f-inline { margin: .25rem 0 1rem; }
 .dir-form .hp, .news-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* News (/news/, /news/<id>/, home "Latest news") */
+.news-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 1rem; }
+.news-list.news-all { grid-template-columns: minmax(0, 1fr); max-width: 50rem; }
+.news-card { display: grid; gap: .45rem; height: 100%; box-sizing: border-box; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: var(--radius); padding: 1.1rem 1.25rem; text-decoration: none; color: var(--ink); align-content: start; }
+.news-card:hover { border-color: var(--accent); }
+.news-card h2, .news-card h3 { margin: 0; font-size: calc(1.15rem * var(--step)); line-height: 1.3; }
+.news-all .news-card h2 { font-size: calc(1.3rem * var(--step)); }
+.news-card p { margin: 0; }
+.news-card .go { font-family: var(--font-display); color: var(--accent); }
+.news-meta { display: flex; flex-wrap: wrap; gap: .35rem .8rem; align-items: center; font-size: .88rem; color: var(--muted); }
+.news-cat { font-family: var(--font-display); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.news-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.25rem; }
+.news-how { max-width: 50rem; font-size: .92rem; margin-top: 1.5rem; }
+.home-news { margin-top: 2.5rem; }
 /* Newsletter sign-up (footer, home page, end of guides, /newsletter/) */
 .news-form { display: grid; gap: .75rem; max-width: 36rem; }
 .news-form label.news-email { font-family: var(--font-display); font-weight: 600; }
@@ -621,6 +635,7 @@ footer .news-foot p { margin: 0; }
         <li><a href="/professionals/" data-nav="professionals">For professionals</a></li>
         <li><a href="/find-a-clinician/" data-nav="directory">Find a clinician</a></li>
         <li><a href="/community/" data-nav="community">Community</a></li>
+        <li><a href="/news/" data-nav="news">News</a></li>
         <li><a href="/about/" data-nav="about">About</a></li>
       </ul>
     </nav>
@@ -668,6 +683,7 @@ footer .news-foot p { margin: 0; }
       <li><a href="/professionals/">For professionals</a></li>
       <li><a href="/find-a-clinician/">Find a clinician</a></li>
       <li><a href="/community/">Community</a></li>
+      <li><a href="/news/">News</a></li>
       <li><a href="/newsletter/">Newsletter</a></li>
       <li><a href="/about/">About</a></li>
       <li><a href="/privacy/">Privacy and cookies</a></li>
@@ -686,7 +702,7 @@ footer .news-foot p { margin: 0; }
 
 <script>
 (function () {
-  var products = [], guides = [], resources = null, site = { retailers: {} }, filter = "all", topic = "all";
+  var products = [], guides = [], news = [], resources = null, site = { retailers: {} }, filter = "all", topic = "all";
   try { var qf = new URLSearchParams(location.search).get("for"); if (qf) filter = qf; } catch (e) {}
   var view = document.getElementById("view");
   document.getElementById("year").textContent = new Date().getFullYear();
@@ -801,6 +817,16 @@ footer .news-foot p { margin: 0; }
   }
   function productsFor(aud) { var want = aud === "families" ? FAMILY_AUD : [aud]; return products.filter(function (p) { return (p.audience || []).some(function (a) { return want.indexOf(a) > -1; }); }); }
 
+  // News: posts live in news.json (status "published"; drafts are never shown). Categories set the label and the filter.
+  var NEWS_CATS = [["nhs", "NHS and assessments"], ["policy", "Government and policy"], ["research", "Research"], ["education", "Education and SEND"], ["work", "Work and benefits"], ["community", "Community and events"]];
+  function newsCat(id) { var c = NEWS_CATS.filter(function (x) { return x[0] === id; })[0]; return c ? c[1] : "News"; }
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  function longDate(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ""); return m ? Number(m[3]) + " " + MONTHS[Number(m[2]) - 1] + " " + m[1] : ""; }
+  function newsCard(n, h) {
+    h = h || "h3";
+    return '<li data-cat="' + esc(n.category) + '"><a class="news-card" href="/news/' + esc(n.id) + '/"><span class="news-meta"><span class="news-cat">' + esc(newsCat(n.category)) + '</span><time datetime="' + esc(n.date) + '">' + esc(longDate(n.date)) + '</time></span><' + h + '>' + esc(n.title) + '</' + h + '><p class="muted">' + esc(n.summary) + '</p><span class="go">Read more &rarr;</span></a></li>';
+  }
+
   var pages = {
     home: function () {
       var famGuides = guides.filter(function (g) { return g.parent === "families" && !g.hub; });
@@ -871,6 +897,7 @@ footer .news-foot p { margin: 0; }
             (icats.length ? '<li class="sub">Products</li>' + icats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") : "") + '</ul>' +
             '<a class="btn btn-alt" href="/shop/">Browse the shop</a></div>' +
         '</div></section>' +
+        (news.length ? '<section class="home-news" aria-labelledby="hlatest-h"><div class="sec-head"><h2 id="hlatest-h">Latest news</h2><a href="/news/">All news</a><p class="muted">UK news on autism, ADHD, assessments and the NHS, explained in plain language.</p></div><ul class="news-list">' + news.slice(0, 3).map(function (n) { return newsCard(n); }).join("") + '</ul></section>' : "") +
         dirSec + commSec + newsSec +
         (featured.length ? '<section aria-labelledby="feat-h"><div class="sec-head"><h2 id="feat-h">Popular guides</h2><a href="/families/">All family guides</a></div><div class="gcards">' + featured.map(function (g) {
           return '<a class="gcard" href="' + guideUrl(g) + '"><img src="/images/illustrations/' + art[g.id] + '.svg" alt="" loading="lazy" width="400" height="240"><div class="gcard-body"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(clip(g.lede, 140)) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></div></a>';
@@ -880,6 +907,36 @@ footer .news-foot p { margin: 0; }
         '<section class="help-strip" aria-labelledby="help-h">' + ICON.help + '<div><h2 id="help-h" style="font-size:calc(1.1rem * var(--step))">Need help now?</h2><p>In an emergency call 999. For emotional support at any time, call Samaritans free on <strong>116 123</strong>.</p></div></section>' +
         '<section class="promise" aria-label="How this site is designed"><div><h3>Plain language</h3><p class="muted">Short sentences, literal words and no jargon.</p></div><div><h3>Easy on the senses</h3><p class="muted">No pop-ups, autoplay or flashing. Change text size and colours in Comfort settings.</p></div><div><h3>Trusted sources</h3><p class="muted">Guides are checked against UK guidance and link to where the information comes from.</p></div></section>' +
         '</div>';
+    },
+    news: function () {
+      var used = NEWS_CATS.filter(function (c) { return news.some(function (n) { return n.category === c[0]; }); });
+      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/ News</span></p>' +
+        '<div class="res-intro"><span class="label">News</span><h1>Autism and ADHD news</h1><p class="muted prose">UK news about autism, ADHD and neurodivergence: NHS services and assessments, government plans, schools and SEND, work and benefits, and new research. We explain what each story means in plain language, and link to the original sources.</p></div>' +
+        (used.length > 1 ? '<div class="filters news-filters" role="group" aria-label="Show news about"><button class="seg" type="button" data-newscat="all" aria-pressed="true">All news</button>' + used.map(function (c) { return '<button class="seg" type="button" data-newscat="' + c[0] + '" aria-pressed="false">' + esc(c[1]) + '</button>'; }).join("") + '</div>' : "") +
+        (news.length ? '<ul class="news-list news-all">' + news.map(function (n) { return newsCard(n, "h2"); }).join("") + '</ul>' : '<p class="muted">No news yet. Check back soon.</p>') +
+        '<p class="muted news-how">How we write news: we read the original reports and announcements, summarise them in our own words, and link to every source. Each post is checked before it goes live. <a href="/about/#how-we-check">How we check our content</a></p>' +
+        '<section class="news-box slim" aria-labelledby="nnews-h"><div class="news-text"><h2 id="nnews-h">Get the news by email</h2><p class="muted">Our free newsletter rounds up the most important news, new guides and free worksheets, twice a month.</p>' + newsForm("nnews", ["family"]) + '</div></section>';
+    },
+    newsPost: function (id) {
+      var n = news.filter(function (x) { return x.id === id; })[0];
+      if (!n) return '<h1>Page not found</h1><p><a href="/news/">Back to all news</a></p>';
+      var srcs = n.sources || [], secs = n.sections || [];
+      var rel = (n.related || []).map(function (rid) { return guides.filter(function (x) { return x.id === rid; })[0]; }).filter(Boolean);
+      var more = news.filter(function (x) { return x.id !== n.id; }).slice(0, 3);
+      var toc = secs.concat(rel.length ? [{ id: "related", heading: "Related guides" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
+      var forWho = (n.audience || []).indexOf("professionals") > -1 && (n.audience || []).indexOf("families") < 0;
+      return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/news/">News</a> <span class="muted">/ ' + esc(n.title) + '</span></p>' +
+        '<article><div class="guide-head"><span class="label">' + esc(newsCat(n.category)) + '</span><h1>' + esc(n.title) + '</h1><p class="lede">' + esc(n.lede) + '</p>' +
+          '<p class="muted" style="font-size:.9rem">Published <time datetime="' + esc(n.date) + '">' + esc(longDate(n.date)) + '</time>' + (n.updated ? '. Updated <time datetime="' + esc(n.updated) + '">' + esc(longDate(n.updated)) + '</time>' : "") + ' by the <a href="/about/#how-we-check">ND Resources team</a>. Summarised in our own words from the sources at the end.</p></div>' +
+        '<div class="guide"><div class="guide-body">' +
+          ((n.points || []).length ? '<section class="glance" aria-labelledby="glance-h"><h2 id="glance-h" style="font-size:calc(1.2rem * var(--step))">At a glance</h2>' + list(n.points) + '</section>' : "") +
+          secs.map(function (s) { return '<section class="guide-sec" id="' + esc(s.id) + '" aria-labelledby="' + esc(s.id) + '-h"><h2 id="' + esc(s.id) + '-h">' + esc(s.heading) + '</h2>' + s.html + '</section>'; }).join("") +
+          (rel.length ? '<section class="guide-sec see-also" id="related" aria-labelledby="related-h" style="max-width:none"><h2 id="related-h">Related guides</h2><div class="features">' + rel.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
+          (srcs.length ? '<section class="guide-sec" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p class="muted">Read the original reports and announcements. Links open in a new tab.</p>' + resList(srcs) + '</section>' : "") +
+          '<section class="guide-sec"><p class="notice">' + (forWho ? 'This news summary is general information, not clinical, legal or careers advice. Follow your professional body, your employer and current NICE guidance.' : 'This news summary is general information, not medical or legal advice. If you are worried about yourself or someone you care for, talk to your GP or care team.') + '</p></section>' +
+          (more.length ? '<section class="guide-sec" aria-labelledby="more-h" style="max-width:none"><h2 id="more-h">More news</h2><ul class="news-list">' + more.map(function (x) { return newsCard(x); }).join("") + '</ul><p><a class="btn btn-alt" href="/news/">All news</a></p></section>' : '<p><a class="btn btn-alt" href="/news/">All news</a></p>') +
+          '<section class="news-box slim" aria-labelledby="gnews-h"><div class="news-text"><h2 id="gnews-h">Get the news by email</h2><p class="muted">Our free newsletter rounds up the most important news, new guides and free worksheets, twice a month.</p>' + newsForm("gnews", forWho ? ["pro"] : ["family"]) + '</div></section>' +
+        '</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><ol>' + toc.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + esc(s.heading) + '</a></li>'; }).join("") + '</ol></nav></div></article>';
     },
     search: function () {
       var q = ""; try { q = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
@@ -1026,6 +1083,7 @@ footer .news-foot p { margin: 0; }
         '<h2 id="how-we-check">Who writes and checks our guides</h2><p>Every guide is written and checked by the ND Resources team. This is how we do it:</p>' +
         '<ul><li><strong>Sources first:</strong> every guide is based on NICE guidelines, NHS information, professional bodies and published research, listed at the end of the guide with links.</li>' +
         '<li><strong>Checked and dated:</strong> each guide shows the date it was last checked. We review guides at least once a year, and sooner when NICE or NHS guidance changes.</li>' +
+        '<li><strong>News:</strong> our <a href="/news/">news posts</a> summarise announcements and reports from official and trusted UK sources, such as GOV.UK, NHS England, NICE and national charities, in our own words. Every post links to its sources and is checked by a person before it goes live.</li>' +
         '<li><strong>Corrections:</strong> if you spot something out of date or wrong, email us and we will check it and update the guide.</li>' +
         '<li><strong>Independent:</strong> no company pays to be included in our guides, and earning from a link never changes what we recommend. Our guides never name individual clinicians.</li></ul>' +
         '<h2>Not medical advice</h2><p>Our guides are general information. They are not a diagnosis and do not replace advice from your GP, prescriber, care team or other professional who knows you. If you are worried about yourself or someone you care for, talk to them.</p>' +
@@ -1162,10 +1220,11 @@ footer .news-foot p { margin: 0; }
   var sIndex = null;
   function buildIndex() {
     var docs = [], aud = function (p) { return (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", "); };
-    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Shop", "All recommended books and everyday products."], ["/community/", "Community forum", "A free, private, moderated forum for neurodivergent adults, with a space for parents and carers."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
+    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Shop", "All recommended books and everyday products."], ["/news/", "News", "UK news about autism, ADHD, assessments and the NHS, explained in plain language."], ["/community/", "Community forum", "A free, private, moderated forum for neurodivergent adults, with a space for parents and carers."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
     SHOP_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Books: " + c[1], sub: n + " recommended books", t: norm("books " + c[1] + " " + (AUD[c[0]] || "")), m: norm("shop category"), b: " " }); });
     ITEM_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Products: " + c[1], sub: n + " recommended products", t: norm("products " + c[1]), m: norm("shop category products tools aids"), b: " " }); });
     guides.forEach(function (g) { docs.push({ k: "guide", url: guideUrl(g), title: g.title, sub: clip(g.lede, 150), label: g.label, t: norm(g.title + " " + (g.navTitle || "")), m: norm([g.label, g.lede, g.description].join(" ") + " " + (g.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((g.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
+    news.forEach(function (n) { docs.push({ k: "guide", url: "/news/" + n.id + "/", title: n.title, sub: longDate(n.date) + " · " + clip(n.summary, 120), label: "News", t: norm(n.title + " news"), m: norm([newsCat(n.category), n.summary, n.lede].concat(n.points || []).join(" ") + " " + (n.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((n.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
     products.forEach(function (p) { docs.push({ k: "book", url: pUrl(p), id: p.id, title: p.title, sub: [p.author || p.brand, aud(p)].filter(Boolean).join(" · "), t: norm(p.title + " " + (p.subtitle || "")), m: norm([isItem(p) ? "product products" : "book books", p.author, p.brand, p.topic, aud(p), (p.tags || []).join(" ")].join(" ")), b: norm(p.summary) }); });
     if (resources) ["families", "professionals"].forEach(function (k) { (resources[k] || []).forEach(function (grp) { grp.items.forEach(function (r) {
       var url = r.url; if (r.amazon) return; if (!url) return;
@@ -1535,9 +1594,10 @@ footer .news-foot p { margin: 0; }
     if (parts.length === 3 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[2]), hub: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts.length === 2 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts[0] === "find-a-clinician") return parts[1] === "list-your-practice" ? { page: "dirJoin", nav: "directory" } : parts[1] === "terms" ? { page: "dirTerms", nav: "directory" } : parts[1] ? { page: "clinician", id: decodeURIComponent(parts[1]), nav: "directory" } : { page: "directory", nav: "directory" };
+    if (parts[0] === "news" && parts[1]) return { page: "newsPost", id: decodeURIComponent(parts[1]), nav: "news" };
     if (parts[0] === "404" || document.documentElement.hasAttribute("data-not-found")) return { page: "notfound", nav: "" };
     if (parts[0] === "community" && parts[1] === "privacy") return { page: "communityPrivacy", nav: "community" };
-    if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
+    if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "newsPost" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
     return { page: "home", nav: "home" };
   }
   function route(keepScroll) {
@@ -1546,11 +1606,11 @@ footer .news-foot p { margin: 0; }
     var fresh = !(firstRoute && prerendered) || c.page === "search" || (c.page === "directory" && !!location.search) || (c.page === "clinician" && !view.querySelector(".dir-profile")) || (c.page === "shop" && filter !== (c.filter || "all"));
     firstRoute = false;
     var dirFocus = document.activeElement && document.activeElement.closest && document.activeElement.closest("#dir-filters") ? document.activeElement.name : null;
-    if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : pages[c.page]();
+    if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : c.page === "newsPost" ? pages.newsPost(c.id) : pages[c.page]();
     if (fresh && dirFocus) { var df = document.getElementById("dir-filters"); if (df && df.elements[dirFocus]) df.elements[dirFocus].focus(); }
     document.querySelectorAll("[data-nav]").forEach(function (a) { if (a.dataset.nav === c.nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     if (!prerendered) {
-      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", community: "Community", search: "Search", directory: "Find a clinician" };
+      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", community: "Community", news: "News", search: "Search", directory: "Find a clinician" };
       document.title = (titles[c.nav] ? titles[c.nav] + " · " : "") + "ND Resources";
     }
     setRails();
@@ -1569,6 +1629,8 @@ footer .news-foot p { margin: 0; }
     if (e.target.id === "topic-filter") { topic = e.target.value; loadData().then(function () { route(true); var t = document.getElementById("topic-filter"); if (t) t.focus(); }); return; }
   });
   view.addEventListener("click", function (e) {
+    var nc = e.target.closest("[data-newscat]");
+    if (nc) { var want = nc.dataset.newscat; view.querySelectorAll("[data-newscat]").forEach(function (b) { b.setAttribute("aria-pressed", String(b === nc)); }); view.querySelectorAll(".news-all > li").forEach(function (li) { li.hidden = want !== "all" && li.dataset.cat !== want; }); return; }
     var f = e.target.closest("[data-filter]");
     if (f) { filter = f.dataset.filter; try { history.replaceState(null, "", filter === "all" ? "/shop/" : "/shop/" + filter + "/"); } catch (err) {} loadData().then(function () { route(true); var nb = document.getElementById("filter-" + filter); if (nb) nb.focus(); }); return; }
     var vb = e.target.closest("[data-vid]");
@@ -1655,10 +1717,10 @@ footer .news-foot p { margin: 0; }
     if (dataP) return dataP;
     var v = BUILD.indexOf("__") === 0 ? String(Date.now()) : BUILD;
     var get = function (f, fb) { return fetch("/" + f + "?v=" + v).then(function (r) { return r.json(); }).catch(function () { return fb; }); };
-    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; })])
-      .then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; sIndex = null;
+    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), get("news.json", []), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; })])
+      .then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; news = (res[5] || []).filter(function (n) { return n.status === "published"; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }); sIndex = null;
         // Listings published by the server (approved clinicians and their own edits) replace any with the same id
-        var live = (res[5] && res[5].listings) || [], ids = {};
+        var live = (res[6] && res[6].listings) || [], ids = {};
         live.forEach(function (l) { ids[l.id] = 1; });
         clinicians.listings = (clinicians.listings || []).filter(function (l) { return !ids[l.id]; }).concat(live); route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
     return dataP;

@@ -1,0 +1,40 @@
+name: News watcher
+
+# Every 3 hours: read UK news feeds and save new autism / ADHD / SEND stories to news/inbox.json
+# on the news-inbox branch. Nothing is published: posts are drafted from the inbox and approved by Elina first.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: news-watch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Read the news feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin news-inbox >/dev/null; then
+            git fetch --depth=1 origin news-inbox
+            git worktree add inbox FETCH_HEAD
+            (cd inbox && git checkout -B news-inbox)
+          else
+            git worktree add --detach inbox
+            (cd inbox && git checkout --orphan news-inbox && git rm -rq . && echo "News inbox: written by the News watcher workflow. Do not edit." > README.md)
+          fi
+          node scripts/news/watch.cjs inbox/news/inbox.json
+          cd inbox
+          git add -A
+          git diff --cached --quiet || { git commit -qm "News inbox $(date -u +%Y-%m-%dT%H:%MZ)"; git push -q origin news-inbox; }
