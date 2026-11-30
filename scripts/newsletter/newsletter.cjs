@@ -1,4 +1,5 @@
 // ND Resources newsletter: turns an issue file (newsletters/YYYY-MM-DD.json) into Brevo email campaigns.
+// Issue files live in newsletters/ (see newsletters/README.md).
 //
 //   node scripts/newsletter/newsletter.cjs preview <issue.json> <outdir>   write each edition as HTML (no Brevo needed)
 //   node scripts/newsletter/newsletter.cjs draft <issue.json>              create or update the Brevo drafts and email a test copy
