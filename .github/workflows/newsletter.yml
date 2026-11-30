@@ -6,7 +6,7 @@ name: Newsletter
 on:
   push:
     branches-ignore: [main]
-    paths: ["newsletters/*.json"]
+    paths: ["newsletters/*.json", "scripts/newsletter/**"]
   workflow_dispatch:
     inputs:
       action:
