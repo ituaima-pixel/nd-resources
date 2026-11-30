@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="t d"><title id="t">A friendly monthly letter</title><desc id="d">An open envelope with a letter rising out of it. The letter shows a small book, a leaf and a heart. Beside it is a calendar page with one day circled, showing the newsletter comes about once a month.</desc>
+<rect width="480" height="360" rx="24" fill="#eae8df"/>
+<circle cx="70" cy="64" r="30" fill="#f3e6c9"/>
+<circle cx="70" cy="64" r="18" fill="#e7c98c"/>
+<path d="M0 300q120-26 240-4t240-8V360H0z" fill="#9fc3c0"/>
+<path d="M0 326q130-18 250 0t230-6V360H0z" fill="#6fa39e"/>
+<g stroke="#1f2b33" stroke-width="1.5" stroke-linejoin="round">
+<!-- envelope back -->
+<path d="M118 160h208v128H118z" fill="#2c6a66"/>
+<!-- letter -->
+<rect x="138" y="70" width="168" height="170" rx="10" fill="#fffefa"/>
+<!-- envelope front pocket -->
+<path d="M118 160l104 74 104-74v128H118z" fill="#6fa39e"/>
+<path d="M118 288l82-62M326 288l-82-62" fill="none"/>
+<!-- calendar -->
+<rect x="346" y="112" width="96" height="104" rx="10" fill="#fffefa"/>
+<path d="M346 122a10 10 0 0 1 10-10h76a10 10 0 0 1 10 10v16h-96z" fill="#c7923a"/>
+</g>
+<!-- letter contents -->
+<rect x="156" y="90" width="80" height="10" rx="5" fill="#2c6a66"/>
+<rect x="156" y="110" width="132" height="7" rx="3.5" fill="#d6d3c7"/>
+<rect x="156" y="124" width="112" height="7" rx="3.5" fill="#d6d3c7"/>
+<!-- small book -->
+<path d="M160 144h26a6 6 0 0 1 6 6v26h-26a6 6 0 0 1-6-6z" fill="#c7923a" stroke="#1f2b33" stroke-width="1.5"/>
+<path d="M166 150v24" stroke="#fffefa" stroke-width="2"/>
+<!-- leaf -->
+<path d="M206 176c0-20 14-32 32-32 0 20-12 32-32 32z" fill="#6fa39e" stroke="#1f2b33" stroke-width="1.5"/>
+<path d="M210 172l22-22" stroke="#1f2b33" stroke-width="1.5"/>
+<!-- heart -->
+<path d="M268 176c-14-9-20-16-20-23a9 9 0 0 1 20-3 9 9 0 0 1 20 3c0 7-6 14-20 23z" fill="#6b4a36" stroke="#1f2b33" stroke-width="1.5"/>
+<!-- calendar days -->
+<g fill="#d6d3c7">
+<circle cx="364" cy="156" r="4"/><circle cx="382" cy="156" r="4"/><circle cx="400" cy="156" r="4"/><circle cx="418" cy="156" r="4"/>
+<circle cx="364" cy="174" r="4"/><circle cx="382" cy="174" r="4"/><circle cx="418" cy="174" r="4"/>
+<circle cx="364" cy="192" r="4"/><circle cx="382" cy="192" r="4"/><circle cx="400" cy="192" r="4"/><circle cx="418" cy="192" r="4"/>
+</g>
+<circle cx="400" cy="174" r="9" fill="none" stroke="#2c6a66" stroke-width="3"/>
+<circle cx="400" cy="174" r="4" fill="#2c6a66"/>
+</svg>
