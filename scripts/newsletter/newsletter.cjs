@@ -83,6 +83,17 @@ async function listIds() {
   }
   return out;
 }
+const TEST_LIST = "ND Resources newsletter: Test copies (hello@ only)";
+async function ensureTestList(siblingId) {
+  for (let off = 0; off < 500; off += 50) {
+    const r = await api("GET", `/contacts/lists?limit=50&offset=${off}`);
+    const hit = (r.lists || []).find((l) => l.name === TEST_LIST);
+    if (hit) return hit.id;
+    if ((r.lists || []).length < 50) break;
+  }
+  const folderId = (await api("GET", `/contacts/lists/${siblingId}`)).folderId;
+  return (await api("POST", "/contacts/lists", { name: TEST_LIST, folderId })).id;
+}
 const campaignName = (date, key) => `ND Resources newsletter ${date} (${LABEL[key]})`;
 async function findCampaigns(date) {
   const found = {};
@@ -98,8 +109,10 @@ async function draft(file) {
   const issue = JSON.parse(fs.readFileSync(file, "utf8"));
   const lists = await listIds();
   const existing = await findCampaigns(issue.date);
-  // Test copies go to hello@ (forwarded to Elina). Brevo only sends tests to addresses it knows, so make sure it is a contact.
-  await api("POST", "/contacts", { email: TEST_TO, updateEnabled: true }).catch((e) => console.log("Note:", e.message));
+  // Test copies go to hello@ (forwarded to Elina). Brevo only sends tests to contacts that are on a list,
+  // so keep hello@ on a small "Test copies" list (in the same folder; never sent a real campaign).
+  const testList = await ensureTestList(lists.family);
+  await api("POST", "/contacts", { email: TEST_TO, listIds: [testList], updateEnabled: true });
   for (const key of Object.keys(issue.editions)) {
     if (!lists[key]) throw new Error("Brevo list not found: " + LISTS[key]);
     const e = issue.editions[key];
