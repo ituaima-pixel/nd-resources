@@ -32,7 +32,7 @@ jobs:
             (cd inbox && git checkout -B news-inbox)
           else
             git worktree add --detach inbox
-            (cd inbox && git checkout --orphan news-inbox && git rm -rq . && echo "News inbox: written by the News watcher workflow. Do not edit." > README.md)
+            (cd inbox && git checkout --orphan news-inbox && git rm -rqf . && echo "News inbox: written by the News watcher workflow. Do not edit." > README.md)
           fi
           node scripts/news/watch.cjs inbox/news/inbox.json
           cd inbox
