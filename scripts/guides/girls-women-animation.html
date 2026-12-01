@@ -1,0 +1,59 @@
+<figure class="illus pg-anim"><style>
+.pg-anim{position:relative}
+.pg-anim .pg-toggle{position:absolute;opacity:0;width:1px;height:1px}
+.pg-anim .pg-btn{display:inline-flex;align-items:center;gap:.4rem;margin:.5rem 0 .25rem;padding:.45rem .9rem;border:1px solid var(--line,#c9d6d4);border-radius:999px;background:var(--card,#fffefa);cursor:pointer;font:inherit;font-size:.95rem}
+.pg-anim .pg-toggle:focus-visible+.pg-btn{outline:3px solid #9a6d22;outline-offset:2px}
+.pg-anim .pg-stop,.pg-anim .pg-toggle:checked+.pg-btn .pg-play{display:none}
+.pg-anim .pg-toggle:checked+.pg-btn .pg-stop{display:inline}
+.pg-anim svg{display:block;width:100%;max-width:480px;height:auto}
+.pg-anim .pg-caps{display:grid;max-width:480px;margin-top:.4rem}
+.pg-anim .pg-caps p{grid-area:1/1;margin:0;padding:.55rem .8rem;background:var(--card,#fffefa);border:1px solid var(--line,#c9d6d4);border-radius:10px;font-size:1rem;line-height:1.45;color:var(--ink,#1f2b33)}
+.pg-anim .cap1,.pg-anim .cap2,.pg-anim .cap3,.pg-anim .boyring,.pg-anim .seen,.pg-anim .fine,.pg-anim .q{opacity:0}
+.pg-anim .pg-toggle:checked~.pg-caps .cap0{animation:pg-off 18s linear both}
+.pg-anim .pg-toggle:checked~.pg-caps .cap1{animation:pg-c1 18s linear both}
+.pg-anim .pg-toggle:checked~.pg-caps .cap2{animation:pg-c2 18s linear both}
+.pg-anim .pg-toggle:checked~.pg-caps .cap3{animation:pg-c3 18s linear both}
+.pg-anim .pg-toggle:checked~svg .ball{animation:pg-ball 3s ease-in-out infinite}
+.pg-anim .pg-toggle:checked~svg .boyring{animation:pg-ring 18s ease-in-out both}
+.pg-anim .pg-toggle:checked~svg .seen{animation:pg-ring 18s ease-in-out both}
+.pg-anim .pg-toggle:checked~svg .girl{animation:pg-girl 18s ease-in-out both}
+.pg-anim .pg-toggle:checked~svg .fine{animation:pg-fine 18s ease-in-out both}
+.pg-anim .pg-toggle:checked~svg .q{animation:pg-q 18s ease-in-out both}
+@keyframes pg-off{0%,100%{opacity:0}}
+@keyframes pg-c1{0%{opacity:0}3%,28%{opacity:1}31%,100%{opacity:0}}
+@keyframes pg-c2{0%,31%{opacity:0}34%,58%{opacity:1}61%,100%{opacity:0}}
+@keyframes pg-c3{0%,61%{opacity:0}64%,100%{opacity:1}}
+@keyframes pg-ball{0%,100%{transform:translate(0,0)}25%{transform:translate(22px,-26px)}50%{transform:translate(44px,0)}75%{transform:translate(22px,-18px)}}
+@keyframes pg-ring{0%,33%{opacity:0}38%,58%{opacity:1}62%,100%{opacity:0}}
+@keyframes pg-girl{0%,62%{transform:translateX(0)}70%{transform:translateX(34px)}76%{transform:translateX(12px)}83%{transform:translateX(38px)}90%{transform:translateX(16px)}100%{transform:translateX(30px)}}
+@keyframes pg-fine{0%,66%{opacity:0}70%,100%{opacity:1}}
+@keyframes pg-q{0%,72%{opacity:0}76%,100%{opacity:1}}
+</style>
+<input type="checkbox" id="pg-play" class="pg-toggle"><label for="pg-play" class="pg-btn"><span class="pg-play">▶ Play the animation (18 seconds, no sound)</span><span class="pg-stop">■ Stop the animation</span></label>
+<svg viewBox="0 0 400 230" role="img" aria-labelledby="pg-t pg-d"><title id="pg-t">On the playground</title><desc id="pg-d">A playground at break time. Three children play a ball game in the middle. On the left, an autistic boy plays alone with a toy train, and a teacher on the right notices him straight away. Then an autistic girl near the group moves in and out of it. She looks included, and the teacher thinks all is fine, but a question mark above her head shows she does not know the rules of the game.</desc>
+<rect width="400" height="230" rx="16" fill="#dcebe9"/>
+<path d="M0 150h400v64q0 16-16 16H16q-16 0-16-16z" fill="#9fc3c0"/>
+<path d="M0 170h400" stroke="#6fa39e" stroke-width="2" stroke-dasharray="10 8"/>
+<circle cx="350" cy="36" r="18" fill="#f3e6c9"/><circle cx="350" cy="36" r="11" fill="#e7c98c"/>
+<path d="M28 60q14-14 30 0q12-10 22 2h-52z" fill="#fffefa"/>
+<g stroke="#1f2b33" stroke-width="1.5" stroke-linejoin="round">
+ <!-- group of three in the middle -->
+ <g transform="translate(186 150)"><path d="M-14 36v-28a14 14 0 0 1 28 0v28z" fill="#2c6a66"/><circle cy="-15" r="11" fill="#c9a88f"/></g>
+ <g transform="translate(226 140)"><path d="M-14 36v-28a14 14 0 0 1 28 0v28z" fill="#6b4a36"/><circle cy="-15" r="11" fill="#ecdfd5"/></g>
+ <g transform="translate(262 152)"><path d="M-14 36v-28a14 14 0 0 1 28 0v28z" fill="#6fa39e"/><circle cy="-15" r="11" fill="#8a6a55"/></g>
+ <g class="ball"><circle cx="200" cy="118" r="7" fill="#c7923a"/></g>
+ <!-- boy alone at the left with a train -->
+ <g transform="translate(58 168)"><path d="M-13 32v-26a13 13 0 0 1 26 0v26z" fill="#2c6a66"/><circle cy="-14" r="10" fill="#ecdfd5"/></g>
+ <g><rect x="74" y="190" width="22" height="12" rx="2" fill="#c7923a"/><rect x="98" y="192" width="16" height="10" rx="2" fill="#b9852c"/><circle cx="80" cy="204" r="3" fill="#1f2b33"/><circle cx="92" cy="204" r="3" fill="#1f2b33"/><circle cx="106" cy="204" r="3" fill="#1f2b33"/></g>
+ <!-- girl near the group -->
+ <g class="girl"><g transform="translate(140 158)"><path d="M-13 34v-26a13 13 0 0 1 26 0v26z" fill="#c7923a"/><circle cy="-14" r="10" fill="#c9a88f"/><path d="M-11-17q0-14 11-14t11 14q-4-6-11-6t-11 6z" fill="#6b4a36"/></g>
+  <g class="q"><circle cx="140" cy="112" r="12" fill="#fffefa"/><text x="140" y="118" font-family="Verdana, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#9a6d22" stroke="none">?</text></g></g>
+ <!-- teacher on the right -->
+ <g transform="translate(350 150)"><path d="M-16 44v-34a16 16 0 0 1 32 0v34z" fill="#fffefa"/><circle cy="-18" r="13" fill="#8a6a55"/></g>
+</g>
+<g class="boyring"><ellipse cx="72" cy="182" rx="44" ry="36" fill="none" stroke="#9a6d22" stroke-width="3" stroke-dasharray="7 5"/></g>
+<g class="seen"><rect x="296" y="88" width="94" height="26" rx="13" fill="#fffefa" stroke="#9a6d22" stroke-width="1.5"/><text x="343" y="106" font-family="Verdana, sans-serif" font-size="12" text-anchor="middle" fill="#1f2b33">I see him</text></g>
+<g class="fine"><rect x="296" y="88" width="94" height="26" rx="13" fill="#fffefa" stroke="#2c6a66" stroke-width="1.5"/><text x="343" y="106" font-family="Verdana, sans-serif" font-size="12" text-anchor="middle" fill="#1f2b33">All fine</text></g>
+</svg>
+<div class="pg-caps" aria-hidden="true"><p class="cap0">Break time on the playground.</p><p class="cap1">Break time. A group of children play a ball game together.</p><p class="cap2">An autistic boy plays on his own. The teacher notices straight away.</p><p class="cap3">An autistic girl moves in and out of the group. She looks included, so nobody sees she doesn’t know the rules.</p></div>
+<figcaption>Press play to see how an autistic girl can blend in at break time while an autistic boy is easier to spot. There is no sound and nothing flashes.</figcaption></figure>

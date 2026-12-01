@@ -1,0 +1,33 @@
+[
+ {"scene": "intro", "lines": [
+  {"text": "For a long time, autism was seen as something that mostly happens to boys."},
+  {"text": "Over the last decade, that picture has changed."}
+ ]},
+ {"scene": "ratio", "lines": [
+  {"text": "Researchers now know that many autistic girls were simply missed."},
+  {"text": "The gap between boys and girls is smaller than people once thought."}
+ ]},
+ {"scene": "school", "lines": [
+  {"text": "At school, an autistic girl may watch and copy the people around her, to fit in."},
+  {"text": "Teachers might see a quiet, polite pupil who seems to be doing fine."}
+ ]},
+ {"scene": "home", "lines": [
+  {"text": "But hiding who you are all day is exhausting."},
+  {"text": "Many girls hold it together at school, then fall apart at home, where they feel safe."}
+ ]},
+ {"scene": "interests", "lines": [
+  {"text": "Her interests might look like everyone else’s, like animals, books or a favourite band."},
+  {"text": "What stands out is how deeply she cares about them."}
+ ]},
+ {"scene": "missed", "lines": [
+  {"text": "Too often, girls are told it’s anxiety, shyness, or an eating problem."},
+  {"text": "Many women only find out they’re autistic as adults."}
+ ]},
+ {"scene": "life", "lines": [
+  {"text": "Puberty, periods, pregnancy and menopause can bring their own sensory and emotional challenges."}
+ ]},
+ {"scene": "outro", "lines": [
+  {"text": "Being understood can change everything."},
+  {"text": "Explore guides, books and support for autistic girls and women, on ND Resources.", "say": "Explore guides, books and support for autistic girls and women, on N D Resources."}
+ ]}
+]
