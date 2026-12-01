@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:42:49.075Z",
+ "updated": "2026-12-01T08:51:16.386Z",
  "items": [
   {
    "id": "54d1b1e37ca3",
@@ -24,7 +24,9 @@
    "firstSeen": "2026-12-01T08:42:49.075Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWtZMGZqQUZDZlRTRDY0c0xsOXhUS1VCejZ5X1luMXJqcVpVX0VSMmlOYTVyZ25yYWc2anVvSDlsTWt3aXM3NVZ2TWxxMmJycjI0Ykw3QTYyUXdxQkNIUlRaWVZ4SFV5LWkyS050eXR3UHJXT0d6QnJOUWltaVJOQXRtTHFLQzUwbFhsdkVJTjJUMUhFdjFTdFQwTDc1VnNnTlE?oc=5\" target=\"_blank\">Artist excited by visit to autism charity’s life-changing County Durham farm</a>&nbsp;&nbsp;<font color=\"#6f",
    "score": 0,
-   "alsoIn": [],
+   "alsoIn": [
+    "Google News UK: autism"
+   ],
    "status": "new"
   },
   {
@@ -88,6 +90,19 @@
    "published": "2026-12-01T04:26:53.000Z",
    "firstSeen": "2026-12-01T08:42:49.075Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMTJONGlkVUZ5emtqN2VBWFo4U1BiSUJfOE81M2tqbmh0bXlBeUZQalZVZFhYRmRHUXZpWTFrbW05amc3S1FYelRhVF85c1lpX2NVaE05cjRKdHIwaklfX2pzVjA0Wk5kT3hwSmp1UXhQUHlXWXNxa1ZQSUtobDBwNlJqZk9uN0Y4MUpJSEl2TENGb1ZJN2RkMUU2V2s2YnVFalkxaUdtWTVVNDlRaWVralE4dEt5MEM5OEZMb2dySWV2RDFvendQa05OYXl1aEotRVNDRklaMk83Z19yZ0tMUnRkbmFDUWZKS3d6Zk9aV2RtYlk?oc=5\" target=\"_blank\">",
+   "score": 0,
+   "alsoIn": [],
+   "status": "new"
+  },
+  {
+   "id": "80e343bc807a",
+   "title": "What Does the FDA Validation Trial Mean for BlinkLab (ASX:BB1) and Its Autism Test? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTZZZ0lwQlBzRjh4R1huaWctNEoyY1lTbUc4anJpdW9rWXN1eUc1dlV4MkdiZDd4OU1DbGhRamthT2t1U1J3QzUxOG4xX1dNV0YzVk9qU2ZWNUZlYVlzeVdGNExoMkcyOVhrdlVYSnpFZUEydEFZUlZQdVVEREdSa3pkR0F4VGhmMllZUkYxc2lUUUl6WTZ5VXBsY3NGRGZ6NVJKY2dnd3ZGTklKeEhWWG1Gek4tSklzY0E?oc=5",
+   "source": "Google News UK: autism",
+   "outlet": "Kalkine",
+   "published": "2026-12-01T04:22:00.000Z",
+   "firstSeen": "2026-12-01T08:51:16.386Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTZZZ0lwQlBzRjh4R1huaWctNEoyY1lTbUc4anJpdW9rWXN1eUc1dlV4MkdiZDd4OU1DbGhRamthT2t1U1J3QzUxOG4xX1dNV0YzVk9qU2ZWNUZlYVlzeVdGNExoMkcyOVhrdlVYSnpFZUEydEFZUlZQdVVEREdSa3pkR0F4VGhmMllZUkYxc2lUUUl6WTZ5VXBsY3NGRGZ6NVJKY2dnd3ZGTklKeEhWWG1Gek4tSklzY0E?oc=5\" target=\"_blank\">What Does the FDA Validation Trial Mean for BlinkLab (ASX:BB1) and Its Autis",
    "score": 0,
    "alsoIn": [],
    "status": "new"
@@ -1294,17 +1309,17 @@
   "The Guardian (ADHD): 20 items, 0 new",
   "The Guardian (education): 16 items, 0 new",
   "ADHD UK: 10 items, 0 new",
-  "Google News UK: autism: 10 items, 1 new",
-  "Google News UK: ADHD: 10 items, 0 new",
+  "Google News UK: autism: 21 items, 1 new",
+  "Google News UK: ADHD: 6 items, 0 new",
   "Google News UK: NHS assessments: 2 items, 0 new",
-  "Google News UK: NICE: 1 items, 0 new",
+  "Google News UK: NICE: 2 items, 0 new",
   "Google News UK: charities: 1 items, 0 new",
   "Google News UK: SEND: 7 items, 0 new",
-  "Google News UK: dyslexia: 2 items, 1 new",
+  "Google News UK: dyslexia: 2 items, 0 new",
   "Google News UK: dyspraxia and DCD: 3 items, 0 new",
-  "Google News UK: Tourette: 3 items, 3 new",
-  "Google News UK: neurodivergent: 15 items, 1 new",
-  "Google News UK: inspiring stories: 53 items, 37 new",
+  "Google News UK: Tourette: 3 items, 0 new",
+  "Google News UK: neurodivergent: 14 items, 0 new",
+  "Google News UK: inspiring stories: 53 items, 0 new",
   "Google News UK: diagnosed: 7 items, 0 new"
  ]
 }
