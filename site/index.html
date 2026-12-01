@@ -107,6 +107,22 @@ nav.main a[aria-current="page"] { background: var(--accent); color: var(--accent
 .util-btn svg { width: 1rem; height: 1rem; flex: none; }
 @media (min-width: 761px) and (max-width: 1440px) { nav.main a { padding-inline: .35rem; font-size: .88rem; } }
 
+/* Christmas season (1 Dec to 6 Jan, see FESTIVE in the script). Calm by design: lights never flash,
+   snow is light and slow, stops for reduced motion and can be switched off. */
+html:not(.festive) .festive-only, html:not(.xmas-season) .season-only { display: none !important; }
+html.festive .util .wrap { justify-content: space-between; align-items: center; gap: .5rem; }
+.xmas-greet { font-family: var(--font-display); font-size: .85rem; color: var(--ink); display: inline-flex; align-items: center; gap: .4rem; margin: 0; }
+.xmas-greet svg { width: 1.1rem; height: 1.1rem; flex: none; }
+.util-right { display: flex; align-items: center; gap: .25rem; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 400px) { html.festive .util-btn, html.festive .xmas-greet { font-size: .8rem; } html.festive .util-btn { padding-inline: .35rem; } }
+html:not(.festive) .util-right { display: contents; }
+.xmas-lights { position: absolute; left: 0; right: 0; bottom: -11px; height: 16px; pointer-events: none; z-index: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='16' viewBox='0 0 120 16'%3E%3Cpath d='M0 2 Q15 7 30 2 T60 2 T90 2 T120 2' fill='none' stroke='%23556b5e' stroke-width='1.2'/%3E%3Cg%3E%3Crect x='13.5' y='4' width='3' height='2.5' rx='.6' fill='%23556b5e'/%3E%3Cellipse cx='15' cy='10' rx='3' ry='4.2' fill='%23d9a23f'/%3E%3Crect x='43.5' y='4' width='3' height='2.5' rx='.6' fill='%23556b5e'/%3E%3Cellipse cx='45' cy='10' rx='3' ry='4.2' fill='%23c4574b'/%3E%3Crect x='73.5' y='4' width='3' height='2.5' rx='.6' fill='%23556b5e'/%3E%3Cellipse cx='75' cy='10' rx='3' ry='4.2' fill='%234f9a92'/%3E%3Crect x='103.5' y='4' width='3' height='2.5' rx='.6' fill='%23556b5e'/%3E%3Cellipse cx='105' cy='10' rx='3' ry='4.2' fill='%237b9fc9'/%3E%3C/g%3E%3C/svg%3E") repeat-x left top / 120px 16px;
+  filter: drop-shadow(0 0 3px rgba(255, 214, 130, .55)); }
+html.low-stim .xmas-lights { filter: saturate(.4); }
+html.festive .comfort .wrap { padding-top: 1.5rem; }
+#xmas-snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 8; }
+@media (max-width: 760px) { .xmas-lights { bottom: -10px; height: 14px; background-size: 96px 13px; } }
 /* Comfort panel */
 .comfort { background: var(--sunk); border-bottom: 1px solid var(--line); }
 .comfort .wrap { padding-block: 1rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; }
@@ -618,9 +634,14 @@ footer .news-foot p { margin: 0; }
 
 <div class="util">
   <div class="wrap">
+    <p class="xmas-greet festive-only"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.2 2.6 2.8.3-2.1 1.9.6 2.8L12 8.2 9.5 9.6l.6-2.8L8 4.9l2.8-.3z" fill="var(--ochre)"/><path d="M12 9l-6 8h3l-3 4h12l-3-4h3z" fill="var(--accent)"/><rect x="11" y="21" width="2" height="2" fill="var(--cover-brown)"/></svg><span>Merry Christmas<span class="hide-sm"> from ND Resources</span></span></p>
+    <div class="util-right">
+    <button class="util-btn festive-only" id="snow-toggle" aria-pressed="true">Snow: on</button>
     <button class="util-btn" id="comfort-toggle" aria-expanded="false" aria-controls="comfort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span>Comfort settings<span class="hide-sm">: text size, spacing and colours</span></span></button>
+    </div>
   </div>
 </div>
+<canvas id="xmas-snow" class="festive-only" aria-hidden="true"></canvas>
 
 <header class="top">
   <div class="wrap">
@@ -640,6 +661,7 @@ footer .news-foot p { margin: 0; }
       </ul>
     </nav>
   </div>
+  <div class="xmas-lights festive-only" aria-hidden="true"></div>
 </header>
 
 <div class="comfort" id="comfort" hidden>
@@ -654,6 +676,11 @@ footer .news-foot p { margin: 0; }
       <legend>Reading</legend>
       <button class="seg" id="opt-spacious" data-opt="spacious">More spacing</button>
       <button class="seg" id="opt-lowstim" data-opt="low-stim">Softer colours</button>
+    </fieldset>
+    <fieldset class="season-only" id="festive-opts">
+      <legend>Christmas</legend>
+      <button class="seg" id="opt-festive" data-opt="festive">Decorations</button>
+      <button class="seg" id="opt-snow" data-opt="snow">Falling snow</button>
     </fieldset>
   </div>
 </div>
@@ -1690,7 +1717,8 @@ footer .news-foot p { margin: 0; }
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
 
   // Comfort settings (remembered on this device only)
-  var root = document.documentElement, prefs = { size: "", spacious: false, "low-stim": false };
+  var reduceMotion = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var root = document.documentElement, prefs = { size: "", spacious: false, "low-stim": false, festive: true, snow: !reduceMotion };
   try { prefs = Object.assign(prefs, JSON.parse(localStorage.getItem("comfort") || "{}")); } catch (e) {}
   function applyPrefs() {
     root.classList.remove("size-large", "size-larger"); if (prefs.size) root.classList.add(prefs.size);
@@ -1698,7 +1726,58 @@ footer .news-foot p { margin: 0; }
     document.querySelectorAll("[data-size]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.size === prefs.size)); });
     document.querySelectorAll("[data-opt]").forEach(function (b) { b.setAttribute("aria-pressed", String(!!prefs[b.dataset.opt])); });
     try { localStorage.setItem("comfort", JSON.stringify(prefs)); } catch (e) {}
+    applyFestive();
   }
+
+  // Christmas season: shows from FESTIVE.from to FESTIVE.to every year (month-day), then switches itself off.
+  // To switch it off early, set on: false.
+  var FESTIVE = { on: true, from: "12-01", to: "01-06" };
+  var inSeason = (function () {
+    if (!FESTIVE.on) return false;
+    var q = /[?&]festive=(on|off)/.exec(location.search); if (q) return q[1] === "on";
+    var d = new Date(), md = ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    return FESTIVE.from <= FESTIVE.to ? (md >= FESTIVE.from && md <= FESTIVE.to) : (md >= FESTIVE.from || md <= FESTIVE.to);
+  })();
+  var snow = null;
+  function applyFestive() {
+    var on = inSeason && prefs.festive;
+    root.classList.toggle("festive", on); root.classList.toggle("xmas-season", inSeason);
+    if (!inSeason) return;
+    var st = document.getElementById("snow-toggle"), snowOn = on && prefs.snow;
+    st.textContent = "Snow: " + (snowOn ? "on" : "off"); st.setAttribute("aria-pressed", String(snowOn));
+    st.setAttribute("aria-label", snowOn ? "Falling snow is on. Turn it off" : "Falling snow is off. Turn it on");
+    if (snowOn) startSnow(); else stopSnow();
+  }
+  function startSnow() {
+    if (snow) return;
+    var c = document.getElementById("xmas-snow"), x = c.getContext && c.getContext("2d"); if (!x) return;
+    var darkMq = window.matchMedia && matchMedia("(prefers-color-scheme: dark)"), flakes = [], w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), raf = 0, last = 0;
+    function size() {
+      w = c.clientWidth; h = c.clientHeight; c.width = w * dpr; c.height = h * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.min(45, Math.round(w / 28));
+      while (flakes.length < n) flakes.push(make(true)); flakes.length = n;
+    }
+    function make(any) { return { x: Math.random() * w, y: any ? Math.random() * h : -6, r: 1.2 + Math.random() * 2.2, s: 12 + Math.random() * 18, p: Math.random() * 6.28, a: .45 + Math.random() * .4 }; }
+    function frame(t) {
+      var dt = Math.min(.05, last ? (t - last) / 1000 : 0); last = t;
+      var th = root.getAttribute("data-theme"), dark = th === "dark" || (th !== "light" && darkMq && darkMq.matches);
+      x.clearRect(0, 0, w, h);
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i]; f.y += f.s * dt; f.p += dt * .6; var fx = f.x + Math.sin(f.p) * 8;
+        if (f.y > h + 6) flakes[i] = f = make(false);
+        x.beginPath(); x.arc(fx, f.y, f.r, 0, 6.283);
+        x.fillStyle = dark ? "rgba(255,255,255," + f.a + ")" : "rgba(150,175,190," + f.a + ")"; x.fill();
+      }
+      raf = requestAnimationFrame(frame);
+    }
+    function vis() { if (document.hidden) { cancelAnimationFrame(raf); raf = 0; } else if (!raf) { last = 0; raf = requestAnimationFrame(frame); } }
+    size(); window.addEventListener("resize", size); document.addEventListener("visibilitychange", vis);
+    raf = requestAnimationFrame(frame);
+    snow = { stop: function () { cancelAnimationFrame(raf); window.removeEventListener("resize", size); document.removeEventListener("visibilitychange", vis); x.clearRect(0, 0, w, h); } };
+  }
+  function stopSnow() { if (snow) { snow.stop(); snow = null; } }
+  if (window.matchMedia) matchMedia("(prefers-reduced-motion: reduce)").addEventListener("change", function (e) { if (e.matches) { prefs.snow = false; applyPrefs(); } });
+  document.getElementById("snow-toggle").addEventListener("click", function () { prefs.snow = !prefs.snow; applyPrefs(); });
   document.getElementById("comfort").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
     if (b.dataset.size !== undefined) prefs.size = b.dataset.size; else if (b.dataset.opt) prefs[b.dataset.opt] = !prefs[b.dataset.opt];
