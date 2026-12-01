@@ -1,10 +1,15 @@
 """Temporary: checks each Amazon UK link in scripts/amazon_check.json ([id, kind, url]) is a live listing
 that can be bought (so it can earn commission). Writes cover-candidates/amazon-report.json."""
-import json, os, re, time, urllib.request, random
+import json, os, re, sys, time, urllib.request, random
+START = time.time()
+LIMIT = int(os.environ.get("LIMIT", "0"))
 os.makedirs("cover-candidates", exist_ok=True)
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 rep = []
-for pid, kind, url in json.load(open("scripts/amazon_check.json")):
+items = json.load(open("scripts/amazon_check.json"))
+if LIMIT: items = items[:LIMIT]
+for pid, kind, url in items:
+    if time.time() - START > 40 * 60: print("time cap reached"); break
     r = {"id": pid, "kind": kind, "url": url}
     for attempt in range(3):
         try:
@@ -26,6 +31,7 @@ for pid, kind, url in json.load(open("scripts/amazon_check.json")):
             r["status"] = "error: %s" % e
             if "404" in str(e): r["page_not_found"] = True; break
             time.sleep(3)
-    rep.append(r); print(pid, r.get("status"), r.get("unavailable"), r.get("has_buy"), r.get("page_not_found"))
+    rep.append(r); print(pid, r.get("status"), r.get("unavailable"), r.get("has_buy"), r.get("page_not_found"), flush=True)
+    json.dump(rep, open("cover-candidates/amazon-report.json", "w"), indent=1)
     time.sleep(1.5 + random.random() * 1.5)
 json.dump(rep, open("cover-candidates/amazon-report.json", "w"), indent=1)

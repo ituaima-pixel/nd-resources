@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          if [ -f scripts/amazon_check.json ]; then mkdir -p cover-candidates; python3 scripts/check_amazon_listings.py; elif [ -f scripts/photo_fetch.json ]; then python3 scripts/fetch_photo_candidates.py; mkdir -p cover-candidates; cp -r photo-candidates/. cover-candidates/; elif [ -f scripts/cover_check.json ]; then python3 scripts/check_isbn_covers.py; else python3 scripts/find_cover_candidates.py; fi
+          if [ -f scripts/amazon_check.json ]; then mkdir -p cover-candidates; LIMIT=12 python3 -u scripts/check_amazon_listings.py; elif [ -f scripts/photo_fetch.json ]; then python3 scripts/fetch_photo_candidates.py; mkdir -p cover-candidates; cp -r photo-candidates/. cover-candidates/; elif [ -f scripts/cover_check.json ]; then python3 scripts/check_isbn_covers.py; else python3 scripts/find_cover_candidates.py; fi
       - uses: actions/upload-artifact@v4
         with:
           name: cover-candidates
