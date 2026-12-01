@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d"><title id="t">How menopause and neurodivergence overlap</title><desc id="d">Two overlapping circles. The left circle is perimenopause and menopause, with hot flushes, irregular periods and joint aches. The right circle is autism and ADHD, with sensory differences, focus and memory, and emotions. Where they overlap: brain fog, poor sleep, sensory overload, mood swings and anxiety, and tiredness.</desc>
+<rect width="480" height="300" rx="24" fill="#f3e6c9"/>
+<text x="24" y="34" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#2c6a66">Where menopause and neurodivergence meet</text>
+<circle cx="188" cy="180" r="110" fill="#c7923a" fill-opacity=".28" stroke="#c7923a" stroke-width="3"/>
+<circle cx="292" cy="180" r="110" fill="#6fa39e" fill-opacity=".32" stroke="#2c6a66" stroke-width="3"/>
+<g font-family="Atkinson Hyperlegible, Verdana, sans-serif" fill="#1f2b33">
+<text x="60" y="64" font-size="14" font-weight="bold" text-anchor="start" fill="#6b4a36">Menopause</text>
+<g font-size="12" text-anchor="middle"><text x="118" y="146">Hot flushes</text><text x="116" y="178">Irregular</text><text x="116" y="192">periods</text><text x="120" y="226">Joint aches</text></g>
+<text x="420" y="64" font-size="14" font-weight="bold" text-anchor="end" fill="#2c6a66">Autism and ADHD</text>
+<g font-size="12" text-anchor="middle"><text x="362" y="146">Sensory</text><text x="362" y="160">differences</text><text x="364" y="192">Focus and</text><text x="364" y="206">memory</text><text x="352" y="236">Big feelings</text></g>
+<g font-size="12" font-weight="bold" text-anchor="middle"><text x="240" y="120">Brain fog</text><text x="240" y="146">Poor sleep</text><text x="240" y="172">Sensory</text><text x="240" y="186">overload</text><text x="240" y="212">Mood and</text><text x="240" y="226">anxiety</text><text x="240" y="250">Tiredness</text></g>
+</g>
+</svg>
