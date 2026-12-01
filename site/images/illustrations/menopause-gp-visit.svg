@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d"><title id="t">Getting ready for a GP appointment about menopause</title><desc id="d">A clipboard checklist next to a calendar marked with symptom notes. The checklist reads: Track symptoms for 2 to 3 months. Say I am autistic or I have ADHD. Ask for adjustments, like a longer or first appointment. Bring your questions written down. Ask about HRT, CBT and your ADHD medicine.</desc>
+<rect width="480" height="300" rx="24" fill="#f3e6c9"/>
+<text x="24" y="34" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#2c6a66">Ready for the GP</text>
+<g transform="translate(26 56)"><rect width="128" height="150" rx="10" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/><rect width="128" height="30" rx="10" fill="#2c6a66"/><rect y="20" width="128" height="10" fill="#2c6a66"/>
+<text x="64" y="21" font-family="Atkinson Hyperlegible, Verdana, sans-serif" font-size="12" font-weight="bold" fill="#fffefa" text-anchor="middle">Symptom diary</text>
+<g stroke="#d6d3c7" stroke-width="1"><path d="M0 60h128M0 90h128M0 120h128M32 30v120M64 30v120M96 30v120"/></g>
+<g fill="#c7923a"><circle cx="16" cy="45" r="6"/><circle cx="80" cy="75" r="6"/><circle cx="112" cy="45" r="6"/></g>
+<g fill="#6fa39e"><circle cx="48" cy="105" r="6"/><circle cx="16" cy="135" r="6"/><circle cx="112" cy="105" r="6"/></g>
+<g fill="#6b4a36"><circle cx="48" cy="45" r="6"/><circle cx="80" cy="135" r="6"/></g></g>
+<g font-family="Atkinson Hyperlegible, Verdana, sans-serif" font-size="11" fill="#1f2b33"><circle cx="34" cy="230" r="6" fill="#c7923a"/><text x="46" y="234">Hot flush</text><circle cx="34" cy="250" r="6" fill="#6fa39e"/><text x="46" y="254">Overload</text><circle cx="34" cy="270" r="6" fill="#6b4a36"/><text x="46" y="274">Bad sleep</text></g>
+<g transform="translate(176 52)"><rect width="282" height="230" rx="12" fill="#fffefa" stroke="#1f2b33" stroke-width="1.5"/><rect x="111" y="-8" width="60" height="18" rx="6" fill="#55626a"/>
+<g font-family="Atkinson Hyperlegible, Verdana, sans-serif" font-size="13" fill="#1f2b33">
+<g fill="none" stroke="#2c6a66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M16 34l6 6 10-12M16 76l6 6 10-12M16 118l6 6 10-12M16 160l6 6 10-12M16 202l6 6 10-12"/></g>
+<text x="44" y="32">Track symptoms for 2 to 3 months</text>
+<text x="44" y="74">Say “I’m autistic” or “I have ADHD”</text>
+<text x="44" y="108">Ask for adjustments, like a longer</text><text x="44" y="124">or first-of-the-day appointment</text>
+<text x="44" y="158">Bring your questions written down</text>
+<text x="44" y="192">Ask about HRT, CBT and how</text><text x="44" y="208">your ADHD medicine is working</text></g></g>
+</svg>
