@@ -7522,8 +7522,7 @@
         "url": "https://www.amazon.co.uk/dp/B08L9G216T?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "sony-wh-1000xm5-noise-cancelling-headphones",
@@ -7973,8 +7972,7 @@
       }
     ],
     "note": "Safety: supervise, let the child control the spinning, and stop if they look pale, sweaty or sick. Spinning is very strong input, so a little goes a long way.",
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "ohuhu-portable-indoor-swing-chair",
@@ -8994,7 +8992,9 @@
         "url": "https://www.amazon.co.uk/dp/B0FFG993MP?tag=ndresources-21"
       }
     ],
-    "note": "Ask the school, employer or building manager before fitting, and keep covers away from hot bulbs."
+    "note": "Ask the school, employer or building manager before fitting, and keep covers away from hot bulbs.",
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "auxmir-dimmable-touch-bedside-lamp",
@@ -9049,7 +9049,8 @@
         "url": "https://www.amazon.co.uk/dp/B000Y9PMO6?tag=ndresources-21"
       }
     ],
-    "note": "Gets hot when on: keep out of reach of young children and never move it while warm."
+    "note": "Gets hot when on: keep out of reach of young children and never move it while warm.",
+    "photo": true
   },
   {
     "id": "smartknitkids-seamless-socks-3-pack",
@@ -9076,8 +9077,7 @@
         "url": "https://www.amazon.co.uk/dp/B097PL5PTW?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "tangle-teezer-original-mini-kids",
@@ -9188,7 +9188,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B071WJNHTC?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "ecover-zero-non-bio-laundry-liquid",
@@ -9242,8 +9243,7 @@
         "url": "https://www.amazon.co.uk/dp/B09MZ25XXW?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "yumbox-original-bento-lunch-box",
@@ -9269,7 +9269,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0H1K361NM?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "dr-barmans-superbrush-junior-2-pack",
@@ -9296,8 +9297,7 @@
         "url": "https://www.amazon.co.uk/dp/B0D62ZDW98?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "oranurse-unflavoured-toothpaste-1450ppm",
@@ -10688,7 +10688,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0CW7QWWY7?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "gravity-weighted-sleep-mask",
@@ -10715,7 +10716,8 @@
         "url": "https://www.amazon.co.uk/dp/B09KDDS4YZ?tag=ndresources-21"
       }
     ],
-    "note": "Weighted item: adults and teens only."
+    "note": "Weighted item: adults and teens only.",
+    "photo": true
   },
   {
     "id": "musicozy-sleep-headphones-headband-bluetooth",
@@ -10742,7 +10744,8 @@
         "url": "https://www.amazon.co.uk/dp/B0D66LXLYM?tag=ndresources-21"
       }
     ],
-    "note": "Use a low volume."
+    "note": "Use a low volume.",
+    "photo": true
   },
   {
     "id": "melissa-and-doug-magnetic-responsibility-chart",
@@ -10768,7 +10771,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B01ALIQY1E?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "melissa-and-doug-my-first-daily-magnetic-calendar",
@@ -10794,7 +10798,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07Q5VDW8B?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "tsitsc-7-inch-digital-day-and-date-clock-with-12-reminders",
@@ -10872,7 +10877,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B076518NMG?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "smartknitkids-compresso-t-compression-undershirt",
@@ -10898,7 +10904,9 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07644Z1VX?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "spectra-seamless-sensory-school-shirt",
@@ -10950,7 +10958,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B083C2KS5W?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "xpand-no-tie-shoelaces",
@@ -10976,7 +10985,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0725SG22K?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "lock-laces-elastic-no-tie-shoelaces",
@@ -11002,7 +11012,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0DDQK3JRT?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "prettywell-seamless-wireless-comfort-bras-3-pack",
@@ -11054,7 +11065,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0FWKTT1MX?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "modibodi-teen-period-pants-hipster-bikini-heavy-flow",
@@ -11080,7 +11092,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0BKRNRJ6F?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "thinx-teens-period-underwear-3-pack",
@@ -11106,7 +11119,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0DP86DY3S?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "bodyform-washable-period-pants-bikini",
@@ -11132,7 +11146,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0DSGHH2BD?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "beurer-hk-comfort-heat-pad",
@@ -11159,7 +11174,8 @@
         "url": "https://www.amazon.co.uk/dp/B00AAW1VKQ?tag=ndresources-21"
       }
     ],
-    "note": "Electrical: follow the instructions; auto switch-off."
+    "note": "Electrical: follow the instructions; auto switch-off.",
+    "photo": true
   },
   {
     "id": "silentnight-restore-cooling-pillow-pad",
@@ -11185,7 +11201,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0CYHBRV5H?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "jisulife-life9-portable-handheld-fan",
@@ -11211,7 +11228,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0CR3JJJTS?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "bouncy-bands-for-desks",
@@ -11237,7 +11255,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B01DJL4CFK?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "kore-kids-adjustable-wobble-stool-ages-6-to-11",
@@ -11263,7 +11282,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07PJVC4TB?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "everlasting-comfort-memory-foam-foot-rest",
@@ -11289,7 +11309,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B07PGLBCFG?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "speks-supers-magnetic-fidget-balls-set-of-3",
@@ -11316,7 +11337,8 @@
         "url": "https://www.amazon.co.uk/dp/B0FJ9RBQBB?tag=ndresources-21"
       }
     ],
-    "note": "Magnets: age 14+ only. Keep away from young children and pets. Seek urgent help if swallowed."
+    "note": "Magnets: age 14+ only. Keep away from young children and pets. Seek urgent help if swallowed.",
+    "photo": true
   },
   {
     "id": "fidgi-pen-the-original-fidget-pen",
@@ -11368,7 +11390,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B08T66H85G?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "tebery-stainless-steel-divided-plates-5-sections-3-pack",
@@ -11420,7 +11443,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0DKG5SJ7L?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "rucomfy-kids-classic-cotton-bean-bag-65-x-85-cm",
@@ -11446,7 +11470,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B08NTMK12H?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "the-glowhouse-100-cm-colour-changing-sensory-bubble-lamp",
@@ -11473,7 +11498,8 @@
         "url": "https://www.amazon.co.uk/dp/B075ZTSZPX?tag=ndresources-21"
       }
     ],
-    "note": "Plug-in and filled with water: adult to set up, place where it cannot be knocked over."
+    "note": "Plug-in and filled with water: adult to set up, place where it cannot be knocked over.",
+    "photo": true
   },
   {
     "id": "the-glowhouse-fibre-optic-lamp-colour-changing",
@@ -11499,7 +11525,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B00VAHTWLK?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "astronaut-galaxy-star-projector-with-timer",
@@ -11526,7 +11553,9 @@
         "url": "https://www.amazon.co.uk/dp/B09QCYTFRC?tag=ndresources-21"
       }
     ],
-    "note": "Not to be looked into directly."
+    "note": "Not to be looked into directly.",
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "calming-corner-feelings-posters-set-of-10",
