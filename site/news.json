@@ -112,5 +112,57 @@
       }
     ],
     "related": []
+  },
+  {
+    "id": "dyslexic-screenwriter-peter-gamble-i-play-rocky",
+    "status": "published",
+    "date": "2026-12-01",
+    "category": "stories",
+    "audience": [
+      "families"
+    ],
+    "title": "\"I'm dyslexic and I'm a writer\": the screenwriter behind I Play Rocky",
+    "metaTitle": "Dyslexic screenwriter Peter Gamble on writing I Play Rocky",
+    "summary": "Peter Gamble, who wrote the new film I Play Rocky, talks about being dyslexic, the help he had as a child, and how computers set him free to write.",
+    "lede": "The new film I Play Rocky, about Sylvester Stallone writing the first Rocky film, was written by screenwriter Peter Gamble. In an interview with Fortune he spoke openly about being dyslexic, and how the right support and technology helped him build a career in writing.",
+    "points": [
+      "Peter Gamble wrote I Play Rocky, directed by Peter Farrelly and released by Amazon MGM Studios in November 2026.",
+      "He says he is dyslexic, and that dyslexia and writing \"don't normally go well together\".",
+      "He got help as a child, and says computers \"set me free\".",
+      "He worked for more than a decade, often without credit, before his own script became a major film."
+    ],
+    "sections": [
+      {
+        "id": "who",
+        "heading": "Who he is",
+        "html": "<p>Peter Gamble is a screenwriter. He studied at the USC School of Cinematic Arts in the United States, where he later taught screenwriting. For more than ten years he read and rewrote other people's scripts, often without his name on the finished film.</p>"
+      },
+      {
+        "id": "what-he-did",
+        "heading": "What he did",
+        "html": "<p>Gamble wrote <em>I Play Rocky</em> on his own, without a studio asking for it. The film tells the story of a young Sylvester Stallone writing and fighting to star in <em>Rocky</em>. Several studios turned it down at first. It was eventually directed by Peter Farrelly, premiered at the Toronto International Film Festival, and was released in cinemas in November 2026.</p>"
+      },
+      {
+        "id": "in-his-words",
+        "heading": "In his words",
+        "html": "<p>Talking to Fortune, Gamble said: \"I'm dyslexic and I'm a writer, and those things don't normally go well together.\"</p><p>He explained that his parents were able to get him help when he was young, and that \"computers set me free\". He added that he could never have written a script by hand, the way Stallone did.</p>"
+      },
+      {
+        "id": "why-it-matters",
+        "heading": "Why it matters",
+        "html": "<p>Many dyslexic children are told, directly or not, that writing is not for them. Gamble's story is a reminder that dyslexia affects how someone reads and writes, not what they have to say. Early support and the right tools, such as typing, spell checkers and speech-to-text, can open doors.</p><p>If your child is dyslexic, it may help to ask their school about assistive technology and exam access arrangements, such as extra time or a word processor.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fortune (Andrew McGowan, 29 November 2026). 'I'm dyslexic and I'm a writer': How 'I Play Rocky' screenwriter Peter Gamble beat his own long odds",
+        "url": "https://fortune.com/2026/11/29/i-play-rocky-screenwriter-peter-gamble-stallone/"
+      },
+      {
+        "title": "British Dyslexia Association. Information and support for dyslexic people and families",
+        "url": "https://www.bdadyslexia.org.uk/"
+      }
+    ],
+    "related": []
   }
 ]
