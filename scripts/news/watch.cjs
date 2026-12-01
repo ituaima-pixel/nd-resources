@@ -1,4 +1,5 @@
-// News watcher: reads UK news feeds, keeps stories about autism, ADHD and neurodivergence,
+// News watcher: reads UK news feeds, keeps stories about all neurodivergence (autism, ADHD, dyslexia,
+// dyspraxia, dyscalculia, Tourette syndrome, DLD and more), including inspiring stories about people,
 // and saves them to news/inbox.json (on the news-inbox branch). It never writes or publishes posts:
 // a scheduled Claude task reads the inbox, drafts posts in our own words, and Elina approves them first.
 //
@@ -21,9 +22,9 @@ const FEEDS = [
   { source: "BBC News Health", url: "https://feeds.bbci.co.uk/news/health/rss.xml" },
   { source: "BBC News Education", url: "https://feeds.bbci.co.uk/news/education/rss.xml" },
   { source: "BBC News UK", url: "https://feeds.bbci.co.uk/news/uk/rss.xml" },
-  { source: "The Guardian (autism)", url: "https://www.theguardian.com/society/autism/rss", all: true },
+  { source: "The Guardian (society)", url: "https://www.theguardian.com/society/rss" },
   { source: "The Guardian (ADHD)", url: "https://www.theguardian.com/society/attention-deficit-hyperactivity-disorder/rss", all: true },
-  { source: "The Guardian (special educational needs)", url: "https://www.theguardian.com/education/special-educational-needs/rss", all: true },
+  { source: "The Guardian (education)", url: "https://www.theguardian.com/education/rss" },
   { source: "ADHD UK", url: "https://adhduk.co.uk/feed/", all: true },
   { source: "Google News UK: autism", url: gn("autism UK") },
   { source: "Google News UK: ADHD", url: gn("ADHD UK") },
@@ -31,13 +32,19 @@ const FEEDS = [
   { source: "Google News UK: NICE", url: gn("NICE (autism OR ADHD OR neurodevelopmental)") },
   { source: "Google News UK: charities", url: gn("\"National Autistic Society\" OR \"ADHD UK\" OR \"ADHD Foundation\" OR \"Autistica\"") },
   { source: "Google News UK: SEND", url: gn("SEND OR EHCP \"special educational needs\"") },
+  { source: "Google News UK: dyslexia", url: gn("dyslexia OR dyslexic UK") },
+  { source: "Google News UK: dyspraxia and DCD", url: gn("dyspraxia OR dyspraxic OR \"developmental coordination disorder\" OR dyscalculia OR \"developmental language disorder\"") },
+  { source: "Google News UK: Tourette", url: gn("Tourette OR Tourettes UK") },
+  { source: "Google News UK: neurodivergent", url: gn("neurodivergent OR neurodiversity UK") },
+  { source: "Google News UK: inspiring stories", url: gn("(autistic OR ADHD OR dyslexic OR dyspraxic OR neurodivergent OR Tourette) (award OR wins OR celebrates OR inspiring OR record OR \"first\" OR launches OR founder)") },
+  { source: "Google News UK: diagnosed", url: gn("\"diagnosed with\" (autism OR ADHD OR dyslexia OR dyspraxia OR Tourette) UK") },
 ];
 
-const KEYWORDS = /\b(autis\w*|adhd|neurodiver\w*|neurodevelopment\w*|asperger\w*|tourette\w*|tics?\b|dyslexi\w*|dyspraxi\w*|dyscalculi\w*|learning disabilit\w*|special educational|ehcps?|education,? health and care plan|demand avoidance|right to choose|shared care|methylphenidate|lisdexamfetamine|elvanse|ritalin|atomoxetine|guanfacine|stimulant medication)/i;
+const KEYWORDS = /\b(autis\w*|adhd|neurodiver\w*|neurodevelopment\w*|asperger\w*|tourette\w*|tics?\b|dyslexi\w*|dyspraxi\w*|dyscalculi\w*|dysgraphi\w*|developmental coordination disorder|developmental language disorder|learning disabilit\w*|special educational|ehcps?|education,? health and care plan|demand avoidance|right to choose|shared care|methylphenidate|lisdexamfetamine|elvanse|ritalin|atomoxetine|guanfacine|stimulant medication)/i;
 // "SEND" (special educational needs and disabilities) only in capitals, so the verb "send" does not match
 const SEND = /\bSEND\b/;
 // Words that make a story more useful to our readers (shown first)
-const PRIORITY = /\b(nhs|nice|assessment|waiting|diagnos\w*|government|minister|dhsc|department for education|review|guidance|funding|medication|shortage|right to choose|ehcp|send|benefit|pip|access to work|research|study)\b/gi;
+const PRIORITY = /\b(nhs|nice|assessment|waiting|diagnos\w*|government|minister|dhsc|department for education|review|guidance|funding|medication|shortage|right to choose|ehcp|send|benefit|pip|access to work|research|study|award\w*|wins?|won|celebrat\w*|inspir\w*|record|first|launch\w*|founde[dr]|success\w*|champion\w*|achiev\w*|paralympi\w*|campaign\w*)\b/gi;
 
 const decode = (s) => String(s || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/<[^>]+>/g, " ")
   .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&apos;|&#x27;/g, "'").replace(/&#(\d+);/g, (m, n) => String.fromCharCode(n))
