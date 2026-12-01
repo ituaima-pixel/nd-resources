@@ -21,7 +21,7 @@ sections = [
   "<p>There has been increasing recognition of autistic girls over the last decade, debunking the myth that there are more autistic boys than girls. Here is a collection of resources that specifically address the needs of autistic girls and women.</p>"
   "<p>On this page you will find a short narrated video, an explanation of why girls are so often missed, how autism can look different in girls and women, what changes through puberty, adulthood and menopause, and books, organisations and next steps chosen for girls, women, parents and professionals.</p>"
   "<p class=\"muted\">We say girls and women because that is how most research is written. Much of this page also applies to non-binary and gender-diverse autistic people, who are more likely to be autistic than the general population.</p>"},
- {"id": "video", "heading": "Watch: autistic girls and women, often missed (about 1½ minutes)", "html":
+ {"id": "video", "heading": "Watch: autistic girls and women, often missed (about 1¼ minutes)", "html":
   "<p>A calm, short film with a British voiceover. Subtitles are on. Nothing flashes, and you can pause or start again at any time.</p>" + VIDEO},
  {"id": "missed", "heading": "Why were so many girls missed?", "html":
   "<p>For decades, autism was described mainly from studies of boys, so the checklists, questionnaires and the picture in most people's heads were based on how autism often looks in boys. Girls who did not fit that picture were often not referred at all.</p>"
