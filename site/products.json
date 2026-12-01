@@ -10230,5 +10230,408 @@
     "coverUrls": [
       "https://images.thenile.io/r1000/9781598572940.jpg"
     ]
+  },
+  {
+    "id": "a-kind-of-spark",
+    "kind": "book",
+    "title": "A Kind of Spark",
+    "subtitle": "",
+    "author": "Elle McNicoll",
+    "publisher": "Knights Of",
+    "edition": "2020",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Children aged 9 to 12",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "teal",
+    "summary": "Award-winning novel by an autistic author about Addie, an autistic girl in a Scottish village who campaigns for a memorial to the local women once accused of witchcraft.",
+    "isbn": "9781913311056",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1913311058?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781913311056.jpg"
+    ]
+  },
+  {
+    "id": "can-you-see-me",
+    "kind": "book",
+    "title": "Can You See Me?",
+    "subtitle": "",
+    "author": "Libby Scott, Rebecca Westcott",
+    "publisher": "Scholastic",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Children aged 9 to 12",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "mustard",
+    "summary": "Novel about Tally, an autistic girl starting secondary school and trying to fit in, with real diary entries by autistic co-author Libby Scott.",
+    "isbn": "9781407195674",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1407195670?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781407195674.jpg"
+    ]
+  },
+  {
+    "id": "a-different-sort-of-normal",
+    "kind": "book",
+    "title": "A Different Sort of Normal",
+    "subtitle": "",
+    "author": "Abigail Balfe",
+    "publisher": "Puffin",
+    "edition": "2021",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Children aged 9 and up",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "ochre",
+    "summary": "Illustrated, funny and honest memoir of growing up as an undiagnosed autistic girl.",
+    "isbn": "9780241508794",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0241508797?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780241508794.jpg"
+    ]
+  },
+  {
+    "id": "m-is-for-autism",
+    "kind": "book",
+    "title": "M is for Autism",
+    "subtitle": "",
+    "author": "The Students of Limpsfield Grange School, Vicky Martin",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2015",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Girls aged 11 and up",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "brown",
+    "summary": "Novel written by autistic girls at a UK school about M, a teenage girl who feels different and gets a late diagnosis.",
+    "isbn": "9781849056847",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1849056846?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781849056847.jpg"
+    ]
+  },
+  {
+    "id": "the-spectrum-girls-survival-guide",
+    "kind": "book",
+    "title": "The Spectrum Girl's Survival Guide",
+    "subtitle": "How to Grow Up Awesome and Autistic",
+    "author": "Siena Castellon",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2020",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Teenage girls aged 12 and up",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "teal",
+    "summary": "Practical, upbeat guide by a young autistic campaigner on school, friendships, bullying, periods, social media and being yourself.",
+    "isbn": "9781787751835",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/178775183X?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781787751835.jpg"
+    ]
+  },
+  {
+    "id": "the-autism-friendly-guide-to-periods",
+    "kind": "book",
+    "title": "The Autism-Friendly Guide to Periods",
+    "subtitle": "",
+    "author": "Robyn Steward",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "children",
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Girls aged 9 and up and their parents",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "mustard",
+    "summary": "Clear, step-by-step guide to periods with photos and sensory tips, written by an autistic author.",
+    "isbn": "9781785923241",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1785923242?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781785923241.jpg"
+    ]
+  },
+  {
+    "id": "camouflage-hidden-lives-of-autistic-women",
+    "kind": "book",
+    "title": "Camouflage",
+    "subtitle": "The Hidden Lives of Autistic Women",
+    "author": "Sarah Bargiela, illustrated by Sophie Standing",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Women wondering if they are autistic",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "ochre",
+    "summary": "Short illustrated book showing how autistic women camouflage and why they are missed, based on the author's UK research.",
+    "isbn": "9781785925665",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1785925660?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781785925665.jpg"
+    ]
+  },
+  {
+    "id": "spectrum-women",
+    "kind": "book",
+    "title": "Spectrum Women",
+    "subtitle": "Walking to the Beat of Autism",
+    "author": "Barb Cook, Michelle Garnett (eds)",
+    "publisher": "Jessica Kingsley Publishers",
+    "edition": "2018",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Autistic women and girls' families",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "teal",
+    "summary": "Autistic women share their experience and advice on identity, relationships, motherhood, health and work.",
+    "isbn": "9781785924347",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1785924346?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781785924347.jpg"
+    ]
+  },
+  {
+    "id": "odd-girl-out",
+    "kind": "book",
+    "title": "Odd Girl Out",
+    "subtitle": "An Autistic Woman in a Neurotypical World",
+    "author": "Laura James",
+    "publisher": "Bluebird",
+    "edition": "2017",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Women diagnosed as adults",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "brown",
+    "summary": "UK journalist's memoir of being diagnosed autistic in her mid-forties, and rethinking her life, work and family.",
+    "isbn": "9781509843824",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1509843825?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781509843824.jpg"
+    ]
+  },
+  {
+    "id": "strong-female-character",
+    "kind": "book",
+    "title": "Strong Female Character",
+    "subtitle": "",
+    "author": "Fern Brady",
+    "publisher": "Brazen",
+    "edition": "2023",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "adults"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Adults",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "mustard",
+    "summary": "Bestselling memoir by the Scottish comedian about growing up undiagnosed, being misunderstood, and being diagnosed autistic at 30.",
+    "isbn": "9781914240478",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/1914240472?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9781914240478.jpg"
+    ]
+  },
+  {
+    "id": "sincerely-your-autistic-child",
+    "kind": "book",
+    "title": "Sincerely, Your Autistic Child",
+    "subtitle": "What People on the Autism Spectrum Wish Their Parents Knew About Growing Up, Acceptance, and Identity",
+    "author": "Autistic Women and Nonbinary Network (eds Emily Paige Ballou, Sharon daVanport, Morénike Giwa Onaiwu)",
+    "publisher": "Beacon Press",
+    "edition": "2021",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Parents of autistic daughters",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "ochre",
+    "summary": "Autistic women and non-binary writers tell parents what helped and what hurt as they grew up.",
+    "isbn": "9780807025680",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0807025682?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780807025680.jpg"
+    ]
+  },
+  {
+    "id": "girls-and-autism",
+    "kind": "book",
+    "title": "Girls and Autism",
+    "subtitle": "Educational, Family and Personal Perspectives",
+    "author": "Barry Carpenter, Francesca Happé, Jo Egerton (eds)",
+    "publisher": "Routledge",
+    "edition": "2019",
+    "type": "Book",
+    "format": "Printed book, sold by Amazon UK",
+    "audience": [
+      "professionals",
+      "parents"
+    ],
+    "topic": "Autism in girls and women",
+    "bestFor": "Teachers, SENCos and clinicians",
+    "tags": [
+      "Autism",
+      "Women and girls"
+    ],
+    "coverColor": "brown",
+    "summary": "UK experts, parents and autistic girls on recognition, education, mental health and support.",
+    "isbn": "9780815377269",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/0815377266?tag=ndresources-21"
+      }
+    ],
+    "previews": [],
+    "coverUrls": [
+      "https://images.thenile.io/r1000/9780815377269.jpg"
+    ]
   }
 ]

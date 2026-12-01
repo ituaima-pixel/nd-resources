@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Autistic girls and women animation</title>
+<!-- Original illustrations for the "Autistic girls and women" video (no photos, no real people).
+     render.cjs loads this page, calls window.setup(timing) and window.render(t) for every frame and screenshots #stage.
+     Open it in a browser with ?play to watch it with the voiceover. -->
+<style>
+  html, body { margin: 0; background: #f5f4ef; }
+  #stage { display: block; width: 1280px; height: 720px; }
+  text { font-family: "Atkinson Hyperlegible", Verdana, sans-serif; fill: #1f2b33; }
+  .h { font-family: "Lexend", "Segoe UI", sans-serif; font-weight: 700; }
+  .m { fill: #55626a; }
+  .w { fill: #ffffff; }
+</style>
+</head>
+<body>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"></svg>
+<script>
+(function () {
+var C = { bg: '#f5f4ef', surface: '#fffefa', sunk: '#eae8df', ink: '#1f2b33', muted: '#55626a', line: '#d6d3c7',
+  accent: '#2c6a66', ochre: '#b9852c', ochreSoft: '#f3e6c9', teal: '#dcebe9', tintBrown: '#ecdfd5', deep: '#9a6d22',
+  mustard: '#c7923a', brown: '#6b4a36', sage: '#9fc3c0', sage2: '#6fa39e', skin1: '#ecdfd5', skin2: '#c9a88f', skin3: '#8a6a55' };
+var svg = document.getElementById('stage');
+
+function clamp(x, a, b) { a = a === undefined ? 0 : a; b = b === undefined ? 1 : b; return Math.max(a, Math.min(b, x)); }
+function ease(x) { x = clamp(x); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+function ramp(u, a, d) { return ease((u - a) / (d || .5)); }
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function txt(x, y, s, size, extra) { return '<text x="' + x + '" y="' + y + '" font-size="' + size + '" ' + (extra || '') + '>' + esc(s) + '</text>'; }
+function el(id) { return document.getElementById(id); }
+function op(id, v) { var e = el(id); if (e) e.setAttribute('opacity', clamp(v).toFixed(3)); }
+function tr(id, x, y, s) { var e = el(id); if (e) e.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')' + (s !== undefined ? ' scale(' + s.toFixed(3) + ')' : '')); }
+function show(id, u, a, d, dy) { var k = ramp(u, a, d || .5); op(id, k); tr(id, 0, (1 - k) * (dy === undefined ? 14 : dy)); return k; }
+
+/* ---------- drawing pieces ---------- */
+// a simple person: body + head, optional hair (girls/women), optional face
+function person(x, y, s, body, head, opts) {
+  opts = opts || {};
+  var hair = opts.hair ? (opts.long ? '<path d="M-19-28q0-22 19-22t19 22v30q-4 4-8 0v-26q-11-6-22 0v26q-4 4-8 0z" fill="' + opts.hair + '"/>' : '<path d="M-19-26q0-22 19-22t19 22q-7-10-19-10t-19 10z" fill="' + opts.hair + '"/>') : '';
+  var face = opts.face === false ? '' : '<circle cx="-6" cy="-26" r="2.2" fill="#1f2b33" stroke="none"/><circle cx="6" cy="-26" r="2.2" fill="#1f2b33" stroke="none"/>' +
+    (opts.sad ? '<path d="M-6-16q6-4 12 0" fill="none" stroke="#1f2b33" stroke-width="2" stroke-linecap="round"/>' : '<path d="M-6-18q6 5 12 0" fill="none" stroke="#1f2b33" stroke-width="2" stroke-linecap="round"/>');
+  return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')" stroke="#1f2b33" stroke-width="1.6" stroke-linejoin="round"' + (opts.id ? ' id="' + opts.id + '"' : '') + '>' +
+    (opts.long ? hair : '') + '<path d="M-24 60v-46a24 24 0 0 1 48 0v46z" fill="' + body + '"/>' +
+    '<circle cx="0" cy="-24" r="19" fill="' + head + '"/>' + (opts.long ? '' : hair) + (opts.long ? '<path d="M-19-26q0-22 19-22t19 22q-7-10-19-10t-19 10z" fill="' + opts.hair + '"/>' : '') + face + (opts.extra || '') + '</g>';
+}
+function ghost(x, y, s, id) {
+  return '<g id="' + id + '" transform="translate(' + x + ' ' + y + ') scale(' + s + ')" fill="none" stroke="#55626a" stroke-width="2" stroke-dasharray="6 5"><path d="M-24 60v-46a24 24 0 0 1 48 0v46z"/><circle cx="0" cy="-24" r="19"/></g>';
+}
+function battery(id, x, y, s) {
+  return '<g id="' + id + '" transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><rect x="0" y="0" width="110" height="48" rx="9" fill="#fffefa" stroke="#1f2b33" stroke-width="2.5"/>' +
+    '<rect x="110" y="15" width="9" height="18" rx="2" fill="#1f2b33"/><rect id="' + id + '-lvl" x="6" y="6" width="98" height="36" rx="5" fill="' + C.accent + '"/></g>';
+}
+function setBattery(id, k) { var r = el(id + '-lvl'); if (!r) return; r.setAttribute('width', Math.max(4, 98 * k).toFixed(1)); r.setAttribute('fill', k > .55 ? C.accent : k > .25 ? C.mustard : C.ochre); }
+function bubble(id, x, y, w, h, label, size, tail) {
+  return '<g id="' + id + '" opacity="0"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + (h / 2.4) + '" fill="#fffefa" stroke="#1f2b33" stroke-width="2"/>' +
+    (tail === false ? '' : '<path d="M' + (x + w * .3) + ' ' + (y + h - 1) + 'l-8 18 22-17" fill="#fffefa" stroke="#1f2b33" stroke-width="2" stroke-linejoin="round"/><path d="M' + (x + w * .3 - 2) + ' ' + (y + h - 2) + 'h22" stroke="#fffefa" stroke-width="4"/>') +
+    txt(x + w / 2, y + h / 2 + (size || 22) * .36, label, size || 22, 'text-anchor="middle" font-weight="700"') + '</g>';
+}
+function tick(x, y, s, col) { return '<path d="M' + x + ' ' + y + 'l' + (6 * s) + ' ' + (6 * s) + 'l' + (12 * s) + '-' + (13 * s) + '" fill="none" stroke="' + (col || '#fff') + '" stroke-width="' + (3.5 * s) + '" stroke-linecap="round" stroke-linejoin="round"/>'; }
+function heart(x, y, s, col) { return '<path transform="translate(' + x + ' ' + y + ') scale(' + s + ')" d="M0 8c-6-6-16-10-16-19 0-6 5-10 10-10 3 0 5 2 6 4 1-2 3-4 6-4 5 0 10 4 10 10 0 9-10 13-16 19z" fill="' + (col || C.mustard) + '"/>'; }
+function hills() { return '<path d="M0 580q320-60 640-16t640-12V720H0z" fill="' + C.sage + '"/><path d="M0 636q340-44 660 0t620-8V720H0z" fill="' + C.sage2 + '"/>'; }
+function heading(s, col) { return txt(90, 110, s, 40, 'class="h" style="fill:' + (col || C.accent) + '"'); }
+var GIRL = { hair: C.brown, long: true };
+
+/* ---------- scenes ---------- */
+var S = {};
+S.intro = {
+  svg: function (p) {
+    return '<g>' + hills() + '<circle cx="1110" cy="130" r="64" fill="' + C.ochreSoft + '"/><circle cx="1110" cy="130" r="40" fill="#e7c98c"/></g>' +
+      '<g id="' + p + 't0">' + txt(100, 200, 'ND Resources', 26, 'class="h" style="fill:' + C.accent + '"') + '</g>' +
+      '<g id="' + p + 't1">' + txt(100, 282, 'Autistic girls', 66, 'class="h"') + txt(100, 356, 'and women', 66, 'class="h"') + '</g>' +
+      '<g id="' + p + 't2">' + txt(104, 418, 'Often missed. Now being seen.', 30, 'class="m"') + '</g>' +
+      '<g id="' + p + 'spot" opacity="0"><ellipse cx="900" cy="560" rx="150" ry="34" fill="#fff6dc"/><path d="M820 120L760 560h280L980 120z" fill="#fff6dc" opacity=".55"/></g>' +
+      '<g id="' + p + 'boys">' + person(760, 470, 1.25, C.accent, C.skin1) + person(1050, 470, 1.25, C.accent, C.skin2) + '</g>' +
+      '<g id="' + p + 'girl">' + person(900, 460, 1.45, C.mustard, C.skin2, GIRL) + '</g>';
+  },
+  update: function (p, u, c) {
+    show(p + 't0', u, .1, .7); show(p + 't1', u, .4, .8); show(p + 't2', u, c[1] - .1, .8);
+    show(p + 'boys', u, .6, .8, 16);
+    var g = ramp(u, 1.6, 1.2); op(p + 'girl', .25 + .75 * ramp(u, c[1], 1.2)); tr(p + 'girl', 0, (1 - g) * 16);
+    op(p + 'spot', ramp(u, c[1] + .2, 1.4));
+  }
+};
+
+S.ratio = {
+  svg: function (p) {
+    var s = heading('Who gets noticed?') + txt(90, 220, 'Boys', 26, 'class="h"') + txt(90, 450, 'Girls', 26, 'class="h"');
+    for (var i = 0; i < 8; i++) s += '<g id="' + p + 'b' + i + '" opacity="0">' + person(270 + i * 120, 220, 1.15, C.accent, i % 2 ? C.skin1 : C.skin3) + '</g>';
+    for (var j = 0; j < 8; j++) {
+      s += '<g id="' + p + 'g' + j + '" opacity="0">' + (j < 3 ? person(270 + j * 120, 450, 1.15, C.mustard, j % 2 ? C.skin1 : C.skin2, GIRL) :
+        ghost(270 + j * 120, 450, 1.15, p + 'gh' + j) + '<g id="' + p + 'gf' + j + '" opacity="0">' + person(270 + j * 120, 450, 1.15, C.mustard, j % 2 ? C.skin3 : C.skin1, GIRL) + '</g>') + '</g>';
+    }
+    s += '<g id="' + p + 'lab" opacity="0"><path d="M600 560h560" stroke="' + C.deep + '" stroke-width="3"/>' + txt(640, 600, 'Missed, or diagnosed late', 26, 'class="h" style="fill:' + C.deep + '"') + '</g>' +
+      '<g id="' + p + 'gap" opacity="0"><rect x="830" y="70" width="380" height="58" rx="29" fill="' + C.teal + '"/>' + txt(1020, 108, 'The gap is smaller than we thought', 21, 'text-anchor="middle" font-weight="700" style="fill:' + C.accent + '"') + '</g>';
+    return s;
+  },
+  update: function (p, u, c) {
+    for (var i = 0; i < 8; i++) show(p + 'b' + i, u, .1 + i * .12, .4, 10);
+    for (var j = 0; j < 8; j++) show(p + 'g' + j, u, .8 + j * .15, .4, 10);
+    show(p + 'lab', u, 2.0, .6, 6);
+    for (var k = 3; k < 8; k++) { var f = ramp(u, c[1] + .2 + (k - 3) * .35, .6); op(p + 'gf' + k, f); op(p + 'gh' + k, 1 - f); }
+    show(p + 'gap', u, c[1] + 1.2, .6, 8);
+  }
+};
+
+S.school = {
+  svg: function (p) {
+    var s = '<rect x="0" y="540" width="1280" height="180" fill="' + C.sunk + '"/>' +
+      '<rect x="420" y="30" width="440" height="150" rx="10" fill="' + C.accent + '" stroke="' + C.brown + '" stroke-width="10"/>' +
+      txt(450, 85, 'Year 7  ·  Science', 28, 'class="h w"') + '<path d="M450 120h300M450 150h220" stroke="#fffefa" stroke-width="5" stroke-linecap="round" opacity=".7"/>' +
+      battery(p + 'bat', 70, 60, 1.1) + txt(70, 140, 'Energy', 20, 'class="m" font-weight="700"');
+    // two classmates laughing, the girl in the middle copying them
+    s += '<g>' + person(330, 430, 1.4, C.sage2, C.skin3) + person(950, 430, 1.4, C.brown, C.skin1, { hair: '#1f2b33', long: true }) + '</g>' +
+      '<g id="' + p + 'girl">' + person(640, 420, 1.6, C.mustard, C.skin2, GIRL) + '</g>' +
+      '<g id="' + p + 'eyes"></g>' +
+      '<rect x="180" y="520" width="920" height="20" rx="5" fill="' + C.brown + '"/><path d="M220 540v120M1060 540v120" stroke="' + C.brown + '" stroke-width="10" stroke-linecap="round"/>' +
+      bubble(p + 'l1', 220, 250, 150, 64, 'Ha ha!', 26) + bubble(p + 'l2', 900, 250, 150, 64, 'Ha ha!', 26) + bubble(p + 'l3', 590, 210, 150, 64, 'Ha ha!', 26) +
+      '<g id="' + p + 'watch" opacity="0"><path d="M560 310q-80-30-160 10" fill="none" stroke="' + C.deep + '" stroke-width="3" stroke-dasharray="8 7"/><path d="M720 310q80-30 160 10" fill="none" stroke="' + C.deep + '" stroke-width="3" stroke-dasharray="8 7"/>' +
+        txt(640, 226, 'watch  ·  copy  ·  fit in', 22, 'text-anchor="middle" font-weight="700" style="fill:' + C.deep + '"') + '</g>' +
+      // teacher's report card
+      '<g id="' + p + 'rep" opacity="0"><rect x="930" y="40" width="300" height="170" rx="14" fill="#fffefa" stroke="' + C.line + '" stroke-width="2"/>' +
+        txt(955, 82, 'Teacher’s notes', 22, 'class="h"') + txt(955, 122, 'Quiet', 22) + txt(955, 154, 'Polite', 22) + txt(955, 186, 'Doing fine', 22) +
+        '<circle cx="1180" cy="112" r="13" fill="' + C.accent + '"/>' + tick(1173, 112, .6) + '<circle cx="1180" cy="146" r="13" fill="' + C.accent + '"/>' + tick(1173, 146, .6) + '<circle cx="1180" cy="180" r="13" fill="' + C.accent + '"/>' + tick(1173, 180, .6) + '</g>';
+    return s;
+  },
+  update: function (p, u, c, dur) {
+    setBattery(p + 'bat', 1 - .5 * clamp(u / (dur + .5)));
+    op(p + 'l1', ramp(u, .8, .3) * (1 - ramp(u, 3.2, .3))); op(p + 'l2', ramp(u, 1.1, .3) * (1 - ramp(u, 3.2, .3)));
+    op(p + 'l3', ramp(u, 2.0, .3) * (1 - ramp(u, 3.6, .3)));
+    show(p + 'watch', u, .4, .6, 0);
+    var look = Math.sin(u * 2.2) * 5; var g = el(p + 'girl'); if (g) g.setAttribute('transform', 'translate(' + look.toFixed(1) + ' 0)');
+    show(p + 'rep', u, c[1] + .2, .6, 10);
+  }
+};
+
+S.home = {
+  svg: function (p) {
+    return '<rect x="0" y="560" width="1280" height="160" fill="' + C.tintBrown + '"/>' +
+      '<rect x="90" y="150" width="190" height="410" rx="10" fill="' + C.brown + '"/><circle cx="250" cy="370" r="9" fill="' + C.ochreSoft + '"/>' +
+      '<rect x="900" y="150" width="240" height="170" rx="10" fill="' + C.teal + '" stroke="' + C.brown + '" stroke-width="8"/><path d="M1020 150v170M900 235h240" stroke="' + C.brown + '" stroke-width="5"/>' +
+      battery(p + 'bat', 70, 60, 1.1) + txt(70, 140, 'Energy', 20, 'class="m" font-weight="700"') +
+      // sofa
+      '<rect x="430" y="440" width="460" height="110" rx="26" fill="' + C.sage2 + '"/><rect x="410" y="380" width="60" height="170" rx="22" fill="' + C.sage2 + '"/><rect x="850" y="380" width="60" height="170" rx="22" fill="' + C.sage2 + '"/>' +
+      '<path d="M450 550v30M870 550v30" stroke="' + C.brown + '" stroke-width="10" stroke-linecap="round"/>' +
+      // girl walking in with a bag, then curled under a blanket
+      '<g id="' + p + 'walk">' + person(330, 440, 1.5, C.mustard, C.skin2, { hair: C.brown, long: true, extra: '<rect x="18" y="0" width="30" height="40" rx="8" fill="' + C.accent + '"/>' }) + '</g>' +
+      '<g id="' + p + 'curl" opacity="0"><path d="M480 446q20-110 130-104t130 104z" fill="' + C.teal + '" stroke="#1f2b33" stroke-width="2"/>' +
+        '<circle cx="540" cy="392" r="30" fill="' + C.skin2 + '" stroke="#1f2b33" stroke-width="2"/><path d="M512 388q0-32 28-32t28 32q-8-10-28-10t-28 10z" fill="' + C.brown + '"/>' +
+        '<path d="M528 398h8M546 398h8" stroke="#1f2b33" stroke-width="2.5" stroke-linecap="round"/></g>' +
+      '<g id="' + p + 'cloud" opacity="0"><path d="M500 300q-30 0-30-26t32-26q8-26 40-22 20-20 46 0 34-4 34 26 26 6 14 30-8 18-30 18z" fill="#c9cfd2"/></g>' +
+      '<g id="' + p + 'parent" opacity="0">' + person(790, 380, 1.45, C.accent, C.skin1, { hair: '#55626a' }) + '</g>' +
+      '<g id="' + p + 'h" opacity="0">' + heart(700, 310, 1.8, C.mustard) + '</g>' +
+      '<g id="' + p + 'safe" opacity="0"><rect x="880" y="380" width="300" height="56" rx="28" fill="' + C.surface + '" stroke="' + C.line + '" stroke-width="2"/>' + txt(1030, 416, 'Safe to let it out', 22, 'text-anchor="middle" font-weight="700" style="fill:' + C.accent + '"') + '</g>';
+  },
+  update: function (p, u, c, dur) {
+    setBattery(p + 'bat', .5 - .46 * ramp(u, .3, 2.2));
+    var w = ramp(u, 0, 2.2); op(p + 'walk', 1 - ramp(u, 2.3, .4)); tr(p + 'walk', w * 200, 0);
+    op(p + 'curl', ramp(u, 2.4, .5));
+    op(p + 'cloud', ramp(u, c[1], .5) * (1 - ramp(u, c[1] + 2.6, 1)));
+    show(p + 'parent', u, c[1] + 1.2, .7, 10); var hk = ramp(u, c[1] + 2.4, .6); op(p + 'h', hk); tr(p + 'h', 0, -Math.sin(u * 1.6) * 4);
+    show(p + 'safe', u, c[1] + 2.6, .6, 6);
+  }
+};
+
+S.interests = {
+  svg: function (p) {
+    var s = heading('Interests') + '<g>' + person(640, 560, 1.9, C.mustard, C.skin2, GIRL) + '</g>';
+    var icons = [
+      [330, 260, '<path d="M-26 6q0-22 26-22t26 22q0 20-26 20t-26-20z" fill="' + C.brown + '"/><circle cx="-20" cy="-26" r="10" fill="' + C.brown + '"/><circle cx="-2" cy="-34" r="10" fill="' + C.brown + '"/><circle cx="18" cy="-30" r="10" fill="' + C.brown + '"/><circle cx="30" cy="-12" r="9" fill="' + C.brown + '"/>', 'Animals'],
+      [640, 190, '<rect x="-38" y="-28" width="76" height="56" rx="6" fill="' + C.accent + '"/><path d="M0-28v56" stroke="#fffefa" stroke-width="4"/><path d="M-30-14h22M-30-2h22M8-14h22M8-2h22" stroke="#fffefa" stroke-width="3" opacity=".7"/>', 'Books'],
+      [950, 260, '<path d="M-10 22v-50l40-10v50" fill="none" stroke="' + C.ochre + '" stroke-width="7" stroke-linejoin="round"/><circle cx="-20" cy="22" r="13" fill="' + C.ochre + '"/><circle cx="20" cy="12" r="13" fill="' + C.ochre + '"/>', 'A favourite band']];
+    icons.forEach(function (ic, i) {
+      s += '<g id="' + p + 'i' + i + '" opacity="0"><circle cx="' + ic[0] + '" cy="' + ic[1] + '" r="74" fill="#fffefa" stroke="' + C.line + '" stroke-width="2"/><g transform="translate(' + ic[0] + ' ' + (ic[1] - 6) + ')">' + ic[2] + '</g>' +
+        txt(ic[0], ic[1] + 108, ic[3], 22, 'text-anchor="middle" font-weight="700"') + '</g>';
+    });
+    // the "depth": fact cards that pile up around the books
+    var facts = ['Every book in the series', 'Author’s whole life story', 'Maps of the world', 'Characters’ family trees', 'Re-read 14 times', 'Fan art and stories'];
+    facts.forEach(function (f, i) {
+      var x = i % 2 ? 890 : 140, y = 420 + Math.floor(i / 2) * 80;
+      s += '<g id="' + p + 'f' + i + '" opacity="0"><rect x="' + x + '" y="' + y + '" width="250" height="56" rx="12" fill="' + C.ochreSoft + '" stroke="' + C.ochre + '" stroke-width="2"/>' + txt(x + 125, y + 35, f, 19, 'text-anchor="middle"') + '</g>';
+    });
+    s += '<g id="' + p + 'deep" opacity="0"><rect x="830" y="70" width="380" height="58" rx="29" fill="' + C.teal + '"/>' + txt(1020, 108, 'Not unusual. Unusually deep.', 22, 'text-anchor="middle" font-weight="700" style="fill:' + C.accent + '"') + '</g>';
+    return s;
+  },
+  update: function (p, u, c) {
+    for (var i = 0; i < 3; i++) show(p + 'i' + i, u, .8 + i * .9, .6, 10);
+    var k = ramp(u, c[1], .8); tr(p + 'i1', 0, 0); var e = el(p + 'i1'); if (e && k > 0) e.setAttribute('transform', 'translate(' + (640 - 640 * (1 + .25 * k)).toFixed(1) + ' ' + (190 - 190 * (1 + .25 * k)).toFixed(1) + ') scale(' + (1 + .25 * k).toFixed(3) + ')');
+    op(p + 'i0', ramp(u, .8, .6) * (1 - .6 * k)); op(p + 'i2', ramp(u, 2.6, .6) * (1 - .6 * k));
+    for (var j = 0; j < 6; j++) show(p + 'f' + j, u, c[1] + .4 + j * .45, .5, 10);
+    show(p + 'deep', u, c[1] + 2.6, .6, 8);
+  }
+};
+
+S.missed = {
+  svg: function (p) {
+    var s = heading('Missed, or mislabelled') +
+      '<g>' + person(240, 430, 1.5, C.mustard, C.skin1, { hair: C.brown, long: true, sad: true }) + '</g>';
+    ['Anxiety', 'Shyness', 'Eating problem'].forEach(function (l, i) {
+      s += '<g id="' + p + 'tag' + i + '" opacity="0"><rect x="' + (380 + i * 40) + '" y="' + (220 + i * 92) + '" width="260" height="64" rx="10" fill="#fffefa" stroke="' + C.muted + '" stroke-width="2" stroke-dasharray="7 6"/>' +
+        txt(510 + i * 40, 262 + i * 92, l, 26, 'text-anchor="middle" class="m" font-weight="700"') + '</g>';
+    });
+    // timeline of ages, with the diagnosis arriving late
+    s += '<g id="' + p + 'tl" opacity="0"><path d="M100 610h1080" stroke="' + C.sage2 + '" stroke-width="10" stroke-linecap="round"/>';
+    [[180, '5'], [380, '12'], [580, '18'], [780, '25'], [980, '35'], [1150, '45']].forEach(function (a) { s += '<circle cx="' + a[0] + '" cy="610" r="10" fill="' + C.sage2 + '"/>' + txt(a[0], 660, 'Age ' + a[1], 20, 'text-anchor="middle" class="m"'); });
+    s += '</g><g id="' + p + 'mk" opacity="0"><circle r="20" fill="' + C.mustard + '" stroke="#fffefa" stroke-width="4"/></g>' +
+      '<g id="' + p + 'dx" opacity="0"><rect x="830" y="430" width="300" height="110" rx="16" fill="' + C.teal + '" stroke="' + C.accent + '" stroke-width="2.5"/>' +
+        '<circle cx="880" cy="485" r="24" fill="' + C.accent + '"/>' + tick(869, 485, 1) + txt(920, 476, 'Diagnosed', 24, 'class="h"') + txt(920, 508, 'autistic at 35', 22) + '</g>';
+    return s;
+  },
+  update: function (p, u, c) {
+    for (var i = 0; i < 3; i++) show(p + 'tag' + i, u, .5 + i * 1.0, .5, -10);
+    show(p + 'tl', u, c[1] - .3, .6, 0);
+    var m = ramp(u, c[1] + .1, 2.4); op(p + 'mk', ramp(u, c[1], .4)); tr(p + 'mk', 180 + 800 * m, 610);
+    show(p + 'dx', u, c[1] + 2.4, .6, 10);
+  }
+};
+
+S.life = {
+  svg: function (p) {
+    var s = heading('Every stage of life') + '<path d="M80 420q130-90 260 0t260 0 260 0 260 0 120 0" fill="none" stroke="' + C.sage + '" stroke-width="22" stroke-linecap="round"/>';
+    var st = [[210, 'Puberty', 'Changing body,', 'new feelings'], [470, 'Periods', 'Sensory overload,', 'mood changes'], [730, 'Pregnancy', 'A new sensory', 'world'], [990, 'Menopause', 'Can bring more', 'overload and tiredness']];
+    var col = [C.accent, C.mustard, C.brown, C.sage2];
+    st.forEach(function (x, i) {
+      s += '<g id="' + p + 's' + i + '" opacity="0"><circle cx="' + x[0] + '" cy="' + curveY(x[0]).toFixed(1) + '" r="26" fill="' + col[i] + '" stroke="#fffefa" stroke-width="5"/>' +
+        txt(x[0], 540, x[1], 30, 'text-anchor="middle" class="h"') + txt(x[0], 580, x[2], 21, 'text-anchor="middle" class="m"') + txt(x[0], 610, x[3], 21, 'text-anchor="middle" class="m"') + '</g>';
+    });
+    s += '<g id="' + p + 'w">' + person(0, 0, 1.0, C.mustard, C.skin2, GIRL) + '</g>';
+    return s;
+  },
+  update: function (p, u, c, dur) {
+    for (var i = 0; i < 4; i++) show(p + 's' + i, u, .3 + i * (dur - 1) / 4, .5, 10);
+    var x = 120 + 900 * ramp(u, .2, Math.max(3, dur - .6));
+    tr(p + 'w', x, curveY(x) - 72, 1);
+  }
+};
+function curveY(x) { var n = Math.floor((x - 80) / 260), t = (x - 80 - 260 * n) / 260, cy = n % 2 ? 510 : 330; return (1 - t) * (1 - t) * 420 + 2 * t * (1 - t) * cy + t * t * 420; }
+
+S.outro = {
+  svg: function (p) {
+    return hills() + '<g id="' + p + 'a">' + txt(640, 170, 'Being understood', 58, 'class="h" text-anchor="middle"') + txt(640, 236, 'can change everything', 58, 'class="h" text-anchor="middle" style="fill:' + C.accent + '"') + '</g>' +
+      '<g id="' + p + 'ppl">' + person(470, 470, 1.1, C.mustard, C.skin2, GIRL) + person(570, 450, 1.35, C.accent, C.skin3, { hair: '#1f2b33', long: true }) +
+        person(710, 450, 1.35, C.brown, C.skin1, { hair: '#c9b48a', long: true }) + person(810, 470, 1.2, C.sage2, C.skin2, { hair: '#55626a' }) + '</g>' +
+      '<g id="' + p + 'h">' + heart(640, 330, 2, C.mustard) + '</g>' +
+      '<g id="' + p + 'b"><rect x="290" y="560" width="700" height="80" rx="20" fill="' + C.surface + '" stroke="' + C.line + '" stroke-width="2"/>' +
+        txt(640, 596, 'Guides, books and support on ND Resources', 24, 'class="h" text-anchor="middle"') + txt(640, 626, 'neurodivergentresources.co.uk', 20, 'class="m" text-anchor="middle"') + '</g>';
+  },
+  update: function (p, u, c) {
+    show(p + 'a', u, 0, .8); show(p + 'ppl', u, .5, .9, 14);
+    var k = ramp(u, 1.1, .8); op(p + 'h', k); tr(p + 'h', 0, Math.sin(u * 1.6) * 4);
+    show(p + 'b', u, c[1] - .1, .7, 10);
+  }
+};
+
+/* ---------- build ---------- */
+var order = [], FADE = .5;
+function build(T) {
+  var out = '<rect width="1280" height="720" fill="' + C.bg + '"/>';
+  T.scenes.forEach(function (sc, i) { var p = 's' + i + '_'; order.push({ k: sc.scene, p: p, start: i === 0 ? 0 : sc.start, end: sc.end, cues: sc.cues.map(function (q) { return q.start - (i === 0 ? 0 : sc.start); }) }); out += '<g id="' + p + 'root" opacity="0">' + S[sc.scene].svg(p) + '</g>'; });
+  svg.innerHTML = out;
+}
+window.render = function (t) {
+  order.forEach(function (o, i) {
+    var dur = o.end - o.start;
+    var inK = i === 0 ? 1 : ramp(t, o.start - FADE / 2, FADE), outK = i === order.length - 1 ? 1 : 1 - ramp(t, o.end - FADE / 2, FADE);
+    var vis = Math.min(inK, outK);
+    el(o.p + 'root').setAttribute('opacity', vis.toFixed(3));
+    el(o.p + 'root').setAttribute('display', vis <= 0.001 ? 'none' : 'inline');
+    if (vis > 0.001) S[o.k].update(o.p, clamp(t - o.start, 0, dur + FADE), o.cues, dur);
+  });
+};
+window.setup = function (T) { build(T); window.render(0); };
+if (/[?&]play/.test(location.search)) {
+  fetch('timing.json').then(function (r) { return r.json(); }).then(function (T) {
+    window.setup(T);
+    var a = new Audio(new URLSearchParams(location.search).get('audio') || 'voice.wav');
+    document.body.insertAdjacentHTML('beforeend', '<p><button id="pl">Play</button></p>');
+    el('pl').onclick = function () { a.paused ? a.play() : a.pause(); };
+    (function loop() { window.render(a.currentTime); requestAnimationFrame(loop); })();
+  });
+}
+})();
+</script>
+</body>
+</html>
