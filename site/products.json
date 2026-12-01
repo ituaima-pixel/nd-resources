@@ -6525,7 +6525,8 @@
     "type": "Sensory and calm tool",
     "format": "Sold on Amazon UK",
     "audience": [
-      "sensory"
+      "sensory",
+      "calm-corner"
     ],
     "topic": "Calm space",
     "bestFor": "Children, adults",
@@ -6552,7 +6553,8 @@
     "type": "Sensory and calm tool",
     "format": "Sold on Amazon UK",
     "audience": [
-      "sensory"
+      "sensory",
+      "calm-corner"
     ],
     "topic": "Calm space",
     "bestFor": "Children",
@@ -7520,8 +7522,7 @@
         "url": "https://www.amazon.co.uk/dp/B08L9G216T?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "sony-wh-1000xm5-noise-cancelling-headphones",
@@ -7971,8 +7972,7 @@
       }
     ],
     "note": "Safety: supervise, let the child control the spinning, and stop if they look pale, sweaty or sick. Spinning is very strong input, so a little goes a long way.",
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "ohuhu-portable-indoor-swing-chair",
@@ -8150,7 +8150,8 @@
     "type": "Sensory and calm tool",
     "format": "Sold on Amazon UK",
     "audience": [
-      "sensory"
+      "sensory",
+      "calm-corner"
     ],
     "topic": "Heavy work",
     "bestFor": "Children",
@@ -8991,7 +8992,9 @@
         "url": "https://www.amazon.co.uk/dp/B0FFG993MP?tag=ndresources-21"
       }
     ],
-    "note": "Ask the school, employer or building manager before fitting, and keep covers away from hot bulbs."
+    "note": "Ask the school, employer or building manager before fitting, and keep covers away from hot bulbs.",
+    "photo": true,
+    "photoSimilar": true
   },
   {
     "id": "auxmir-dimmable-touch-bedside-lamp",
@@ -9029,7 +9032,8 @@
     "type": "Sensory and calm tool",
     "format": "Sold on Amazon UK",
     "audience": [
-      "sensory"
+      "sensory",
+      "calm-corner"
     ],
     "topic": "Sight",
     "bestFor": "Older children and adults",
@@ -9045,7 +9049,8 @@
         "url": "https://www.amazon.co.uk/dp/B000Y9PMO6?tag=ndresources-21"
       }
     ],
-    "note": "Gets hot when on: keep out of reach of young children and never move it while warm."
+    "note": "Gets hot when on: keep out of reach of young children and never move it while warm.",
+    "photo": true
   },
   {
     "id": "smartknitkids-seamless-socks-3-pack",
@@ -9072,8 +9077,7 @@
         "url": "https://www.amazon.co.uk/dp/B097PL5PTW?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "tangle-teezer-original-mini-kids",
@@ -9184,7 +9188,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B071WJNHTC?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "ecover-zero-non-bio-laundry-liquid",
@@ -9238,8 +9243,7 @@
         "url": "https://www.amazon.co.uk/dp/B09MZ25XXW?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "yumbox-original-bento-lunch-box",
@@ -9265,7 +9269,8 @@
         "retailer": "amazon",
         "url": "https://www.amazon.co.uk/dp/B0H1K361NM?tag=ndresources-21"
       }
-    ]
+    ],
+    "photo": true
   },
   {
     "id": "dr-barmans-superbrush-junior-2-pack",
@@ -9292,8 +9297,7 @@
         "url": "https://www.amazon.co.uk/dp/B0D62ZDW98?tag=ndresources-21"
       }
     ],
-    "photo": true,
-    "photoSimilar": true
+    "photo": true
   },
   {
     "id": "oranurse-unflavoured-toothpaste-1450ppm",
@@ -10632,6 +10636,951 @@
     "previews": [],
     "coverUrls": [
       "https://images.thenile.io/r1000/9780815377269.jpg"
+    ]
+  },
+  {
+    "id": "tommee-tippee-sleeptight-portable-blackout-blind-large",
+    "kind": "product",
+    "title": "Tommee Tippee Sleeptight Portable Blackout Blind (large)",
+    "subtitle": "Tommee Tippee",
+    "brand": "Tommee Tippee",
+    "type": "Sleep and comfort",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sleep"
+    ],
+    "topic": "Noise and light",
+    "bestFor": "Children and adults",
+    "tags": [
+      "noise and light"
+    ],
+    "coverColor": "teal",
+    "tile": "blind",
+    "summary": "Sticks to any window with suction cups. Makes rooms dark for early summer nights, holidays and grandparents' houses.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08BD8YCC7?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "yogasleep-hushh-2-portable-sound-machine",
+    "kind": "product",
+    "title": "Yogasleep Hushh 2 Portable Sound Machine",
+    "subtitle": "Yogasleep",
+    "brand": "Yogasleep",
+    "type": "Sleep and comfort",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sleep"
+    ],
+    "topic": "Noise and light",
+    "bestFor": "Children",
+    "tags": [
+      "noise and light"
+    ],
+    "coverColor": "teal",
+    "tile": "noise",
+    "summary": "Small, rechargeable white noise with a night light and child lock. Takes the bedtime sound routine on trips.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CW7QWWY7?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "gravity-weighted-sleep-mask",
+    "kind": "product",
+    "title": "Gravity Weighted Sleep Mask",
+    "subtitle": "Gravity",
+    "brand": "Gravity",
+    "type": "Sleep and comfort",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sleep"
+    ],
+    "topic": "Noise and light",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "noise and light"
+    ],
+    "coverColor": "mustard",
+    "tile": "mask",
+    "summary": "Blocks light with gentle weight over the eyes. Many autistic adults find the pressure calming.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09KDDS4YZ?tag=ndresources-21"
+      }
+    ],
+    "note": "Weighted item: adults and teens only.",
+    "photo": true
+  },
+  {
+    "id": "musicozy-sleep-headphones-headband-bluetooth",
+    "kind": "product",
+    "title": "MUSICOZY Sleep Headphones Headband (Bluetooth)",
+    "subtitle": "MUSICOZY",
+    "brand": "MUSICOZY",
+    "type": "Sleep and comfort",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sleep"
+    ],
+    "topic": "Noise and light",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "noise and light"
+    ],
+    "coverColor": "teal",
+    "tile": "headband",
+    "summary": "Soft headband with flat speakers, comfy for side sleepers. For people who need sound, podcasts or brown noise to switch off.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0D66LXLYM?tag=ndresources-21"
+      }
+    ],
+    "note": "Use a low volume.",
+    "photo": true
+  },
+  {
+    "id": "melissa-and-doug-magnetic-responsibility-chart",
+    "kind": "product",
+    "title": "Melissa & Doug Magnetic Responsibility Chart",
+    "subtitle": "Melissa & Doug",
+    "brand": "Melissa & Doug",
+    "type": "Executive function aid",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "executive-function"
+    ],
+    "topic": "Routines and planners",
+    "bestFor": "Children (3 to 10)",
+    "tags": [
+      "routines and planners"
+    ],
+    "coverColor": "mustard",
+    "tile": "chart",
+    "summary": "Wooden board with magnets for jobs and rewards. A well-known, sturdy reward and routine chart.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B01ALIQY1E?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "melissa-and-doug-my-first-daily-magnetic-calendar",
+    "kind": "product",
+    "title": "Melissa & Doug My First Daily Magnetic Calendar",
+    "subtitle": "Melissa & Doug",
+    "brand": "Melissa & Doug",
+    "type": "Executive function aid",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "executive-function"
+    ],
+    "topic": "Routines and planners",
+    "bestFor": "Children (3 to 8)",
+    "tags": [
+      "routines and planners"
+    ],
+    "coverColor": "brown",
+    "tile": "calendar",
+    "summary": "Day, date, weather and plans on one board. Helps children see what today is and what is coming.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B07Q5VDW8B?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "tsitsc-7-inch-digital-day-and-date-clock-with-12-reminders",
+    "kind": "product",
+    "title": "TSITSC 7-inch Digital Day and Date Clock with 12 reminders",
+    "subtitle": "TSITSC",
+    "brand": "TSITSC",
+    "type": "Executive function aid",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "executive-function"
+    ],
+    "topic": "Remembering things",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "remembering things"
+    ],
+    "coverColor": "teal",
+    "tile": "dayclock",
+    "summary": "Shows the full day, date and time in big letters, with 12 reminder alarms (for example medication).",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0B53CFW25?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "amazon-echo-show-5-smart-display-and-alarm-clock",
+    "kind": "product",
+    "title": "Amazon Echo Show 5 (smart display and alarm clock)",
+    "subtitle": "Amazon",
+    "brand": "Amazon",
+    "type": "Executive function aid",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "executive-function"
+    ],
+    "topic": "Remembering things",
+    "bestFor": "Teens, adults and families",
+    "tags": [
+      "remembering things"
+    ],
+    "coverColor": "teal",
+    "tile": "smartclock",
+    "summary": "Spoken and on-screen reminders, timers and routines. A Kids edition (B09KJ4ZDD3) also exists.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09B2R18PG?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "smartknitkids-seamless-sensitivity-undies-girls-3-pack",
+    "kind": "product",
+    "title": "SmartKnitKIDS Seamless Sensitivity Undies (girls, 3 pack)",
+    "subtitle": "SmartKnitKIDS",
+    "brand": "SmartKnitKIDS",
+    "type": "Clothing and dressing",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "clothing"
+    ],
+    "topic": "Seamless clothing",
+    "bestFor": "Girls",
+    "tags": [
+      "seamless clothing"
+    ],
+    "coverColor": "brown",
+    "tile": "pants",
+    "summary": "No seams, no tags. From the same brand as the seamless socks already in the shop.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B076518NMG?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "smartknitkids-compresso-t-compression-undershirt",
+    "kind": "product",
+    "title": "SmartKnitKIDS Compresso-T Compression Undershirt",
+    "subtitle": "SmartKnitKIDS",
+    "brand": "SmartKnitKIDS",
+    "type": "Clothing and dressing",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "clothing"
+    ],
+    "topic": "Seamless clothing",
+    "bestFor": "Children",
+    "tags": [
+      "seamless clothing"
+    ],
+    "coverColor": "teal",
+    "tile": "vest",
+    "summary": "Seamless, snug vest worn under clothes. Gives gentle all-day pressure and a smooth layer next to the skin.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B07644Z1VX?tag=ndresources-21"
+      }
+    ],
+    "photo": true,
+    "photoSimilar": true
+  },
+  {
+    "id": "spectra-seamless-sensory-school-shirt",
+    "kind": "product",
+    "title": "Spectra Seamless Sensory School Shirt",
+    "subtitle": "Spectra Sensory Clothing",
+    "brand": "Spectra Sensory Clothing",
+    "type": "Clothing and dressing",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "clothing"
+    ],
+    "topic": "School uniform",
+    "bestFor": "Children",
+    "tags": [
+      "school uniform"
+    ],
+    "coverColor": "teal",
+    "tile": "shirt",
+    "summary": "UK sensory school shirt with no itchy seams or labels.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B083F1LCLZ?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "spectra-fully-elasticated-school-trousers",
+    "kind": "product",
+    "title": "Spectra Fully Elasticated School Trousers",
+    "subtitle": "Spectra Sensory Clothing",
+    "brand": "Spectra Sensory Clothing",
+    "type": "Clothing and dressing",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "clothing"
+    ],
+    "topic": "School uniform",
+    "bestFor": "Children and teens (up to 17/18)",
+    "tags": [
+      "school uniform"
+    ],
+    "coverColor": "teal",
+    "tile": "trousers",
+    "summary": "Soft, pull-on school trousers with no buttons or zips. Easier for children who find fastenings hard.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B083C2KS5W?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "xpand-no-tie-shoelaces",
+    "kind": "product",
+    "title": "Xpand No Tie Shoelaces",
+    "subtitle": "Xpand",
+    "brand": "Xpand",
+    "type": "Clothing and dressing",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "clothing"
+    ],
+    "topic": "Shoes and laces",
+    "bestFor": "Children and adults",
+    "tags": [
+      "shoes and laces"
+    ],
+    "coverColor": "mustard",
+    "tile": "laces",
+    "summary": "Elastic laces that turn any trainer into a slip-on. Good for dyspraxia and rushed mornings.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0725SG22K?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "lock-laces-elastic-no-tie-shoelaces",
+    "kind": "product",
+    "title": "LOCK LACES Elastic No Tie Shoelaces",
+    "subtitle": "LOCK LACES",
+    "brand": "LOCK LACES",
+    "type": "Clothing and dressing",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "clothing"
+    ],
+    "topic": "Shoes and laces",
+    "bestFor": "Children and adults",
+    "tags": [
+      "shoes and laces"
+    ],
+    "coverColor": "brown",
+    "tile": "laces",
+    "summary": "Stretchy laces with a toggle, so shoes never need tying.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0DDQK3JRT?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "prettywell-seamless-wireless-comfort-bras-3-pack",
+    "kind": "product",
+    "title": "PRETTYWELL Seamless Wireless Comfort Bras (3 pack)",
+    "subtitle": "PRETTYWELL",
+    "brand": "PRETTYWELL",
+    "type": "Clothing and dressing",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "clothing"
+    ],
+    "topic": "Seamless clothing",
+    "bestFor": "Teens and women",
+    "tags": [
+      "seamless clothing"
+    ],
+    "coverColor": "brown",
+    "tile": "bra",
+    "summary": "Soft, seamless, no wires. For girls and women who find bras scratchy or tight.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B071XNQHVR?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "wuka-teen-stretch-period-pants-midi-brief-heavy-flow",
+    "kind": "product",
+    "title": "WUKA Teen Stretch Period Pants, Midi Brief (heavy flow)",
+    "subtitle": "WUKA",
+    "brand": "WUKA",
+    "type": "Periods and menopause",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "periods-menopause"
+    ],
+    "topic": "Period pants",
+    "bestFor": "Girls and teens",
+    "tags": [
+      "period pants"
+    ],
+    "coverColor": "mustard",
+    "tile": "periodpants",
+    "summary": "UK brand. Washable, stretchy pants that fit a range of sizes. Fewer products to change at school.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0FWKTT1MX?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "modibodi-teen-period-pants-hipster-bikini-heavy-flow",
+    "kind": "product",
+    "title": "Modibodi Teen Period Pants, Hipster Bikini (heavy flow)",
+    "subtitle": "Modibodi",
+    "brand": "Modibodi",
+    "type": "Periods and menopause",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "periods-menopause"
+    ],
+    "topic": "Period pants",
+    "bestFor": "Girls and teens",
+    "tags": [
+      "period pants"
+    ],
+    "coverColor": "brown",
+    "tile": "periodpants",
+    "summary": "Soft, well-known teen period pants. A gentler option for girls who dislike pads.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0BKRNRJ6F?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "thinx-teens-period-underwear-3-pack",
+    "kind": "product",
+    "title": "Thinx Teens Period Underwear (3 pack)",
+    "subtitle": "Thinx",
+    "brand": "Thinx",
+    "type": "Periods and menopause",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "periods-menopause"
+    ],
+    "topic": "Period pants",
+    "bestFor": "Girls and teens",
+    "tags": [
+      "period pants"
+    ],
+    "coverColor": "teal",
+    "tile": "periodpants",
+    "summary": "Brief-style teen period pants in a 3 pack, so there is always a clean pair.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0DP86DY3S?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "bodyform-washable-period-pants-bikini",
+    "kind": "product",
+    "title": "Bodyform Washable Period Pants (bikini)",
+    "subtitle": "Bodyform",
+    "brand": "Bodyform",
+    "type": "Periods and menopause",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "periods-menopause"
+    ],
+    "topic": "Period pants",
+    "bestFor": "Women",
+    "tags": [
+      "period pants"
+    ],
+    "coverColor": "teal",
+    "tile": "periodpants",
+    "summary": "Familiar UK brand, up to 12 hours. For women who find pads and tampons uncomfortable.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0DSGHH2BD?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "beurer-hk-comfort-heat-pad",
+    "kind": "product",
+    "title": "Beurer HK Comfort Heat Pad",
+    "subtitle": "Beurer",
+    "brand": "Beurer",
+    "type": "Periods and menopause",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "periods-menopause"
+    ],
+    "topic": "Period comfort",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "period comfort"
+    ],
+    "coverColor": "mustard",
+    "tile": "heatpad",
+    "summary": "Soft, washable heat pad for period pain, with auto switch-off. Warmth is also calming for many.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B00AAW1VKQ?tag=ndresources-21"
+      }
+    ],
+    "note": "Electrical: follow the instructions; auto switch-off.",
+    "photo": true
+  },
+  {
+    "id": "silentnight-restore-cooling-pillow-pad",
+    "kind": "product",
+    "title": "Silentnight Restore Cooling Pillow Pad",
+    "subtitle": "Silentnight",
+    "brand": "Silentnight",
+    "type": "Periods and menopause",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "periods-menopause"
+    ],
+    "topic": "Menopause",
+    "bestFor": "Women (perimenopause and menopause)",
+    "tags": [
+      "menopause"
+    ],
+    "coverColor": "teal",
+    "tile": "coolpad",
+    "summary": "Gel pad that goes under the pillowcase to stay cool. Helps with night sweats and hot flushes.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CYHBRV5H?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "jisulife-life9-portable-handheld-fan",
+    "kind": "product",
+    "title": "JISULIFE Life9 Portable Handheld Fan",
+    "subtitle": "JISULIFE",
+    "brand": "JISULIFE",
+    "type": "Periods and menopause",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "periods-menopause"
+    ],
+    "topic": "Menopause",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "menopause"
+    ],
+    "coverColor": "teal",
+    "tile": "fan",
+    "summary": "Quiet, rechargeable pocket fan for hot flushes, busy trains and sensory overheating.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0CR3JJJTS?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "bouncy-bands-for-desks",
+    "kind": "product",
+    "title": "Bouncy Bands for Desks",
+    "subtitle": "Bouncy Bands",
+    "brand": "Bouncy Bands",
+    "type": "Focus and work",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "focus-work"
+    ],
+    "topic": "Movement while working",
+    "bestFor": "Children and teens",
+    "tags": [
+      "movement while working"
+    ],
+    "coverColor": "brown",
+    "tile": "bouncyband",
+    "summary": "Stretchy band between desk legs for restless feet. Quiet movement that does not distract others.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B01DJL4CFK?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "kore-kids-adjustable-wobble-stool-ages-6-to-11",
+    "kind": "product",
+    "title": "Kore Kids Adjustable Wobble Stool (ages 6 to 11)",
+    "subtitle": "Kore",
+    "brand": "Kore",
+    "type": "Focus and work",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "focus-work"
+    ],
+    "topic": "Movement while working",
+    "bestFor": "Children",
+    "tags": [
+      "movement while working"
+    ],
+    "coverColor": "mustard",
+    "tile": "stool",
+    "summary": "Gentle rocking seat for homework. Lets children move while they sit.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B07PJVC4TB?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "everlasting-comfort-memory-foam-foot-rest",
+    "kind": "product",
+    "title": "Everlasting Comfort Memory Foam Foot Rest",
+    "subtitle": "Everlasting Comfort",
+    "brand": "Everlasting Comfort",
+    "type": "Focus and work",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "focus-work"
+    ],
+    "topic": "Movement while working",
+    "bestFor": "Adults and teens",
+    "tags": [
+      "movement while working"
+    ],
+    "coverColor": "teal",
+    "tile": "footrest",
+    "summary": "Soft foam rest under the desk. Somewhere to put and rock fidgety feet.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B07PGLBCFG?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "speks-supers-magnetic-fidget-balls-set-of-3",
+    "kind": "product",
+    "title": "Speks Supers Magnetic Fidget Balls (set of 3)",
+    "subtitle": "Speks",
+    "brand": "Speks",
+    "type": "Focus and work",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "focus-work"
+    ],
+    "topic": "Desk fidgets",
+    "bestFor": "Teens 14+ and adults",
+    "tags": [
+      "desk fidgets"
+    ],
+    "coverColor": "mustard",
+    "tile": "magnets",
+    "summary": "Satisfying desk fidget for adults. Big balls, not tiny magnets.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0FJ9RBQBB?tag=ndresources-21"
+      }
+    ],
+    "note": "Magnets: age 14+ only. Keep away from young children and pets. Seek urgent help if swallowed.",
+    "photo": true
+  },
+  {
+    "id": "fidgi-pen-the-original-fidget-pen",
+    "kind": "product",
+    "title": "Fidgi Pen, The Original Fidget Pen",
+    "subtitle": "Fidgi",
+    "brand": "Fidgi",
+    "type": "Focus and work",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "focus-work"
+    ],
+    "topic": "Desk fidgets",
+    "bestFor": "Teens and adults",
+    "tags": [
+      "desk fidgets"
+    ],
+    "coverColor": "teal",
+    "tile": "pen",
+    "summary": "A working pen with a quiet spinner built in. A discreet fidget for meetings and lectures.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09QXPNDP6?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "jbl-jr310bt-kids-wireless-headphones-volume-limited",
+    "kind": "product",
+    "title": "JBL Jr310BT Kids Wireless Headphones (volume limited)",
+    "subtitle": "JBL",
+    "brand": "JBL",
+    "type": "Focus and work",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "focus-work"
+    ],
+    "topic": "Sound",
+    "bestFor": "Children",
+    "tags": [
+      "sound"
+    ],
+    "coverColor": "teal",
+    "tile": "headphones",
+    "summary": "Volume capped under 85 dB. For quiet homework, travel and music without risk to hearing.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08T66H85G?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "tebery-stainless-steel-divided-plates-5-sections-3-pack",
+    "kind": "product",
+    "title": "Tebery Stainless Steel Divided Plates, 5 sections (3 pack)",
+    "subtitle": "Tebery",
+    "brand": "Tebery",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Taste and food",
+    "bestFor": "Older children, teens and adults",
+    "tags": [
+      "taste and food"
+    ],
+    "coverColor": "teal",
+    "tile": "plate",
+    "summary": "Grown-up divided plates so foods do not touch. Unbreakable and dishwasher safe.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08YNNXXY4?tag=ndresources-21"
+      }
+    ]
+  },
+  {
+    "id": "doddl-childrens-cutlery-set-2-to-4-years",
+    "kind": "product",
+    "title": "doddl Children's Cutlery Set (2 to 4 years)",
+    "subtitle": "doddl",
+    "brand": "doddl",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory"
+    ],
+    "topic": "Taste and food",
+    "bestFor": "Young children",
+    "tags": [
+      "taste and food"
+    ],
+    "coverColor": "brown",
+    "tile": "cutlery",
+    "summary": "Short, chunky handles shaped for small hands. Helps children who find cutlery hard.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0DKG5SJ7L?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "rucomfy-kids-classic-cotton-bean-bag-65-x-85-cm",
+    "kind": "product",
+    "title": "rucomfy Kids Classic Cotton Bean Bag (65 x 85 cm)",
+    "subtitle": "rucomfy",
+    "brand": "rucomfy",
+    "type": "Calm-down corner",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "calm-corner"
+    ],
+    "topic": "Calm space",
+    "bestFor": "Children",
+    "tags": [
+      "calm space"
+    ],
+    "coverColor": "teal",
+    "tile": "beanbag",
+    "summary": "UK-made, machine washable bean bag. A soft place to curl up and calm down.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B08NTMK12H?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "the-glowhouse-100-cm-colour-changing-sensory-bubble-lamp",
+    "kind": "product",
+    "title": "The Glowhouse 100 cm Colour Changing Sensory Bubble Lamp",
+    "subtitle": "The Glowhouse",
+    "brand": "The Glowhouse",
+    "type": "Calm-down corner",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "calm-corner"
+    ],
+    "topic": "Calm space",
+    "bestFor": "Children and adults",
+    "tags": [
+      "calm space"
+    ],
+    "coverColor": "teal",
+    "tile": "bubbletube",
+    "summary": "Slow bubbles, floating fish and changing colours. A classic sensory room light.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B075ZTSZPX?tag=ndresources-21"
+      }
+    ],
+    "note": "Plug-in and filled with water: adult to set up, place where it cannot be knocked over.",
+    "photo": true
+  },
+  {
+    "id": "the-glowhouse-fibre-optic-lamp-colour-changing",
+    "kind": "product",
+    "title": "The Glowhouse Fibre Optic Lamp (colour changing)",
+    "subtitle": "The Glowhouse",
+    "brand": "The Glowhouse",
+    "type": "Calm-down corner",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "calm-corner"
+    ],
+    "topic": "Calm space",
+    "bestFor": "Children and adults",
+    "tags": [
+      "calm space"
+    ],
+    "coverColor": "mustard",
+    "tile": "fibre",
+    "summary": "Soft strands of changing light to hold and watch. Battery powered.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B00VAHTWLK?tag=ndresources-21"
+      }
+    ],
+    "photo": true
+  },
+  {
+    "id": "astronaut-galaxy-star-projector-with-timer",
+    "kind": "product",
+    "title": "Astronaut Galaxy Star Projector with timer",
+    "subtitle": "Astronaut (various sellers)",
+    "brand": "Astronaut (various sellers)",
+    "type": "Calm-down corner",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "calm-corner"
+    ],
+    "topic": "Calm space",
+    "bestFor": "Children and teens",
+    "tags": [
+      "calm space"
+    ],
+    "coverColor": "teal",
+    "tile": "projector",
+    "summary": "Projects stars and slow nebula clouds on the ceiling, with a timer and remote.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B09QCYTFRC?tag=ndresources-21"
+      }
+    ],
+    "note": "Not to be looked into directly.",
+    "photo": true,
+    "photoSimilar": true
+  },
+  {
+    "id": "calming-corner-feelings-posters-set-of-10",
+    "kind": "product",
+    "title": "S&O Calming Corner Feelings Posters (set of 10)",
+    "subtitle": "S&O",
+    "brand": "S&O",
+    "type": "Calm-down corner",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "calm-corner"
+    ],
+    "topic": "Calm space",
+    "bestFor": "Children",
+    "tags": [
+      "calm space"
+    ],
+    "coverColor": "brown",
+    "tile": "poster",
+    "summary": "Feelings and calming-strategy posters to set up a calm space at home or in class.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0C4K7LVKW?tag=ndresources-21"
+      }
     ]
   }
 ]
