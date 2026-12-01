@@ -164,5 +164,64 @@
       }
     ],
     "related": []
+  },
+  {
+    "id": "sara-davies-adhd-diagnosis-kinder-to-herself",
+    "status": "published",
+    "date": "2026-12-01",
+    "category": "stories",
+    "audience": [
+      "families"
+    ],
+    "title": "Sara Davies on her ADHD diagnosis: \"a bit kinder to myself\"",
+    "metaTitle": "Sara Davies on her adult ADHD diagnosis",
+    "summary": "Former Dragons' Den investor Sara Davies, diagnosed with ADHD this year, says understanding her brain has helped her understand herself.",
+    "lede": "Entrepreneur and former Dragons' Den investor Sara Davies, 42, was diagnosed with ADHD this year. In a new interview she talks about the memory worries that led to her assessment, and how the diagnosis has helped her be kinder to herself.",
+    "points": [
+      "Sara Davies founded the craft business Crafter's Companion from her university bedroom and spent six years on BBC's Dragons' Den.",
+      "She was diagnosed with ADHD in 2026, after friends suggested it and after worrying about her memory.",
+      "She says understanding her brain has helped her understand herself, and she is now kinder to herself.",
+      "She sees her ability to hyperfocus as a strength in business."
+    ],
+    "sections": [
+      {
+        "id": "who",
+        "heading": "Who she is",
+        "html": "<p>Sara Davies set up Crafter's Companion in 2005 while studying for a business degree at the University of York. In 2019, aged 35, she became the youngest female Dragon on BBC's <em>Dragons' Den</em>, and stayed for six years. She lives in Teesside with her husband and two sons, and has just published a new crafting book.</p>"
+      },
+      {
+        "id": "her-diagnosis",
+        "heading": "Her diagnosis",
+        "html": "<p>Sara first talked about her diagnosis on her podcast in July 2026. She was assessed after problems with her short-term memory. With Alzheimer's in her family, she had worried it could be early dementia. She told the Press Association: \"I can't remember what I walked upstairs for 30 seconds ago.\"</p><p>Several people had suggested ADHD, including a friend and fellow business owner who had been diagnosed herself. Sara admits she was \"a bit put out\" at first, but went ahead with a full assessment, which found ADHD with both inattentive and hyperactive-impulsive traits (often called combined ADHD). She also thinks perimenopause has made her memory harder to manage.</p>"
+      },
+      {
+        "id": "in-her-words",
+        "heading": "In her words",
+        "html": "<p>Asked what has changed, Sara said she would \"probably be a bit kinder to myself\". She says understanding how her brain works has helped her understand herself, and she now explains her ways of working to the people around her. She also sees her ability to hyperfocus as something that has given her an edge in business.</p>"
+      },
+      {
+        "id": "why-it-matters",
+        "heading": "Why it matters",
+        "html": "<p>Many women are diagnosed with ADHD in their 30s, 40s or later, often after years of blaming themselves. Memory problems, overwhelm and burnout can be the first sign, and hormone changes in perimenopause can make ADHD traits more noticeable.</p><p>If Sara's story sounds familiar, you can talk to your GP about an ADHD assessment. Our guides below explain the different types of ADHD.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Irish News (Press Association, 1 December 2026). Ex-Dragons' Den star Sara Davies: I thought I had early onset dementia",
+        "url": "https://www.irishnews.com/life/ex-dragons-den-star-sara-davies-i-thought-i-had-early-onset-dementia-XZHTBSHDNNKQHKS2IMT2WJDLAE/"
+      },
+      {
+        "title": "RTÉ (Press Association, 7 July 2026). Dragons' Den star Sara Davies diagnosed with ADHD",
+        "url": "https://www.rte.ie/entertainment/2026/0707/1582241-dragons-den-star-sara-davies-diagnosed-with-adhd/"
+      },
+      {
+        "title": "NHS. Attention deficit hyperactivity disorder (ADHD) in adults",
+        "url": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/"
+      }
+    ],
+    "related": [
+      "combined-adhd",
+      "inattentive-adhd"
+    ]
   }
 ]
