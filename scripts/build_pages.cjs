@@ -30,7 +30,7 @@ const products = readJson("products.json");
 const guides = fs.existsSync(path.join(SRC, "guides.json")) ? readJson("guides.json") : [];
 // News posts (site/news.json). Only "published" posts get a page; drafts wait for approval. Newest first.
 const news = (fs.existsSync(path.join(SRC, "news.json")) ? readJson("news.json") : []).filter((n) => n.status === "published").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-const NEWS_CATS = { nhs: "NHS and assessments", policy: "Government and policy", research: "Research", education: "Education and SEND", work: "Work and benefits", community: "Community and events" };
+const NEWS_CATS = { stories: "Inspiring stories", nhs: "NHS and assessments", policy: "Government and policy", research: "Research", education: "Education and SEND", work: "Work and benefits", community: "Community and events" };
 const dirData = fs.existsSync(path.join(SRC, "clinicians.json")) ? readJson("clinicians.json") : { listings: [] };
 // Listings the website publishes itself (approved clinicians and their edits). The deploy downloads the live copy
 // to scripts/.live-listings.json so each listing gets its own ready-made page. It is never uploaded back.
@@ -173,8 +173,8 @@ const pages = [
     };
   }),
   {
-    url: "/news/", title: "Autism and ADHD news (UK) | ND Resources", lastmod: news[0] && news[0].date,
-    description: "UK news about autism, ADHD and neurodivergence: NHS services and assessments, government plans, SEND, work and benefits, and research, explained in plain language with sources.",
+    url: "/news/", title: "Neurodiversity news and inspiring stories (UK) | ND Resources", lastmod: news[0] && news[0].date,
+    description: "Inspiring stories and UK news on autism, ADHD, dyslexia, dyspraxia, Tourette syndrome and all neurodivergence, explained in plain language.",
     ld: [crumbs([["Home", "/"], ["News", "/news/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "ND Resources news", itemListElement: news.map((n, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/news/${encodeURIComponent(n.id)}/`, name: n.title })) }],
   },
   ...news.map((n) => {
@@ -388,7 +388,7 @@ function serve() {
   fs.mkdirSync(path.join(OUT, "news"), { recursive: true });
   fs.writeFileSync(path.join(OUT, "news", "feed.xml"),
     '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n' +
-    `  <title>ND Resources news</title>\n  <link>${ORIGIN}/news/</link>\n  <atom:link href="${ORIGIN}/news/feed.xml" rel="self" type="application/rss+xml"/>\n  <description>UK news about autism, ADHD and neurodivergence, explained in plain language.</description>\n  <language>en-gb</language>\n` +
+    `  <title>ND Resources news</title>\n  <link>${ORIGIN}/news/</link>\n  <atom:link href="${ORIGIN}/news/feed.xml" rel="self" type="application/rss+xml"/>\n  <description>Inspiring stories and UK news about all kinds of neurodivergence, explained in plain language.</description>\n  <language>en-gb</language>\n` +
     (news[0] ? `  <lastBuildDate>${rfc822(news[0].updated || news[0].date)}</lastBuildDate>\n` : "") +
     news.slice(0, 30).map((n) => `  <item>\n    <title>${esc(n.title)}</title>\n    <link>${ORIGIN}/news/${encodeURIComponent(n.id)}/</link>\n    <guid isPermaLink="true">${ORIGIN}/news/${encodeURIComponent(n.id)}/</guid>\n    <pubDate>${rfc822(n.date)}</pubDate>\n    <category>${esc(NEWS_CATS[n.category] || "News")}</category>\n    <description>${esc(n.summary)}</description>\n  </item>`).join("\n") +
     "\n</channel>\n</rss>\n");

@@ -4,7 +4,10 @@
     "status": "published",
     "date": "2026-11-30",
     "category": "nhs",
-    "audience": ["families", "professionals"],
+    "audience": [
+      "families",
+      "professionals"
+    ],
     "title": "Government review of ADHD and autism: what the final report says",
     "summary": "The independent review of mental health conditions, ADHD and autism says support should follow need, not wait for a diagnosis. What it found and what it could mean for you.",
     "lede": "An independent review for the Department of Health and Social Care has published its final report on mental health conditions, ADHD and autism in England. Its main message: help should be based on what a person needs, and should not have to wait for a diagnosis.",
@@ -43,9 +46,71 @@
       }
     ],
     "sources": [
-      { "title": "GOV.UK (Department of Health and Social Care). Independent review into mental health conditions, ADHD and autism: executive summary", "url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report/independent-review-into-mental-health-conditions-adhd-and-autism-executive-summary" },
-      { "title": "GOV.UK. Independent review into mental health conditions, ADHD and autism (all reports, including easy read)", "url": "https://www.gov.uk/government/collections/independent-review-into-mental-health-conditions-adhd-and-autism" }
+      {
+        "title": "GOV.UK (Department of Health and Social Care). Independent review into mental health conditions, ADHD and autism: executive summary",
+        "url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report/independent-review-into-mental-health-conditions-adhd-and-autism-executive-summary"
+      },
+      {
+        "title": "GOV.UK. Independent review into mental health conditions, ADHD and autism (all reports, including easy read)",
+        "url": "https://www.gov.uk/government/collections/independent-review-into-mental-health-conditions-adhd-and-autism"
+      }
     ],
-    "related": ["waiting-for-an-assessment", "private-autism-assessment"]
+    "related": [
+      "waiting-for-an-assessment",
+      "private-autism-assessment"
+    ]
+  },
+  {
+    "id": "send-curriculum-adaptations-draft-guidance",
+    "status": "published",
+    "date": "2026-12-01",
+    "category": "education",
+    "audience": [
+      "families",
+      "professionals"
+    ],
+    "title": "New draft guidance on adapting the curriculum for pupils with SEND",
+    "summary": "The Department for Education has published draft guidance for schools in England on when and how to change what a child with SEND is taught.",
+    "lede": "The Department for Education (DfE) has published draft guidance for schools in England on changing what a child with special educational needs and disabilities (SEND) learns, when good teaching and adjustments are not enough. It says decisions should be based on the child's needs, not a diagnosis, and families should be involved.",
+    "points": [
+      "Published by the DfE on 30 November 2026. It is draft, non-statutory guidance for England.",
+      "It covers early years to post-16, mainly in mainstream schools and colleges.",
+      "Changing the curriculum should not be the first step, but children should not have to reach crisis before it happens.",
+      "A diagnosis alone should not decide what a child is taught. Children and families should be involved throughout.",
+      "The DfE will work with schools during 2027 before publishing final guidance. Nothing changes yet."
+    ],
+    "sections": [
+      {
+        "id": "what-happened",
+        "heading": "What happened",
+        "html": "<p>On 30 November 2026 the DfE published <strong>draft guidance on curriculum offer adaptations</strong> for children and young people with SEND. A curriculum offer adaptation means changing what an individual child learns: for example the order of topics, how much of a subject they cover, what is emphasised, or which course or qualification they take.</p><p>The guidance is for headteachers, SENCOs, teachers and trusts in England. It applies across early years, primary, secondary and post-16, and is mainly written for mainstream settings.</p>"
+      },
+      {
+        "id": "what-it-says",
+        "heading": "What it says",
+        "html": "<ul><li><strong>Good teaching comes first.</strong> Schools should start with inclusive teaching, reasonable adjustments and targeted support. Changing the curriculum should not be the first response, but a child should not have to experience long-term failure or reach crisis before it is considered.</li><li><strong>Check the environment.</strong> Before changing what a child learns, schools should look at barriers in the classroom, such as noise and other sensory needs, routines, relationships and communication.</li><li><strong>Need, not diagnosis.</strong> The guidance applies whatever type or level of SEND support a child has. It says a diagnosis \"should not, by itself, determine the curriculum response\".</li><li><strong>Reasonable adjustments still apply.</strong> Changing the curriculum does not replace the school's legal duty to make reasonable adjustments.</li><li><strong>Involve the child and family</strong> throughout, and explain the reasons for any decision.</li><li><strong>Keep it as small as possible and review it.</strong> Any change should be \"no broader than necessary\", have a clear plan and review date, and aim to widen what the child can access over time.</li></ul>"
+      },
+      {
+        "id": "what-it-means",
+        "heading": "What it means for you",
+        "html": "<h3>If you are a parent or carer</h3><p>If your child is struggling to access lessons even with support, you can ask the school what adjustments are in place and whether changes to what they are taught might help. The guidance says you should be involved and told the reasons for decisions. Your child does not need a diagnosis for this.</p><h3>If you work in a school</h3><p>The guidance sets out checks to make first and a six-step process: gather existing evidence, agree outcomes, choose the smallest effective change, plan it, review it, and look for ways to increase access over time. Decisions are recorded through your existing plans, including EHC plans where a child has one.</p>"
+      },
+      {
+        "id": "what-next",
+        "heading": "What happens next",
+        "html": "<p>This is draft guidance. The DfE says it will keep working with schools and colleges during 2027 before publishing the final version. It also says the guidance should be read alongside wider SEND reforms, which are still subject to consultation.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GOV.UK (Department for Education). Curriculum offer adaptations for children and young people with SEND: draft guidance",
+        "url": "https://www.gov.uk/government/publications/curriculum-offer-adaptations-for-children-and-young-people-with-send-draft-guidance"
+      },
+      {
+        "title": "GOV.UK. Curriculum offer adaptations: draft guidance (full text)",
+        "url": "https://www.gov.uk/government/publications/curriculum-offer-adaptations-for-children-and-young-people-with-send-draft-guidance/curriculum-offer-adaptations-for-children-and-young-people-with-send-draft-guidance"
+      }
+    ],
+    "related": []
   }
 ]
