@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:42:13.459Z",
+ "updated": "2026-12-01T02:18:57.974Z",
  "items": [
   {
    "id": "52ac184efcfb",
@@ -14,6 +14,19 @@
    "alsoIn": [
     "Google News UK: NHS assessments"
    ],
+   "status": "new"
+  },
+  {
+   "id": "0d6d644f28b8",
+   "title": "Northampton College celebrates the power of inclusion at SEND As A Superpower event - UK News Group",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjZzWVJBM3ZDRk16WERjc18tN2tseGpxcmRCQmtBMWcxb2ctem1kVl9PVmNmQUZKaGprSUhZb2F0VDNDZXlWS2FMbDFiUVZQdE5xT1FGbjhYV1dfTDYzRlhQQ1kzbFhxOHNzQkVMM0xDejJjdkI1NHYzdzFST1ZCbDJHeldYc2ZMLWtMSGp0WWI5OFRmaG5JTHlObHBnNmF3ZVBZbU5OQmNOeDNBeUs4NGlaZ3k?oc=5",
+   "source": "Google News UK: SEND",
+   "outlet": "UK News Group",
+   "published": "2026-11-30T17:47:42.000Z",
+   "firstSeen": "2026-12-01T02:18:57.974Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjZzWVJBM3ZDRk16WERjc18tN2tseGpxcmRCQmtBMWcxb2ctem1kVl9PVmNmQUZKaGprSUhZb2F0VDNDZXlWS2FMbDFiUVZQdE5xT1FGbjhYV1dfTDYzRlhQQ1kzbFhxOHNzQkVMM0xDejJjdkI1NHYzdzFST1ZCbDJHeldYc2ZMLWtMSGp0WWI5OFRmaG5JTHlObHBnNmF3ZVBZbU5OQmNOeDNBeUs4NGlaZ3k?oc=5\" target=\"_blank\">Northampton College celebrates the power of inclusion at SEND As A Superpower event<",
+   "score": 2,
+   "alsoIn": [],
    "status": "new"
   },
   {
@@ -151,7 +164,9 @@
    "firstSeen": "2026-11-30T23:42:13.459Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSkdvSktZb3FJM3d2ZTZFVDVGeWNQTjdjSUJ4cjNha2pWTUNZRnlhTHpuLUdjWFo2SjNIUkhVRVh6bHVxb2prVUQ1U2x2cnlVREkxRTlhRDk2a3Q0dUR1RTlBNlUyRkhyX2JRTmdFZmpGbWlSU0wyTVF0WE1UcWxCUy1yd0dxbWx2ckFTNDRzREVvSTdSenlPTlIySHdYdw?oc=5\" target=\"_blank\">A Clinic is Offering to Reassess ADHD and Autism Diagnoses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Science, Public H",
    "score": 2,
-   "alsoIn": [],
+   "alsoIn": [
+    "Google News UK: ADHD"
+   ],
    "status": "new"
   },
   {
@@ -358,6 +373,19 @@
    "published": "2026-11-30T05:00:00.000Z",
    "firstSeen": "2026-11-30T23:42:13.459Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmxyMEVRZjBQTGFRNElnNk1SdzZZazJrRXdWaVZySm10WHVyazNFTi0zUU9vTm1ZWEZsSThqQWVQNXdaaTB2akh5NGdtQ2NvRHdIRV9QZkdOOG01LTRzOXZ6TGZtOGFuZl8zU0dEOG11OS1rYWZsbUZIaV9fUjBmbi1aaHdLNHZSbU9zX0toX2h6d0pNNnhWTllTUU42NF8z?oc=5\" target=\"_blank\">Know the legal rights of neurodivergent staff</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Scotsman</font>",
+   "score": 0,
+   "alsoIn": [],
+   "status": "new"
+  },
+  {
+   "id": "8baa8d151313",
+   "title": "Does Neurofeedback Work for Autism? Evidence and Risks - Sherafy.com",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqV3pPMklOMVRxVndjLXJBLUg0MGJ2SEdrT0dSMzlvdVVKb3R5NUZ2bEV2M0lJQ3J1QjU1UTV3OU9pNEJwZUZBS3hCNGVRWm90ajZiTjl3SG9PYlFybkVR?oc=5",
+   "source": "Google News UK: NICE",
+   "outlet": "Sherafy.com",
+   "published": "2026-11-29T23:40:04.000Z",
+   "firstSeen": "2026-12-01T02:18:57.974Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqV3pPMklOMVRxVndjLXJBLUg0MGJ2SEdrT0dSMzlvdVVKb3R5NUZ2bEV2M0lJQ3J1QjU1UTV3OU9pNEJwZUZBS3hCNGVRWm90ajZiTjl3SG9PYlFybkVR?oc=5\" target=\"_blank\">Does Neurofeedback Work for Autism? Evidence and Risks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sherafy.com</font>",
    "score": 0,
    "alsoIn": [],
    "status": "new"
@@ -660,23 +688,23 @@
   }
  ],
  "lastRun": [
-  "GOV.UK (autism): 10 items, 10 new",
-  "GOV.UK (ADHD): 10 items, 8 new",
-  "GOV.UK (SEND): 10 items, 7 new",
-  "GOV.UK (neurodivergent): 10 items, 7 new",
+  "GOV.UK (autism): 10 items, 0 new",
+  "GOV.UK (ADHD): 10 items, 0 new",
+  "GOV.UK (SEND): 10 items, 0 new",
+  "GOV.UK (neurodivergent): 10 items, 0 new",
   "NHS England: 10 items, 0 new",
-  "BBC News Health: 57 items, 2 new",
+  "BBC News Health: 57 items, 0 new",
   "BBC News Education: 23 items, 0 new",
-  "BBC News UK: 27 items, 0 new",
+  "BBC News UK: 28 items, 0 new",
   "The Guardian (autism): FAILED (HTTP 403)",
   "The Guardian (ADHD): 20 items, 0 new",
   "The Guardian (special educational needs): FAILED (HTTP 404)",
   "ADHD UK: 10 items, 0 new",
-  "Google News UK: autism: 26 items, 12 new",
-  "Google News UK: ADHD: 7 items, 2 new",
+  "Google News UK: autism: 10 items, 0 new",
+  "Google News UK: ADHD: 12 items, 0 new",
   "Google News UK: NHS assessments: 2 items, 0 new",
-  "Google News UK: NICE: 1 items, 0 new",
+  "Google News UK: NICE: 2 items, 1 new",
   "Google News UK: charities: 1 items, 0 new",
-  "Google News UK: SEND: 9 items, 5 new"
+  "Google News UK: SEND: 9 items, 1 new"
  ]
 }
