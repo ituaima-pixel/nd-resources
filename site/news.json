@@ -223,5 +223,61 @@
       "combined-adhd",
       "inattentive-adhd"
     ]
+  },
+  {
+    "id": "james-acaster-autism-adhd-diagnosis-still-learning",
+    "status": "published",
+    "date": "2026-12-02",
+    "category": "stories",
+    "audience": [
+      "families"
+    ],
+    "title": "James Acaster on his autism and ADHD diagnosis: still learning",
+    "metaTitle": "James Acaster on his autism and ADHD diagnosis",
+    "summary": "Comedian James Acaster says he was diagnosed autistic and with ADHD about a year ago, and is still learning what that means for him.",
+    "lede": "The comedian James Acaster has talked openly about being diagnosed with autism and ADHD as an adult. Speaking on The Louis Theroux Podcast, he said he is still getting to know what the diagnosis means for him, and that he is looking after himself better.",
+    "points": [
+      "James Acaster is a stand-up comedian, writer and podcaster from Kettering, Northamptonshire.",
+      "He said he was diagnosed with autism and ADHD \"about a year ago\".",
+      "He had already assumed he was neurodivergent before the assessment.",
+      "He says he is still learning which parts of him are which, and is pleased with how he looks after himself now."
+    ],
+    "sections": [
+      {
+        "id": "who-he-is",
+        "heading": "Who he is",
+        "html": "<p>James Acaster is a British stand-up comedian, author and musician. He is known for his Netflix series <em>Repertoire</em>, his show <em>Cold Lasagne Hate Myself 1999</em>, the food podcast <em>Off Menu</em> with Ed Gamble, and this year's <em>The Celebrity Traitors</em>. His new comedy special is called <em>Craig Simons is James Acaster</em>.</p>"
+      },
+      {
+        "id": "what-he-shared",
+        "heading": "What he shared",
+        "html": "<p>In an episode of The Louis Theroux Podcast released on 2 December 2026, Louis Theroux asked whether he had been diagnosed with anything. James answered that he has autism and ADHD, diagnosed about a year ago, and that he had \"kind of assumed\" this before the assessment.</p><p>He was careful to say he does not speak as an expert. He is still getting used to the diagnosis and learning about it, working out which parts of him come from being autistic, which from ADHD, and which are simply him.</p><p>He also talked honestly about finding performing hard at times, and about anxiety and low mood, which he said can go along with his kind of neurodivergence for him.</p>"
+      },
+      {
+        "id": "in-his-words",
+        "heading": "In his words",
+        "html": "<blockquote><p>\"I'm still getting to grips with all that and learning about that.\"</p></blockquote><p>And on how things are now, he said he is \"pretty pleased\" with how he is looking after himself these days.</p>"
+      },
+      {
+        "id": "why-it-matters",
+        "heading": "Why it matters",
+        "html": "<p>Many adults are diagnosed autistic or with ADHD later in life, often after years of suspecting it. James's experience reflects something many people describe: a diagnosis does not change who you are, but it can help you understand yourself and look after yourself better.</p><p>It is also a reminder that there is no rush to have all the answers. Getting to know your own brain after a diagnosis can take time, and that is normal.</p><p>If you are thinking about an assessment for yourself, our guides on <a href=\"/families/waiting-for-an-assessment/\">waiting for an assessment</a> and <a href=\"/families/private-autism-assessment/\">private autism assessments</a> explain the routes in the UK.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Louis Theroux Podcast (Spotify / Mindhouse). James Acaster on throwing gigs, that Bake Off appearance and playing his own tribute act in his new comedy special, 2 December 2026",
+        "url": "https://podcasts.apple.com/podcast/id1725833532"
+      },
+      {
+        "title": "Female First. The Celebrity Traitors' James Acaster reveals life-changing health diagnosis, 2 December 2026",
+        "url": "https://www.femalefirst.co.uk/tv/news/celebrity-traitors-james-acaster-reveals-life-changing-health-diagnosis-1454569.html"
+      }
+    ],
+    "related": [
+      "waiting-for-an-assessment",
+      "private-autism-assessment",
+      "combined-adhd"
+    ]
   }
 ]
