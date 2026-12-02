@@ -152,4 +152,4 @@ for i, (d, g) in enumerate(pairs):
     b += f'<path d="M30 {y}h200a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8h-170l-12 10v-10h-18a8 8 0 0 1-8-8v-36a8 8 0 0 1 8-8z" fill="{PAPER}" stroke="{RUST}" stroke-width="1.5"/>' + txt(130, y + 30, [d], 12, INK, "middle")
     b += f'<path d="M260 {y}h192a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8h-18v10l-12-10h-162a8 8 0 0 1-8-8v-36a8 8 0 0 1 8-8z" fill="{MINT}" stroke="{TEAL}" stroke-width="1.5"/>' + txt(356, y + 23, g, 12, INK, "middle")
 svg("pda-declarative-language", "Direct demands and gentler declarative language", "Three pairs of speech bubbles. Direct demands that can raise anxiety: put your shoes on now; brush your teeth; tidy your room. Gentler versions that often land better: I wonder where our shoes are hiding; the toothbrushes are waiting by the sink; I could use a hand with these Lego, any ideas?", SAND, b)
-print("ok")
+if __name__ == "__main__": print("ok")
