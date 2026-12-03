@@ -138,6 +138,14 @@ const pages = [
     description: "How the ND Resources community forum collects, uses and protects your information under UK GDPR, and how to use your rights.",
     ld: [crumbs([["Home", "/"], ["Community", "/community/"], ["Privacy notice", "/community/privacy/"]])],
   },
+  (() => {
+    const cat = fs.existsSync(path.join(SRC, "packs.json")) ? readJson("packs.json") : { packs: [] };
+    return {
+      url: "/printables/", title: "Printable autism and ADHD worksheet packs | ND Resources",
+      description: "Original printable packs for UK families, adults and clinicians: assessment preparation, school and SEND, an adult everyday life planner and an assessment toolkit. Instant PDF download.",
+      ld: [crumbs([["Home", "/"], ["Shop", "/shop/"], ["Printables", "/printables/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "Printable packs from ND Resources", itemListElement: cat.packs.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Product", name: p.title, description: p.blurb, url: `${ORIGIN}/printables/#${p.id}`, image: `${ORIGIN}/images/packs/${p.bundle ? p.bundle[0] : p.id}-1.jpg`, brand: { "@type": "Brand", name: SITE_NAME }, offers: { "@type": "Offer", price: (p.price / 100).toFixed(2), priceCurrency: "GBP", availability: p.payLink ? "https://schema.org/InStock" : "https://schema.org/PreOrder", url: `${ORIGIN}/printables/#${p.id}` } } })) }],
+    };
+  })(),
   {
     url: "/newsletter/", title: "Free autism and ADHD newsletter | ND Resources",
     description: "Sign up to the free ND Resources newsletter: new autism and ADHD guides, free worksheets, recommended books and community news, about once a month. Families or professionals.",
