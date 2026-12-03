@@ -39,6 +39,8 @@ let liveListings = [];
 try { liveListings = JSON.parse(fs.readFileSync(LIVE_FILE, "utf8")).listings || []; } catch (e) { /* none yet, or the download failed */ }
 const liveIds = new Set(liveListings.map((l) => l.id));
 const listings = (dirData.listings || []).filter((l) => (!l.sample || dirData.showSamples) && !liveIds.has(l.id)).concat(liveListings);
+// CPD courses catalogue (site/courses.json, made by scripts/courses/build.cjs)
+const cpd = fs.existsSync(path.join(SRC, "courses.json")) ? readJson("courses.json") : { courses: [], bundles: [] };
 const template = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 // The directory's lists (professions, conditions, services, regions...) live in index.html as "var DIR = {...};".
 // Save them as directory-taxonomy.json so the server scripts (apply.php, account.php) use exactly the same lists.
@@ -151,6 +153,22 @@ const pages = [
     description: "Sorry, we can't find that page. Search ND Resources or start from the home page.",
     ld: [],
   },
+  ...(cpd.courses.length ? [{
+    url: "/cpd/", title: "CPD courses for autism and ADHD assessors and prescribers | ND Resources",
+    description: clip(`Self-paced CPD courses for UK clinicians: autism assessment, adult ADHD assessment, differential diagnosis, report writing and ADHD prescribing for non-medical prescribers. Certificate and reflective log. From £${Math.min(...cpd.courses.map((c) => c.price))}.`),
+    ld: [crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["CPD courses", "/cpd/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "ND Resources CPD courses", itemListElement: cpd.courses.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/cpd/${c.id}/`, name: c.title })) }],
+  }, {
+    url: "/cpd/terms/", title: "CPD course terms | ND Resources",
+    description: "The terms for buying and using ND Resources CPD courses: access, refunds, certificates and how we look after your information.",
+    ld: [crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["CPD courses", "/cpd/"], ["Course terms", "/cpd/terms/"]])],
+  }] : []),
+  ...cpd.courses.map((c) => {
+    const url = `/cpd/${c.id}/`;
+    const course = { "@context": "https://schema.org", "@type": "Course", name: c.title, description: c.short, url: ORIGIN + url, inLanguage: "en-GB", provider: { "@id": ORIGIN + "/#org" }, educationalCredentialAwarded: "CPD certificate",
+      offers: { "@type": "Offer", price: String(c.price), priceCurrency: "GBP", category: "Paid", url: ORIGIN + url },
+      hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: `PT${Math.floor(c.hours)}H${Math.round((c.hours % 1) * 60) ? Math.round((c.hours % 1) * 60) + "M" : ""}` } };
+    return { url, share: true, title: fitTitle([`${c.title}: CPD course | ${SITE_NAME}`, `${c.title} | ${SITE_NAME}`, c.title]), description: clip(c.description || c.short), ld: [course, crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["CPD courses", "/cpd/"], [c.title, url]])] };
+  }),
   {
     url: "/find-a-clinician/", title: "Find an autism or ADHD clinician in the UK | ND Resources",
     description: "Find UK autism and ADHD assessors, psychiatrists, psychologists, nurse prescribers, OTs, speech and language therapists, therapists and tutors. Every clinician's registration is checked.",
