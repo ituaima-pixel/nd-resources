@@ -5,6 +5,7 @@
 //
 //   /learn.php                     my courses (or log in)
 //   /learn.php?c=<course>&l=<n>    lesson n (0 = first)
+//   /learn.php?c=<course>&media=module-1.mp4   lesson video, captions (.vtt) or poster (.jpg)
 //   /learn.php?c=<course>&quiz     end-of-course quiz
 //   /learn.php?c=<course>&cert     certificate PDF (after passing)
 //   /learn.php?grant               give someone a course (admins only: team licences, refunds, gifts)
@@ -26,7 +27,7 @@ const CPD_CSS = '.main{max-width:48rem}.crumbs{font-size:.92rem;color:var(--mute
   . 'fieldset.q{display:block;margin:0 0 1.2rem}fieldset.q legend{font-weight:700;line-height:1.4;padding:0 .3rem}fieldset.q label.c{margin:.45rem 0}.right{color:var(--accent);font-weight:700}.wrong{color:#a4372b;font-weight:700}'
   . 'select{font:inherit;padding:.55rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);max-width:100%}';
 function page(string $title, string $html): void {
-    dir_page($title, $html, CPD_CSS, "<a href='/training/'>Training courses</a>", "<a href='/training/'>Training courses</a><a href='/training/terms/'>Course terms</a>");
+    dir_page($title, $html, CPD_CSS . CPD_ACT_CSS, "<a href='/training/'>Training courses</a>", "<a href='/training/'>Training courses</a><a href='/training/terms/'>Course terms</a>");
 }
 
 // ---- Public: check a certificate ----
@@ -125,6 +126,12 @@ $meta = cpd_course_meta($cid);
 if (!$meta || !cpd_has($me, $cid)) page('No access', $out . "<h1>You don't have this course</h1><p>It may have ended, or it was bought with another email address. <a href='/training/'>See the training courses</a>.</p>");
 $course = cpd_course($cid);
 if (!$course) page('Not ready', $out . "<h1>This course is being updated</h1><p>Please try again in a few minutes.</p>");
+// ---- Lesson videos (only for people who have the course) ----
+if (isset($_GET['media'])) {
+    $f = cpd_media_path($cid, (string)$_GET['media']);
+    if (!$f) { http_response_code(404); exit; }
+    cpd_send_file($f);
+}
 $pr = $me['progress'][$cid] ?? ['done' => [], 'reflections' => [], 'attempts' => 0];
 $n = count($course['lessons']);
 $save = function () use (&$me, &$pr, $cid) { $me['progress'][$cid] = $pr; cpd_save($me); };
@@ -210,7 +217,9 @@ page($lesson['title'], $out
     . "<details><summary>Lessons in this course</summary><ol class=steps>$steps</ol></details>"
     . "<p class=muted style='margin:1.2rem 0 .2rem'>Lesson " . ($l + 1) . " of $n · about {$lesson['minutes']} minutes</p><h1>{$h($lesson['title'])}</h1>"
     . (isset($_GET['saved']) ? "<p class=ok>Your reflection is saved.</p>" : '')
+    . cpd_video_html($lesson['activities'] ?? [], "$self?c=$cid&media=module-" . (int)($lesson['activities']['video'] ?? 0))
     . "<div class=lesson>{$lesson['body']}</div>"
+    . cpd_activities_html($lesson['activities'] ?? [], "$cid-$l")
     . "<form method=post class=reflect>$hidden<label class=f for=reflection><span>Reflect</span></label><p>{$h($lesson['reflect'])}</p>"
     . "<textarea id=reflection name=reflection maxlength=4000 placeholder='A few sentences is enough. Never include anything that could identify a patient.'>$reflection</textarea>"
     . "<p class=muted style='margin:.5rem 0 1rem'>Your reflections go into the reflective log with your certificate. Only you can see them.</p>"
