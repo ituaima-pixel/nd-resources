@@ -32,13 +32,13 @@ function page(string $title, string $html): void {
 // ---- Public: check a certificate ----
 if (isset($_GET['verify'])) {
     $form = "<form method=get><label class=f><span>Certificate number</span><input type=text name=verify required placeholder='NDR-1A2B-3C4D' autocomplete=off></label><button>Check</button></form>";
-    if (trim((string)$_GET['verify']) === '') page('Check a certificate', "<h1>Check a CPD certificate</h1><p>Type the certificate number printed at the bottom of an ND Resources CPD certificate.</p>$form");
+    if (trim((string)$_GET['verify']) === '') page('Check a certificate', "<h1>Check a certificate of participation</h1><p>Type the certificate number printed at the bottom of an ND Resources certificate of participation.</p>$form");
     $c = cpd_cert_load(strtoupper(trim((string)$_GET['verify'])));
     if (!$c) page('Certificate check', "<h1>Certificate not found</h1><p>We have no certificate with the number <strong>{$h($_GET['verify'])}</strong>. Check the number on the certificate, for example NDR-1A2B-3C4D.</p>$form");
-    page('Certificate check', "<h1>Certificate is genuine</h1><p class=ok>This certificate was issued by ND Resources.</p><table>"
-        . "<tr><th>Name</th><td>{$h($c['name'])}</td></tr><tr><th>Course</th><td>{$h($c['title'])}</td></tr><tr><th>CPD time</th><td>{$h(cpd_hours((float)$c['hours']))}</td></tr>"
+    page('Certificate check', "<h1>Certificate is genuine</h1><p class=ok>This certificate of participation was issued by ND Resources.</p><table>"
+        . "<tr><th>Name</th><td>{$h($c['name'])}</td></tr><tr><th>Course</th><td>{$h($c['title'])}</td></tr><tr><th>Learning time</th><td>{$h(cpd_hours((float)$c['hours']))}</td></tr>"
         . "<tr><th>Completed</th><td>{$h(dir_nice_date($c['date']))}</td></tr><tr><th>Certificate number</th><td>{$h($c['id'])}</td></tr></table>"
-        . "<p class=muted>Self-directed learning certified by ND Resources (One Medic Ltd). Not externally accredited.</p>");
+        . "<p class=muted>A certificate of participation in self-directed learning, issued by ND Resources (One Medic Ltd). The course is not CPD accredited.</p>");
 }
 
 // ---- Log in / out ----
@@ -112,8 +112,8 @@ if ($cid === '') {
         $n = count($meta['lessons']); $done = count($pr['done'] ?? []);
         $pct = (int)round(100 * min($done, $n) / max(1, $n));
         $until = cpd_is_admin($email) ? 'Admin access' : 'Access until ' . dir_nice_date($me['courses'][$meta['id']]['until']);
-        $status = !empty($pr['passed']) ? "<strong class=right>Passed</strong> · <a href='$self?c={$meta['id']}&cert=1'>Download certificate and reflective log (PDF)</a>" : ($done >= $n ? "<a class=btn href='$self?c={$meta['id']}&quiz=1'>Take the quiz</a>" : "<a class=btn href='$self?c={$meta['id']}&l=" . min($done, $n - 1) . "'>" . ($done ? 'Carry on' : 'Start') . "</a>");
-        $cards .= "<div class=card><h2>{$h($meta['title'])}</h2><p class=muted style='margin:0'>" . cpd_hours((float)$meta['hours']) . " of CPD · $n lessons · {$h($until)}</p><div class=bar role=img aria-label='$done of $n lessons done'><span style='width:$pct%'></span></div><div class=row>$status</div></div>";
+        $status = !empty($pr['passed']) ? "<strong class=right>Passed</strong> · <a href='$self?c={$meta['id']}&cert=1'>Download certificate of participation and reflective log (PDF)</a>" : ($done >= $n ? "<a class=btn href='$self?c={$meta['id']}&quiz=1'>Take the quiz</a>" : "<a class=btn href='$self?c={$meta['id']}&l=" . min($done, $n - 1) . "'>" . ($done ? 'Carry on' : 'Start') . "</a>");
+        $cards .= "<div class=card><h2>{$h($meta['title'])}</h2><p class=muted style='margin:0'>" . cpd_hours((float)$meta['hours']) . " of learning · $n lessons · {$h($until)}</p><div class=bar role=img aria-label='$done of $n lessons done'><span style='width:$pct%'></span></div><div class=row>$status</div></div>";
     }
     if ($cards === '') $cards = "<p class=note>No courses on this email address yet. <a href='/cpd/'>See the CPD courses</a>, or email <a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a> if you have paid and nothing shows here.</p>";
     page('My courses', $out . "<h1>My CPD courses</h1><p class=muted>Logged in as {$h($email)}.</p><div class=cards>$cards</div>"
@@ -140,18 +140,18 @@ if (isset($_GET['cert'])) {
             $pr['cert'] = $c['id']; $save();
             header("Location: $self?c=$cid&cert=1&dl=1", true, 303); exit;
         }
-        page('Your certificate', $out . "<h1>Your certificate</h1><p>Type your name as you want it on the certificate, for example with your professional title. You can't change it afterwards.</p>"
+        page('Your certificate', $out . "<h1>Your certificate of participation</h1><p>Type your name as you want it on the certificate, for example with your professional title. You can't change it afterwards.</p>"
             . "<form method=post>$hidden<label class=f><span>Name on certificate</span><input type=text name=name required maxlength=80 autocomplete=name></label><button>Make my certificate</button></form>");
     }
     $c = cpd_cert_load($pr['cert']);
     if (!isset($_GET['dl'])) {
-        page('Your certificate', $out . "<h1>Your certificate is ready</h1><p class=ok>Certificate number <strong>{$h($c['id'])}</strong></p><p><a class=btn href='$self?c=$cid&cert=1&dl=1'>Download certificate and reflective log (PDF)</a></p>"
-            . "<p>Page 1 is your certificate. The pages after it are your reflective log, with your own reflections from each lesson, ready for NMC revalidation, HCPC CPD, GPhC revalidation or appraisal.</p>"
+        page('Your certificate', $out . "<h1>Your certificate of participation is ready</h1><p class=ok>Certificate number <strong>{$h($c['id'])}</strong></p><p><a class=btn href='$self?c=$cid&cert=1&dl=1'>Download certificate of participation and reflective log (PDF)</a></p>"
+            . "<p>Page 1 is your certificate of participation. The pages after it are your reflective log, with your own reflections from each lesson, which you can use as evidence for NMC revalidation, HCPC CPD, GPhC revalidation or appraisal.</p>"
             . "<p class=muted>Anyone can check it at " . CPD_SITE . "/learn.php?verify={$h($c['id'])}</p>");
     }
     $pdf = cpd_certificate_pdf($c, $course, $pr['reflections'] ?? []);
     header('Content-Type: application/pdf');
-    header('Content-Disposition: attachment; filename="CPD-certificate-' . $cid . '.pdf"');
+    header('Content-Disposition: attachment; filename="certificate-of-participation-' . $cid . '.pdf"');
     header('Cache-Control: no-store');
     header('X-Robots-Tag: noindex');
     echo $pdf; exit;

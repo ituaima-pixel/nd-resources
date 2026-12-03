@@ -155,7 +155,7 @@ const pages = [
   },
   ...(cpd.courses.length ? [{
     url: "/cpd/", title: "CPD courses for autism and ADHD assessors and prescribers | ND Resources",
-    description: clip(`Self-paced CPD courses for UK clinicians: autism assessment, adult ADHD assessment, differential diagnosis, report writing and ADHD prescribing for non-medical prescribers. Certificate and reflective log. From £${Math.min(...cpd.courses.map((c) => c.price))}.`),
+    description: clip(`Self-paced CPD courses for UK clinicians: autism assessment, adult ADHD assessment, differential diagnosis, report writing and ADHD prescribing for non-medical prescribers. Certificate of participation and reflective log. From £${Math.min(...cpd.courses.map((c) => c.price))}.`),
     ld: [crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["CPD courses", "/cpd/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "ND Resources CPD courses", itemListElement: cpd.courses.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/cpd/${c.id}/`, name: c.title })) }],
   }, {
     url: "/cpd/terms/", title: "CPD course terms | ND Resources",
@@ -164,7 +164,7 @@ const pages = [
   }] : []),
   ...cpd.courses.map((c) => {
     const url = `/cpd/${c.id}/`;
-    const course = { "@context": "https://schema.org", "@type": "Course", name: c.title, description: c.short, url: ORIGIN + url, inLanguage: "en-GB", provider: { "@id": ORIGIN + "/#org" }, educationalCredentialAwarded: "CPD certificate",
+    const course = { "@context": "https://schema.org", "@type": "Course", name: c.title, description: c.short, url: ORIGIN + url, inLanguage: "en-GB", provider: { "@id": ORIGIN + "/#org" }, educationalCredentialAwarded: "Certificate of participation",
       offers: { "@type": "Offer", price: String(c.price), priceCurrency: "GBP", category: "Paid", url: ORIGIN + url },
       hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: `PT${Math.floor(c.hours)}H${Math.round((c.hours % 1) * 60) ? Math.round((c.hours % 1) * 60) + "M" : ""}` } };
     return { url, share: true, title: fitTitle([`${c.title}: CPD course | ${SITE_NAME}`, `${c.title} | ${SITE_NAME}`, c.title]), description: clip(c.description || c.short), ld: [course, crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["CPD courses", "/cpd/"], [c.title, url]])] };

@@ -214,18 +214,18 @@ function cpd_certificate_pdf(array $cert, array $course, array $reflections): st
     $p->raw('1 1 1 RG 1 1 1 rg'); $p->circle($p->w / 2, 85, 4.4);
     $p->raw(sprintf('3.6 w 1 J %.2f %.2f m %.2f %.2f %.2f %.2f %.2f %.2f c S', $p->w / 2 - 12, $p->h - 99, $p->w / 2 - 6, $p->h - 87, $p->w / 2 + 6, $p->h - 87, $p->w / 2 + 12, $p->h - 99));
     $p->color($teal); $p->text($p->w / 2, 138, 'ND RESOURCES', 12, true, 'center');
-    $p->color($ink); $p->text($p->w / 2, 190, 'Certificate of CPD completion', 30, true, 'center');
+    $p->color($ink); $p->text($p->w / 2, 190, 'Certificate of participation', 30, true, 'center');
     $p->color($muted); $p->text($p->w / 2, 228, 'This certifies that', 13, false, 'center');
     $p->color($ink); $p->text($p->w / 2, 268, $cert['name'], 28, true, 'center');
     $p->color($teal, false); $p->line($p->w / 2 - 190, 282, $p->w / 2 + 190, 282, 0.8);
-    $p->color($muted); $p->text($p->w / 2, 310, 'has completed the self-paced online course', 13, false, 'center');
+    $p->color($muted); $p->text($p->w / 2, 310, 'has taken part in and completed the self-paced online course', 13, false, 'center');
     $p->color($ink);
     $title = $course['title']; $size = 19;
     while ($p->width($title, $size, true) > $p->w - 140 && $size > 12) $size -= 0.5;
     $p->text($p->w / 2, 342, $title, $size, true, 'center');
     $p->color($muted); $p->text($p->w / 2, 372, 'including all lessons, reflective activities and an end-of-course assessment (pass mark ' . CPD_PASS . '%)', 11.5, false, 'center');
     // Facts row
-    $facts = [['CPD time', cpd_hours((float)$course['hours'])], ['Completed', dir_nice_date($cert['date'])], ['Certificate number', $cert['id']]];
+    $facts = [['Learning time', cpd_hours((float)$course['hours'])], ['Completed', dir_nice_date($cert['date'])], ['Certificate number', $cert['id']]];
     $colW = 220; $x0 = $p->w / 2 - $colW * 1.5;
     foreach ($facts as $i => [$k, $v]) {
         $cx = $x0 + $colW * $i + $colW / 2;
@@ -234,14 +234,14 @@ function cpd_certificate_pdf(array $cert, array $course, array $reflections): st
     }
     $p->color($muted);
     $p->text($p->w / 2, 492, 'Issued by ND Resources (One Medic Ltd). Check this certificate at ' . preg_replace('~^https://~', '', CPD_SITE) . '/learn.php?verify=' . $cert['id'], 9.5, false, 'center');
-    $p->text($p->w / 2, 508, 'Self-directed learning certified by ND Resources. Not externally accredited. Keep with your CPD or revalidation records.', 9.5, false, 'center');
+    $p->text($p->w / 2, 508, 'Certificate of participation for self-directed learning. Not CPD accredited. You may keep it with your CPD or revalidation records.', 9.5, false, 'center');
 
     // Reflective log
     $p->page();
     $m = 48; $y = 64; $maxW = $p->w - 2 * $m;
     $p->color($teal); $p->text($m, $y, 'ND RESOURCES  ·  REFLECTIVE CPD LOG', 10, true); $y += 30;
     $p->color($ink); $p->text($m, $y, $course['title'], 18, true); $y += 22;
-    $p->color($muted); $y = $p->para($m, $y, $maxW, $cert['name'] . '  ·  ' . cpd_hours((float)$course['hours']) . ' of CPD  ·  completed ' . dir_nice_date($cert['date']) . '  ·  certificate ' . $cert['id'], 10.5);
+    $p->color($muted); $y = $p->para($m, $y, $maxW, $cert['name'] . '  ·  ' . cpd_hours((float)$course['hours']) . ' of learning  ·  completed ' . dir_nice_date($cert['date']) . '  ·  certificate ' . $cert['id'], 10.5);
     $y += 8;
     $p->color($ink); $y = $p->para($m, $y, $maxW, 'What I learned (course outcomes)', 12.5, true); $y += 2;
     foreach ($course['outcomes'] as $o) { $p->color($muted); $y = $p->para($m + 12, $y, $maxW - 12, '- ' . $o, 10.5, false, 1.35); }
@@ -268,5 +268,5 @@ function cpd_certificate_pdf(array $cert, array $course, array $reflections): st
     $p->color($muted); $y = $p->para($m, $y, $maxW, 'For NMC revalidation, HCPC CPD audit, GPhC revalidation or GMC appraisal: note which parts of your code or standards this learning supports, and one change you will make in practice.', 10, false, 1.35);
     $p->color([190, 186, 170], false);
     for ($k = 0; $k < 4 && $y < $p->h - 40; $k++) { $y += 22; $p->line($m, $y, $p->w - $m, $y, 0.6); }
-    return $p->output('CPD certificate: ' . $course['title']);
+    return $p->output('Certificate of participation: ' . $course['title']);
 }

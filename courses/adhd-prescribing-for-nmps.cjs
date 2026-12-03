@@ -4,7 +4,7 @@ module.exports = {
   id: "adhd-prescribing-for-nmps",
   title: "ADHD prescribing for non-medical prescribers: titration, monitoring and shared care",
   short: "Safe ADHD prescribing for nurse, pharmacist and other independent prescribers: the legal framework, choosing medicines, titration, physical health monitoring, controlled drugs and shared care.",
-  description: "A self-paced CPD course for UK non-medical prescribers on ADHD medication: legal and professional framework, NICE NG87 medicine choices, baseline checks, titration, monitoring, controlled drugs, special situations and shared care. 2.5 hours of CPD with certificate.",
+  description: "A self-paced CPD course for UK non-medical prescribers on ADHD medication: legal and professional framework, NICE NG87 medicine choices, baseline checks, titration, monitoring, controlled drugs, special situations and shared care. 2.5 hours of learning with a certificate of participation.",
   audience: "prescribers",
   for: "Nurse, pharmacist and other independent prescribers who prescribe or monitor ADHD medication, or are preparing to (for example after completing a V300 or equivalent)",
   hours: 2.5,

@@ -3,7 +3,7 @@ module.exports = {
   id: "differential-diagnosis-autism-adhd",
   title: "Differential diagnosis: autism, ADHD, trauma, anxiety, OCD and attachment",
   short: "Telling apart (and recognising together) autism, ADHD, developmental trauma, attachment difficulties, anxiety, OCD, language disorder and other conditions.",
-  description: "A self-paced CPD course for UK clinicians on differential diagnosis and co-occurrence in autism and ADHD assessments: trauma, attachment, anxiety, OCD, language disorder, psychosis and personality. 2 hours of CPD with certificate.",
+  description: "A self-paced CPD course for UK clinicians on differential diagnosis and co-occurrence in autism and ADHD assessments: trauma, attachment, anxiety, OCD, language disorder, psychosis and personality. 2 hours of learning with a certificate of participation.",
   audience: "assessors",
   for: "Clinicians who assess children, young people or adults for autism or ADHD, or who work in CAMHS, adult mental health or community paediatrics",
   hours: 2,

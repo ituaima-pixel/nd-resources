@@ -3,7 +3,7 @@ module.exports = {
   id: "writing-assessment-reports",
   title: "Writing clear, neurodiversity-affirming assessment reports",
   short: "Write autism and ADHD reports that the person understands, the GP trusts and schools and employers can act on, in respectful, strengths-based language.",
-  description: "A self-paced CPD course for UK clinicians on writing autism and ADHD assessment reports: structure, evidence, neurodiversity-affirming language, recommendations for school, work and GPs, and information governance. 1.5 hours of CPD with certificate.",
+  description: "A self-paced CPD course for UK clinicians on writing autism and ADHD assessment reports: structure, evidence, neurodiversity-affirming language, recommendations for school, work and GPs, and information governance. 1.5 hours of learning with a certificate of participation.",
   audience: "assessors",
   for: "Clinicians who write autism or ADHD assessment reports for children, young people or adults",
   hours: 1.5,

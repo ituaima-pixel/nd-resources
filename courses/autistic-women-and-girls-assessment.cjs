@@ -3,7 +3,7 @@ module.exports = {
   id: "autistic-women-and-girls-assessment",
   title: "Assessing autistic women and girls, and camouflaging",
   short: "Why autistic girls and women are diagnosed later or missed, how camouflaging works, and how to adapt your assessment so you see the person behind the mask.",
-  description: "A self-paced CPD course for UK clinicians on recognising and assessing autism in girls and women: camouflaging, presentation differences, misdiagnosis, life stages and adapting assessments. 1.5 hours of CPD with certificate.",
+  description: "A self-paced CPD course for UK clinicians on recognising and assessing autism in girls and women: camouflaging, presentation differences, misdiagnosis, life stages and adapting assessments. 1.5 hours of learning with a certificate of participation.",
   audience: "assessors",
   for: "Clinicians who assess for autism, and professionals in CAMHS, adult mental health, eating disorder, perinatal and school services who want to recognise autism in girls and women",
   hours: 1.5,
