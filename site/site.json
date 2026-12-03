@@ -37,5 +37,64 @@
     "open": true,
     "note": "Forum is live. Set open to false to hide the Join button and show Forum opening soon."
   },
-  "affiliateDisclosure": "Some links on this page are affiliate links. If you buy through them, ND Resources may earn a small commission at no extra cost to you."
+  "affiliateDisclosure": "Some links on this page are affiliate links. If you buy through them, ND Resources may earn a small commission at no extra cost to you.",
+  "courses": {
+    "note": "Courses on I Am Autistic (sister site, One Medic Ltd). Guides list course ids in guides.json \"courses\" (first = best fit). Checked 3 Dec 2026.",
+    "items": [
+      {
+        "id": "understanding-your-autistic-child",
+        "title": "Understanding your autistic child",
+        "for": "Parents and carers",
+        "url": "https://www.iamautistic.co.uk/courses/understanding-your-autistic-child",
+        "price": "£69",
+        "video": "32 min",
+        "blurb": "Behaviour as communication, senses, connection, routines, school and looking after yourself. For any age, with or without a diagnosis."
+      },
+      {
+        "id": "big-feelings-supporting-your-autistic-child",
+        "title": "Big feelings: supporting your autistic child",
+        "for": "Parents of children aged 5 to 11",
+        "url": "https://www.iamautistic.co.uk/courses/big-feelings-supporting-your-autistic-child",
+        "price": "£69",
+        "video": "43 min",
+        "blurb": "Big feelings, alexithymia, meltdowns and shutdowns, recovery afterwards, and a family plan you can share with school."
+      },
+      {
+        "id": "understanding-my-autistic-self",
+        "title": "Understanding my autistic self",
+        "for": "Autistic adults",
+        "url": "https://www.iamautistic.co.uk/courses/understanding-my-autistic-self",
+        "price": "£45",
+        "video": "36 min",
+        "blurb": "What autism means for you: senses, energy and burnout, masking, communication, work, relationships and strengths. Diagnosed or not."
+      },
+      {
+        "id": "me-and-my-autistic-brain",
+        "title": "Me and my autistic brain",
+        "for": "Children aged 8 to 11, with a grown-up",
+        "url": "https://www.iamautistic.co.uk/courses/me-and-my-autistic-brain",
+        "price": "£49",
+        "video": "36 min",
+        "blurb": "A friendly look at brains, senses, feelings, friends, school and strengths, made for children to watch with a grown-up."
+      },
+      {
+        "id": "my-feelings-toolkit",
+        "title": "My feelings toolkit",
+        "for": "Children aged 5 to 11, with a grown-up",
+        "url": "https://www.iamautistic.co.uk/courses/my-feelings-toolkit",
+        "price": "£49",
+        "video": "42 min",
+        "blurb": "A play-along course on feelings, body clues, meltdowns and shutdowns, building a calm toolkit together."
+      },
+      {
+        "id": "growing-up-autistic",
+        "title": "Growing up autistic",
+        "for": "Autistic teens aged 11 to 18",
+        "url": "https://www.iamautistic.co.uk/courses/growing-up-autistic",
+        "price": "£45",
+        "video": "31 min",
+        "blurb": "Identity, senses, masking, friendships, school, life online and growing up, for teens who are autistic or wondering."
+      }
+    ]
+  }
 }

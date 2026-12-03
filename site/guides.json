@@ -1508,6 +1508,9 @@
         "q": "Can my child get help before a diagnosis?",
         "a": "Yes. Speech and language therapy, nursery support, an EHC needs assessment and DLA do not require a diagnosis."
       }
+    ],
+    "courses": [
+      "understanding-your-autistic-child"
     ]
   },
   {
@@ -1681,6 +1684,10 @@
         "q": "Should I go private to avoid the wait?",
         "a": "It can be quicker, but check the assessment follows NICE guidance, that your GP and school will accept the report, and for ADHD whether your GP will agree to shared care for medicine. Stay on the NHS list until you are sure."
       }
+    ],
+    "courses": [
+      "understanding-your-autistic-child",
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -1902,6 +1909,10 @@
         "q": "What do I say to explain ADHD to a child?",
         "a": "Keep it simple and positive: their brain works in its own way, which brings strengths and some things that are harder. Picture books can help."
       }
+    ],
+    "courses": [
+      "me-and-my-autistic-brain",
+      "growing-up-autistic"
     ]
   },
   {
@@ -2084,6 +2095,10 @@
         "q": "Should I come off the NHS waiting list if I go private?",
         "a": "Not until you have the private report and know it has been accepted. You can use private care and keep your NHS care. Tell the NHS service once you have a diagnosis."
       }
+    ],
+    "courses": [
+      "understanding-your-autistic-child",
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -2387,6 +2402,10 @@
         "q": "Can a part-time timetable help?",
         "a": "A short-term reduced timetable, agreed with you and reviewed regularly, can help a child return. Guidance says it should not be a long-term arrangement."
       }
+    ],
+    "courses": [
+      "understanding-your-autistic-child",
+      "big-feelings-supporting-your-autistic-child"
     ]
   },
   {
@@ -2542,6 +2561,9 @@
         "q": "Is it worth getting diagnosed as an adult?",
         "a": "Many adults say a diagnosis helps them understand themselves and get support, adjustments at work, or ADHD treatment. It is a personal choice."
       }
+    ],
+    "courses": [
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -2678,6 +2700,9 @@
         "q": "Can children have autistic burnout?",
         "a": "Yes. In children it often shows as not managing school, losing skills or interests, and more meltdowns or shutdowns."
       }
+    ],
+    "courses": [
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -2814,6 +2839,9 @@
         "q": "How long does Access to Work take?",
         "a": "Waits have been long, often several months, and longer for self-employed people. Apply as soon as you accept a job."
       }
+    ],
+    "courses": [
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -3422,6 +3450,10 @@
         "q": "What is the double empathy problem?",
         "a": "It is the idea that misunderstandings between autistic and non-autistic people go both ways. Each group can find the other hard to read. Research suggests autistic people often communicate well with each other."
       }
+    ],
+    "courses": [
+      "big-feelings-supporting-your-autistic-child",
+      "my-feelings-toolkit"
     ]
   },
   {
@@ -3692,6 +3724,10 @@
         "q": "When should I get help for meltdowns?",
         "a": "Talk to your GP, health visitor, school SENCO or your child's care team if meltdowns are frequent, getting worse, involving injury, or stopping daily life such as school or sleep. Call 999 if anyone is in immediate danger."
       }
+    ],
+    "courses": [
+      "big-feelings-supporting-your-autistic-child",
+      "my-feelings-toolkit"
     ]
   },
   {
@@ -3937,6 +3973,10 @@
         "q": "Should I tell school about my child's warning signs?",
         "a": "Yes. A one-page profile of the signs and what helps, an agreed exit card and a quiet place let staff help early. In England, the SENCo can add these to your child's support plan."
       }
+    ],
+    "courses": [
+      "big-feelings-supporting-your-autistic-child",
+      "my-feelings-toolkit"
     ]
   },
   {
@@ -4092,6 +4132,10 @@
         "q": "How can schools use the double empathy idea?",
         "a": "By teaching all pupils about different communication styles, not only asking autistic pupils to change. Clear, literal instructions, checking understanding and respecting different ways of socialising help everyone."
       }
+    ],
+    "courses": [
+      "understanding-your-autistic-child",
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -4304,6 +4348,10 @@
         "q": "Should I teach my autistic child social skills?",
         "a": "Teaching the reasons behind social rules, giving choices and teaching your child to explain their needs can really help. Avoid training that aims to make your child look less autistic, such as forcing eye contact or stopping helpful stims."
       }
+    ],
+    "courses": [
+      "growing-up-autistic",
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -5282,6 +5330,9 @@
         "q": "What happens to DLA at 16?",
         "a": "DLA for children usually stops at 16, and young people are invited to claim PIP instead."
       }
+    ],
+    "courses": [
+      "growing-up-autistic"
     ]
   },
   {
@@ -5534,6 +5585,9 @@
       "five-senses-autism-adhd",
       "meltdowns-and-neurodivergence",
       "emotions-autism-adhd"
+    ],
+    "courses": [
+      "understanding-your-autistic-child"
     ]
   },
   {
@@ -5789,6 +5843,10 @@
       "stimming",
       "movement-and-body-senses",
       "meltdowns-and-neurodivergence"
+    ],
+    "courses": [
+      "understanding-your-autistic-child",
+      "me-and-my-autistic-brain"
     ]
   },
   {
@@ -5911,6 +5969,10 @@
         "q": "Why has my child's stimming increased?",
         "a": "More stimming can be a sign of stress, overwhelm, illness or excitement. Look at what has changed recently."
       }
+    ],
+    "courses": [
+      "understanding-your-autistic-child",
+      "understanding-my-autistic-self"
     ]
   },
   {
@@ -7430,6 +7492,10 @@
         "q": "Does menopause affect autistic women differently?",
         "a": "Autistic women in research describe menopause making sensory sensitivities, meltdowns and exhaustion worse. Tell your GP you are autistic so they can adjust how they support you."
       }
+    ],
+    "courses": [
+      "understanding-my-autistic-self",
+      "growing-up-autistic"
     ]
   },
   {
@@ -7583,6 +7649,10 @@
         "q": "What is declarative language?",
         "a": "Declarative language means making comments rather than giving instructions, such as saying I wonder where our shoes are rather than put your shoes on. It leaves the child room to decide."
       }
+    ],
+    "courses": [
+      "understanding-your-autistic-child",
+      "big-feelings-supporting-your-autistic-child"
     ]
   },
   {
@@ -7720,6 +7790,10 @@
         "q": "Why was one diagnosis missed?",
         "a": "Autism and ADHD share many traits, and one can hide the other. It is common to get one diagnosis first and the other years later."
       }
+    ],
+    "courses": [
+      "understanding-my-autistic-self",
+      "understanding-your-autistic-child"
     ]
   }
 ]
