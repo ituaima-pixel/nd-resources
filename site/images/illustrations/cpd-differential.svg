@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d"><title id="t">Differential diagnosis</title><desc id="d">Three overlapping circles in different colours, with a magnifying glass over the area where they overlap.</desc>
+<rect width="640" height="360" fill="#eae8df"/>
+<path d="M0 310q160-26 320 0t320-6V360H0z" fill="#9fc3c0"/>
+<circle cx="260" cy="140" r="92" fill="#2c6a66" fill-opacity=".75"/><circle cx="380" cy="140" r="92" fill="#e7c98c" fill-opacity=".85"/><circle cx="320" cy="230" r="92" fill="#9fc3c0" fill-opacity=".85" stroke="#6fa39e" stroke-width="3"/>
+<circle cx="320" cy="170" r="40" fill="#fffefa" fill-opacity=".55" stroke="#1f2b33" stroke-width="9"/><path d="M349 199l40 40" stroke="#1f2b33" stroke-width="13" stroke-linecap="round"/>
+<circle cx="90" cy="80" r="16" fill="#c7923a"/><circle cx="560" cy="90" r="12" fill="#2c6a66"/><circle cx="560" cy="260" r="18" fill="#f3e6c9" stroke="#c7923a" stroke-width="3"/>
+</svg>
