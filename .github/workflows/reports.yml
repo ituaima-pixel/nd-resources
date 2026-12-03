@@ -1,0 +1,76 @@
+name: Reports
+
+# Emails admin reports to hello@ (forwards to Elina) through Brevo:
+#   weekly  - every Monday about 8 AM UK: visitors, top pages, sources, Amazon clicks
+#   monthly - 1st of each month about 8 AM UK: last month, Awin earnings and approvals to chase, Amazon reminders,
+#             product photos still drawn, clinician registration rechecks due
+# Visit counts come from site/hit.php (our own cookie-free counter), downloaded from the server for each run.
+on:
+  schedule:
+    - cron: "12 7 * * 1"
+    - cron: "24 7 1 * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "weekly or monthly"
+        required: true
+        default: weekly
+        type: choice
+        options: [weekly, monthly]
+
+concurrency:
+  group: reports
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Download visit counts from the server
+        env:
+          SG_KEY: ${{ secrets.SG_KEY }}
+          SG_KEY_PASSPHRASE: ${{ secrets.SG_KEY_PASSPHRASE }}
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          mkdir -p site-stats ~/.ssh
+          printf '%s\n' "$SG_KEY" > ~/.ssh/sg_key && chmod 600 ~/.ssh/sg_key
+          if [ -n "$SG_KEY_PASSPHRASE" ]; then ssh-keygen -p -P "$SG_KEY_PASSPHRASE" -N "" -f ~/.ssh/sg_key >/dev/null; fi
+          ssh-keyscan -p "${SG_PORT:-18765}" "$SG_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          rsync -rz --include='*.tsv' --exclude='*' -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
+            "$SG_USER@$SG_HOST:$P/../site-stats/" site-stats/ || echo "::warning::No visit counts on the server yet"
+          rm -f ~/.ssh/sg_key
+          ls site-stats | tail -3
+
+      - name: Pick the report
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event.schedule }}" = "24 7 1 * *" ]; then echo "mode=monthly" >> "$GITHUB_OUTPUT";
+          else echo "mode=weekly" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Build and email the report
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
+          AMAZON_CREATORS_READY: ${{ secrets.AMAZON_CREATORS_CREDENTIAL_ID != '' && '1' || '' }}
+        run: node scripts/reports/report.cjs "${{ steps.mode.outputs.mode }}" site-stats
+
+      - name: Keep a copy of the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-${{ steps.mode.outputs.mode }}
+          path: reports-preview.html
+          if-no-files-found: ignore
+          retention-days: 30

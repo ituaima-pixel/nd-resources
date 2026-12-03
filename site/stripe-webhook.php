@@ -103,6 +103,16 @@ if ($type === 'invoice.payment_failed') {
     $sub = (string)($obj['subscription'] ?? ($obj['parent']['subscription_details']['subscription'] ?? ''));
     $rec = by_subscription($sub);
     if (!$rec) done(200, 'Not a directory subscription');
+    // A kind note to the clinician too, with the link to update their card (once per invoice)
+    $inv = preg_replace('/[^A-Za-z0-9_]/', '', (string)($obj['id'] ?? ''));
+    $flag = dir_store() . '/payment-failed-' . $inv;
+    if ($inv !== '' && !is_file($flag)) {
+        @touch($flag);
+        dir_mail($rec['email'], 'Your Find a clinician payment did not go through',
+            "Dear " . first_name($rec) . ",\n\nWe couldn't take the payment for your {$rec['stripe']['plan']} listing. This is often an expired or replaced card.\n\n"
+            . "Stripe will try again over the next few days. To update your card now, use Stripe's billing page: " . DIR_PORTAL_LINK . "\n\n"
+            . "If the payment can't be taken, your listing stays live as a free Basic listing, and you can switch back any time.\n" . sign_off());
+    }
     dir_mail(DIR_TO, "Payment failed: {$rec['listing']['name']}", "A payment for {$rec['listing']['name']}'s {$rec['stripe']['plan']} listing failed. Stripe will retry and email them. If it keeps failing, Stripe cancels the subscription and the listing moves to Basic automatically. Nothing to do unless you want to contact them.\n");
     done(200, 'Noted');
 }
