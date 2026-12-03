@@ -1,10 +1,10 @@
 <?php
-// Find a clinician: Stripe tells this page when a clinician pays, changes plan or cancels.
+// Find a clinician and the members area: Stripe tells this page when a clinician pays, changes plan or cancels.
 // The payment links carry ?client_reference_id=<listing id>, so a finished checkout names its listing.
 // Events for anything else in the Stripe account (other websites, other products) are ignored.
 
 declare(strict_types=1);
-require __DIR__ . '/directory-lib.php';
+require __DIR__ . '/members-lib.php';
 header('Content-Type: text/plain; charset=utf-8');
 header('Cache-Control: no-store');
 
@@ -30,6 +30,76 @@ if (!$ok || abs(time() - $ts) > 600) done(400, 'Bad signature');
 $event = json_decode($body, true);
 $type = $event['type'] ?? '';
 $obj = $event['data']['object'] ?? [];
+
+// ---- Members area (payment links carry ?client_reference_id=member) ----
+function mem_welcome(array $m): void {
+    dir_mail($m['email'], 'Welcome to ND Resources Members',
+        "Hello,\n\nThank you for joining ND Resources Members. Your membership ({$m['plan']}) has started.\n\n"
+        . "Open the members area here (the link works once, for 30 minutes):\n" . mem_login_link($m['email']) . "\n\n"
+        . "Later, log in any time at " . DIR_SITE . "/members.php with this email address.\n\n"
+        . "In the members area you can:\n- download the template library\n- see the date of the next monthly Q&A\n- link your forum account to the private Members' lounge\n\n"
+        . (DIR_PORTAL_LINK ? "To change your card, see receipts or cancel, use Stripe's billing page: " . DIR_PORTAL_LINK . "\n" : '') . mem_sign_off());
+}
+if ($type === 'checkout.session.completed' && ($obj['client_reference_id'] ?? '') === 'member') {
+    $email = strtolower(trim((string)($obj['customer_details']['email'] ?? ($obj['customer_email'] ?? ''))));
+    $plan = mem_plan_from_amount((int)($obj['amount_total'] ?? -1));
+    if ($email === '' || !$plan) {
+        dir_mail(DIR_TO, 'Check membership payment', "Stripe says someone (" . ($email ?: 'no email') . ") paid " . number_format(((int)($obj['amount_total'] ?? 0)) / 100, 2) . " GBP for a membership, which doesn't match a membership price. Nothing was set up. Please check it in Stripe.\n");
+        done(200, 'Unknown membership payment');
+    }
+    $m = mem_load($email) ?? ['email' => $email, 'created' => gmdate('c')];
+    $m = array_merge($m, ['customer' => (string)($obj['customer'] ?? ''), 'subscription' => (string)($obj['subscription'] ?? ''), 'plan' => $plan, 'active' => true, 'since' => $m['since'] ?? gmdate('Y-m-d')]);
+    unset($m['ended'], $m['forumRemoved']);
+    mem_save($m);
+    if (mem_forum_set($email, true) === 'added') { $m['forumAdded'] = gmdate('Y-m-d'); mem_save($m); }
+    mem_welcome($m);
+    $active = count(array_filter(mem_all(), 'mem_is_active'));
+    $founding = count(array_filter(mem_all(), fn($x) => mem_is_active($x) && strpos($x['plan'] ?? '', 'Founding') === 0));
+    dir_mail(DIR_TO, "New member ($plan)", "A new member joined on the $plan plan. Members now: $active (founding price: $founding).\n"
+        . ($founding >= MEM_FOUNDING_PLACES ? "\nThe " . MEM_FOUNDING_PLACES . " founding places are now taken. Ask Claude to switch the founding price off on the members page.\n" : ''));
+    done(200, 'Member added');
+}
+if (in_array($type, ['customer.subscription.updated', 'customer.subscription.deleted', 'invoice.payment_failed'], true)) {
+    $sub = $type === 'invoice.payment_failed' ? (string)($obj['subscription'] ?? ($obj['parent']['subscription_details']['subscription'] ?? '')) : (string)($obj['id'] ?? '');
+    $m = mem_by_subscription($sub);
+    if ($m) {
+        $status = (string)($obj['status'] ?? '');
+        if ($type === 'invoice.payment_failed') {
+            $inv = preg_replace('/[^A-Za-z0-9_]/', '', (string)($obj['id'] ?? ''));
+            $flag = mem_store() . '/payment-failed-' . $inv;
+            if ($inv !== '' && !is_file($flag)) {
+                @touch($flag);
+                dir_mail($m['email'], 'Your ND Resources membership payment did not go through',
+                    "Hello,\n\nWe couldn't take the payment for your membership. This is often an expired or replaced card.\n\n"
+                    . "Stripe will try again over the next few days, and you keep access meanwhile. To update your card now: " . DIR_PORTAL_LINK . "\n" . mem_sign_off());
+            }
+            done(200, 'Member payment failed noted');
+        }
+        if ($type === 'customer.subscription.deleted' || in_array($status, ['canceled', 'unpaid', 'incomplete_expired'], true)) {
+            if (empty($m['active'])) done(200, 'Membership already ended');
+            $m['active'] = false;
+            $m['ended'] = gmdate('Y-m-d');
+            if (mem_forum_set($m['email'], false) === 'removed') $m['forumRemoved'] = gmdate('Y-m-d');
+            mem_save($m);
+            dir_mail($m['email'], 'Your ND Resources membership has ended',
+                "Hello,\n\nYour membership has ended. Thank you so much for supporting ND Resources.\n\n"
+                . "All our guides, free worksheets and the community forum stay free for you. If you'd like to come back, see " . DIR_SITE . "/members/\n" . mem_sign_off());
+            dir_mail(DIR_TO, 'Membership ended', "A member's subscription ended ({$m['plan']}). Their downloads and Members' lounge access were switched off automatically.\n");
+            done(200, 'Membership ended');
+        }
+        if (in_array($status, ['active', 'trialing'], true)) {
+            $plan = mem_plan_from_amount((int)($obj['items']['data'][0]['price']['unit_amount'] ?? -1));
+            if (($plan && $plan !== ($m['plan'] ?? '')) || empty($m['active'])) {
+                if ($plan) $m['plan'] = $plan;
+                $m['active'] = true;
+                unset($m['ended']);
+                mem_save($m);
+                done(200, 'Membership updated');
+            }
+        }
+        done(200, 'No membership change');
+    }
+}
 
 function by_subscription(string $sub): ?array {
     if ($sub === '') return null;

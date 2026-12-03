@@ -1,0 +1,36 @@
+{
+  "qa": {
+    "format": "live",
+    "next": "",
+    "topic": "",
+    "joinUrl": "",
+    "questionsUrl": "",
+    "recordings": []
+  },
+  "packs": [
+    {
+      "id": "school-meetings-ehcp",
+      "title": "School meetings and EHCP pack",
+      "description": "Meeting prep sheet, one-page profile, a letter asking for an EHC needs assessment, and a meeting notes and actions log.",
+      "file": "school-meetings-ehcp.pdf",
+      "pages": 4,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "appointment-assessment-prep",
+      "title": "Appointment and assessment prep pack",
+      "description": "For adults and parents: what to say to the GP, a traits and examples log, childhood history prompts and questions to ask.",
+      "file": "appointment-assessment-prep.pdf",
+      "pages": 4,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "benefits-evidence-diary",
+      "title": "Benefits evidence diary pack",
+      "description": "A day-by-day diary and a ‘hard day’ sheet to gather evidence for PIP or DLA, plus a checklist of what to send.",
+      "file": "benefits-evidence-diary.pdf",
+      "pages": 4,
+      "added": "2026-12-03"
+    }
+  ]
+}
