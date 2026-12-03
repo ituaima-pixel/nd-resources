@@ -33,24 +33,6 @@ jobs:
             git push
           fi
 
-      - name: Make Stripe payment links for courses, printable packs and membership (only when STRIPE_SECRET_KEY is set)
-        env:
-          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
-        run: |
-          node scripts/stripe/courses.cjs || echo "::warning::Could not make the course payment links; buttons keep their last links"
-          if [ -n "$STRIPE_SECRET_KEY" ]; then
-            node scripts/stripe/packs.cjs || echo "::warning::Could not make the printable pack payment links; buttons keep their last links"
-          fi
-          node scripts/stripe/members.cjs || echo "::warning::Could not make the membership payment links; the members page keeps its last links"
-          FILES="courses/paylinks.json site/packs.json site/members-paylinks.json site/site.json"
-          if [ -n "$(git status --porcelain $FILES)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add $FILES
-            git commit -m "Save Stripe payment links"
-            git pull --rebase -q && git push || echo "::warning::Could not save the payment links; they will be found again next deploy"
-          fi
-
       - name: Build the CPD course catalogue and private course files
         run: node scripts/courses/build.cjs
 
