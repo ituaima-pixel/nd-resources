@@ -56,7 +56,7 @@ function mem_pay_link(string $plan, string $email = ''): string {
     if ($u === '') return '';
     return $u . (strpos($u, '?') === false ? '?' : '&') . 'client_reference_id=member' . ($email !== '' ? '&prefilled_email=' . rawurlencode($email) : '');
 }
-function mem_page(string $title, string $html): void { dir_page($title, $html, 'members'); }
+function mem_page(string $title, string $html): void { dir_page($title, $html, '', "<a href='/members/'>Members</a>", "<a href='/members/'>Members</a><a href='/members/terms/'>Membership terms</a>"); }
 function mem_sign_off(): string { return "\nElina and the ND Resources team\nOne Medic Ltd, trading as ND Resources\n"; }
 
 // ---- Log-in links (email link, no passwords), valid once for 30 minutes ----

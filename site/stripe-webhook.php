@@ -113,6 +113,79 @@ function set_tier(array &$rec, string $tier): void {
 function first_name(array $rec): string { return preg_replace('/[\r\n]+/', ' ', (string)$rec['listing']['name']); }
 function sign_off(): string { return "\nND Resources\nOne Medic Ltd, trading as ND Resources\n"; }
 
+// ---- Printable packs: payment links carry metadata nd_pack=<pack id> (copied onto the checkout session) ----
+if ($type === 'checkout.session.completed' && !empty($obj['metadata']['nd_pack'])) {
+    require_once __DIR__ . '/downloads-lib.php';
+    $packId = (string)$obj['metadata']['nd_pack'];
+    $session = (string)($obj['id'] ?? '');
+    $pack = dl_pack($packId);
+    $email = (string)($obj['customer_details']['email'] ?? ($obj['customer_email'] ?? ''));
+    $paid = (int)($obj['amount_total'] ?? 0);
+    if (!$pack || $session === '') {
+        dir_mail(DIR_TO, 'Check printable order', "Stripe reported a printable pack payment for \"$packId\" that this website doesn't recognise (session $session, " . dl_money($paid) . ", $email). Please check it in Stripe.\n");
+        done(200, 'Unknown pack');
+    }
+    // Paid less than the price (a link edited by hand, for example): don't deliver, tell the owner
+    if (($obj['payment_status'] ?? '') !== 'paid' || ($paid < (int)$pack['price'] && empty($obj['total_details']['amount_discount']))) {
+        dir_mail(DIR_TO, "Check printable order: {$pack['title']}", "A payment for {$pack['title']} came through as " . dl_money($paid) . " (status " . ($obj['payment_status'] ?? '?') . "), not " . dl_money((int)$pack['price']) . ". The download was NOT sent. Session $session, buyer $email. Please check it in Stripe.\n");
+        done(200, 'Amount or status does not match');
+    }
+    $key = dl_order_key($session);
+    $of = dl_store('orders') . "/$key.json";
+    if (is_file($of)) done(200, 'Order already saved');
+    dl_write($of, ['pack' => $packId, 'email' => $email, 'paid' => $paid, 'session' => $session, 'created' => date('c'), 'downloads' => new stdClass()]);
+    $link = dl_order_link($key);
+    $titles = array_map(fn($p) => $p['title'], dl_pack_files($pack));
+    $list = implode("\n", array_map(fn($t) => "- $t", $titles));
+    if ($email !== '') {
+        $text = "Hello,\n\nThank you for buying {$pack['title']} from ND Resources (" . dl_money($paid) . ").\n\nDownload your " . (count($titles) > 1 ? 'packs' : 'pack') . " here:\n$link\n\n$list\n\n"
+              . "Keep this email: the link works on any device, so you can download again later. Print as many copies as you need for your own family, classroom or clinic, but please don't share the file itself.\n\n"
+              . "You asked for the download straight away when you paid, so the 14-day cancellation period for digital content does not apply once the download has started. If a file is faulty or doesn't download, reply to this email and we will put it right.\n\n"
+              . "Stripe sends your receipt separately.\n\nWarm wishes,\nND Resources\nOne Medic Ltd, trading as ND Resources\n";
+        $html = dl_email_html('<p style="margin:0 0 12px">Hello,</p><p style="margin:0 0 12px">Thank you for buying <strong>' . htmlspecialchars($pack['title']) . '</strong> from ND Resources (' . dl_money($paid) . ').</p>'
+              . dl_button($link, count($titles) > 1 ? 'Download your packs' : 'Download your pack')
+              . '<ul style="padding-left:20px;margin:0 0 12px">' . implode('', array_map(fn($t) => '<li>' . htmlspecialchars($t) . '</li>', $titles)) . '</ul>'
+              . '<p style="margin:0 0 12px">Keep this email: the link works on any device, so you can download again later. Print as many copies as you need for your own family, classroom or clinic, but please don’t share the file itself.</p>'
+              . '<p style="margin:0 0 12px;font-size:14px;color:#55626a">You asked for the download straight away when you paid, so the 14-day cancellation period for digital content does not apply once the download has started. If a file is faulty or doesn’t download, reply to this email and we will put it right. Stripe sends your receipt separately.</p>'
+              . '<p style="margin:0">Warm wishes,<br>ND Resources</p>');
+        dl_mail($email, "Your download: {$pack['title']}", $text, $html);
+    }
+    dir_mail(DIR_TO, "Sold: {$pack['title']} (" . dl_money($paid) . ")", "Someone bought {$pack['title']} for " . dl_money($paid) . ". Buyer: $email\nTheir download link (if they ask for it again): $link\n");
+    done(200, 'Pack order saved');
+}
+
+// Training courses: the course payment links carry ?client_reference_id=cpd-<course or bundle id>
+if ($type === 'checkout.session.completed' && strpos((string)($obj['client_reference_id'] ?? ''), 'cpd-') === 0) {
+    require_once __DIR__ . '/course-lib.php';
+    $ref = substr((string)$obj['client_reference_id'], 4);
+    $un = cpd_unlocks($ref);
+    $email = strtolower(trim((string)($obj['customer_details']['email'] ?? $obj['customer_email'] ?? '')));
+    $paid = (int)($obj['amount_total'] ?? -1);
+    $session = preg_replace('/[^A-Za-z0-9_]/', '', (string)($obj['id'] ?? ''));
+    if (!$un || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        dir_mail(DIR_TO, 'Check course payment', "Stripe sent a training course payment we couldn't match (reference cpd-$ref, email $email, " . number_format($paid / 100, 2) . " GBP, session $session). Nobody was given access. Give access by hand at " . DIR_SITE . "/learn.php?grant=1\n");
+        done(200, 'Unknown CPD purchase');
+    }
+    // Stripe can send the same event twice: only act once per checkout
+    $flag = cpd_sub('payments') . '/' . ($session ?: hash('sha256', $body));
+    if (is_file($flag)) done(200, 'Already done');
+    @file_put_contents($flag, json_encode(['ref' => $ref, 'email' => $email, 'paid' => $paid, 'at' => gmdate('c')]));
+    // A discount code can lower the price, so only flag payments above zero that are lower than expected
+    if ($paid >= 0 && $paid < $un['price'] * 100 && empty($obj['total_details']['amount_discount'])) {
+        dir_mail(DIR_TO, "Check course payment: $email", "$email paid " . number_format($paid / 100, 2) . " GBP for {$un['title']} (price £{$un['price']}). Access was given anyway; check it in Stripe.\n");
+    }
+    cpd_grant($email, $un['courses'], 'stripe ' . $session);
+    $name = trim((string)($obj['customer_details']['name'] ?? ''));
+    dir_mail($email, "Your course is ready: {$un['title']}",
+        "Dear " . ($name !== '' ? preg_replace('/[\r\n]+/', ' ', $name) : 'colleague') . ",\n\nThank you for buying {$un['title']}. You have 12 months' access.\n\n"
+        . "Start here (this link works for 7 days):\n" . cpd_login_link($email, 7 * 1440) . "\n\n"
+        . "Any time after that, log in at " . DIR_SITE . "/learn.php with this email address and we'll send you a new link.\n\n"
+        . "Work through the lessons at your own pace, write a short reflection after each one, then take the quiz. When you pass, you can download your CPD certificate and reflective log.\n\n"
+        . "Questions or a problem? Just reply to this email.\n" . sign_off());
+    dir_mail(DIR_TO, "Course sold: {$un['title']} (£" . number_format($paid / 100, 2) . ")", "$email bought {$un['title']}. They have been emailed a log-in link.\n");
+    done(200, 'CPD access given');
+}
+
 if ($type === 'checkout.session.completed') {
     $rec = dir_listing_load((string)($obj['client_reference_id'] ?? ''));
     if (!$rec) done(200, 'Not a directory payment');
