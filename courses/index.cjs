@@ -1,0 +1,33 @@
+// Training courses: order on the site, bundles, Stripe payment links and the questions on /training/.
+// Payment links: create one Stripe payment link per course and bundle (one-time price in GBP), then paste it below.
+// The site adds ?client_reference_id=cpd-<id> to each link so the Stripe webhook knows what was bought.
+// Leave a link empty and its button says "Coming soon".
+module.exports = {
+  order: [
+    "autism-assessment-in-practice",
+    "adult-adhd-assessment",
+    "differential-diagnosis-autism-adhd",
+    "autistic-women-and-girls-assessment",
+    "writing-assessment-reports",
+    "adhd-prescribing-for-nmps",
+  ],
+  bundles: [
+    { id: "assessor-bundle", title: "Assessor bundle: all five assessment courses", price: 169, hours: 9.5, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports"], note: "Save £56" },
+    { id: "all-courses", title: "All six training courses", price: 199, hours: 12, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports", "adhd-prescribing-for-nmps"], note: "Save £85" },
+  ],
+  payLinks: {
+    // "autism-assessment-in-practice": "https://buy.stripe.com/...",
+  },
+  intro: "Short, self-paced online courses for UK clinicians who assess for autism and ADHD or prescribe ADHD medication. Written to NICE guidance, with real-world case examples, reflective activities and a quiz. Pass the quiz to download a certificate of participation and a reflective log you can use for revalidation.",
+  faq: [
+    { q: "Who are the courses for?", a: "Registered UK health and care professionals who assess for autism or ADHD, or who prescribe or monitor ADHD medication: nurses, psychologists, doctors, speech and language therapists, occupational therapists, pharmacists and others working towards these roles. They are not a qualification to assess or prescribe. Always work within your own competence, your professional code and your employer's policies." },
+    { q: "How do the courses work?", a: "Each course has four or five lessons that you read online at your own pace, on a computer, tablet or phone. Each lesson has case examples, guidance to read and a short reflection that you write in the course. At the end there is a 10-question quiz. You need 80% to pass, and you can try as many times as you like." },
+    { q: "What do I get when I finish?", a: "A PDF certificate of participation with your name, the course, the learning time and a certificate number that anyone can check on our website, plus a reflective log containing your own reflections from each lesson." },
+    { q: "Are the courses CPD accredited?", a: "No. The courses are not CPD accredited, and you receive a certificate of participation, not an accredited CPD certificate. UK regulators (NMC, HCPC, GPhC and GMC) do not require learning to be accredited to count towards your CPD: what matters is that it is relevant to your practice and that you reflect on it. You can record the learning time and use your reflective log as evidence. For NMC revalidation, self-paced online learning usually counts as individual learning rather than participatory learning." },
+    { q: "How is the learning time worked out?", a: "The learning time on each course includes reading the lessons, reading the linked guidance sections, the case activities, writing your reflections and the quiz. Most people take about that long. Record the time you actually spend." },
+    { q: "Do the courses train me to use ADOS-2, ADI-R or other tools?", a: "No. Those tools are copyrighted and their training is only available from authorised trainers. The courses explain where each tool fits, what it can and can't tell you, and how to bring the results together. They never reproduce test materials." },
+    { q: "How long do I have access?", a: "12 months from when you buy. Log in any time with your email address. We email you a log-in link, so there is no password to remember." },
+    { q: "Can I get a refund?", a: "Yes, within 14 days of buying, as long as you have not taken the quiz. Email hello@neurodivergentresources.co.uk." },
+    { q: "Can I buy for my team?", a: "Yes. Email hello@neurodivergentresources.co.uk with how many people and which courses, and we'll send you an invoice and set up access for each person." },
+  ],
+};

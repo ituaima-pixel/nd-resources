@@ -3,7 +3,7 @@ name: Deploy to SiteGround
 on:
   push:
     branches: [main]
-    paths: ["site/**", "deploy/**", "scripts/**", ".github/workflows/deploy.yml"]
+    paths: ["site/**", "deploy/**", "scripts/**", "courses/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
   # Daily rebuild at 06:00 UTC: ended free Featured offers show as Basic, and owners get their reminder emails
   schedule:
@@ -32,6 +32,9 @@ jobs:
             git commit -m "Add book cover images"
             git push
           fi
+
+      - name: Build the CPD course catalogue and private course files
+        run: node scripts/courses/build.cjs
 
       - name: Build a page for every book and section (for search engines)
         run: |
@@ -90,6 +93,20 @@ jobs:
           rsync -rvz --checksum --delete \
             -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
             public/images/ "$SG_USER@$SG_HOST:${SG_PATH:-www/neurodivergentresources.co.uk/public_html}/images/"
+
+      - name: Upload CPD course lessons (outside public_html, so only learners who bought a course can read them)
+        if: steps.check.outputs.ready == 'true'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../course-content && chmod 700 $P/../course-content"
+          rsync -rvz --checksum --delete \
+            -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
+            .course-content/ "$SG_USER@$SG_HOST:$P/../course-content/"
 
       - name: Update site rules (fresh pages, one www address)
         if: steps.check.outputs.ready == 'true'
