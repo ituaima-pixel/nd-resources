@@ -444,6 +444,16 @@ section + section { margin-top: 3.5rem; }
 .book-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1rem; }
 .book-row .cover .ct { font-size: .95rem; }
 .more-like { margin-top: 3rem; }
+.course-box { background: var(--tint-teal); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.1rem, 3.5vw, 1.8rem); display: grid; gap: 1rem; }
+.course-box .course-intro { display: grid; gap: .35rem; max-width: 62ch; }
+.course-box .course-intro h2, .course-box .course-intro p { margin: 0; }
+.course-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .9rem; }
+.course-card { display: grid; align-content: start; gap: .45rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; text-decoration: none; color: inherit; }
+.course-card:hover, .course-card:focus-visible { border-color: var(--accent); }
+.course-card h3 { margin: 0; color: var(--accent); }
+.course-card p { margin: 0; }
+.course-card .course-meta { font-size: .9rem; font-weight: 600; }
+.course-card .go { color: var(--accent); font-weight: 600; }
 .related-guides { display: grid; gap: .6rem; }
 .related-guides ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
 .related-guides a { font-weight: 600; }
@@ -1204,7 +1214,8 @@ footer .news-foot p { margin: 0; }
       var srcs = g.sources || [];
       var faq = g.faq || [];
       var rel = (g.related || []).map(function (rid) { return guides.filter(function (x) { return x.id === rid; })[0]; }).filter(Boolean);
-      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(pgroups.length ? [{ id: "products", heading: g.productsHeading || "Products that can help" }] : []).concat(faq.length ? [{ id: "questions", heading: "Common questions" }] : []).concat(rel.length ? [{ id: "related", heading: "Related guides" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
+      var crs = (g.courses || []).map(function (cid) { return ((site.courses || {}).items || []).filter(function (c) { return c.id === cid; })[0]; }).filter(Boolean);
+      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(pgroups.length ? [{ id: "products", heading: g.productsHeading || "Products that can help" }] : []).concat(crs.length ? [{ id: "course", heading: crs.length > 1 ? "Online courses" : "Online course" }] : []).concat(faq.length ? [{ id: "questions", heading: "Common questions" }] : []).concat(rel.length ? [{ id: "related", heading: "Related guides" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/' + esc(g.parent) + '/">' + esc(parentName) + '</a>' + (hubG ? ' <span class="muted">/</span> <a href="' + guideUrl(hubG) + '">' + esc(hubG.title) + '</a>' : "") + ' <span class="muted">/ ' + esc(g.title) + '</span></p>' +
         '<div class="guide-head"><span class="label">' + esc(g.label) + '</span><h1>' + esc(g.title) + '</h1><p class="lede">' + esc(g.lede) + '</p><p class="muted" style="font-size:.9rem">Written and checked by the <a href="/about/#how-we-check">ND Resources team</a>. Last checked ' + esc(g.checked) + '. ' + esc(g.checkedNote || "Fees and pay change often, so always confirm with the provider.") + '</p>' + (g.download ? '<p><a class="btn" href="' + esc(g.download.url) + '" download>' + esc(g.download.label) + '</a> <span class="muted" style="font-size:.9rem;margin-left:.5rem">' + esc(g.download.note || "") + '</span></p>' : "") + '</div>' +
         '<div class="guide"><div class="guide-body">' +
@@ -1219,6 +1230,9 @@ footer .news-foot p { margin: 0; }
           (pgroups.length ? '<section class="guide-sec" id="products" aria-labelledby="products-h" style="max-width:none"><h2 id="products-h">' + esc(g.productsHeading || "Products that can help") + '</h2><p class="muted">' + esc(g.productsIntro || "Well-reviewed everyday products from the shop. Everyone is different, so try one thing at a time and notice what helps.") + '</p>' +
             pgroups.map(function (gr, gi) { return railGroup(gr, "prodgroup-" + gi, true, "products"); }).join("") +
             '<p class="muted" style="font-size:.85rem">Product pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
+          (crs.length ? '<section class="guide-sec course-box" id="course" aria-labelledby="course-h" style="max-width:none"><div class="course-intro"><span class="label">From our sister site, I Am Autistic</span><h2 id="course-h">' + "Want to go further? Try a short course" + '</h2><p class="muted">Calm, self-paced video courses with subtitles, in 6 short modules. No diagnosis needed. These are paid courses, made by One Medic Ltd, the company behind ND Resources.</p></div><div class="course-list">' +
+            crs.map(function (c) { var u = c.url + (c.url.indexOf("?") < 0 ? "?" : "&") + "utm_source=ndresources&utm_medium=guide&utm_campaign=" + encodeURIComponent(g.id); return '<a class="course-card" href="' + esc(u) + '" target="_blank" rel="noopener"><span class="label">' + esc(c["for"]) + '</span><h3>' + esc(c.title) + '</h3><p class="muted">' + esc(c.blurb) + '</p><span class="course-meta">' + esc([c.video ? c.video + " of video" : "", c.price || ""].filter(Boolean).join(" · ")) + '</span><span class="go">See the course<span class="sr-only"> (opens I Am Autistic in a new tab)</span> &rarr;</span></a>'; }).join("") +
+            '</div></section>' : "") +
           (faq.length ? '<section class="guide-sec faq" id="questions" aria-labelledby="questions-h"><h2 id="questions-h">Common questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div></section>' : "") +
           (rel.length ? '<section class="guide-sec see-also" id="related" aria-labelledby="related-h" style="max-width:none"><h2 id="related-h">Related guides</h2><div class="features">' + rel.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
           '<section class="news-box slim" aria-labelledby="gnews-h"><div class="news-text"><h2 id="gnews-h">Want more guides like this?</h2><p class="muted">Get our free newsletter: new guides, free worksheets and books we recommend, twice a month.</p>' + newsForm("gnews", g.parent === "professionals" ? ["pro"] : ["family"]) + '</div></section>' +
