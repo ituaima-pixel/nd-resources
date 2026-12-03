@@ -270,3 +270,102 @@ function cpd_certificate_pdf(array $cert, array $course, array $reflections): st
     for ($k = 0; $k < 4 && $y < $p->h - 40; $k++) { $y += 22; $p->line($m, $y, $p->w - $m, $y, 0.6); }
     return $p->output('Certificate of participation: ' . $course['title']);
 }
+
+// ---- Interactive lessons: videos, knowledge checks, flip cards and sorting tasks ----
+
+// A lesson video file (module-<n>.mp4 / .vtt / .jpg), kept outside public_html with the lessons
+function cpd_media_path(string $cid, string $name): ?string {
+    if (!preg_match('/^[a-z0-9-]{3,80}$/', $cid) || !preg_match('/^module-\d{1,2}\.(mp4|vtt|jpg)$/', $name)) return null;
+    foreach ([cpd_root() . '/course-content/media', cpd_root() . '/.course-content/media'] as $dir) if (is_file("$dir/$cid/$name")) return "$dir/$cid/$name";
+    return null;
+}
+// Send a file, with byte ranges so videos can be scrubbed and play on iPhones
+function cpd_send_file(string $file): void {
+    $types = ['mp4' => 'video/mp4', 'vtt' => 'text/vtt; charset=utf-8', 'jpg' => 'image/jpeg'];
+    $size = filesize($file); $start = 0; $end = $size - 1;
+    header('Content-Type: ' . ($types[pathinfo($file, PATHINFO_EXTENSION)] ?? 'application/octet-stream'));
+    header('Accept-Ranges: bytes');
+    header('Cache-Control: private, max-age=86400');
+    header('X-Robots-Tag: noindex');
+    if (preg_match('/bytes=(\d*)-(\d*)/', (string)($_SERVER['HTTP_RANGE'] ?? ''), $m)) {
+        if ($m[1] === '' && $m[2] !== '') { $start = max(0, $size - (int)$m[2]); }
+        else { $start = (int)$m[1]; if ($m[2] !== '') $end = min($end, (int)$m[2]); }
+        if ($start > $end || $start >= $size) { http_response_code(416); header("Content-Range: bytes */$size"); exit; }
+        http_response_code(206);
+        header("Content-Range: bytes $start-$end/$size");
+    }
+    header('Content-Length: ' . ($end - $start + 1));
+    if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'HEAD') exit;
+    $fp = fopen($file, 'rb'); fseek($fp, $start); $left = $end - $start + 1;
+    while ($left > 0 && !feof($fp)) { $chunk = fread($fp, (int)min(262144, $left)); echo $chunk; $left -= strlen($chunk); flush(); }
+    fclose($fp); exit;
+}
+
+const CPD_ACT_CSS = '.vid{margin:0 0 1.6rem}.vid video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#1f2b33}.vid details{margin:.6rem 0 0}.vid details p{margin:.3rem 0}'
+  . '.act{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;margin:1.6rem 0}.act>h2{margin:0 0 .3rem;font-size:1.2rem}.act>.muted{margin:0 0 1rem}'
+  . '.kc{border-top:1px solid var(--line);padding:1rem 0 .4rem}.kc:first-of-type{border-top:0;padding-top:.2rem}.kc .qq{font-weight:700;margin:0 0 .6rem}.kc .opts{display:grid;gap:.45rem}'
+  . '.opt{font:inherit;text-align:left;font-weight:400;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;cursor:pointer;line-height:1.35}.opt:hover:not(:disabled){border-color:var(--accent)}'
+  . '.opt.is-right{background:var(--ok);border-color:var(--accent);font-weight:700}.opt.is-wrong{background:#f6dedb;border-color:#a4372b}.opt:disabled{cursor:default;opacity:1}'
+  . '.why{margin:.6rem 0 0;padding:.6rem .8rem;border-radius:10px;background:var(--bg)}.why[hidden]{display:none}'
+  . '.flips{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.8rem}.flip{font:inherit;color:var(--ink);background:none;border:0;padding:0;perspective:900px;cursor:pointer;min-height:9.5rem;text-align:center}'
+  . '.flip .in{position:relative;display:block;width:100%;height:100%;min-height:9.5rem;transition:transform .45s;transform-style:preserve-3d}.flip[aria-pressed=true] .in{transform:rotateY(180deg)}'
+  . '.flip .f,.flip .b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:.9rem;border-radius:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;line-height:1.35}'
+  . '.flip .f{background:var(--accent);color:var(--accent-ink);font:600 1.15rem var(--display)}.flip .b{background:var(--ok);border:1px solid var(--line);transform:rotateY(180deg);font-size:.95rem}'
+  . '@media (prefers-reduced-motion:reduce){.flip .in{transition:none}}'
+  . '.sorts{display:grid;gap:.6rem}.si{border:1px solid var(--line);border-radius:12px;padding:.75rem .85rem;background:var(--bg)}.si .t{font-weight:700;margin:0 0 .5rem}.si .bins{display:flex;flex-wrap:wrap;gap:.45rem}'
+  . '.si .bins .opt{flex:1 1 10rem;text-align:center;font-family:var(--display);font-size:.95rem}.si.done-right{border-color:var(--accent)}.si.done-wrong{border-color:#a4372b}'
+  . '.score{font-weight:700;margin:.8rem 0 0}.score[hidden]{display:none}'
+  . '.lprog{display:flex;align-items:center;gap:.7rem;margin:0 0 1rem;font-size:.92rem;color:var(--muted)}.lprog .bar{flex:1;margin:0}'
+  . '@media (prefers-color-scheme:dark){.opt.is-wrong{background:#3a2220}}';
+
+// The interactive parts of a lesson. $media is the URL start for this lesson's video files.
+function cpd_video_html(array $a, string $media): string {
+    if (empty($a['video'])) return '';
+    $e = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES);
+    $tr = '';
+    foreach ($a['transcript'] ?? [] as $line) $tr .= '<p>' . $e($line) . '</p>';
+    return "<div class=vid><video controls playsinline preload=metadata poster='{$e($media)}.jpg'><source src='{$e($media)}.mp4' type='video/mp4'>"
+        . "<track kind=captions src='{$e($media)}.vtt' srclang=en label=English default></video>"
+        . ($tr ? "<details><summary>Read the transcript</summary>$tr</details>" : '') . "</div>";
+}
+function cpd_activities_html(array $a, string $key): string {
+    $e = fn($s) => htmlspecialchars((string)$s, ENT_QUOTES);
+    $html = '';
+    if (!empty($a['checks'])) {
+        $html .= "<section class=act data-act=checks><h2>Quick questions</h2><p class=muted>Tap an answer. These are just for practice and don't count towards the quiz.</p>";
+        foreach ($a['checks'] as $i => $q) {
+            $opts = '';
+            foreach ($q['options'] as $j => $o) $opts .= "<button type=button class=opt data-ok='" . ($j === (int)$q['answer'] ? 1 : 0) . "'>{$e($o)}</button>";
+            $html .= "<div class=kc><p class=qq>" . ($i + 1) . ". {$e($q['q'])}</p><div class=opts>$opts</div><p class=why hidden aria-live=polite>{$e($q['why'])}</p></div>";
+        }
+        $html .= "</section>";
+    }
+    if (!empty($a['flip'])) {
+        $html .= "<section class=act data-act=flip><h2>Flip cards</h2><p class=muted>Tap a card to turn it over.</p><div class=flips>";
+        foreach ($a['flip'] as $c) $html .= "<button type=button class=flip aria-pressed=false><span class=in><span class=f>{$e($c['front'])}</span><span class=b>{$e($c['back'])}</span></span></button>";
+        $html .= "</div></section>";
+    }
+    if (!empty($a['sort'])) {
+        $s = $a['sort'];
+        $html .= "<section class=act data-act=sort><h2>Sort it</h2><p class=muted>{$e(str_replace(' Tap a card, then choose.', '', $s['prompt']))}</p><div class=sorts>";
+        foreach ($s['items'] as $it) {
+            $bins = '';
+            foreach ($s['bins'] as $b => $label) $bins .= "<button type=button class=opt data-ok='" . ((int)$it['bin'] === $b ? 1 : 0) . "'>{$e($label)}</button>";
+            $html .= "<div class=si><p class=t>{$e($it['text'])}</p><div class=bins>$bins</div><p class=why hidden aria-live=polite>{$e($it['why'])}</p></div>";
+        }
+        $html .= "</div><p class=score hidden aria-live=polite></p></section>";
+    }
+    if ($html === '') return '';
+    // Answers are remembered in this browser only, so a learner can come back to the page
+    return $html . "<script>(function(){var K='ndact-" . preg_replace('/[^a-z0-9-]/', '', $key) . "',S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}"
+        . "function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}"
+        . "function answer(box,btn,quiet){var opts=box.querySelectorAll('.opt');opts.forEach(function(o){o.disabled=true;if(o.dataset.ok==='1')o.classList.add('is-right')});"
+        . "if(btn.dataset.ok!=='1')btn.classList.add('is-wrong');var w=box.querySelector('.why');w.hidden=false;"
+        . "w.innerHTML=(btn.dataset.ok==='1'?'<strong>Yes. </strong>':'<strong>Not quite. </strong>')+w.innerHTML.replace(/^<strong>.*?<\\/strong>/,'');"
+        . "if(box.classList.contains('si'))box.classList.add(btn.dataset.ok==='1'?'done-right':'done-wrong');score()}"
+        . "function score(){document.querySelectorAll('[data-act=sort]').forEach(function(sec){var all=sec.querySelectorAll('.si'),done=sec.querySelectorAll('.si.done-right,.si.done-wrong'),ok=sec.querySelectorAll('.si.done-right');"
+        . "var p=sec.querySelector('.score');if(done.length===all.length){p.hidden=false;p.textContent='You sorted '+ok.length+' of '+all.length+' as expected.'}})}"
+        . "document.querySelectorAll('.kc,.si').forEach(function(box,i){var opts=box.querySelectorAll('.opt');opts.forEach(function(o,j){o.addEventListener('click',function(){S['a'+i]=j;save();answer(box,o)})});"
+        . "if(S['a'+i]!==undefined&&opts[S['a'+i]])answer(box,opts[S['a'+i]],true)});"
+        . "document.querySelectorAll('.flip').forEach(function(f){f.addEventListener('click',function(){f.setAttribute('aria-pressed',f.getAttribute('aria-pressed')==='true'?'false':'true')})});})();</script>";
+}

@@ -3,3 +3,4 @@ node_modules/
 scripts/.live-listings.json
 .course-content/
 course-learners/
+site/media/training/
