@@ -1,6 +1,6 @@
 {
   "note": "Starter conversations and the Ask a clinician category for forum.neurodivergentresources.co.uk. Posted by .github/workflows/forum-seed.yml as the NDresources admin account. Each topic has an externalId, so re-running never posts twice. Set approved to true only after Elina approves.",
-  "approved": false,
+  "approved": true,
   "postAs": "NDresources",
   "group": {
     "name": "clinicians",
