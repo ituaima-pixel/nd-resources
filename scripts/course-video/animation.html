@@ -104,14 +104,14 @@ var build = {
     var k = h('div', 'el t-kicker h', esc(d.kicker || '')); root.appendChild(k);
     var hd = h('div', 'el t-head h', esc(d.heading)); root.appendChild(hd);
     var art = h('div', 'el t-art', d.art && T.art[d.art] ? '<img src="' + T.art[d.art] + '" alt="">' : ''); root.appendChild(art);
-    return function (t, sc) { reveal(c, t, sc.start); reveal(k, t, sc.start + .3); reveal(hd, t, sc.start + .6, .8); reveal(art, t, sc.start + .9, .9); };
+    return function (t, sc) { reveal(c, t, sc.start - .2, .4); reveal(k, t, sc.start, .4); reveal(hd, t, sc.start + .2, .5); reveal(art, t, sc.start + .3, .5); };
   },
   big: function (d, root) {
     root.innerHTML = '<div class="heading h">' + esc(d.kicker || 'Key idea') + '</div>';
     root.firstChild.style.fontSize = '26px'; root.firstChild.style.color = 'var(--ochre)';
     var card = h('div', 'el b-card'); var hd = h('div', 'b-head h', esc(d.heading)); var sub = h('div', 'el b-sub', esc(d.sub || ''));
     card.appendChild(hd); card.appendChild(sub); root.appendChild(card);
-    return function (t, sc) { reveal(card, t, sc.start + .1, .7); reveal(sub, t, Math.min(sc.cues[Math.min(1, sc.cues.length - 1)].start, sc.start + 2.5)); };
+    return function (t, sc) { reveal(card, t, sc.start - .2, .5); reveal(sub, t, sc.start + .6, .5); };
   },
   points: function (d, root) {
     root.appendChild(h('div', 'heading h', esc(d.heading)));
@@ -120,8 +120,8 @@ var build = {
     if (two) list.style.top = '196px';
     return function (t, sc) {
       els.forEach(function (e, i) {
-        var ci = itemCue(sc, i, els.length), t0 = sc.cues[ci].start, t1 = i < els.length - 1 ? sc.cues[itemCue(sc, i + 1, els.length)].start : sc.until;
-        reveal(e, t, t0); e.classList.toggle('now', t >= t0 && t < t1 && ci !== itemCue(sc, i + 1, els.length));
+        var ci = itemCue(sc, i, els.length), t0 = sc.cues[ci].start - .3, t1 = i < els.length - 1 ? sc.cues[itemCue(sc, i + 1, els.length)].start - .3 : sc.until;
+        reveal(e, t, sc.start - .1 + i * .22, .4); e.classList.toggle('now', t >= t0 && t < t1 && ci !== itemCue(sc, i + 1, els.length));
       });
     };
   },
@@ -132,8 +132,8 @@ var build = {
     if (els.length > 3) els.forEach(function (e) { e.style.fontSize = '24px'; });
     return function (t, sc) {
       els.forEach(function (e, i) {
-        var t0 = sc.cues[itemCue(sc, i, els.length)].start, t1 = i < els.length - 1 ? sc.cues[itemCue(sc, i + 1, els.length)].start : sc.until;
-        reveal(e, t, t0); e.classList.toggle('now', t >= t0 && t < t1);
+        var t0 = sc.cues[itemCue(sc, i, els.length)].start - .3, t1 = i < els.length - 1 ? sc.cues[itemCue(sc, i + 1, els.length)].start - .3 : sc.until;
+        reveal(e, t, sc.start - .1 + i * .25, .4); e.classList.toggle('now', t >= t0 && t < t1);
       });
     };
   },
@@ -144,11 +144,10 @@ var build = {
     var L = col('l', d.left), R = col('r', d.right);
     var li = [].slice.call(L.querySelectorAll('.c-item')), ri = [].slice.call(R.querySelectorAll('.c-item'));
     return function (t, sc) {
-      var n = sc.cues.length, a = sc.cues[Math.min(1, n - 2 < 0 ? 0 : n - 2)].start, b = sc.cues[Math.min(2, n - 1)].start;
-      if (n <= 2) { a = sc.cues[0].start + .4; b = sc.cues[n - 1].start; }
-      reveal(L, t, a); reveal(R, t, b);
-      li.forEach(function (e, i) { reveal(e, t, a + .4 + i * .45); });
-      ri.forEach(function (e, i) { reveal(e, t, b + .4 + i * .45); });
+      var a = sc.start - .1, b = sc.start + .6;
+      reveal(L, t, a, .4); reveal(R, t, b, .4);
+      li.forEach(function (e, i) { reveal(e, t, a + .3 + i * .2, .35); });
+      ri.forEach(function (e, i) { reveal(e, t, b + .3 + i * .2, .35); });
     };
   },
   case: function (d, root) {
@@ -158,9 +157,9 @@ var build = {
     var ps = parts.map(function (s) { var e = h('p', 'el', esc(s)); e.style.margin = '0 0 14px'; txt.appendChild(e); return e; });
     var q = h('div', 'el k-q h', esc(d.ask || '')); root.appendChild(q);
     return function (t, sc) {
-      reveal(card, t, sc.start); var n = sc.cues.length;
-      ps.forEach(function (e, i) { reveal(e, t, sc.cues[Math.min(i, n - 1)].start + .3); });
-      reveal(q, t, sc.cues[n - 1].start);
+      reveal(card, t, sc.start - .2, .4); var n = sc.cues.length;
+      ps.forEach(function (e, i) { reveal(e, t, sc.start + .2 + i * .5, .4); });
+      reveal(q, t, Math.min(sc.cues[n - 1].start - .3, sc.start + 1.5), .4);
     };
   },
   grid: function (d, root) {
@@ -172,10 +171,10 @@ var build = {
     // a fixed, made-up pattern of filled cells: the point is that each criterion draws on several sources
     var fill = [1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 1];
     return function (t, sc) {
-      ths.forEach(function (e, i) { reveal(e, t, sc.start + .2 + i * .2); });
-      rows.forEach(function (e, i) { reveal(e, t, sc.start + .8 + i * .35); });
-      var c1 = sc.cues[Math.min(1, sc.cues.length - 1)].start;
-      dots.forEach(function (e, i) { if (!fill[i % fill.length]) { e.style.opacity = 0; return; } var k = ease((t - c1 - i * .18) / .4); e.style.opacity = k; e.style.transform = 'scale(' + (.3 + .7 * k) + ')'; });
+      ths.forEach(function (e, i) { reveal(e, t, sc.start - .1 + i * .12, .35); });
+      rows.forEach(function (e, i) { reveal(e, t, sc.start + .2 + i * .15, .35); });
+      var c1 = sc.start + 1.2;
+      dots.forEach(function (e, i) { if (!fill[i % fill.length]) { e.style.opacity = 0; return; } var k = ease((t - c1 - i * .08) / .3); e.style.opacity = k; e.style.transform = 'scale(' + (.3 + .7 * k) + ')'; });
     };
   },
   outro: function (d, root) {
@@ -183,7 +182,7 @@ var build = {
     root.appendChild(h('div', 'heading h', esc(d.heading)));
     var list = h('div', 'o-list'); root.appendChild(list);
     var els = d.items.map(function (s) { var e = h('div', 'el o-item', '<span class="tk">' + TICK + '</span><span class="h">' + esc(s) + '</span>'); list.appendChild(e); return e; });
-    return function (t, sc) { var span = Math.max(1.2, (sc.end - sc.start) / (els.length + 1)); els.forEach(function (e, i) { reveal(e, t, sc.start + .4 + i * span); }); };
+    return function (t, sc) { els.forEach(function (e, i) { reveal(e, t, sc.start - .1 + i * .4, .4); }); };
   }
 };
 
