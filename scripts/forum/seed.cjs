@@ -96,15 +96,18 @@ async function main() {
   }
 
   // 4. Category description ("About the Ask a clinician category" topic)
-  if (newCategory || process.argv.includes("--update-about")) {
+  {
     const show = must(await api("GET", `/c/${askCat.id}/show.json`), "Read category").category;
     const m = String(show.topic_url || "").match(/\/(\d+)\/?$/);
     if (m) {
       const topic = must(await api("GET", `/t/${m[1]}.json`), "Read About topic");
       const postId = topic.post_stream.posts[0].id;
       const raw = c.about.replace(/\{\{topic:([\w-]+)\}\}/g, (_, id) => urls[id] || "/");
-      must(await api("PUT", `/posts/${postId}.json`, { post: { raw, edit_reason: "Category description" } }), "Update category description");
-      console.log("Updated category description");
+      const current = must(await api("GET", `/posts/${postId}.json`), "Read About post").raw;
+      if (current.trim() !== raw.trim()) {
+        must(await api("PUT", `/posts/${postId}.json`, { post: { raw, edit_reason: "Category description" } }), "Update category description");
+        console.log("Updated category description");
+      }
     } else {
       console.log("::warning::Could not find the About topic for Ask a clinician; set the description by hand.");
     }
