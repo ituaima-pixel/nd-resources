@@ -3,7 +3,7 @@ name: Forum members' lounge setup
 # Creates the forum "members" group and the private Members' lounge. Safe to re-run.
 on:
   push:
-    branches: [main, claude/project-thread-c7fda5]
+    branches: [main]
     paths:
       - "scripts/forum/members-setup.cjs"
       - ".github/workflows/forum-members.yml"
