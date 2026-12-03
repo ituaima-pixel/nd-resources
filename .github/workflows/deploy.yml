@@ -3,7 +3,7 @@ name: Deploy to SiteGround
 on:
   push:
     branches: [main]
-    paths: ["site/**", "deploy/**", "scripts/**", ".github/workflows/deploy.yml"]
+    paths: ["site/**", "private/**", "deploy/**", "scripts/**", "courses/**", "members-library/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
   # Daily rebuild at 06:00 UTC: ended free Featured offers show as Basic, and owners get their reminder emails
   schedule:
@@ -32,6 +32,22 @@ jobs:
             git commit -m "Add book cover images"
             git push
           fi
+
+      - name: Make Stripe payment links for the training courses (only when STRIPE_SECRET_KEY is set)
+        env:
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+        run: |
+          node scripts/stripe/courses.cjs || echo "::warning::Could not make the course payment links; buttons keep their last links"
+          if [ -n "$(git status --porcelain courses/paylinks.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add courses/paylinks.json
+            git commit -m "Save Stripe payment links for training courses"
+            git pull --rebase -q && git push || echo "::warning::Could not save courses/paylinks.json; it will be made again next deploy"
+          fi
+
+      - name: Build the CPD course catalogue and private course files
+        run: node scripts/courses/build.cjs
 
       - name: Build a page for every book and section (for search engines)
         run: |
@@ -91,6 +107,34 @@ jobs:
             -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
             public/images/ "$SG_USER@$SG_HOST:${SG_PATH:-www/neurodivergentresources.co.uk/public_html}/images/"
 
+      - name: Upload printable packs (outside public_html, only reachable through download.php)
+        if: steps.check.outputs.ready == 'true'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../nd-downloads/files && chmod 700 $P/../nd-downloads"
+          rsync -rvz --checksum \
+            -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
+            private/downloads/ "$SG_USER@$SG_HOST:$P/../nd-downloads/files/"
+
+      - name: Upload CPD course lessons (outside public_html, so only learners who bought a course can read them)
+        if: steps.check.outputs.ready == 'true'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../course-content && chmod 700 $P/../course-content"
+          rsync -rvz --checksum --delete \
+            -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
+            .course-content/ "$SG_USER@$SG_HOST:$P/../course-content/"
+
       - name: Update site rules (fresh pages, one www address)
         if: steps.check.outputs.ready == 'true'
         env:
@@ -138,6 +182,34 @@ jobs:
           printf '%s' "$BREVO_API_KEY" | ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../newsletter && chmod 700 $P/../newsletter && umask 077 && cat > $P/../newsletter/brevo-api-key && echo 'Brevo key saved'"
           # Send anyone who confirmed before the key was set to Brevo
           curl -sS --max-time 60 "https://www.neurodivergentresources.co.uk/subscribe.php?sync=1&ci=$GITHUB_RUN_ID" || echo "::warning::Newsletter sync could not be triggered"
+
+      - name: Upload the members' template library (outside public_html, members-only)
+        if: steps.check.outputs.ready == 'true'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../members/library && chmod 700 $P/../members"
+          rsync -rvz --checksum --delete \
+            -e "ssh -p ${SG_PORT:-18765} -i ~/.ssh/sg_key" \
+            members-library/ "$SG_USER@$SG_HOST:$P/../members/library/"
+
+      - name: Save the forum (Discourse) key and sync the Members group
+        if: steps.check.outputs.ready == 'true'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+          DISCOURSE_API_KEY: ${{ secrets.DISCOURSE_API_KEY }}
+        run: |
+          if [ -z "$DISCOURSE_API_KEY" ]; then echo "::notice::DISCOURSE_API_KEY is not set, so members are not added to the forum Members group yet."; exit 0; fi
+          P="${SG_PATH:-www/neurodivergentresources.co.uk/public_html}"
+          printf '%s' "$DISCOURSE_API_KEY" | ssh -p "${SG_PORT:-18765}" -i ~/.ssh/sg_key "$SG_USER@$SG_HOST" "mkdir -p $P/../members && chmod 700 $P/../members && umask 077 && cat > $P/../members/discourse-api-key && echo 'Forum key saved'"
+          curl -sS --max-time 120 "https://www.neurodivergentresources.co.uk/members.php?sync=1&ci=$GITHUB_RUN_ID" || echo "::warning::Members forum sync could not be triggered"
 
       - name: Send directory reminder emails (free Featured offers ending)
         if: steps.check.outputs.ready == 'true'

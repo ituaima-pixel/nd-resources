@@ -1,0 +1,741 @@
+{
+ "course": "autism-assessment-in-practice",
+ "voice": "Clara V - Warm, Articulate (ElevenLabs 0ggs85h7hrWz8ExXnsBc, eleven_multilingual_v2)",
+ "modules": [
+  {
+   "module": 1,
+   "title": "What a good autism assessment is for",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 1",
+     "heading": "What a good autism assessment is for",
+     "art": "cpd-autism-assessment.svg",
+     "lines": [
+      {
+       "text": "Welcome to Autism assessment in practice."
+      },
+      {
+       "text": "In this first module, we'll look at what a good autism assessment is for, and the framework every UK assessment sits within."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "More than a yes or no",
+     "sub": "A good assessment explains the person, names strengths as well as difficulties, and opens the door to support.",
+     "lines": [
+      {
+       "text": "An autism assessment answers one question: is this person autistic?"
+      },
+      {
+       "text": "But a good one does much more. It helps the person understand themselves, it names their strengths as well as their difficulties, and it opens the door to the right support."
+      },
+      {
+       "text": "A missed diagnosis can leave someone without an explanation for years. An unsafe one can follow them through school, work and healthcare."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Two NICE guidelines",
+     "left": {
+      "title": "CG128",
+      "items": [
+       "Children and young people under 19",
+       "Multidisciplinary autism team",
+       "Start within 3 months of referral"
+      ]
+     },
+     "right": {
+      "title": "CG142",
+      "items": [
+       "Adults",
+       "Trained, competent professional or team",
+       "Team input for complex cases"
+      ]
+     },
+     "lines": [
+      {
+       "text": "In England, two NICE guidelines cover diagnosis."
+      },
+      {
+       "text": "CG128 is for children and young people under nineteen. It describes a multidisciplinary autism team, and an assessment that starts within three months of referral.",
+       "say": "C G one-two-eight is for children and young people under nineteen. It describes a multidisciplinary autism team, and an assessment that starts within three months of referral."
+      },
+      {
+       "text": "CG142 is for adults. It expects assessment by a trained and competent professional, with a wider team for more complex cases.",
+       "say": "C G one-four-two is for adults. It expects assessment by a trained and competent professional, with a wider team for more complex cases."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "What every assessment should include",
+     "items": [
+      "The person's and family's concerns",
+      "A developmental history",
+      "Direct assessment of the person",
+      "Information from other settings",
+      "Medical and mental health history",
+      "Differentials and co-occurring conditions",
+      "A profile of strengths and needs"
+     ],
+     "lines": [
+      {
+       "text": "Across both guidelines, an assessment should start with the concerns of the person and their family."
+      },
+      {
+       "text": "It needs a developmental history, ideally from someone who knew the person as a child,"
+      },
+      {
+       "text": "and direct assessment of their social communication, routines and sensory differences."
+      },
+      {
+       "text": "It gathers information from other settings, such as school or work,"
+      },
+      {
+       "text": "and looks at medical, mental health and family history."
+      },
+      {
+       "text": "It considers other explanations, and checks for co-occurring conditions."
+      },
+      {
+       "text": "And it ends with a profile of the person's strengths and needs, not just a label."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "The diagnostic criteria",
+     "left": {
+      "title": "A: Social communication",
+      "items": [
+       "Social-emotional reciprocity",
+       "Non-verbal communication",
+       "Relationships"
+      ]
+     },
+     "right": {
+      "title": "B: Repetitive patterns",
+      "items": [
+       "Repetitive movements or speech",
+       "Sameness and routines",
+       "Intense interests",
+       "Sensory differences"
+      ]
+     },
+     "lines": [
+      {
+       "text": "UK services use DSM-5-TR or ICD-11. Both describe the same condition.",
+       "say": "UK services use D S M five T R or I C D eleven. Both describe the same condition."
+      },
+      {
+       "text": "DSM-5-TR asks for differences in all three areas of social communication,",
+       "say": "D S M five T R asks for differences in all three areas of social communication,"
+      },
+      {
+       "text": "and at least two of the four areas of restricted or repetitive behaviour, including sensory differences."
+      },
+      {
+       "text": "These must start early in development, even if they only become obvious later, and they must have a real impact on everyday life."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Criteria are not a tick list",
+     "sub": "Look for a consistent pattern over time and across settings, and the effort behind 'typical' behaviour.",
+     "lines": [
+      {
+       "text": "Remember, the criteria describe a pattern, not a tick list."
+      },
+      {
+       "text": "A person who has learned to make eye contact may still meet the criteria, once you understand the effort and the cost."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Now, over to you",
+     "items": [
+      "Read the lesson",
+      "Try the quick questions",
+      "Write your reflection"
+     ],
+     "lines": [
+      {
+       "text": "Next, read through the lesson, try the quick questions, and think about the case of Sam."
+      },
+      {
+       "text": "Then write a short reflection on how your own service compares."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 2,
+   "title": "Before the appointment",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 2",
+     "heading": "Before the appointment",
+     "art": "cpd-autism-assessment.svg",
+     "lines": [
+      {
+       "text": "Much of the quality of an assessment is decided before you ever meet the person."
+      },
+      {
+       "text": "In this module, we'll look at the referral question, gathering information, questionnaires, consent, and making the assessment accessible."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Understand the referral question",
+     "items": [
+      "Why now?",
+      "Who is worried, and about what?",
+      "What do they hope will change?"
+     ],
+     "lines": [
+      {
+       "text": "Start by asking why the referral has come now."
+      },
+      {
+       "text": "Record who is worried, and exactly what they are worried about."
+      },
+      {
+       "text": "And ask what they hope the assessment will change. A request for school support is a very different question from, I think I might be autistic."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Gather information early",
+     "left": {
+      "title": "Children",
+      "items": [
+       "School or nursery report with examples",
+       "EHCP or SEN support plan",
+       "SLT, EP or CAMHS reports"
+      ]
+     },
+     "right": {
+      "title": "Adults",
+      "items": [
+       "Old school reports",
+       "Mental health records",
+       "Someone who knew them as a child"
+      ]
+     },
+     "lines": [
+      {
+       "text": "NICE expects evidence from more than one setting, so ask for it before the appointment."
+      },
+      {
+       "text": "For children, ask school for specific examples of playtimes, friendships and transitions, not just yes or no answers."
+      },
+      {
+       "text": "For adults, old school reports can say a lot, and a parent or older relative can help with the early history."
+      },
+      {
+       "text": "If no early informant is available, that is not a reason to refuse. Note the limitation, and use other sources."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "A score is not a diagnosis",
+     "sub": "Questionnaires help you plan what to ask. Look at the individual answers, not just the total.",
+     "lines": [
+      {
+       "text": "Many services send questionnaires in advance, such as the AQ, RAADS-R, SRS-2 or SCQ.",
+       "say": "Many services send questionnaires in advance, such as the A Q, RAADS R, S R S two or S C Q."
+      },
+      {
+       "text": "They are useful for planning, but a score is not a diagnosis."
+      },
+      {
+       "text": "High scores are common in anxiety, depression and trauma. Low scores are common in people who mask."
+      },
+      {
+       "text": "Look at the individual answers. They are often more useful than the total."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Make the assessment accessible",
+     "items": [
+      "Explain the day in advance, with photos",
+      "Offer a quiet space and breaks",
+      "Allow stimming and fidget tools",
+      "Written questions for those who prefer them",
+      "A familiar person, interpreter or communication support"
+     ],
+     "lines": [
+      {
+       "text": "An assessment should not be a test of how well someone copes with a clinic."
+      },
+      {
+       "text": "Explain the day in advance: who they'll meet, where, and for how long."
+      },
+      {
+       "text": "Offer a quiet waiting area and breaks,"
+      },
+      {
+       "text": "and let people stim, move, or use fidget tools."
+      },
+      {
+       "text": "Some people process better in writing, so offer written questions."
+      },
+      {
+       "text": "These adjustments don't hide autism. A less overwhelmed person can show you more of who they really are."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Now, over to you",
+     "items": [
+      "Read the lesson",
+      "Try the quick questions",
+      "Write your reflection"
+     ],
+     "lines": [
+      {
+       "text": "Now read the lesson, and think about Maya, whose school says there are no concerns."
+      },
+      {
+       "text": "Then reflect on what your own pre-assessment letters and forms could do better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 3,
+   "title": "Gathering the evidence: history and observation",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 3",
+     "heading": "Gathering the evidence",
+     "art": "cpd-autism-assessment.svg",
+     "lines": [
+      {
+       "text": "A diagnosis rests on three types of evidence: history, observation, and information from other settings."
+      },
+      {
+       "text": "Each has blind spots. Your job is to bring them together into one consistent picture."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "The developmental history",
+     "items": [
+      "Structured: ADI-R, 3di, DISCO",
+      "Or semi-structured, covering every criterion",
+      "Ask for specific examples",
+      "Early years, school years and now",
+      "Strengths and interests too"
+     ],
+     "lines": [
+      {
+       "text": "The developmental history is the backbone of most assessments."
+      },
+      {
+       "text": "It can be structured, using interviews such as the ADI-R, 3di or DISCO,",
+       "say": "It can be structured, using interviews such as the A D I R, three D I or DISCO,"
+      },
+      {
+       "text": "or semi-structured, as long as it covers every criterion systematically."
+      },
+      {
+       "text": "Whatever the format, ask for specific examples. What happened at birthday parties? What did she do with her toys?"
+      },
+      {
+       "text": "Ask about the early years, the school years, and now,"
+      },
+      {
+       "text": "and ask about strengths and interests too."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Observation can miss autism",
+     "sub": "A calm one-to-one session with a warm, predictable adult is close to ideal for many autistic people. A score below a cut-off does not rule autism out.",
+     "lines": [
+      {
+       "text": "Observation lets you see social communication for yourself. The ADOS-2 is the most widely used tool, and it needs specific training.",
+       "say": "Observation lets you see social communication for yourself. The ADOS two is the most widely used tool, and it needs specific training."
+      },
+      {
+       "text": "But observation can miss autism. A calm, one-to-one session with a warm, predictable adult is close to ideal for many autistic people."
+      },
+      {
+       "text": "A score below a cut-off does not rule autism out. No single tool should make or exclude a diagnosis."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Signs of masking to ask about",
+     "items": [
+      "Exhaustion after social contact",
+      "Long recovery time",
+      "Meltdowns at home, not in public",
+      "Rehearsed conversations and scripts",
+      "A sense of performing"
+     ],
+     "lines": [
+      {
+       "text": "Many autistic people learn to mask, or camouflage, their differences."
+      },
+      {
+       "text": "So ask about the cost: exhaustion after social contact,"
+      },
+      {
+       "text": "needing long periods to recover,"
+      },
+      {
+       "text": "meltdowns or shutdowns at home, but not in public,"
+      },
+      {
+       "text": "rehearsing conversations in advance,"
+      },
+      {
+       "text": "and a feeling of performing, all day."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Leah, 15",
+     "text": "ADOS-2 just below the cut-off. Good eye contact in the session. At home: rigid routines, hours alone after school, a meltdown every Sunday night.",
+     "lines": [
+      {
+       "text": "Think about Leah. Her ADOS-2 score is just below the cut-off, and in the session she made good eye contact and told a funny story.",
+       "say": "Think about Leah. Her ADOS two score is just below the cut-off, and in the session she made good eye contact and told a funny story."
+      },
+      {
+       "text": "But at home, she has rigid routines, spends hours alone after school, and has a meltdown every Sunday night."
+      },
+      {
+       "text": "How much weight would you give the observation? Keep that question in mind as you read the lesson."
+      }
+     ],
+     "ask": "How much weight would you give the observation?"
+    },
+    {
+     "type": "outro",
+     "heading": "Now, over to you",
+     "items": [
+      "Read the lesson",
+      "Sort the evidence",
+      "Write your reflection"
+     ],
+     "lines": [
+      {
+       "text": "In the lesson, you'll also find NICE's advice on physical examination and medical tests for children."
+      },
+      {
+       "text": "Then reflect on a time when history, observation and school information did not agree."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 4,
+   "title": "Bringing it together and deciding",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 4",
+     "heading": "Bringing it together and deciding",
+     "art": "cpd-differential.svg",
+     "lines": [
+      {
+       "text": "By now you may have hours of history, an observation, questionnaires and school reports."
+      },
+      {
+       "text": "In this module, we'll look at how to weigh it all, and reach an honest outcome."
+      }
+     ]
+    },
+    {
+     "type": "grid",
+     "heading": "Map the evidence to the criteria",
+     "rows": [
+      "A1 Reciprocity",
+      "A2 Non-verbal",
+      "A3 Relationships",
+      "B Repetitive patterns",
+      "Onset and impact"
+     ],
+     "cols": [
+      "History",
+      "Observation",
+      "Other settings",
+      "Own account"
+     ],
+     "lines": [
+      {
+       "text": "A simple grid helps. For each criterion, write the strongest examples from each source."
+      },
+      {
+       "text": "This makes your reasoning visible to colleagues, and later to the reader of your report."
+      },
+      {
+       "text": "Look for a pattern that is consistent over time and across settings, even when it looks different at different ages."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Two different questions",
+     "left": {
+      "title": "Instead of?",
+      "items": [
+       "Language disorder",
+       "Developmental trauma",
+       "Social anxiety",
+       "Intellectual disability"
+      ]
+     },
+     "right": {
+      "title": "As well as?",
+      "items": [
+       "ADHD",
+       "Anxiety and depression",
+       "Sleep and eating difficulties",
+       "Epilepsy and dyspraxia"
+      ]
+     },
+     "lines": [
+      {
+       "text": "NICE asks two different questions."
+      },
+      {
+       "text": "First, could something else explain the whole picture better, such as a language disorder, trauma, or social anxiety?"
+      },
+      {
+       "text": "And second, what else is present as well? ADHD, anxiety, sleep problems and epilepsy are all more common in autistic people."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Three honest outcomes",
+     "items": [
+      "Autistic",
+      "Not autistic: say what you did find",
+      "Uncertain: a clear plan, not a long wait"
+     ],
+     "lines": [
+      {
+       "text": "There are three honest outcomes."
+      },
+      {
+       "text": "Autistic, when the criteria are met and nothing else explains the picture better."
+      },
+      {
+       "text": "Not autistic, in which case say what you think is going on, and what help would fit."
+      },
+      {
+       "text": "Or uncertain. That should lead to a clear plan, such as more information or a second opinion, while you support the needs you've already found."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Common pitfalls",
+     "items": [
+      "Deciding early",
+      "Over-weighting one score",
+      "'Has friends, so can't be autistic'",
+      "One strong trait, no wider pattern",
+      "Missing co-occurring conditions"
+     ],
+     "lines": [
+      {
+       "text": "Watch out for the common pitfalls: deciding early, then only looking for confirming evidence,"
+      },
+      {
+       "text": "over-weighting a single score,"
+      },
+      {
+       "text": "ruling out autism because someone has friends, a job or a family,"
+      },
+      {
+       "text": "diagnosing from a single strong trait, without the wider pattern,"
+      },
+      {
+       "text": "and assuming autism explains everything."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Now, over to you",
+     "items": [
+      "Read the lesson",
+      "Try the quick questions",
+      "Write your reflection"
+     ],
+     "lines": [
+      {
+       "text": "Now read the lesson, and think about Daniel, a seven-year-old with language delay and a love of trains."
+      },
+      {
+       "text": "Then reflect on which pitfall you or your service are most at risk of."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 5,
+   "title": "Feedback, report and what comes next",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 5",
+     "heading": "Feedback, report and what comes next",
+     "art": "cpd-report-writing.svg",
+     "lines": [
+      {
+       "text": "How a person hears their outcome stays with them for years."
+      },
+      {
+       "text": "In this final module, we'll look at feedback, the written report, and support after diagnosis."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Giving feedback well",
+     "items": [
+      "Prepare the person",
+      "Say the outcome early and clearly",
+      "Explain why, with their own examples",
+      "Talk about strengths and language",
+      "Time for questions, in writing too"
+     ],
+     "lines": [
+      {
+       "text": "Prepare the person: tell them when and how they'll hear the outcome, and who can be with them."
+      },
+      {
+       "text": "Say the outcome clearly and early. People can't listen to an explanation while they're waiting for the answer."
+      },
+      {
+       "text": "Explain why, using examples from their own life."
+      },
+      {
+       "text": "Talk about strengths, and ask which words they prefer. Many autistic adults prefer, autistic person."
+      },
+      {
+       "text": "And leave time for questions, with the answers in writing too."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "A good written report",
+     "items": [
+      "Outcome and diagnostic code",
+      "Who was involved and what was used",
+      "Evidence against each criterion",
+      "Strengths, needs and sensory profile",
+      "Co-occurring conditions",
+      "Specific, practical recommendations"
+     ],
+     "lines": [
+      {
+       "text": "A good written report states the outcome and the diagnostic code,"
+      },
+      {
+       "text": "who was involved, and what tools and sources were used,"
+      },
+      {
+       "text": "and the evidence against each criterion."
+      },
+      {
+       "text": "It describes the person's strengths, needs and sensory profile,"
+      },
+      {
+       "text": "names co-occurring conditions,"
+      },
+      {
+       "text": "and gives specific, practical recommendations for home, school or work."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Support after diagnosis",
+     "sub": "A follow-up appointment, trusted local and national support, adjustments at school and work, and a GP who knows.",
+     "lines": [
+      {
+       "text": "NICE expects support after diagnosis, too."
+      },
+      {
+       "text": "Even a small service can offer a follow-up call, a list of trusted support, information on adjustments at school and work, and make sure the GP knows about the diagnosis."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Keep your practice safe",
+     "items": [
+      "Regular supervision",
+      "Audit against NICE",
+      "Keep your evidence grid",
+      "Keep up to date"
+     ],
+     "lines": [
+      {
+       "text": "Finally, keep your own practice safe."
+      },
+      {
+       "text": "Have regular supervision with someone experienced in autism diagnosis,"
+      },
+      {
+       "text": "audit a sample of your reports against NICE,"
+      },
+      {
+       "text": "keep your evidence and notes,"
+      },
+      {
+       "text": "and keep up to date. Research on autism in adults and women is moving fast."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Nearly there",
+     "items": [
+      "Read the lesson",
+      "Write your reflection",
+      "Take the quiz"
+     ],
+     "lines": [
+      {
+       "text": "Read the lesson, and think about Priya, diagnosed at forty-one, who wishes she'd known thirty years ago."
+      },
+      {
+       "text": "Then write your last reflection, and take the quiz to get your certificate of participation. Well done for getting this far."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

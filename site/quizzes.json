@@ -1,0 +1,479 @@
+[
+  {
+    "id": "adhd-adults",
+    "who": "self",
+    "title": "Could I have ADHD? A self-reflection quiz for adults",
+    "cardTitle": "Could I have ADHD?",
+    "navTitle": "ADHD in adults",
+    "label": "Quiz for adults",
+    "metaTitle": "Could I have ADHD? Free adult ADHD self-reflection quiz (UK)",
+    "description": "A free, private self-reflection quiz for adults who wonder if they have ADHD. 20 everyday statements, not a diagnosis, with guides and UK next steps such as your GP and Right to Choose.",
+    "lede": "Twenty everyday statements about focus, time, restlessness and feelings. Notice which ones sound like you, then see which guides might help and where to go next in the UK.",
+    "minutes": 5,
+    "art": "quiz-adhd-adults",
+    "artAlt": "A person at a desk with several thought bubbles: a clock, a set of keys, a to-do list and a lightning bolt.",
+    "promoteOn": ["adult-autism-adhd-signs", "inattentive-adhd", "combined-adhd", "hyperactive-impulsive-adhd", "executive-functioning-adhd", "audhd-autism-and-adhd", "rejection-sensitive-dysphoria"],
+    "intro": "Think about the last six months, at work, at home and with other people. Choose the answer that fits best. There are no right or wrong answers, and you can change them at any time.",
+    "areas": [
+      {
+        "id": "focus", "heading": "Attention and focus",
+        "about": "Attention in ADHD is not missing. It is hard to steer: easy to lose on boring tasks, and hard to pull away from interesting ones.",
+        "guides": ["inattentive-adhd", "executive-functioning-adhd"],
+        "items": [
+          "My mind wanders off in conversations or meetings, even when I'm trying hard to listen.",
+          "I start lots of jobs and projects, but many of them don't get finished.",
+          "Background noise or people moving around easily pull my attention away from what I'm doing.",
+          "I read the same page or email several times because the words didn't go in.",
+          "When something really grabs me, I can focus on it for hours and forget to eat, reply or go to bed."
+        ]
+      },
+      {
+        "id": "organisation", "heading": "Time and organisation",
+        "about": "Planning, starting tasks, keeping track of time and remembering are all part of executive function, which ADHD often affects.",
+        "guides": ["executive-functioning-adhd", "work-and-access-to-work"],
+        "items": [
+          "I put my keys, phone, glasses or bank card down and then can't find them.",
+          "I think a task will take ten minutes when it really takes an hour, so I often run late.",
+          "I leave dull or difficult tasks until the very last minute, even when they matter to me.",
+          "Bills, forms, birthdays or appointments slip my mind unless something reminds me.",
+          "My home, desk or bag gets messy quickly, however hard I try to keep on top of it."
+        ]
+      },
+      {
+        "id": "restless", "heading": "Restlessness and acting fast",
+        "about": "In adults, hyperactivity often becomes an inner restlessness, a busy mind or a need to keep busy, rather than running around.",
+        "guides": ["hyperactive-impulsive-adhd", "combined-adhd"],
+        "items": [
+          "I feel restless inside, as if my body or mind needs to keep moving.",
+          "In long meetings, films or lectures I end up fidgeting, doodling or finding a reason to get up.",
+          "I jump into conversations, finish people's sentences or answer before they've finished asking.",
+          "I make quick decisions, like buying things or saying yes to plans, that I later wish I hadn't.",
+          "Waiting, whether in a queue, on hold or for a page to load, feels almost unbearable."
+        ]
+      },
+      {
+        "id": "feelings", "heading": "Feelings and sleep",
+        "about": "Strong, fast feelings, sensitivity to rejection and a mind that won't switch off at night are common with ADHD, though they are not part of the official checklist.",
+        "guides": ["rejection-sensitive-dysphoria", "adhd-and-sleep", "emotions-autism-adhd"],
+        "items": [
+          "My mood can change quickly, and small frustrations can feel huge for a while.",
+          "Criticism, or feeling left out, hurts me much more than it seems to hurt other people.",
+          "At bedtime my mind is still busy, so it takes me a long time to fall asleep."
+        ]
+      },
+      {
+        "id": "childhood", "heading": "When you were a child",
+        "about": "ADHD starts in childhood, even when nobody noticed it then. Clinicians ask about your early years, so it helps to think back.",
+        "guides": ["adult-autism-adhd-signs", "audhd-autism-and-adhd"],
+        "items": [
+          "As a child I was often called a daydreamer, a chatterbox, careless or 'not trying hard enough'.",
+          "Old school reports or family stories describe me as forgetful, fidgety or easily distracted."
+        ]
+      }
+    ],
+    "impact": "How much do these things get in the way of your daily life, for example work, study, money, relationships or looking after your home?",
+    "results": {
+      "low": { "h": "Only a few of these experiences are a regular part of your life", "p": "Everyone loses their keys or drifts off now and then. From your answers, these experiences don't seem to happen to you very often. If something is still worrying you, the guides below may help, and you can always talk to your GP." },
+      "some": { "h": "Some of these experiences are familiar to you", "p": "You said several of these things happen often. That can have lots of causes, including stress, poor sleep, anxiety, low mood or ADHD. It may help to read more and notice when these things happen. If they have been there since childhood and get in the way of your life, it is reasonable to talk to your GP." },
+      "many": { "h": "Many of these experiences are familiar to you", "p": "You said many of these things happen often. That doesn't mean you have ADHD, but it is a good reason to find out more. If they have been part of your life since childhood and get in the way at work, at home or with other people, you can ask your GP about an ADHD assessment." }
+    },
+    "goodToKnow": [
+      "ADHD is about how often, how strongly and how long. Most people do some of these things sometimes.",
+      "For a diagnosis, clinicians look for signs that began in childhood and affect more than one part of life, such as work and home.",
+      "Anxiety, depression, trauma, poor sleep, thyroid problems and the menopause can look similar. A GP can help work out what is going on.",
+      "Many adults with ADHD are also autistic. If the autism quiz sounds like you too, mention both."
+    ],
+    "next": [
+      { "h": "Talk to your GP", "html": "<p>Book an appointment and say you would like to talk about ADHD. Take this list of examples, from now and from childhood, and say how they affect you. Your GP may ask you to fill in a short screening questionnaire, then decide whether to refer you.</p>" },
+      { "h": "Ask about Right to Choose (England)", "html": "<p>In England, you can usually ask to be referred to a different NHS-funded provider with a shorter wait. Read our <a href=\"/families/right-to-choose/\">Right to Choose guide</a>. In Scotland, Wales and Northern Ireland, ask your GP about the local route.</p>" },
+      { "h": "Make the wait useful", "html": "<p>Waits can be long. Our guide to <a href=\"/families/waiting-for-an-assessment/\">waiting for an assessment</a> covers support you can get now, without a diagnosis. You can also read about <a href=\"/families/adult-autism-adhd-signs/\">adult assessments and later diagnosis</a>.</p>" },
+      { "h": "Thinking of going private?", "html": "<p>Check whether your GP will accept a private diagnosis and share medication before you pay. You can search registered clinicians in our <a href=\"/find-a-clinician/?condition=adhd&amp;service=assessment\">Find a clinician</a> directory.</p>" }
+    ],
+    "faq": [
+      { "q": "Is this an ADHD test?", "a": "No. It is a self-reflection quiz written by ND Resources to help you think about your experiences. It is not a screening tool and it cannot diagnose ADHD. Only a qualified clinician can do that, after a full assessment." },
+      { "q": "Can adults be diagnosed with ADHD in the UK?", "a": "Yes. NICE guidance says adults can be assessed and diagnosed. You usually start by talking to your GP, who can refer you to an adult ADHD service. In England you may be able to use Right to Choose." },
+      { "q": "What happens in an adult ADHD assessment?", "a": "A specialist, such as a psychiatrist or specialist nurse, talks with you about your life now and in childhood. They often ask for questionnaires, and sometimes for someone who knew you as a child to share what they remember." },
+      { "q": "Do you save my answers?", "a": "No. Your answers stay in your browser while the page is open. We don't save them or send them anywhere." }
+    ],
+    "sources": [
+      { "title": "NICE (2018, updated 2019). Attention deficit hyperactivity disorder: diagnosis and management (NG87)", "url": "https://www.nice.org.uk/guidance/ng87" },
+      { "title": "NHS. ADHD in adults", "url": "https://www.nhs.uk/conditions/adhd-adults/" },
+      { "title": "Young and colleagues (2020). Females with ADHD: an expert consensus statement taking a lifespan approach. BMC Psychiatry", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7422602/" },
+      { "title": "NHS England. Choice in mental health care", "url": "https://www.england.nhs.uk/personalisedcare/choice/" }
+    ]
+  },
+  {
+    "id": "autism-adults",
+    "who": "self",
+    "title": "Could I be autistic? A self-reflection quiz for adults",
+    "cardTitle": "Could I be autistic?",
+    "navTitle": "Autism in adults",
+    "label": "Quiz for adults",
+    "metaTitle": "Could I be autistic? Free adult autism self-reflection quiz (UK)",
+    "description": "A free, private self-reflection quiz for adults who wonder if they are autistic. 20 everyday statements, not a diagnosis, with guides on masking and senses, and UK next steps.",
+    "lede": "Twenty everyday statements about conversations, routines, senses, interests and masking. Notice which ones sound like you, then see which guides might help and where to go next in the UK.",
+    "minutes": 5,
+    "art": "quiz-autism-adults",
+    "artAlt": "A person with headphones holding a mug, surrounded by a calendar, a speech bubble and a small sun and sound waves.",
+    "promoteOn": ["adult-autism-adhd-signs", "masking-or-social-skills", "autistic-girls-and-women", "audhd-autism-and-adhd", "double-empathy-problem", "autistic-and-adhd-burnout"],
+    "intro": "Think about your life as a whole, not just a good or bad week. Many autistic adults have learned to hide or cope with these things, so answer for how they feel inside, not only how they look to others.",
+    "areas": [
+      {
+        "id": "social", "heading": "Conversations and social life",
+        "about": "Autistic people communicate in their own way. Many differences come from two styles meeting, not from one person getting it wrong.",
+        "guides": ["double-empathy-problem", "adult-autism-adhd-signs"],
+        "items": [
+          "Small talk feels tiring, or I struggle to see the point of it.",
+          "In group conversations, I'm often unsure when it's my turn to speak.",
+          "People have said I seem rude, blunt or uninterested when that wasn't what I meant.",
+          "I take words literally, and sometimes miss hints, sarcasm or what someone 'really meant'.",
+          "Eye contact feels uncomfortable, or it's something I have to think about doing."
+        ]
+      },
+      {
+        "id": "routines", "heading": "Routines and change",
+        "about": "Routines and knowing what will happen can make the world feel safer and use less energy.",
+        "guides": ["emotions-autism-adhd", "meltdowns-and-neurodivergence"],
+        "items": [
+          "A sudden change of plan can make me anxious or throw me for the rest of the day.",
+          "I like to do things in the same order or the same way each time.",
+          "Before I go somewhere new, I want to know who will be there, what will happen and when.",
+          "I stick to the same foods, clothes or routes because they feel safe and familiar."
+        ]
+      },
+      {
+        "id": "senses", "heading": "Senses",
+        "about": "Many autistic people feel sounds, light, touch, smells or tastes more strongly, or less strongly, than other people.",
+        "guides": ["five-senses-autism-adhd", "stimming", "movement-and-body-senses"],
+        "items": [
+          "Some sounds, lights, smells or fabrics that others barely notice feel painful or overwhelming to me.",
+          "Busy places like supermarkets, offices or parties leave me drained or overloaded.",
+          "I rock, tap, hum, pace or fiddle with things to feel calm or to concentrate."
+        ]
+      },
+      {
+        "id": "interests", "heading": "Interests and thinking",
+        "about": "Deep interests and an eye for detail are often real strengths, and a source of calm and joy.",
+        "guides": ["adult-autism-adhd-signs", "work-and-access-to-work"],
+        "items": [
+          "I have interests I love so much that I want to learn everything about them.",
+          "I spot things others overlook, like a typo, a pattern in numbers or a picture moved on a wall.",
+          "Once I'm absorbed in something, it's hard to switch my attention to anything else."
+        ]
+      },
+      {
+        "id": "masking", "heading": "Masking and energy",
+        "about": "Masking means hiding autistic traits to fit in. It can work for a while, but it often costs a lot of energy.",
+        "guides": ["masking-or-social-skills", "autistic-and-adhd-burnout", "autistic-girls-and-women"],
+        "items": [
+          "I copy other people's facial expressions, phrases or behaviour so that I fit in.",
+          "I plan or rehearse conversations before they happen, or replay them for hours afterwards.",
+          "After socialising, even with people I like, I need a lot of time alone to recover.",
+          "For as long as I can remember, I have felt different from other people without quite knowing why.",
+          "I've been told I'm 'too sensitive', 'too intense' or 'too much', or I've worked hard not to seem that way."
+        ]
+      }
+    ],
+    "impact": "How much do these things affect your daily life, for example your energy, work or study, relationships or mental health?",
+    "results": {
+      "low": { "h": "Only a few of these experiences are a regular part of your life", "p": "From your answers, most of these things don't happen to you often. Lots of people like routines or find parties tiring sometimes. If something is still on your mind, the guides below may help, and you can always talk to your GP." },
+      "some": { "h": "Some of these experiences are familiar to you", "p": "You said several of these things happen often. Anxiety, social anxiety, trauma and other experiences can feel similar, and so can autism. It may help to read more and notice patterns over time. If they have been part of your life since childhood, it is reasonable to talk to your GP." },
+      "many": { "h": "Many of these experiences are familiar to you", "p": "You said many of these things happen often. That doesn't mean you are autistic, but it is a good reason to learn more. If they have been part of your life since childhood and affect your wellbeing, you can ask your GP about an autism assessment." }
+    },
+    "goodToKnow": [
+      "Autistic traits are lifelong, but many adults, especially women and people who mask, are not recognised until later in life.",
+      "Clinicians look at your whole life, including childhood, not only how you are now.",
+      "Social anxiety, trauma and some mental health conditions can look similar. A GP or assessor can help tell them apart.",
+      "Many autistic adults also have ADHD. If the ADHD quiz sounds like you too, mention both.",
+      "You don't need a diagnosis to use what helps: quiet spaces, clear plans, rest after socialising and adjustments at work."
+    ],
+    "next": [
+      { "h": "Talk to your GP", "html": "<p>Book an appointment and say you'd like to talk about autism. Bring written examples from now and from childhood. If it is hard to explain in person, you can hand your GP a note. Your GP may use a short screening questionnaire, then decide whether to refer you.</p>" },
+      { "h": "Ask about Right to Choose (England)", "html": "<p>In England, you can often ask to be referred to a different NHS-funded autism assessment provider with a shorter wait. Read our <a href=\"/families/right-to-choose/\">Right to Choose guide</a>. In Scotland, Wales and Northern Ireland, ask your GP about the local route.</p>" },
+      { "h": "Make the wait useful", "html": "<p>Read our guide to <a href=\"/families/waiting-for-an-assessment/\">waiting for an assessment</a>, and <a href=\"/families/adult-autism-adhd-signs/\">signs in adults and later diagnosis</a>. Our free <a href=\"/community/\">community forum</a> has many adults who are exploring the same questions, with or without a diagnosis.</p>" },
+      { "h": "Thinking of going private?", "html": "<p>Read <a href=\"/families/private-autism-assessment/\">will the NHS accept a private autism diagnosis?</a> before you pay. You can search registered assessors in our <a href=\"/find-a-clinician/?condition=autism&amp;service=assessment\">Find a clinician</a> directory.</p>" }
+    ],
+    "faq": [
+      { "q": "Is this an autism test?", "a": "No. It is a self-reflection quiz written by ND Resources to help you think about your experiences. It is not a screening tool such as the AQ-10, and it cannot diagnose autism. Only a qualified clinician can do that." },
+      { "q": "Can adults get an autism diagnosis in the UK?", "a": "Yes. NICE guidance covers autism assessment for adults. Start by talking to your GP, who can refer you to an adult autism service. In England you may be able to use Right to Choose." },
+      { "q": "I'm a woman and I mask a lot. Will an assessment notice?", "a": "Good assessors know that many people, especially women and girls, hide their traits. It helps to explain what you do to cope and how tired it makes you. Our guide to autistic girls and women has more." },
+      { "q": "Do you save my answers?", "a": "No. Your answers stay in your browser while the page is open. We don't save them or send them anywhere." }
+    ],
+    "sources": [
+      { "title": "NICE (2012, updated 2021). Autism spectrum disorder in adults: diagnosis and management (CG142)", "url": "https://www.nice.org.uk/guidance/cg142" },
+      { "title": "NHS. Signs of autism in adults", "url": "https://www.nhs.uk/conditions/autism/signs/adults/" },
+      { "title": "Raymaker et al. (2020). Defining autistic burnout. Autism in Adulthood, 2(2), 132-143", "url": "https://doi.org/10.1089/aut.2019.0079" },
+      { "title": "NHS England. Choice in mental health care", "url": "https://www.england.nhs.uk/personalisedcare/choice/" }
+    ]
+  },
+  {
+    "id": "adhd-child",
+    "who": "child",
+    "title": "Could my child have ADHD? A quiz for parents and carers",
+    "cardTitle": "Could my child have ADHD?",
+    "navTitle": "ADHD in children",
+    "label": "Quiz for parents",
+    "metaTitle": "Could my child have ADHD? Free self-reflection quiz for parents (UK)",
+    "description": "A free, private quiz for parents and carers who wonder if their child (about 5 to 16) has ADHD. 14 everyday statements plus questions about home and school, with UK next steps.",
+    "lede": "Fourteen everyday statements about attention, energy, feelings and sleep, for children aged about 5 to 16. Notice which ones sound like your child, then see which guides might help and who to talk to.",
+    "minutes": 4,
+    "art": "quiz-adhd-child",
+    "artAlt": "A child bouncing on a ball chair beside a desk, with a parent kneeling to talk to them and a clock on the wall.",
+    "promoteOn": ["inattentive-adhd", "combined-adhd", "hyperactive-impulsive-adhd", "adhd-and-sleep", "send-classroom-support", "waiting-for-an-assessment"],
+    "intro": "Think about your child over the last six months, compared with other children their age. Choose the answer that fits best. If your child is under 5, many of these things are a normal part of growing up, so talk to your health visitor or GP instead.",
+    "areas": [
+      {
+        "id": "attention", "heading": "Attention",
+        "about": "Children with ADHD can focus well on things that interest them, but find it very hard to steer their attention to things that don't.",
+        "guides": ["inattentive-adhd", "executive-functioning-adhd"],
+        "items": [
+          "I have to say my child's name several times, or touch their arm, before they notice I'm talking to them.",
+          "Homework, reading or getting dressed takes much longer than expected because my child keeps getting sidetracked.",
+          "My child loses or forgets things they need, like a water bottle, PE kit or homework.",
+          "My child forgets the later steps in instructions, such as 'brush your teeth, then put your shoes on'.",
+          "Teachers say my child is bright but daydreams, rushes work or makes careless mistakes."
+        ]
+      },
+      {
+        "id": "energy", "heading": "Energy and acting fast",
+        "about": "Some children with ADHD are always on the go. Others, often girls, are quietly restless or very chatty instead.",
+        "guides": ["hyperactive-impulsive-adhd", "combined-adhd"],
+        "items": [
+          "My child finds it very hard to stay in their seat at mealtimes or in class.",
+          "My child climbs, runs or bounces around in places where other children their age are calmer.",
+          "My child blurts things out, or acts first and thinks later, even when they know the rule.",
+          "Taking turns, queuing or waiting for a treat is much harder for my child than for their friends.",
+          "My child talks a lot, hums or makes noises, often without noticing."
+        ]
+      },
+      {
+        "id": "feelings", "heading": "Feelings, friendships and sleep",
+        "about": "Big feelings, a hard time with friendships and trouble settling at night often come with ADHD.",
+        "guides": ["emotions-autism-adhd", "rejection-sensitive-dysphoria", "adhd-and-sleep", "meltdowns-and-neurodivergence"],
+        "items": [
+          "Small disappointments can lead to big, fast feelings, like tears or anger, that blow over quickly.",
+          "My child gets told off much more than other children, and sometimes calls themselves 'bad' or 'stupid'.",
+          "Friendships can be bumpy, for example because my child interrupts, gets overexcited or finds it hard to wait their turn in games.",
+          "My child takes a long time to settle at night because their body or mind won't switch off."
+        ]
+      }
+    ],
+    "context": [
+      { "id": "places", "q": "Do these things happen in more than one place, for example at home and at school?", "options": ["Yes", "Partly", "No, mainly in one place", "Not sure"], "notes": ["Clinicians look for signs in more than one setting, such as home and school. It helps to ask your child's teacher what they notice.", "Clinicians look for signs in more than one setting, such as home and school. It helps to ask your child's teacher what they notice.", "When things mainly happen in one place, it's worth looking at what is different there, such as noise, demands or relationships. Talk to the school and your GP if you are still worried.", "It helps to ask your child's teacher what they notice, and to keep a short diary at home for a few weeks."] },
+      { "id": "since", "q": "Have you noticed these things for six months or more?", "options": ["Yes", "Partly", "No, it's more recent", "Not sure"], "notes": ["", "", "If the changes are recent, think about anything else that has changed, such as a move, a loss, bullying, illness or poor sleep. Talk to your GP or the school if you are worried.", ""] }
+    ],
+    "impact": "How much do these things affect your child's life, for example learning, friendships, safety or family life?",
+    "results": {
+      "low": { "h": "Only a few of these things happen often for your child", "p": "All children are distracted, loud or restless sometimes. From your answers, these things don't seem to happen often for your child. If you are still worried, the guides below may help, and you can talk to your GP or your child's school." },
+      "some": { "h": "Some of these things are familiar for your child", "p": "You said several of these things happen often. That can have many causes, including tiredness, worry, hearing or learning difficulties, or ADHD. It may help to keep a short diary and talk to your child's teacher. If you are worried, talk to your GP or the school SENCO." },
+      "many": { "h": "Many of these things are familiar for your child", "p": "You said many of these things happen often. That doesn't mean your child has ADHD, but it is a good reason to talk to someone. Speak to your child's school SENCO and your GP, who can refer your child for an assessment if they think it's needed." }
+    },
+    "goodToKnow": [
+      "All children are sometimes distracted, impulsive or full of energy. ADHD is about how often, how strongly and how long, compared with children of the same age.",
+      "Girls and quieter children are often missed because they daydream rather than disrupt.",
+      "Hearing problems, sleep problems, anxiety, learning difficulties and stressful events can look similar. A GP can help check these.",
+      "Your child can get support at school based on their needs. They don't need a diagnosis first."
+    ],
+    "next": [
+      { "h": "Talk to the school", "html": "<p>Ask to meet your child's teacher and the SENCO. Ask what they notice and what support can start now. Our guide to <a href=\"/professionals/send-classroom-support/\">classroom support</a> shows what schools can do, and our <a href=\"/families/ehcp-and-send-changes/\">EHCP guide</a> explains extra help.</p>" },
+      { "h": "Talk to your GP", "html": "<p>Take a few written examples from home and school. Your GP can check for other causes and refer your child to a paediatrician or CAMHS for an assessment. In England, you can also ask about <a href=\"/families/right-to-choose/\">Right to Choose</a>.</p>" },
+      { "h": "While you wait", "html": "<p>Read our guide to <a href=\"/families/waiting-for-an-assessment/\">waiting for an assessment</a>, and try the ideas in <a href=\"/families/executive-functioning-adhd/\">executive functioning</a> and <a href=\"/families/adhd-and-sleep/\">ADHD and sleep</a>. They help whether or not your child has ADHD.</p>" },
+      { "h": "Look after yourself too", "html": "<p>Parenting a child who finds things hard can be exhausting. Our free <a href=\"/community/\">community forum</a> has a private space for parents and carers.</p>" }
+    ],
+    "faq": [
+      { "q": "Is this an ADHD test for children?", "a": "No. It is a self-reflection quiz written by ND Resources to help you think about your child. It is not a rating scale used by clinicians and it cannot diagnose ADHD. Only a qualified clinician can do that, usually with information from home and school." },
+      { "q": "How do I get my child assessed for ADHD in the UK?", "a": "Talk to your GP and your child's school. Your GP can refer your child to a paediatrician or CAMHS. In England, you may be able to choose a provider with a shorter wait using Right to Choose." },
+      { "q": "Can my child get help at school without a diagnosis?", "a": "Yes. Schools should support children based on their needs, not on a diagnosis. Ask the SENCO about SEN support." },
+      { "q": "Do you save my answers?", "a": "No. Your answers stay in your browser while the page is open. We don't save them or send them anywhere." }
+    ],
+    "sources": [
+      { "title": "NICE (2018, updated 2019). Attention deficit hyperactivity disorder: diagnosis and management (NG87)", "url": "https://www.nice.org.uk/guidance/ng87" },
+      { "title": "NHS. ADHD in children and young people", "url": "https://www.nhs.uk/conditions/adhd-children-teenagers/" },
+      { "title": "Department for Education. SEND Code of Practice: 0 to 25 years", "url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25" },
+      { "title": "Young and colleagues (2020). Females with ADHD: an expert consensus statement taking a lifespan approach. BMC Psychiatry", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7422602/" }
+    ]
+  },
+  {
+    "id": "autism-child",
+    "who": "child",
+    "title": "Could my child be autistic? A quiz for parents and carers",
+    "cardTitle": "Could my child be autistic?",
+    "navTitle": "Autism in children",
+    "label": "Quiz for parents",
+    "metaTitle": "Could my child be autistic? Free self-reflection quiz for parents (UK)",
+    "description": "A free, private quiz for parents and carers who wonder if their child (about 4 to 16) is autistic. 18 everyday statements, not a diagnosis, with guides and UK next steps.",
+    "lede": "Eighteen everyday statements about communication, routines, senses and play, for children aged about 4 to 16. Notice which ones sound like your child, then see which guides might help and who to talk to.",
+    "minutes": 5,
+    "art": "quiz-autism-child",
+    "artAlt": "A child lining up colourful blocks on a rug, wearing ear defenders, while a parent sits nearby.",
+    "promoteOn": ["early-signs-of-autism", "autistic-girls-and-women", "pda-explained", "school-distress", "meltdowns-and-neurodivergence", "five-senses-autism-adhd", "stimming", "arfid"],
+    "intro": "Think about your child over time, compared with other children their age. Some autistic children, often girls, hide their differences at school, so think about home too. If your child is under 4, read our guide to early signs of autism in babies and toddlers instead.",
+    "areas": [
+      {
+        "id": "communication", "heading": "Communication and friendships",
+        "about": "Autistic children communicate and make friends in their own way. They often get on best with people who share their interests or style.",
+        "guides": ["double-empathy-problem", "emotions-autism-adhd"],
+        "items": [
+          "My child prefers to play alone, or next to others rather than with them, more than other children their age.",
+          "My child talks a lot about their interests, but back-and-forth chat about other things is harder.",
+          "Jokes, sarcasm or sayings like 'pull your socks up' confuse my child because they take words literally.",
+          "My child finds it hard to read faces or tone of voice, or shows their own feelings in unexpected ways.",
+          "My child talks in an unusual way, for example very grown-up words, repeating lines from TV, or an unusual tone of voice.",
+          "When my child was a toddler, their talking, pointing or pretend play was different from other children's."
+        ]
+      },
+      {
+        "id": "routines", "heading": "Routines and change",
+        "about": "Sameness and knowing what comes next help many autistic children feel safe. Change can feel frightening.",
+        "guides": ["meltdowns-and-neurodivergence", "meltdown-warning-signs", "school-distress", "pda-explained"],
+        "items": [
+          "Changes, like a supply teacher or a different way to school, upset my child much more than other children.",
+          "My child has rules or rituals that must be followed, such as the order of getting dressed or where people sit.",
+          "Stopping one thing to do another, like leaving the park or coming for tea, often leads to distress.",
+          "My child holds it together at school, then melts down, shuts down or is exhausted when they get home."
+        ]
+      },
+      {
+        "id": "senses", "heading": "Senses",
+        "about": "Autistic children may feel some senses very strongly and others hardly at all. This often explains behaviour that looks puzzling.",
+        "guides": ["five-senses-autism-adhd", "movement-and-body-senses", "stimming", "arfid"],
+        "items": [
+          "My child covers their ears, can't bear certain clothes or labels, or gets upset by smells or bright lights.",
+          "My child eats a small range of foods, often because of texture, smell or how the food looks.",
+          "My child flaps, spins, rocks, jumps or makes repeated sounds, especially when excited or worried.",
+          "My child seeks strong feelings, like crashing into cushions or tight hugs, or barely notices pain, heat or cold."
+        ]
+      },
+      {
+        "id": "interests", "heading": "Interests and play",
+        "about": "Intense interests and careful, detailed play are common, and can be a great way to connect with your child.",
+        "guides": ["early-signs-of-autism", "autistic-girls-and-women"],
+        "items": [
+          "My child has intense interests and knows far more about them than other children their age.",
+          "My child plays in a very particular way, such as lining up, sorting or collecting things, or acting out the same scenes.",
+          "My child notices tiny details, like a picture moved on the wall or a new crack in the pavement, that others miss.",
+          "My child gets very upset if their play is interrupted or someone joins in 'the wrong way'."
+        ]
+      }
+    ],
+    "impact": "How much do these things affect your child's life, for example school, friendships, eating, sleep or family life?",
+    "results": {
+      "low": { "h": "Only a few of these things happen often for your child", "p": "Lots of children like routines, have strong interests or dislike some clothes. From your answers, most of these things don't happen often for your child. If you are still worried, the guides below may help, and you can talk to your GP or your child's school." },
+      "some": { "h": "Some of these things are familiar for your child", "p": "You said several of these things happen often. That can have many causes, including anxiety, hearing or language difficulties, or autism. It may help to keep a short diary and talk to your child's teacher. If you are worried, talk to your GP, health visitor or the school SENCO." },
+      "many": { "h": "Many of these things are familiar for your child", "p": "You said many of these things happen often. That doesn't mean your child is autistic, but it is a good reason to talk to someone. Speak to your child's school SENCO and your GP, who can refer your child for an autism assessment if they think it's needed." }
+    },
+    "goodToKnow": [
+      "Every autistic child is different. Some talk a lot, some don't talk, and many have strengths that are easy to miss.",
+      "Girls and children who mask are often missed, especially if they are calm at school and struggle at home.",
+      "Hearing problems, language delay, anxiety and some other conditions can look similar. A GP can help check these.",
+      "Your child can get support at school based on their needs. They don't need a diagnosis first."
+    ],
+    "next": [
+      { "h": "Talk to the school or nursery", "html": "<p>Ask to meet your child's teacher and the SENCO. Ask what they notice and what support can start now. If your child struggles to go to school, read our guide to <a href=\"/families/school-distress/\">school distress</a>. Our <a href=\"/families/ehcp-and-send-changes/\">EHCP guide</a> explains extra help.</p>" },
+      { "h": "Talk to your GP", "html": "<p>Take written examples from home and school, including how your child was as a toddler. Your GP can refer your child to a children's autism assessment team. In England, you can also ask about <a href=\"/families/right-to-choose/\">Right to Choose</a>.</p>" },
+      { "h": "While you wait", "html": "<p>Read our guide to <a href=\"/families/waiting-for-an-assessment/\">waiting for an assessment</a>, and try the ideas in <a href=\"/families/five-senses-autism-adhd/\">sensory needs</a> and <a href=\"/families/meltdowns-and-neurodivergence/\">meltdowns</a>. They help whether or not your child is autistic.</p>" },
+      { "h": "Look after yourself too", "html": "<p>Our free <a href=\"/community/\">community forum</a> has a private space for parents and carers. Our sister site, <a href=\"https://www.iamautistic.co.uk/\" target=\"_blank\" rel=\"noopener\">I Am Autistic<span class=\"sr-only\"> (opens in a new tab)</span></a>, has self-paced courses for parents.</p>" }
+    ],
+    "faq": [
+      { "q": "Is this an autism test for children?", "a": "No. It is a self-reflection quiz written by ND Resources to help you think about your child. It is not a screening tool and it cannot diagnose autism. Only a specialist team can do that, after a full assessment." },
+      { "q": "How do I get my child assessed for autism in the UK?", "a": "Talk to your GP, health visitor or your child's school SENCO. They can refer your child to the local children's autism assessment team. In England, you may be able to choose a provider with a shorter wait using Right to Choose." },
+      { "q": "My child is fine at school but struggles at home. Could they still be autistic?", "a": "Yes. Many autistic children, especially girls, hold it together at school and let it out at home where they feel safe. Tell your GP and the school about what you see at home." },
+      { "q": "Do you save my answers?", "a": "No. Your answers stay in your browser while the page is open. We don't save them or send them anywhere." }
+    ],
+    "sources": [
+      { "title": "NICE (2011, updated 2017). Autism spectrum disorder in under 19s: recognition, referral and diagnosis (CG128)", "url": "https://www.nice.org.uk/guidance/cg128" },
+      { "title": "NHS. Signs of autism in children", "url": "https://www.nhs.uk/conditions/autism/signs/children/" },
+      { "title": "Department for Education. SEND Code of Practice: 0 to 25 years", "url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25" },
+      { "title": "NHS England. Choice in mental health care", "url": "https://www.england.nhs.uk/personalisedcare/choice/" }
+    ]
+  },
+  {
+    "id": "burnout",
+    "who": "self",
+    "title": "Am I in burnout? A self-check for autistic and ADHD adults",
+    "cardTitle": "Am I in burnout?",
+    "navTitle": "Burnout check",
+    "label": "Self-check for adults",
+    "metaTitle": "Am I in autistic or ADHD burnout? Free self-check (UK)",
+    "description": "A free, private self-check for autistic and ADHD adults, or anyone who thinks they might be, who wonder if they are in burnout. Not a diagnosis: guides on recovery and where to get help.",
+    "lede": "Twelve statements about energy, skills, senses and pressure, for autistic and ADHD adults and anyone who wonders if they might be. See what fits, then find ideas for rest and recovery and where to get help.",
+    "minutes": 3,
+    "art": "quiz-burnout",
+    "artAlt": "A tired person resting on a sofa under a blanket, next to a phone battery showing very low charge.",
+    "promoteOn": ["autistic-and-adhd-burnout", "masking-or-social-skills", "work-and-access-to-work", "menopause-and-neurodivergence"],
+    "intro": "Think about the last few weeks or months, compared with how you usually are. Choose the answer that fits best.",
+    "areas": [
+      {
+        "id": "energy", "heading": "Energy",
+        "about": "Burnout exhaustion is deeper than tiredness. Rest that used to work stops being enough.",
+        "guides": ["autistic-and-adhd-burnout"],
+        "items": [
+          "I feel tired all the time, and sleep or a weekend off doesn't fix it.",
+          "Everyday jobs like showering, cooking or replying to messages take more energy than I have.",
+          "I've had to cut back on work, study or seeing people because I can't keep up."
+        ]
+      },
+      {
+        "id": "skills", "heading": "Skills that feel harder",
+        "about": "In burnout, skills such as talking, planning and remembering can get much harder for a while. They usually come back with rest.",
+        "guides": ["autistic-and-adhd-burnout", "executive-functioning-adhd"],
+        "items": [
+          "Things I used to manage, like planning, decisions or phone calls, have become much harder.",
+          "I lose words, struggle to speak, or go quiet when I'm overloaded.",
+          "My memory and focus are worse than usual."
+        ]
+      },
+      {
+        "id": "senses", "heading": "Senses and overload",
+        "about": "Lower energy often means lower tolerance for noise, light, people and change.",
+        "guides": ["five-senses-autism-adhd", "meltdowns-and-neurodivergence"],
+        "items": [
+          "Sounds, lights and busy places bother me more than they used to.",
+          "I have more meltdowns, shutdowns or tearful moments than usual.",
+          "I need much more time alone, somewhere quiet or familiar, just to cope."
+        ]
+      },
+      {
+        "id": "pressure", "heading": "Pressure and masking",
+        "about": "Burnout often follows a long time of masking, change or demands without enough support or rest.",
+        "guides": ["masking-or-social-skills", "work-and-access-to-work"],
+        "items": [
+          "I've been masking, or pushing through, for a long time without enough rest.",
+          "There has been a lot of change, pressure or demands in my life in the last few months.",
+          "I feel I can't keep being the person other people expect me to be."
+        ]
+      }
+    ],
+    "safety": "I have felt hopeless, or had thoughts that I'd be better off not here.",
+    "impact": "How much is this affecting your daily life, for example work, study, relationships or looking after yourself?",
+    "results": {
+      "low": { "h": "Your answers don't suggest burnout right now", "p": "Only a few of these things are happening often for you. It is still worth protecting your energy, especially before busy times. The guides below have ideas." },
+      "some": { "h": "Some signs of burnout are there", "p": "You said several of these things happen often. This can be an early warning. Small changes now, like more rest, fewer demands and less masking, may help you avoid getting worse. Talk to your GP if things don't improve." },
+      "many": { "h": "Many signs of burnout are there", "p": "You said many of these things happen often. That sounds really hard. Burnout is not a diagnosis, but it is real, and it usually gets better with rest, fewer demands and support. Please talk to your GP, especially if it is affecting your work, sleep or mood." }
+    },
+    "goodToKnow": [
+      "Burnout and depression can look alike and can happen together. A GP can help tell them apart.",
+      "Other things can cause exhaustion too, such as anaemia, thyroid problems, long COVID and the menopause. It's worth a GP check.",
+      "You can ask your employer for reasonable adjustments, and apply to Access to Work, with or without a diagnosis.",
+      "Recovery usually means less, not more: fewer demands, less masking, more time doing things that restore you."
+    ],
+    "next": [
+      { "h": "Lower the load", "html": "<p>Our <a href=\"/families/autistic-and-adhd-burnout/\">burnout guide</a> has ideas for rest and recovery. If masking is part of it, read <a href=\"/families/masking-or-social-skills/\">masking or social skills?</a></p>" },
+      { "h": "Talk to your GP", "html": "<p>Explain what has changed and how long it has been going on. Your GP can check for other causes, talk about your mood and, if needed, a fit note. If you haven't been assessed but think you may be autistic or have ADHD, try our <a href=\"/quizzes/autism-adults/\">autism</a> or <a href=\"/quizzes/adhd-adults/\">ADHD</a> quiz.</p>" },
+      { "h": "Get support at work", "html": "<p>Read <a href=\"/families/work-and-access-to-work/\">work, reasonable adjustments and Access to Work</a>.</p>" },
+      { "h": "Talk to people who understand", "html": "<p>Our free <a href=\"/community/\">community forum</a> is full of autistic and ADHD adults who have been through burnout.</p>" }
+    ],
+    "faq": [
+      { "q": "What is autistic burnout?", "a": "Autistic people describe burnout as long-lasting exhaustion, losing skills they usually have and finding sensory input harder, after a long time of stress, masking or change without enough support. ADHD burnout is described in similar ways." },
+      { "q": "Is burnout the same as depression?", "a": "Not exactly, but they can look alike and can happen together. If you feel hopeless or have lost interest in things you usually enjoy, please talk to your GP." },
+      { "q": "Do I need a diagnosis to use this?", "a": "No. Anyone who thinks they might be autistic or have ADHD can use it. It is a self-check, not a diagnosis." },
+      { "q": "Do you save my answers?", "a": "No. Your answers stay in your browser while the page is open. We don't save them or send them anywhere." }
+    ],
+    "sources": [
+      { "title": "Raymaker et al. (2020). Having all of your internal resources exhausted beyond measure and being left with no clean-up crew: defining autistic burnout. Autism in Adulthood, 2(2), 132-143", "url": "https://doi.org/10.1089/aut.2019.0079" },
+      { "title": "Mantzalas et al. (2022). What is autistic burnout? A thematic analysis of posts on two online platforms. Autism in Adulthood, 4(1), 52-65", "url": "https://doi.org/10.1089/aut.2021.0021" },
+      { "title": "Leicestershire Partnership NHS Trust. Autistic fatigue and burnout", "url": "https://www.leicspart.nhs.uk/autism-space/emotional-wellbeing/autistic-fatigue-and-burnout/" },
+      { "title": "GOV.UK. Access to Work", "url": "https://www.gov.uk/access-to-work" }
+    ]
+  }
+]

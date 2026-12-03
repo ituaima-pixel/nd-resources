@@ -29,6 +29,8 @@ const readJson = (f) => JSON.parse(fs.readFileSync(path.join(SRC, f), "utf8"));
 const products = readJson("products.json");
 const guides = fs.existsSync(path.join(SRC, "guides.json")) ? readJson("guides.json") : [];
 // News posts (site/news.json). Only "published" posts get a page; drafts wait for approval. Newest first.
+// Self-reflection quizzes (site/quizzes.json): a hub at /quizzes/ and one page per quiz at /quizzes/<id>/
+const quizzes = fs.existsSync(path.join(SRC, "quizzes.json")) ? readJson("quizzes.json") : [];
 const news = (fs.existsSync(path.join(SRC, "news.json")) ? readJson("news.json") : []).filter((n) => n.status === "published").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 const NEWS_CATS = { stories: "Inspiring stories", nhs: "NHS and assessments", policy: "Government and policy", research: "Research", education: "Education and SEND", work: "Work and benefits", community: "Community and events" };
 const dirData = fs.existsSync(path.join(SRC, "clinicians.json")) ? readJson("clinicians.json") : { listings: [] };
@@ -39,6 +41,8 @@ let liveListings = [];
 try { liveListings = JSON.parse(fs.readFileSync(LIVE_FILE, "utf8")).listings || []; } catch (e) { /* none yet, or the download failed */ }
 const liveIds = new Set(liveListings.map((l) => l.id));
 const listings = (dirData.listings || []).filter((l) => (!l.sample || dirData.showSamples) && !liveIds.has(l.id)).concat(liveListings);
+// Training courses catalogue (site/courses.json, made by scripts/courses/build.cjs)
+const cpd = fs.existsSync(path.join(SRC, "courses.json")) ? readJson("courses.json") : { courses: [], bundles: [] };
 const template = fs.readFileSync(path.join(SRC, "index.html"), "utf8");
 // The directory's lists (professions, conditions, services, regions...) live in index.html as "var DIR = {...};".
 // Save them as directory-taxonomy.json so the server scripts (apply.php, account.php) use exactly the same lists.
@@ -136,11 +140,42 @@ const pages = [
     description: "How the ND Resources community forum collects, uses and protects your information under UK GDPR, and how to use your rights.",
     ld: [crumbs([["Home", "/"], ["Community", "/community/"], ["Privacy notice", "/community/privacy/"]])],
   },
+  (() => {
+    const cat = fs.existsSync(path.join(SRC, "packs.json")) ? readJson("packs.json") : { packs: [] };
+    return {
+      url: "/printables/", title: "Printable autism and ADHD worksheet packs | ND Resources",
+      description: "Original printable packs for UK families, adults and clinicians: assessment preparation, school and SEND, an adult everyday life planner and an assessment toolkit. Instant PDF download.",
+      ld: [crumbs([["Home", "/"], ["Shop", "/shop/"], ["Printables", "/printables/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "Printable packs from ND Resources", itemListElement: cat.packs.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Product", name: p.title, description: p.blurb, url: `${ORIGIN}/printables/#${p.id}`, image: `${ORIGIN}/images/packs/${p.bundle ? p.bundle[0] : p.id}-1.jpg`, brand: { "@type": "Brand", name: SITE_NAME }, offers: { "@type": "Offer", price: (p.price / 100).toFixed(2), priceCurrency: "GBP", availability: p.payLink ? "https://schema.org/InStock" : "https://schema.org/PreOrder", url: `${ORIGIN}/printables/#${p.id}` } } })) }],
+    };
+  })(),
+  {
+    url: "/members/", title: "ND Resources Members: templates, Q&A and members' lounge",
+    description: "Join ND Resources Members for printable autism and ADHD templates (school, EHCP, assessments, benefits), a monthly live Q&A and a private forum lounge. From £3.99 a month.",
+    ld: [crumbs([["Home", "/"], ["Members", "/members/"]])],
+  },
+  {
+    url: "/members/terms/", title: "Membership terms | ND Resources",
+    description: "The terms for ND Resources Members: what is included, paying, cancelling, your 14-day right to cancel, using the templates and Q&As.",
+    ld: [crumbs([["Home", "/"], ["Members", "/members/"], ["Membership terms", "/members/terms/"]])],
+  },
   {
     url: "/newsletter/", title: "Free autism and ADHD newsletter | ND Resources",
     description: "Sign up to the free ND Resources newsletter: new autism and ADHD guides, free worksheets, recommended books and community news, about once a month. Families or professionals.",
     ld: [crumbs([["Home", "/"], ["Newsletter", "/newsletter/"]])],
   },
+  ...(quizzes.length ? [{
+    url: "/quizzes/", title: "Could it be ADHD or autism? Free self-reflection quizzes (UK)", lastmod: "2026-12-03",
+    description: "Free, private self-reflection quizzes for adults and parents: could I have ADHD, could I be autistic, could my child be autistic or have ADHD, and am I in burnout. Not a diagnosis.",
+    shareArt: "quiz-adhd-adults", shareLabel: "Self-reflection quizzes",
+    ld: [crumbs([["Home", "/"], ["For you and your family", "/families/"], ["Quizzes", "/quizzes/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "ND Resources self-reflection quizzes", itemListElement: quizzes.map((q, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/quizzes/${q.id}/`, name: q.title })) }],
+  }] : []),
+  ...quizzes.map((q) => {
+    const url = `/quizzes/${encodeURIComponent(q.id)}/`;
+    const lastmod = isoDate(q.checked || "3 December 2026");
+    const webPage = { "@context": "https://schema.org", "@type": "WebPage", name: q.title, description: q.description, url: ORIGIN + url, inLanguage: "en-GB", dateModified: lastmod, isPartOf: { "@id": ORIGIN + "/#site" }, publisher: { "@id": ORIGIN + "/#org" }, about: q.who === "child" ? "Parents and carers reflecting on their child" : "Adults reflecting on their own experiences", citation: (q.sources || []).map((x) => x.url) };
+    const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (q.faq || []).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
+    return { url, lastmod, quiz: q, title: fitTitle([q.metaTitle, `${q.cardTitle} Free quiz | ${SITE_NAME}`]), description: clip(q.description), shareArt: q.art, shareLabel: q.label, shareHeading: q.cardTitle, ld: [webPage, crumbs([["Home", "/"], ["Quizzes", "/quizzes/"], [q.cardTitle, url]]), faqLd] };
+  }),
   {
     url: "/privacy/", title: "Privacy and cookies | ND Resources",
     description: "How ND Resources looks after your information: no accounts, no tracking cookies, comfort settings kept on your device, and your rights under UK GDPR.",
@@ -151,6 +186,22 @@ const pages = [
     description: "Sorry, we can't find that page. Search ND Resources or start from the home page.",
     ld: [],
   },
+  ...(cpd.courses.length ? [{
+    url: "/training/", title: "Training courses for autism and ADHD assessors and prescribers | ND Resources",
+    description: clip(`Self-paced Training courses for UK clinicians: autism assessment, adult ADHD assessment, differential diagnosis, report writing and ADHD prescribing for non-medical prescribers. Certificate of participation and reflective log. From £${Math.min(...cpd.courses.map((c) => c.price))}.`),
+    ld: [crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["Training courses", "/training/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "ND Resources training courses", itemListElement: cpd.courses.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/training/${c.id}/`, name: c.title })) }],
+  }, {
+    url: "/training/terms/", title: "Training course terms | ND Resources",
+    description: "The terms for buying and using ND Resources training courses: access, refunds, certificates and how we look after your information.",
+    ld: [crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["Training courses", "/training/"], ["Course terms", "/training/terms/"]])],
+  }] : []),
+  ...cpd.courses.map((c) => {
+    const url = `/training/${c.id}/`;
+    const course = { "@context": "https://schema.org", "@type": "Course", name: c.title, description: c.short, url: ORIGIN + url, inLanguage: "en-GB", provider: { "@id": ORIGIN + "/#org" }, educationalCredentialAwarded: "Certificate of participation",
+      offers: { "@type": "Offer", price: String(c.price), priceCurrency: "GBP", category: "Paid", url: ORIGIN + url },
+      hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: `PT${Math.floor(c.hours)}H${Math.round((c.hours % 1) * 60) ? Math.round((c.hours % 1) * 60) + "M" : ""}` } };
+    return { url, share: true, title: fitTitle([`${c.title}: training course | ${SITE_NAME}`, `${c.title} | ${SITE_NAME}`, c.title]), description: clip(c.description || c.short), ld: [course, crumbs([["Home", "/"], ["For professionals", "/professionals/"], ["Training courses", "/training/"], [c.title, url]])] };
+  }),
   {
     url: "/find-a-clinician/", title: "Find an autism or ADHD clinician in the UK | ND Resources",
     description: "Find UK autism and ADHD assessors, psychiatrists, psychologists, nurse prescribers, OTs, speech and language therapists, therapists and tutors. Every clinician's registration is checked.",
@@ -242,9 +293,9 @@ for (const pg of pages) {
   const g = guides.find((x) => pg.url.endsWith(`/${encodeURIComponent(x.id)}/`) && pg.url.startsWith(`/${x.parent}/`));
   const firstArt = g ? ((g.sections || []).map((x) => x.html).join(" ").match(/\/images\/illustrations\/([a-z0-9-]+)\.svg/) || [])[1] : null;
   pg.shareImage = `/images/share/${slugOf(pg.url)}.jpg`;
-  pg.shareHeading = g ? g.title : pg.news ? pg.news.title : pg.title.replace(/ \| ND Resources$/, "");
-  pg.shareLabel = g ? g.label : pg.news ? "News: " + (NEWS_CATS[pg.news.category] || "UK") : pg.url === "/news/" ? "News" : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : pg.url.startsWith("/find-a-clinician") ? "Clinician directory" : "ND Resources";
-  pg.shareArt = firstArt || (pg.news ? pg.news.image || null : pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : pg.url.startsWith("/find-a-clinician") ? "clinic" : null);
+  pg.shareHeading = pg.shareHeading ? pg.shareHeading : g ? g.title : pg.news ? pg.news.title : pg.title.replace(/ \| ND Resources$/, "");
+  pg.shareLabel = pg.shareLabel ? pg.shareLabel : g ? g.label : pg.news ? "News: " + (NEWS_CATS[pg.news.category] || "UK") : pg.url === "/news/" ? "News" : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : pg.url.startsWith("/find-a-clinician") ? "Clinician directory" : "ND Resources";
+  pg.shareArt = pg.shareArt || firstArt || (pg.news ? pg.news.image || null : pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : pg.url.startsWith("/find-a-clinician") ? "clinic" : null);
   pg.shareAlt = `${pg.shareHeading}, from ND Resources`;
   if (!pg.shareArt && pg.url.startsWith("/shop/")) {
     const cid = pg.url.split("/")[2];
