@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="t d"><title id="t">Learning at your own pace</title><desc id="d">A laptop showing a lesson, next to a certificate with a ribbon, a cup of tea and a small plant.</desc>
+<rect width="420" height="300" fill="#eae8df"/>
+<circle cx="360" cy="70" r="34" fill="#f3e6c9"/><path d="M0 250q110-24 210 0t210-6V300H0z" fill="#9fc3c0"/>
+<rect x="60" y="92" width="210" height="136" rx="10" fill="#1f2b33"/><rect x="72" y="104" width="186" height="112" rx="4" fill="#fffefa"/><rect x="86" y="118" width="90" height="12" rx="4" fill="#2c6a66"/><path d="M86 146h150" stroke="#9fc3c0" stroke-width="6" stroke-linecap="round"/><path d="M86 164h128" stroke="#9fc3c0" stroke-width="6" stroke-linecap="round"/><path d="M86 182h106" stroke="#9fc3c0" stroke-width="6" stroke-linecap="round"/><rect x="40" y="228" width="250" height="14" rx="7" fill="#6b4a36"/>
+<g transform="rotate(6 340 170)"><rect x="280" y="110" width="118" height="92" rx="6" fill="#fffefa" stroke="#2c6a66" stroke-width="4"/><path d="M298 136h82" stroke="#9fc3c0" stroke-width="5" stroke-linecap="round"/><path d="M298 152h60" stroke="#9fc3c0" stroke-width="5" stroke-linecap="round"/><path d="M298 168h38" stroke="#9fc3c0" stroke-width="5" stroke-linecap="round"/><circle cx="372" cy="184" r="16" fill="#c7923a"/><path d="M364 196l-6 24 14-8 14 8-6-24" fill="#c7923a"/></g>
+<path d="M312 236h44l-6 30h-32z" fill="#2c6a66"/><path d="M356 244q14 0 14 10t-16 10" fill="none" stroke="#2c6a66" stroke-width="5"/>
+<path d="M30 230c-4-30 10-48 22-56 10 10 20 30 10 56z" fill="#6fa39e"/>
+</svg>

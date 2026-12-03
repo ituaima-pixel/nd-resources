@@ -84,6 +84,38 @@ if ($type === 'checkout.session.completed' && !empty($obj['metadata']['nd_pack']
     done(200, 'Pack order saved');
 }
 
+// Training courses: the course payment links carry ?client_reference_id=cpd-<course or bundle id>
+if ($type === 'checkout.session.completed' && strpos((string)($obj['client_reference_id'] ?? ''), 'cpd-') === 0) {
+    require_once __DIR__ . '/course-lib.php';
+    $ref = substr((string)$obj['client_reference_id'], 4);
+    $un = cpd_unlocks($ref);
+    $email = strtolower(trim((string)($obj['customer_details']['email'] ?? $obj['customer_email'] ?? '')));
+    $paid = (int)($obj['amount_total'] ?? -1);
+    $session = preg_replace('/[^A-Za-z0-9_]/', '', (string)($obj['id'] ?? ''));
+    if (!$un || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        dir_mail(DIR_TO, 'Check course payment', "Stripe sent a training course payment we couldn't match (reference cpd-$ref, email $email, " . number_format($paid / 100, 2) . " GBP, session $session). Nobody was given access. Give access by hand at " . DIR_SITE . "/learn.php?grant=1\n");
+        done(200, 'Unknown CPD purchase');
+    }
+    // Stripe can send the same event twice: only act once per checkout
+    $flag = cpd_sub('payments') . '/' . ($session ?: hash('sha256', $body));
+    if (is_file($flag)) done(200, 'Already done');
+    @file_put_contents($flag, json_encode(['ref' => $ref, 'email' => $email, 'paid' => $paid, 'at' => gmdate('c')]));
+    // A discount code can lower the price, so only flag payments above zero that are lower than expected
+    if ($paid >= 0 && $paid < $un['price'] * 100 && empty($obj['total_details']['amount_discount'])) {
+        dir_mail(DIR_TO, "Check course payment: $email", "$email paid " . number_format($paid / 100, 2) . " GBP for {$un['title']} (price £{$un['price']}). Access was given anyway; check it in Stripe.\n");
+    }
+    cpd_grant($email, $un['courses'], 'stripe ' . $session);
+    $name = trim((string)($obj['customer_details']['name'] ?? ''));
+    dir_mail($email, "Your course is ready: {$un['title']}",
+        "Dear " . ($name !== '' ? preg_replace('/[\r\n]+/', ' ', $name) : 'colleague') . ",\n\nThank you for buying {$un['title']}. You have 12 months' access.\n\n"
+        . "Start here (this link works for 7 days):\n" . cpd_login_link($email, 7 * 1440) . "\n\n"
+        . "Any time after that, log in at " . DIR_SITE . "/learn.php with this email address and we'll send you a new link.\n\n"
+        . "Work through the lessons at your own pace, write a short reflection after each one, then take the quiz. When you pass, you can download your CPD certificate and reflective log.\n\n"
+        . "Questions or a problem? Just reply to this email.\n" . sign_off());
+    dir_mail(DIR_TO, "Course sold: {$un['title']} (£" . number_format($paid / 100, 2) . ")", "$email bought {$un['title']}. They have been emailed a log-in link.\n");
+    done(200, 'CPD access given');
+}
+
 if ($type === 'checkout.session.completed') {
     $rec = dir_listing_load((string)($obj['client_reference_id'] ?? ''));
     if (!$rec) done(200, 'Not a directory payment');

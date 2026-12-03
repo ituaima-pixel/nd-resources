@@ -444,6 +444,16 @@ section + section { margin-top: 3.5rem; }
 .book-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1rem; }
 .book-row .cover .ct { font-size: .95rem; }
 .more-like { margin-top: 3rem; }
+.course-box { background: var(--tint-teal); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.1rem, 3.5vw, 1.8rem); display: grid; gap: 1rem; }
+.course-box .course-intro { display: grid; gap: .35rem; max-width: 62ch; }
+.course-box .course-intro h2, .course-box .course-intro p { margin: 0; }
+.course-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .9rem; }
+.course-card { display: grid; align-content: start; gap: .45rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; text-decoration: none; color: inherit; }
+.course-card:hover, .course-card:focus-visible { border-color: var(--accent); }
+.course-card h3 { margin: 0; color: var(--accent); }
+.course-card p { margin: 0; }
+.course-card .course-meta { font-size: .9rem; font-weight: 600; }
+.course-card .go { color: var(--accent); font-weight: 600; }
 .related-guides { display: grid; gap: .6rem; }
 .related-guides ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
 .related-guides a { font-weight: 600; }
@@ -540,6 +550,38 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .dir-steps { list-style: none; counter-reset: s; padding: 0; margin: 1rem 0 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
 .dir-steps li { counter-increment: s; display: grid; gap: .3rem; align-content: start; grid-template-rows: auto auto 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; }
 .dir-steps li::before { content: counter(s); width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--tint-teal); color: var(--accent); display: grid; place-items: center; font: 600 1rem var(--font-display); }
+/* Training courses (/training/) */
+.cpd-hero, .cpd-head { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2rem; align-items: center; margin-bottom: 2.5rem; }
+.cpd-hero figure, .cpd-head figure { margin: 0; } .cpd-hero img, .cpd-head img { width: 100%; height: auto; border-radius: var(--radius); }
+.cpd-points { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; }
+.cpd-points li { background: var(--tint-teal); border-radius: 99px; padding: .3rem .8rem; font-size: .9rem; }
+.cpd section { margin-bottom: 2.5rem; } .cpd h2 { margin-bottom: 1rem; }
+.cpd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.1rem; }
+.cpd-card { display: grid; grid-template-rows: auto 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--ink); }
+.cpd-card:hover { border-color: var(--accent); } .cpd-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--tint-teal); }
+.cpd-body { display: grid; gap: .45rem; padding: 1.1rem 1.2rem 1.2rem; align-content: start; }
+.cpd-title { font-family: var(--font-display); font-size: 1.15rem; line-height: 1.3; font-weight: 600; }
+.cpd-facts { display: flex; flex-wrap: wrap; gap: .3rem .9rem; align-items: baseline; font-size: .9rem; color: var(--muted); margin-top: .3rem; }
+.cpd-facts strong { margin-left: auto; color: var(--ink); font-size: 1.15rem; font-family: var(--font-display); }
+.cpd-facts.big { font-size: 1rem; margin: 1rem 0; } .cpd-facts.big span { background: var(--sunk); border-radius: 6px; padding: .2rem .55rem; }
+.cpd-buy { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin: 1rem 0 .75rem; }
+.cpd-cost { font-family: var(--font-display); font-size: 1.8rem; }
+.cpd-bundles { display: grid; gap: 1rem; }
+.cpd-bundle { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; background: var(--tint-teal); border-radius: var(--radius); padding: 1.2rem 1.4rem; }
+.cpd-bundle h3 { margin: 0 0 .3rem; } .cpd-bundle p { margin: 0; } .cpd-price { display: flex; align-items: center; gap: 1rem; } .cpd-price strong { font-family: var(--font-display); font-size: 1.5rem; }
+.cpd-how { list-style: none; counter-reset: s; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 0 0 1rem; }
+.cpd-how li { counter-increment: s; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; display: grid; gap: .35rem; }
+.cpd-how li::before { content: counter(s); font-family: var(--font-display); font-weight: 600; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; }
+.cpd-ticks { padding-left: 1.2rem; } .cpd-ticks li { margin: .35rem 0; }
+.cpd-lessons { padding-left: 1.3rem; } .cpd-lessons li { margin: .7rem 0; }
+.cpd-glance { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .45rem; font-size: .95rem; }
+.cpd-free { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem 1.75rem; }
+.cpd-free .lesson .box { border-radius: 12px; padding: 1rem 1.1rem; margin: 1.4rem 0; background: var(--bg); border: 1px solid var(--line); }
+.cpd-free .lesson .box > :last-child { margin-bottom: 0; } .cpd-free .lesson .box h3 { margin-top: 0; }
+.cpd-free .lesson .box.case { border-left: 5px solid var(--accent); } .cpd-free .lesson .box.key { background: var(--tint-teal); border-color: transparent; } .cpd-free .lesson .box.warn { background: var(--tint-ochre); border-color: transparent; }
+.cpd-next { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: 1.25rem; }
+.cpd-next h3 { margin: 0 0 .3rem; } .cpd-next p { margin: 0; }
+@media (max-width: 760px) { .cpd-hero, .cpd-head { grid-template-columns: 1fr; } .cpd-hero figure { order: -1; max-width: 22rem; } .cpd-free { padding: 1.2rem 1rem; } }
 .dir-cta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 1.5rem; align-items: center; background: var(--tint-teal); border-radius: var(--radius); padding: 1.6rem 1.75rem; margin: 2.75rem 0 2.5rem; }
 .dir-cta h2 { margin: 0 0 .5rem; font-size: 1.2rem; } .dir-cta p { margin: 0; }
 @media (max-width: 760px) {
@@ -1104,6 +1146,7 @@ footer .news-foot p { margin: 0; }
         [["guides-h", "Guides for professionals", ""], ["assess-h", "Assessment and screening tools", "assessment"], ["cooc-h", "Co-occurring conditions", "co-occurring"], ["practice-h", "Clinical and school practice", "practice"]].map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "professionals" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
+        '<div class="dir-cta cpd-cta"><div><span class="label">New</span><h2>Training courses for assessors and prescribers</h2><p class="muted">Short, self-paced courses on autism assessment, adult ADHD assessment, differential diagnosis, report writing and ADHD prescribing. Written to NICE guidance, with a certificate of participation and reflective log. From £39.</p></div><a class="btn" href="/training/">See the courses</a></div>' +
         '<div class="dir-cta"><div><h2>List your practice in Find a clinician</h2><p class="muted">Our directory helps families and adults find registered autism and ADHD clinicians of every discipline. Basic listings are free.</p></div><a class="btn" href="/find-a-clinician/list-your-practice/">List your practice</a></div>' +
         '<section><h2 style="margin-bottom:1rem">Six habits of neuro-affirming practice</h2><ul class="principles">' + pr.map(function (p) { return '<li><h3>' + esc(p.title) + '</h3><p class="muted">' + esc(p.text) + '</p></li>'; }).join("") + '</ul></section>' +
         '<section><div class="two-col"><div>' + r.map(function (g) { return '<div class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</div>'; }).join("") + '</div>' +
@@ -1237,7 +1280,8 @@ footer .news-foot p { margin: 0; }
       var srcs = g.sources || [];
       var faq = g.faq || [];
       var rel = (g.related || []).map(function (rid) { return guides.filter(function (x) { return x.id === rid; })[0]; }).filter(Boolean);
-      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(pgroups.length ? [{ id: "products", heading: g.productsHeading || "Products that can help" }] : []).concat(faq.length ? [{ id: "questions", heading: "Common questions" }] : []).concat(rel.length ? [{ id: "related", heading: "Related guides" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
+      var crs = (g.courses || []).map(function (cid) { return ((site.courses || {}).items || []).filter(function (c) { return c.id === cid; })[0]; }).filter(Boolean);
+      var secs = (kids.length ? [{ id: "articles", heading: g.articlesHeading || "Articles" }] : []).concat(g.sections).concat(books.length || groups.length ? [{ id: "books", heading: booksTitle }] : []).concat(pgroups.length ? [{ id: "products", heading: g.productsHeading || "Products that can help" }] : []).concat(crs.length ? [{ id: "course", heading: crs.length > 1 ? "Online courses" : "Online course" }] : []).concat(faq.length ? [{ id: "questions", heading: "Common questions" }] : []).concat(rel.length ? [{ id: "related", heading: "Related guides" }] : []).concat(srcs.length ? [{ id: "sources", heading: "Sources" }] : []);
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/' + esc(g.parent) + '/">' + esc(parentName) + '</a>' + (hubG ? ' <span class="muted">/</span> <a href="' + guideUrl(hubG) + '">' + esc(hubG.title) + '</a>' : "") + ' <span class="muted">/ ' + esc(g.title) + '</span></p>' +
         '<div class="guide-head"><span class="label">' + esc(g.label) + '</span><h1>' + esc(g.title) + '</h1><p class="lede">' + esc(g.lede) + '</p><p class="muted" style="font-size:.9rem">Written and checked by the <a href="/about/#how-we-check">ND Resources team</a>. Last checked ' + esc(g.checked) + '. ' + esc(g.checkedNote || "Fees and pay change often, so always confirm with the provider.") + '</p>' + (g.download ? '<p><a class="btn" href="' + esc(g.download.url) + '" download>' + esc(g.download.label) + '</a> <span class="muted" style="font-size:.9rem;margin-left:.5rem">' + esc(g.download.note || "") + '</span></p>' : "") + '</div>' +
         '<div class="guide"><div class="guide-body">' +
@@ -1252,6 +1296,9 @@ footer .news-foot p { margin: 0; }
           (pgroups.length ? '<section class="guide-sec" id="products" aria-labelledby="products-h" style="max-width:none"><h2 id="products-h">' + esc(g.productsHeading || "Products that can help") + '</h2><p class="muted">' + esc(g.productsIntro || "Well-reviewed everyday products from the shop. Everyone is different, so try one thing at a time and notice what helps.") + '</p>' +
             pgroups.map(function (gr, gi) { return railGroup(gr, "prodgroup-" + gi, true, "products"); }).join("") +
             '<p class="muted" style="font-size:.85rem">Product pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
+          (crs.length ? '<section class="guide-sec course-box" id="course" aria-labelledby="course-h" style="max-width:none"><div class="course-intro"><span class="label">From our sister site, I Am Autistic</span><h2 id="course-h">' + "Want to go further? Try a short course" + '</h2><p class="muted">Calm, self-paced video courses with subtitles, in 6 short modules. No diagnosis needed. These are paid courses, made by One Medic Ltd, the company behind ND Resources.</p></div><div class="course-list">' +
+            crs.map(function (c) { var u = c.url + (c.url.indexOf("?") < 0 ? "?" : "&") + "utm_source=ndresources&utm_medium=guide&utm_campaign=" + encodeURIComponent(g.id); return '<a class="course-card" href="' + esc(u) + '" target="_blank" rel="noopener"><span class="label">' + esc(c["for"]) + '</span><h3>' + esc(c.title) + '</h3><p class="muted">' + esc(c.blurb) + '</p><span class="course-meta">' + esc([c.video ? c.video + " of video" : "", c.price || ""].filter(Boolean).join(" · ")) + '</span><span class="go">See the course<span class="sr-only"> (opens I Am Autistic in a new tab)</span> &rarr;</span></a>'; }).join("") +
+            '</div></section>' : "") +
           (faq.length ? '<section class="guide-sec faq" id="questions" aria-labelledby="questions-h"><h2 id="questions-h">Common questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div></section>' : "") +
           (rel.length ? '<section class="guide-sec see-also" id="related" aria-labelledby="related-h" style="max-width:none"><h2 id="related-h">Related guides</h2><div class="features">' + rel.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
           packPromo(g.id) +
@@ -1562,6 +1609,7 @@ footer .news-foot p { margin: 0; }
   }
   var DIR_FILTERS = [["profession", "Profession"], ["condition", "Condition"], ["service", "Service"], ["age", "Age group"], ["where", "Where"], ["funding", "Funding"]];
   var clinicians = null;
+  var cpd = { courses: [], bundles: [], faq: [] };
   function dirLabel(kind, id) { var m = DIR[kind].filter(function (x) { return x[0] === id; })[0]; return m ? m[1] : id; }
   function dirLabels(kind, ids) { return (ids || []).map(function (i) { return dirLabel(kind, i); }); }
   // A free Featured offer ends on its featuredUntil date; after that the listing shows as Basic
@@ -1816,6 +1864,73 @@ footer .news-foot p { margin: 0; }
       dirForm() + '<p class="muted">Already listed? <a href="/account.php">Log in to edit your listing</a>. Questions first? Email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.</p></div>';
   };
 
+
+  // ---- Training courses (/training/). The catalogue is courses.json, made from courses/ by scripts/courses/build.cjs.
+  // Lessons after the first are only on the server (learn.php), for people who bought the course.
+  function cpdCrumbs(last, mid) { return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/professionals/">For professionals</a> <span class="muted">/</span> ' + (mid ? '<a href="/training/">Training courses</a> <span class="muted">/</span> ' : "") + '<span class="muted">' + esc(last) + '</span></p>'; }
+  function cpdHours(h) { var w = Math.floor(h), m = Math.round((h - w) * 60); return (w ? w + (w === 1 ? " hour" : " hours") : "") + (w && m ? " " : "") + (m ? m + " min" : ""); }
+  function cpdBuy(item, label) {
+    if (!item.payLink) return '<span class="btn" aria-disabled="true">Coming soon</span>';
+    return '<a class="btn" href="' + esc(item.payLink + (item.payLink.indexOf("?") > -1 ? "&" : "?") + "client_reference_id=cpd-" + item.id) + '" rel="noopener">' + esc(label || "Buy for £" + item.price) + '</a>';
+  }
+  function cpdCard(c) {
+    return '<a class="cpd-card" href="/training/' + esc(c.id) + '/">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" width="320" height="180" loading="lazy">' : "") +
+      '<span class="cpd-body"><span class="label">' + (c.audience === "prescribers" ? "For prescribers" : "For assessors") + '</span><span class="cpd-title">' + esc(c.title) + '</span><span class="muted">' + esc(c.short) + '</span>' +
+      '<span class="cpd-facts"><span>' + cpdHours(c.hours) + ' learning</span><span>' + c.lessons.length + ' lessons</span><span>Certificate of participation</span><strong>£' + c.price + '</strong></span></span></a>';
+  }
+  var CPD_HOW = [["Read at your own pace", "Four or five short lessons with case examples. Use a computer, tablet or phone, and stop and start when you like."], ["Reflect as you go", "Write a short reflection after each lesson. It goes into your reflective log."], ["Take the quiz", "Ten questions at the end. 80% to pass, with every answer explained, and unlimited tries."], ["Download your certificate", "A PDF certificate of participation with a number anyone can check, plus your reflective log for revalidation."]];
+  pages.cpd = function () {
+    var list = cpd.courses || [];
+    var faq = cpd.faq || [];
+    return '<div class="cpd">' + cpdCrumbs("Training courses") +
+      '<section class="cpd-hero"><div><span class="label">Training for professionals</span><h1>Training courses for autism and ADHD assessors and prescribers</h1><p class="lede muted">' + esc(cpd.intro || "") + '</p>' +
+      '<ul class="cpd-points"><li>Written to NICE guidance</li><li>UK practice</li><li>Certificate of participation</li><li>Reflective log for revalidation</li><li>12 months\' access</li></ul></div>' +
+      '<figure><img src="/images/illustrations/cpd-hero.svg" alt="" width="420" height="300"></figure></section>' +
+      '<section aria-labelledby="cpd-a"><h2 id="cpd-a">For autism and ADHD assessors</h2><div class="cpd-grid">' + list.filter(function (c) { return c.audience !== "prescribers"; }).map(cpdCard).join("") + '</div></section>' +
+      '<section aria-labelledby="cpd-p"><h2 id="cpd-p">For prescribers</h2><div class="cpd-grid">' + list.filter(function (c) { return c.audience === "prescribers"; }).map(cpdCard).join("") + '</div></section>' +
+      ((cpd.bundles || []).length ? '<section aria-labelledby="cpd-b"><h2 id="cpd-b">Save with a bundle</h2><div class="cpd-bundles">' + cpd.bundles.map(function (b) {
+        return '<div class="cpd-bundle"><div><h3>' + esc(b.title) + '</h3><p class="muted">' + cpdHours(b.hours) + ' of learning · ' + b.courses.length + ' courses · ' + esc(b.note || "") + '</p></div><div class="cpd-price"><strong>£' + b.price + '</strong>' + cpdBuy(b, "Buy the bundle") + '</div></div>';
+      }).join("") + '</div></section>' : "") +
+      '<section aria-labelledby="cpd-how"><h2 id="cpd-how">How it works</h2><ol class="cpd-how">' + CPD_HOW.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span class="muted">' + esc(x[1]) + '</span></li>'; }).join("") + '</ol>' +
+      '<p class="muted">Already bought a course? <a href="/learn.php">Log in to your courses</a>. Need to check a certificate? <a href="/learn.php?verify=">Check it here</a>.</p></section>' +
+      '<section class="faq prose" aria-labelledby="cpd-q"><h2 id="cpd-q">Questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div><p class="muted" style="margin-top:1rem">Read the <a href="/training/terms/">course terms</a>.</p></section></div>';
+  };
+  pages.cpdCourse = function (id) {
+    var c = (cpd.courses || []).filter(function (x) { return x.id === id; })[0];
+    if (!c) return cpdCrumbs("Course", true) + '<h1>Course not found</h1><p><a href="/training/">See all Training courses</a>.</p>';
+    var bundles = (cpd.bundles || []).filter(function (b) { return b.courses.indexOf(c.id) > -1; });
+    var free = c.lessons[0] || {};
+    return '<div class="cpd">' + cpdCrumbs(c.title, true) +
+      '<section class="cpd-head"><div><span class="label">Training course · ' + (c.audience === "prescribers" ? "for prescribers" : "for assessors") + '</span><h1>' + esc(c.title) + '</h1><p class="lede muted">' + esc(c.short) + '</p>' +
+      '<p class="cpd-facts big"><span>' + cpdHours(c.hours) + ' of learning</span><span>' + c.lessons.length + ' lessons + quiz</span><span>Certificate of participation and reflective log</span><span>12 months\' access</span></p>' +
+      '<div class="cpd-buy"><strong class="cpd-cost">£' + c.price + '</strong>' + cpdBuy(c) + '<a class="btn btn-alt" href="#free-lesson">Read lesson 1 free</a></div>' +
+      '<p class="muted" style="font-size:.9rem">Secure payment by Stripe. 14-day refund if you haven\'t taken the quiz. Buying for a team? <a href="mailto:hello@neurodivergentresources.co.uk?subject=Training%20team%20licence">Email us</a>.</p></div>' +
+      (c.image ? '<figure><img src="' + esc(c.image) + '" alt="" width="420" height="236"></figure>' : "") + '</section>' +
+      '<div class="two-col"><div>' +
+      '<section aria-labelledby="cpd-who"><h2 id="cpd-who">Who it is for</h2><p>' + esc(c.for) + '.</p></section>' +
+      '<section aria-labelledby="cpd-out"><h2 id="cpd-out">What you will learn</h2><ul class="cpd-ticks">' + c.outcomes.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join("") + '</ul></section>' +
+      '<section aria-labelledby="cpd-les"><h2 id="cpd-les">Lessons</h2><ol class="cpd-lessons">' + c.lessons.map(function (l, i) { return '<li><strong>' + esc(l.title) + '</strong> <span class="muted">· about ' + l.minutes + ' min' + (i === 0 ? ' · free to read' : '') + '</span><br><span class="muted">' + esc(l.summary || "") + '</span></li>'; }).join("") + '<li><strong>End-of-course quiz</strong> <span class="muted">· 10 questions, 80% to pass</span></li></ol></section>' +
+      '</div><aside class="aside" aria-label="Course details"><h3>At a glance</h3><ul class="cpd-glance"><li><strong>Learning time:</strong> ' + cpdHours(c.hours) + '</li><li><strong>Format:</strong> self-paced online reading, case examples, reflection and quiz</li><li><strong>Certificate:</strong> certificate of participation (PDF) with a number anyone can check. Not CPD accredited</li><li><strong>Access:</strong> 12 months</li><li><strong>Updated:</strong> ' + esc(c.checked) + '</li></ul>' +
+      (bundles.length ? '<h3>Or save with a bundle</h3>' + bundles.map(function (b) { return '<p><strong>' + esc(b.title) + '</strong><br><span class="muted">£' + b.price + ' · ' + esc(b.note || "") + '</span><br>' + cpdBuy(b, "Buy the bundle") + '</p>'; }).join("") : "") +
+      '<p class="muted" style="font-size:.9rem"><a href="/training/">All training courses</a></p></aside></div>' +
+      '<section id="free-lesson" class="cpd-free" aria-labelledby="free-h"><span class="label">Free preview · Lesson 1 of ' + c.lessons.length + '</span><h2 id="free-h">' + esc(free.title || "") + '</h2><div class="lesson prose">' + (free.body || "") + '</div>' +
+      '<div class="cpd-next"><div><h3>Carry on with lessons 2 to ' + c.lessons.length + ', the quiz and your certificate of participation</h3><p class="muted">' + cpdHours(c.hours) + ' of learning for £' + c.price + '.</p></div>' + cpdBuy(c) + '</div></section>' +
+      '<section aria-labelledby="cpd-src" class="prose"><h2 id="cpd-src">Main sources</h2><ul>' + (c.sources || []).map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a></li>'; }).join("") + '</ul>' +
+      '<p class="muted" style="font-size:.9rem">These courses support your professional development. They are not a qualification to assess or prescribe. Always work within your competence, your professional code and local policies. Never include anything that could identify a patient in your reflections.</p></section></div>';
+  };
+  pages.cpdTerms = function () {
+    var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
+    return '<div class="cpd">' + cpdCrumbs("Course terms", true) + '<div class="prose"><span class="label">Training courses</span><h1>Course terms</h1><p class="lede muted">The terms for buying and using ND Resources training courses. Last updated 3 December 2026.</p>' +
+      '<h2>Who we are</h2><p>The courses are provided by One Medic Ltd, trading as ND Resources ("we"). Contact: ' + mail + '.</p>' +
+      '<h2>What you buy</h2><ul><li>Access to the course (or courses in a bundle) for one person for 12 months from the date of purchase.</li><li>The lessons, quiz and, when you pass the quiz, a certificate of participation and reflective log in PDF.</li><li>Your access is personal. Please don\'t share your log-in link or copy course content. For teams, ask us about licences.</li></ul>' +
+      '<h2>What the courses are, and are not</h2><p>The courses are continuing professional development written for registered UK professionals. They are not CPD accredited: when you pass, you receive a certificate of participation. They are not a qualification to diagnose, assess or prescribe, and they do not replace supervision, formal training in specific tools, or your employer\'s policies. Clinical guidance changes: check current NICE guidance, the BNF and product information before you act.</p>' +
+      '<h2>Payment</h2><p>Prices are in pounds sterling and are taken in full when you buy, through Stripe. We never see or store your card details.</p>' +
+      '<h2>Refunds</h2><p>You can ask for a full refund within 14 days of buying, as long as you have not taken the quiz for that course. Email ' + mail + '. If a course is withdrawn while you have access, we refund the unused part.</p>' +
+      '<h2>Certificates</h2><p>Each certificate of participation has a number that anyone (for example an employer or regulator) can check on our website, which shows your name as printed on the certificate, the course, the learning time and the date you passed.</p>' +
+      '<h2>Your information</h2><p>We keep your email address, the courses you bought, your progress, quiz results and the reflections you write, so the course works and we can make your certificate. Only you can see your reflections; we do not read them unless you ask us to help with a problem. Don\'t include anything that could identify a patient or client. We keep certificate records for 6 years so they can be checked, delete your progress and reflections 2 years after your access ends, and keep payment records as the law requires. Stripe processes payments. See our <a href="/privacy/">privacy notice</a>.</p>' +
+      '<h2>Liability</h2><p>We take care to keep the courses accurate and available but cannot guarantee they will always be available or error-free. You remain responsible for your own clinical decisions. Nothing in these terms limits liability that cannot be limited by law.</p>' +
+      '<h2>Changes and law</h2><p>We may update courses to keep them current. These terms are governed by the law of England and Wales.</p></div></div>';
+  };
   pages.dirTerms = function () {
     var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
     return dirCrumbs("Directory terms", true) + '<div class="prose"><span class="label">For clinicians</span><h1>Directory terms for clinicians</h1><p class="lede muted">The terms for listing in Find a clinician on ND Resources. Last updated 29 November 2026.</p>' +
@@ -1863,6 +1978,7 @@ footer .news-foot p { margin: 0; }
     if ((parts[0] === "books" || parts[0] === "products") && parts[1]) return { page: "product", id: decodeURIComponent(parts[1]), nav: "shop" };
     if (parts.length === 3 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[2]), hub: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
     if (parts.length === 2 && (parts[0] === "professionals" || parts[0] === "families")) return { page: "guide", id: decodeURIComponent(parts[1]), parent: parts[0], nav: parts[0] };
+    if (parts[0] === "training") return parts[1] === "terms" ? { page: "cpdTerms", nav: "professionals" } : parts[1] ? { page: "cpdCourse", id: decodeURIComponent(parts[1]), nav: "professionals" } : { page: "cpd", nav: "professionals" };
     if (parts[0] === "find-a-clinician") return parts[1] === "list-your-practice" ? { page: "dirJoin", nav: "directory" } : parts[1] === "terms" ? { page: "dirTerms", nav: "directory" } : parts[1] ? { page: "clinician", id: decodeURIComponent(parts[1]), nav: "directory" } : { page: "directory", nav: "directory" };
     if (parts[0] === "news" && parts[1]) return { page: "newsPost", id: decodeURIComponent(parts[1]), nav: "news" };
     if (parts[0] === "404" || document.documentElement.hasAttribute("data-not-found")) return { page: "notfound", nav: "" };
@@ -1879,7 +1995,7 @@ footer .news-foot p { margin: 0; }
     var keep = {}, ae = document.activeElement, aeId = ae && ae.id && view.contains(ae) ? ae.id : "", caret = null;
     view.querySelectorAll("[data-keep]").forEach(function (el) { if (el.value) keep[el.id] = el.value; });
     try { if (aeId && ae.selectionStart != null) caret = ae.selectionStart; } catch (err) {}
-    if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : c.page === "newsPost" ? pages.newsPost(c.id) : pages[c.page]();
+    if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : c.page === "cpdCourse" ? pages.cpdCourse(c.id) : c.page === "newsPost" ? pages.newsPost(c.id) : pages[c.page]();
     if (fresh) {
       Object.keys(keep).forEach(function (id) { var el = document.getElementById(id); if (!el) return; el.value = keep[id]; (id === "find-q" ? applyFind : id === "shop-q" ? applyShopFind : applyShopAll)(el); });
       if (aeId && aeId !== "topic-filter") { var fe = document.getElementById(aeId); if (fe && fe !== document.activeElement) { fe.focus(); try { if (caret != null) fe.setSelectionRange(caret, caret); } catch (err) {} } }
@@ -2046,10 +2162,10 @@ footer .news-foot p { margin: 0; }
     if (dataP) return dataP;
     var v = BUILD.indexOf("__") === 0 ? String(Date.now()) : BUILD;
     var get = function (f, fb) { return fetch("/" + f + "?v=" + v).then(function (r) { return r.json(); }).catch(function () { return fb; }); };
-    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), get("news.json", []), get("packs.json", { packs: [], freebies: [] }), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; })])
-      .then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; news = (res[5] || []).filter(function (n) { return n.status === "published"; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }); sIndex = null;
+    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), get("news.json", []), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; }), get("courses.json", { courses: [], bundles: [], faq: [] }), get("packs.json", { packs: [], freebies: [] })])
+      .then(function (res) { cpd = res[7]; products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; news = (res[5] || []).filter(function (n) { return n.status === "published"; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }); sIndex = null;
         // Listings published by the server (approved clinicians and their own edits) replace any with the same id
-        packs = res[6] || packs; var live = (res[7] && res[7].listings) || [], ids = {};
+        packs = res[8] || packs; var live = (res[6] && res[6].listings) || [], ids = {};
         live.forEach(function (l) { ids[l.id] = 1; });
         clinicians.listings = (clinicians.listings || []).filter(function (l) { return !ids[l.id]; }).concat(live); route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
     return dataP;
