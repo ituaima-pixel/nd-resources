@@ -68,7 +68,7 @@ const books = products.filter((p) => p.kind === "book");
 const items = products.filter((p) => p.kind === "product"); // non-book Amazon products (sensory tools, timers...)
 const shopItems = books.concat(items);
 const pUrl = (p) => `/${p.kind === "product" ? "products" : "books"}/${encodeURIComponent(p.id)}/`;
-const ORG = { "@type": "Organization", "@id": ORIGIN + "/#org", name: SITE_NAME, legalName: "One Medic Ltd", url: ORIGIN + "/", logo: ORIGIN + "/icon-512.png", email: "hello@neurodivergentresources.co.uk", areaServed: "GB", sameAs: ["https://forum.neurodivergentresources.co.uk/"] };
+const ORG = { "@type": "Organization", "@id": ORIGIN + "/#org", name: SITE_NAME, legalName: "One Medic Ltd", url: ORIGIN + "/", logo: ORIGIN + "/icon-512.png", email: "hello@neurodivergentresources.co.uk", areaServed: "GB", sameAs: ["https://forum.neurodivergentresources.co.uk/"], brand: [{ "@type": "Brand", name: "I Am Autistic", url: "https://www.iamautistic.co.uk/", description: "Self-paced online autism courses for autistic adults, children and teens, and for parents and carers." }] };
 
 // Shop categories, each with its own page at /shop/<id>/ (the ids match the shop filters and "audience" in products.json)
 const SHOP_CATS = [

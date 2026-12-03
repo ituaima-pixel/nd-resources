@@ -1057,7 +1057,7 @@ footer .news-foot p { margin: 0; }
     },
     families: function () {
       var r = resources ? resources.families : [];
-      return '<div class="res-intro"><span class="label">Resources</span><h1>For you and your family</h1><p class="prose muted">Whether you have just been diagnosed, are waiting for an assessment, or are supporting someone you love, these are good places to start. All links are free and open in a new tab.</p></div>' +
+      return '<div class="res-intro"><span class="label">Resources</span><h1>For you and your family</h1><p class="prose muted">Whether you have just been diagnosed, are waiting for an assessment, or are supporting someone you love, these are good places to start. Links open in a new tab, and all of them are free except the courses on our sister site, I Am Autistic.</p></div>' +
         FAM_GROUPS.map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
@@ -1169,7 +1169,7 @@ footer .news-foot p { margin: 0; }
       var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
       return '<div class="prose"><span class="label">About</span><h1>About ND Resources</h1>' +
         '<p class="lede muted">Clear, calm information about autism, ADHD and neurodivergence, all in one place, so you don\'t have to search for it.</p>' +
-        '<h2>Who we are</h2><p>ND Resources is run by <strong>One Medic Ltd</strong>, a UK company trading as ND Resources, registered with the Information Commissioner\'s Office (ICO registration number ZB860289). We are based in the UK and write for a UK audience, so our guides follow the NHS, NICE and UK law.</p>' +
+        '<h2>Who we are</h2><p>ND Resources is run by <strong>One Medic Ltd</strong>, a UK company trading as ND Resources, registered with the Information Commissioner\'s Office (ICO registration number ZB860289). We are based in the UK and write for a UK audience, so our guides follow the NHS, NICE and UK law.</p><p>One Medic Ltd also runs <a href="https://www.iamautistic.co.uk/" target="_blank" rel="noopener">I Am Autistic</a>, our sister site with self-paced online autism courses for autistic adults, children and teens, and for parents and carers.</p>' +
         '<h2>Who the site is for</h2>' +
         '<ul><li><strong>Neurodivergent people</strong>, with help for everyday life, work and wellbeing.</li>' +
         '<li><strong>Families and carers</strong>, with plain-language guides on emotions, meltdowns, sensory needs, ADHD and sleep, plus free worksheets.</li>' +
