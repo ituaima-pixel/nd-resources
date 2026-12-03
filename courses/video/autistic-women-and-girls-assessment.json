@@ -1,0 +1,504 @@
+{
+ "course": "autistic-women-and-girls-assessment",
+ "voice": "Clara V - Warm, Articulate (ElevenLabs 0ggs85h7hrWz8ExXnsBc, eleven_multilingual_v2)",
+ "modules": [
+  {
+   "module": 1,
+   "title": "Why girls and women are missed",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 1",
+     "heading": "Why girls and women are missed",
+     "art": "cpd-women-girls.svg",
+     "lines": [
+      {
+       "text": "Welcome to Assessing autism in women and girls."
+      },
+      {
+       "text": "In this first module, we'll look at why so many autistic girls and women have been missed, and what that has cost them."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "What the numbers say",
+     "left": {
+      "title": "Diagnosed in clinics",
+      "items": [
+       "About 4 boys to every girl",
+       "Girls diagnosed later"
+      ]
+     },
+     "right": {
+      "title": "When studies look for it",
+      "items": [
+       "Closer to 3 to 1",
+       "Many girls not identified"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Clinical services have historically diagnosed around four boys for every girl."
+      },
+      {
+       "text": "But when studies actively look for autism in the whole population, the ratio is closer to three to one. Many girls who meet criteria are not being identified."
+      },
+      {
+       "text": "Many women describe decades of feeling different, and of mental health treatment that didn't help, because the reason was never recognised."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Why autism is missed",
+     "items": [
+      "Camouflaging",
+      "Interests that don't look unusual",
+      "A quieter presentation",
+      "Social expectations of girls",
+      "Tools developed mainly with boys",
+      "Other diagnoses given instead"
+     ],
+     "lines": [
+      {
+       "text": "Many autistic girls learn early to watch, copy and perform social behaviour."
+      },
+      {
+       "text": "Their interests, such as animals, books or celebrities, can be intense and autistic in quality without looking unusual."
+      },
+      {
+       "text": "Difficulties are more often internalised, as anxiety, low mood or withdrawal, so school may not notice."
+      },
+      {
+       "text": "Quiet, shy or particular girls may be seen as within the range of normal."
+      },
+      {
+       "text": "Screening tools and observations were developed mainly with boys."
+      },
+      {
+       "text": "And anxiety, depression or eating disorders may be diagnosed instead of autism, rather than as well as."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "It's not a “female autism”",
+     "sub": "The criteria are the same for everyone. What differs is how differences show, how they're hidden, and how others read them.",
+     "lines": [
+      {
+       "text": "The diagnostic criteria are the same for everyone. What differs is how the same underlying differences show, how they're hidden, and how others interpret them."
+      },
+      {
+       "text": "These patterns are seen in many boys and men too, and in non-binary and trans people. The point is to recognise autism, whoever is in front of you."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Chloe, 12",
+     "text": "“A lovely quiet girl, no concerns” at primary school. Now in Year 7: stopped eating lunch, stomach aches every morning, hours alone after school. One friend she copies closely.",
+     "ask": "What might have been missed?",
+     "lines": [
+      {
+       "text": "Think about Chloe. Her primary teachers described her as a lovely quiet girl, with no concerns."
+      },
+      {
+       "text": "Since starting secondary school, she has stopped eating lunch, has stomach aches every morning, and spends hours in her room. She has one friend she copies closely, and knows everything about horses."
+      },
+      {
+       "text": "What might have been missed, and why might it show now? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 2,
+   "title": "Camouflaging and masking",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 2",
+     "heading": "Camouflaging and masking",
+     "art": "cpd-women-girls.svg",
+     "lines": [
+      {
+       "text": "Camouflaging describes the strategies some autistic people use to hide or make up for their differences."
+      },
+      {
+       "text": "In this module, we'll look at what it looks like, why it matters for assessment, and what it costs."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Three types of camouflaging",
+     "items": [
+      "Masking: hiding traits",
+      "Compensation: learned strategies",
+      "Assimilation: blending in"
+     ],
+     "lines": [
+      {
+       "text": "Research by Hull and colleagues grouped camouflaging into three types."
+      },
+      {
+       "text": "Masking: hiding autistic traits, such as suppressing stims or forcing eye contact."
+      },
+      {
+       "text": "Compensation: learned strategies, such as scripting conversations or studying TV to learn social rules."
+      },
+      {
+       "text": "And assimilation: trying to blend in, following a group, or performing a character."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Look for the cost, not just the behaviour",
+     "sub": "Camouflaging works best in a short, structured appointment with a warm, predictable clinician.",
+     "lines": [
+      {
+       "text": "Camouflaging can make someone look socially fluent in a short appointment, especially with a warm, predictable clinician."
+      },
+      {
+       "text": "It can hide difficulties from school, friends and even family. The signs are often found in the cost."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Signs to ask about",
+     "items": [
+      "Exhaustion and long recovery",
+      "A different person at home",
+      "Rehearsed conversations and scripts",
+      "Copying others, unsure who they are",
+      "Friendships feel like hard work",
+      "Hidden or replaced stims"
+     ],
+     "lines": [
+      {
+       "text": "Ask about exhaustion after social contact, and needing long periods alone to recover,"
+      },
+      {
+       "text": "being a different person at home, with meltdowns or shutdowns after school or work,"
+      },
+      {
+       "text": "preparing and rehearsing conversations,"
+      },
+      {
+       "text": "copying friends or characters, and feeling unsure who they really are,"
+      },
+      {
+       "text": "friendships that feel like hard work,"
+      },
+      {
+       "text": "and stims that are hidden or replaced with less visible ones, such as skin picking."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "The costs",
+     "sub": "Research links camouflaging to anxiety, depression, exhaustion and autistic burnout, and some studies to suicidal thoughts.",
+     "lines": [
+      {
+       "text": "Camouflaging may help someone get through school or keep a job, but research links it to anxiety, depression and burnout, and some studies to suicidal thoughts."
+      },
+      {
+       "text": "Many late-diagnosed women describe diagnosis as the moment they could start to choose when to wear the mask."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Olivia, 26",
+     "text": "Warm, good eye contact, chats easily. Learned small talk from YouTube at 14, keeps notes on every colleague's children and pets, spends every weekend in bed recharging.",
+     "ask": "How much weight would you give the room?",
+     "lines": [
+      {
+       "text": "Think about Olivia. She's warm, makes good eye contact, and chats easily in your appointment."
+      },
+      {
+       "text": "But she learned small talk from YouTube videos at fourteen, keeps a note about each colleague's children and pets, and spends every weekend in bed recharging."
+      },
+      {
+       "text": "How much weight would you give to what you saw in the room? Read the lesson, then try the sorting task."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 3,
+   "title": "Presentations across the life course",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 3",
+     "heading": "Presentations across the life course",
+     "art": "cpd-women-girls.svg",
+     "lines": [
+      {
+       "text": "Autistic traits are lifelong, but when they become visible often depends on the demands of each life stage."
+      },
+      {
+       "text": "In this module, we'll follow that from childhood to menopause."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Childhood",
+     "items": [
+      "Quiet and compliant at school",
+      "One close friend she follows",
+      "Directing play, not sharing it",
+      "Intense interests",
+      "Sensory sensitivities"
+     ],
+     "lines": [
+      {
+       "text": "In childhood, she may be quiet and compliant at school, with difficulties shown at home,"
+      },
+      {
+       "text": "one close friend, often a more confident child she follows,"
+      },
+      {
+       "text": "organising and directing play rather than sharing it,"
+      },
+      {
+       "text": "intense interests in animals, books or imaginary worlds,"
+      },
+      {
+       "text": "and sensitivities to clothes, food or noise."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Adolescence",
+     "items": [
+      "Anxiety and school distress",
+      "Low mood, self-harm, eating difficulties",
+      "Friendship breakdowns and bullying",
+      "Puberty and periods"
+     ],
+     "lines": [
+      {
+       "text": "In secondary school, friendships become more complex and unspoken, and many girls are first noticed now."
+      },
+      {
+       "text": "Often through anxiety, school distress or avoidance,"
+      },
+      {
+       "text": "low mood, self-harm or eating difficulties,"
+      },
+      {
+       "text": "friendship breakdowns and bullying,"
+      },
+      {
+       "text": "or struggles with puberty and periods."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Adulthood, motherhood and menopause",
+     "items": [
+      "Diagnosed in her 30s, 40s or later",
+      "Earlier diagnoses that didn't fit",
+      "Work struggles from social and sensory demands",
+      "Parenthood and perimenopause"
+     ],
+     "lines": [
+      {
+       "text": "Many women are diagnosed in their thirties, forties or later, often after a child's diagnosis, or burnout."
+      },
+      {
+       "text": "Many have had earlier diagnoses of anxiety, depression, EUPD or eating disorders.",
+       "say": "Many have had earlier diagnoses of anxiety, depression, E U P D or eating disorders."
+      },
+      {
+       "text": "Difficulties at work are often linked to social and sensory demands rather than the work itself."
+      },
+      {
+       "text": "Parenthood and perimenopause can bring sensory overload and lost routines, as coping strategies run out."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Eating disorders",
+     "sub": "Restrictive eating may be driven by sensory sensitivities, routines or a need for predictability, not body image. Ask about early feeding.",
+     "lines": [
+      {
+       "text": "A significant minority of people in eating disorder services have high autistic traits."
+      },
+      {
+       "text": "Restrictive eating may be driven by sensory sensitivities or a need for predictability, rather than body image. Ask about early feeding history."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Gemma, 48",
+     "text": "Her daughter has just been diagnosed autistic. “But that's just like me.” Three episodes of depression, six months off with stress, perimenopause for two years.",
+     "ask": "What would you explore?",
+     "lines": [
+      {
+       "text": "Think about Gemma. In her daughter's feedback appointment, she says, but that's just like me."
+      },
+      {
+       "text": "She's had treatment for depression three times, was off work for six months last year, and her perimenopause began two years ago."
+      },
+      {
+       "text": "What in her life story would you want to explore? Read the lesson, then write your reflection."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 4,
+   "title": "Adapting your assessment",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 4",
+     "heading": "Adapting your assessment",
+     "art": "cpd-women-girls.svg",
+     "lines": [
+      {
+       "text": "The criteria don't change, but how you gather evidence can."
+      },
+      {
+       "text": "In this final module, we'll look at adjustments that help you see past camouflaging, without lowering the threshold."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "In the history",
+     "items": [
+      "Effort and cost",
+      "How she learned social skills",
+      "Home and school difference",
+      "Interests in detail",
+      "Friendships in detail",
+      "Sensory experiences across life"
+     ],
+     "lines": [
+      {
+       "text": "Ask about effort and cost, not just behaviour. How do you feel after a day at school or work?"
+      },
+      {
+       "text": "Ask how she learned social skills: copying, studying, rules or scripts."
+      },
+      {
+       "text": "Ask about the difference between home and school."
+      },
+      {
+       "text": "Look closely at interests, and how she feels when she can't pursue them."
+      },
+      {
+       "text": "Ask about friendships in detail: who chose whom, and what happened when they ended."
+      },
+      {
+       "text": "And ask about sensory experiences across life, including periods and hormonal changes."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "In the observation",
+     "items": [
+      "Rehearsed or too-perfect responses",
+      "Relying on asking questions",
+      "Struggles in unstructured parts",
+      "Tiring towards the end",
+      "More than one setting or session"
+     ],
+     "lines": [
+      {
+       "text": "A structured, one-to-one setting with a warm adult is often where camouflaging works best. So look for subtle signs:"
+      },
+      {
+       "text": "well-rehearsed or too-perfect responses,"
+      },
+      {
+       "text": "relying on asking questions,"
+      },
+      {
+       "text": "difficulty with the unstructured parts,"
+      },
+      {
+       "text": "and fatigue towards the end. Observing in school, or across more than one session, can help. Below-threshold scores don't rule autism out."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Questionnaires and informants",
+     "left": {
+      "title": "Questionnaires",
+      "items": [
+       "Some women score low",
+       "Others score high from anxiety",
+       "Use them to guide questions"
+      ]
+     },
+     "right": {
+      "title": "Informants",
+      "items": [
+       "Parents may recall a good, quiet child",
+       "Ask about play, change, sensory issues",
+       "Partners see the effort"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Some women score low on questionnaires because they answer as they behave in public, while others score high because of anxiety. Use them to guide your questions."
+      },
+      {
+       "text": "Parents may remember a good, quiet child, so ask specific questions about early play, change and sensory issues. Partners and close friends often see the effort behind everyday life."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Relief and grief",
+     "sub": "Give time for both. Talk about strengths, choosing when to mask, burnout and community, and signpost to autistic-led support.",
+     "lines": [
+      {
+       "text": "For many women, diagnosis brings relief and grief together: relief at an explanation, and grief for the years spent without one."
+      },
+      {
+       "text": "Give time for both, and signpost to autistic-led support."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Fatima, 17",
+     "text": "ADOS-2 below the cut-off. “Followed her best friend everywhere”, lined up her dolls but rarely played pretend. “Learned how to be normal from watching soaps.” A model student.",
+     "ask": "How would you bring it together?",
+     "lines": [
+      {
+       "text": "Think about Fatima. Her ADOS-2 is below the cut-off, and school says she's a model student.",
+       "say": "Think about Fatima. Her ADOS two is below the cut-off, and school says she's a model student."
+      },
+      {
+       "text": "Her mother describes an anxious child who followed her best friend everywhere and lined up her dolls, and Fatima says she learned how to be normal from watching soaps."
+      },
+      {
+       "text": "How would you bring the evidence together? Read the lesson, write your reflection, and take the quiz."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

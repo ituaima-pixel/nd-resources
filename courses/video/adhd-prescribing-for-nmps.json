@@ -1,0 +1,645 @@
+{
+ "course": "adhd-prescribing-for-nmps",
+ "voice": "Clara V - Warm, Articulate (ElevenLabs 0ggs85h7hrWz8ExXnsBc, eleven_multilingual_v2)",
+ "modules": [
+  {
+   "module": 1,
+   "title": "The legal and professional framework",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 1",
+     "heading": "The legal and professional framework",
+     "art": "cpd-adhd-prescribing.svg",
+     "lines": [
+      {
+       "text": "Welcome to ADHD prescribing for non-medical prescribers."
+      },
+      {
+       "text": "In this first module, we'll look at who can prescribe ADHD medicines, and what you need in place before you start."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Who can prescribe ADHD stimulants?",
+     "left": {
+      "title": "Can prescribe",
+      "items": [
+       "Nurse independent prescribers",
+       "Pharmacist independent prescribers",
+       "Supplementary prescribers, within a plan"
+      ]
+     },
+     "right": {
+      "title": "Cannot",
+      "items": [
+       "Physiotherapists, podiatrists, paramedics",
+       "Their controlled drug list excludes stimulants"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Nurse and pharmacist independent prescribers can prescribe any medicine within their competence, including schedule two controlled drugs like methylphenidate, lisdexamfetamine and dexamfetamine."
+      },
+      {
+       "text": "Supplementary prescribers can prescribe them within an agreed clinical management plan."
+      },
+      {
+       "text": "Other independent prescribers, such as physiotherapists, podiatrists and paramedics, have a limited controlled drug list that doesn't include ADHD stimulants. Always check current legislation for your profession."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Legal is not the same as competent",
+     "sub": "You need competence for the medicine, the population and the setting, and your employer's authorisation, written down.",
+     "lines": [
+      {
+       "text": "Being legally able to prescribe is only the starting point."
+      },
+      {
+       "text": "You must also be competent for the specific medicines, the population, and the setting. And your employer must authorise this area of practice, with your scope written down."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Building competence",
+     "items": [
+      "Know ADHD and co-occurring conditions",
+      "Know each medicine",
+      "Supervised practice",
+      "Clear escalation routes",
+      "Regular audit"
+     ],
+     "lines": [
+      {
+       "text": "Build knowledge of ADHD and its common co-occurring conditions."
+      },
+      {
+       "text": "Know each medicine: its pharmacology, licensing, dosing, interactions, side effects and formulations."
+      },
+      {
+       "text": "Titrate under a named supervisor, with case review."
+      },
+      {
+       "text": "Have clear routes to escalate to a consultant or senior prescriber."
+      },
+      {
+       "text": "And audit your prescribing regularly. The RPS Competency Framework for all Prescribers is a good map for this."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Off-label and remote prescribing",
+     "items": [
+      "Off-label: best interest, explained, documented",
+      "Remote: confirm identity",
+      "Access to records",
+      "Reliable heart rate, BP and weight"
+     ],
+     "lines": [
+      {
+       "text": "Licences differ by medicine, brand and age. Guanfacine, for example, isn't licensed for adults. Off-label prescribing must be in the patient's best interest, explained to them, and documented."
+      },
+      {
+       "text": "Much ADHD care is remote. Confirm the person's identity, have access to their records, and make sure physical health readings are reliable, and that you know how you'll act on an abnormal result."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Kemi",
+     "text": "Newly qualified independent prescriber. Her new online ADHD service wants her titrating adults on lisdexamfetamine next week. She has never prescribed a controlled drug.",
+     "ask": "What does Kemi need in place first?",
+     "lines": [
+      {
+       "text": "Think about Kemi, a mental health nurse who has just qualified as an independent prescriber."
+      },
+      {
+       "text": "Her new employer, an online ADHD service, wants her to start titrating adults on lisdexamfetamine next week. She has never prescribed a controlled drug."
+      },
+      {
+       "text": "What does Kemi need in place before she starts, and who should she talk to? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 2,
+   "title": "Choosing a medicine: NICE NG87",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 2",
+     "heading": "Choosing a medicine: NICE NG87",
+     "art": "cpd-adhd-prescribing.svg",
+     "lines": [
+      {
+       "text": "NICE guideline NG87 sets out the order in which ADHD medicines should usually be considered.",
+       "say": "NICE guideline N G eighty-seven sets out the order in which ADHD medicines should usually be considered."
+      },
+      {
+       "text": "Medication is one part of a plan that also includes information, support and changes to the environment."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Before medicine",
+     "items": [
+      "Under 5: parent training first",
+      "5 and over: information, support, adjustments",
+      "Adults: environmental changes reviewed",
+      "Then medicine if impairment remains"
+     ],
+     "lines": [
+      {
+       "text": "For children under five, NICE recommends parent training first, and no medication without a second specialist opinion."
+      },
+      {
+       "text": "For children five and over, give information, support and environmental changes first."
+      },
+      {
+       "text": "For adults, environmental changes too, and non-drug support can be offered."
+      },
+      {
+       "text": "Then offer medication if symptoms still cause significant impairment in at least one area of life."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Order of medicines",
+     "left": {
+      "title": "Children 5+ and young people",
+      "items": [
+       "1. Methylphenidate",
+       "2. Lisdexamfetamine",
+       "3. Dexamfetamine, if needed",
+       "Then atomoxetine or guanfacine"
+      ]
+     },
+     "right": {
+      "title": "Adults",
+      "items": [
+       "1. Lisdexamfetamine or methylphenidate",
+       "2. Switch to the other",
+       "Then atomoxetine"
+      ]
+     },
+     "lines": [
+      {
+       "text": "For children and young people, methylphenidate is first line. If there isn't enough benefit after a six-week trial at an adequate dose, switch to lisdexamfetamine. Dexamfetamine can be considered if lisdexamfetamine helps but its longer effect isn't tolerated."
+      },
+      {
+       "text": "For adults, lisdexamfetamine or methylphenidate is first line, and you switch to the other if the first doesn't help enough."
+      },
+      {
+       "text": "If stimulants don't help or aren't tolerated, consider atomoxetine, or for children, guanfacine. Always check the current guideline and the BNF."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Stimulants and non-stimulants",
+     "left": {
+      "title": "Stimulants",
+      "items": [
+       "Work within days",
+       "Schedule 2 controlled drugs"
+      ]
+     },
+     "right": {
+      "title": "Non-stimulants",
+      "items": [
+       "Atomoxetine: several weeks",
+       "Guanfacine: stop gradually",
+       "Not controlled drugs"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Stimulants work quickly, so a dose change can be judged within days. They are schedule two controlled drugs."
+      },
+      {
+       "text": "Atomoxetine takes several weeks to reach full effect. Guanfacine must be stopped gradually, because of the risk of rebound high blood pressure. Neither is a controlled drug."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Formulations matter",
+     "items": [
+      "MR methylphenidate brands differ",
+      "Prescribe by brand",
+      "How long cover is needed",
+      "Swallowing",
+      "Misuse risk and supply"
+     ],
+     "lines": [
+      {
+       "text": "Modified-release methylphenidate products have different release profiles. They aren't interchangeable, so prescribe by brand."
+      },
+      {
+       "text": "Think about how long cover is needed, for school, homework, work or driving,"
+      },
+      {
+       "text": "whether the person can swallow tablets, misuse and diversion risk, and current supply."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Ruby, 9",
+     "text": "Combined ADHD. School adjustments and a parenting course in place, but still struggling and her self-esteem is falling. Finds tablets hard to swallow. Parents worry medicine will “change her personality”.",
+     "ask": "What would NICE suggest first?",
+     "lines": [
+      {
+       "text": "Think about Ruby, who is nine and has combined ADHD. School adjustments and a parenting course are in place, but she's still struggling, and her self-esteem is falling."
+      },
+      {
+       "text": "She finds tablets hard to swallow, and her parents worry medication will change her personality."
+      },
+      {
+       "text": "What would NICE suggest first? Which formulation issues matter, and how would you talk with her parents? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 3,
+   "title": "Baseline checks and titration",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 3",
+     "heading": "Baseline checks and titration",
+     "art": "cpd-adhd-prescribing.svg",
+     "lines": [
+      {
+       "text": "Careful baseline checks make treatment safer, and give you something to compare with later."
+      },
+      {
+       "text": "Careful titration finds the dose with the most benefit and the fewest side effects."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Baseline before starting",
+     "items": [
+      "Mental health and co-occurring conditions",
+      "Personal and family heart history",
+      "All current medicines and drugs",
+      "Height and weight",
+      "Heart rate and blood pressure",
+      "Cardiovascular examination",
+      "Misuse and diversion risk"
+     ],
+     "lines": [
+      {
+       "text": "Before starting, assess mental health and co-occurring conditions, such as anxiety, tics, bipolar disorder, eating disorders and substance use."
+      },
+      {
+       "text": "Ask about personal and family heart history, including fainting on exercise, palpitations, and sudden death in young relatives."
+      },
+      {
+       "text": "Take a full list of medicines, including over-the-counter and recreational drugs."
+      },
+      {
+       "text": "Record height and weight, and heart rate and blood pressure, using centiles for children and the right size cuff."
+      },
+      {
+       "text": "Carry out a cardiovascular examination, and assess the risk of misuse and diversion."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "No routine ECG",
+     "sub": "Only when there's a clinical reason. Get cardiology advice first for red flags such as fainting on exertion or sudden cardiac death in a young relative.",
+     "lines": [
+      {
+       "text": "NICE advises against routine ECGs and blood tests before starting, unless there's a clinical reason.",
+       "say": "NICE advises against routine E C Gs and blood tests before starting, unless there's a clinical reason."
+      },
+      {
+       "text": "Get a cardiology opinion first if there are red flags, such as congenital heart disease, fainting on exertion, a heart murmur, or the sudden cardiac death of a first-degree relative under forty."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Titration",
+     "items": [
+      "Start low, go slow",
+      "Weekly contact",
+      "Measure benefit and side effects",
+      "Increase in steps",
+      "Agree and record the dose"
+     ],
+     "lines": [
+      {
+       "text": "Start low, using the starting doses in the BNF and product information."
+      },
+      {
+       "text": "Have weekly contact during titration, with reliable heart rate and blood pressure readings."
+      },
+      {
+       "text": "Measure benefit and side effects at each step, using the same scales as at baseline, and the person's own goals."
+      },
+      {
+       "text": "Increase in steps until symptoms are well controlled, side effects become a problem, or you reach the maximum licensed dose."
+      },
+      {
+       "text": "Then agree the best dose with the person, and record why."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Dan, 34",
+     "text": "Week 3 of lisdexamfetamine. Focus at work “transformed”. Sleeping 5 hours, lost 3 kg. Resting heart rate 104 (baseline 76). BP 138/88 (baseline 124/80).",
+     "ask": "What would you do next?",
+     "lines": [
+      {
+       "text": "Think about Dan, who's thirty-four and in week three of lisdexamfetamine titration."
+      },
+      {
+       "text": "His focus at work is transformed. But he's sleeping five hours a night, he's lost three kilos, and his resting heart rate has gone from seventy-six to a hundred and four. His blood pressure is one thirty-eight over eighty-eight."
+      },
+      {
+       "text": "What would you do next, and what would you ask about caffeine and timing? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 4,
+   "title": "Ongoing monitoring and special situations",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 4",
+     "heading": "Ongoing monitoring and special situations",
+     "art": "cpd-adhd-prescribing.svg",
+     "lines": [
+      {
+       "text": "Once someone is on a stable dose, monitoring keeps treatment safe, and makes sure it's still helping."
+      },
+      {
+       "text": "In this module, we'll cover routine monitoring, abnormal readings, and some special situations."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Routine monitoring",
+     "left": {
+      "title": "Children and young people",
+      "items": [
+       "Height every 6 months",
+       "Weight every 3 to 6 months",
+       "HR and BP every 6 months",
+       "Annual specialist review"
+      ]
+     },
+     "right": {
+      "title": "Adults",
+      "items": [
+       "Weight every 6 months",
+       "HR and BP every 6 months",
+       "Annual specialist review"
+      ]
+     },
+     "lines": [
+      {
+       "text": "For children and young people, check height every six months on a growth chart, and weight every three months for those ten and under, then every six months."
+      },
+      {
+       "text": "For adults, weight every six months."
+      },
+      {
+       "text": "For everyone, heart rate and blood pressure before and after every dose change, and every six months, with a specialist review at least once a year."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "When readings are abnormal",
+     "items": [
+      "Weight or growth: timing, food, dose, breaks",
+      "Sustained tachycardia, arrhythmia or high BP: reduce and refer",
+      "Palpitations, chest pain, fainting: stop, urgent review"
+     ],
+     "lines": [
+      {
+       "text": "If weight or growth is a concern, look at dose timing, calorie-dense food when appetite is better, and consider a lower dose or a planned break."
+      },
+      {
+       "text": "If there's a sustained resting tachycardia, an arrhythmia, or blood pressure above the ninety-fifth centile on two occasions, reduce the dose and refer."
+      },
+      {
+       "text": "And new palpitations, chest pain or fainting mean stopping, and an urgent medical review."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Special situations",
+     "items": [
+      "Tics",
+      "Psychosis or mania: stop, urgent review",
+      "Seizures",
+      "Substance use",
+      "Anxiety",
+      "Pregnancy",
+      "Interactions"
+     ],
+     "lines": [
+      {
+       "text": "Stimulants can worsen tics in some people, but many tolerate them well. Review the balance."
+      },
+      {
+       "text": "If psychosis or mania develop, stop the medicine and arrange an urgent psychiatric assessment. If seizures develop or worsen, stop and review."
+      },
+      {
+       "text": "Substance use isn't an automatic reason to withhold treatment, but needs a careful plan. Anxiety often improves, but can worsen on stimulants."
+      },
+      {
+       "text": "Discuss contraception and pregnancy plans, and always check interactions, for example no stimulants with or within fourteen days of MAOIs.",
+       "say": "Discuss contraception and pregnancy plans, and always check interactions, for example no stimulants with or within fourteen days of M A O Is."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Driving",
+     "sub": "Amphetamine is named in drug-driving law. A medical defence applies when taken as prescribed and not impaired. Tell the DVLA if driving is affected.",
+     "lines": [
+      {
+       "text": "Amphetamine is named in the drug-driving law. People taking lisdexamfetamine or dexamfetamine as prescribed have a medical defence, as long as they follow advice and aren't impaired."
+      },
+      {
+       "text": "Advise them to carry evidence of their prescription, and to tell the DVLA if their condition or medicine affects their driving."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Ethan, 14",
+     "text": "On methylphenidate for a year. Weight 50th to 25th centile, height 50th to 40th. Says the medicine “really helps” at school. Eats almost nothing at lunch.",
+     "ask": "What would you discuss, and when would you refer?",
+     "lines": [
+      {
+       "text": "Think about Ethan, who's fourteen and has taken methylphenidate for a year."
+      },
+      {
+       "text": "His weight has fallen from the fiftieth to the twenty-fifth centile, and his height from the fiftieth to the fortieth. He says the medicine really helps at school, but he eats almost nothing at lunch."
+      },
+      {
+       "text": "What would you discuss with Ethan and his parents, and when would you refer? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 5,
+   "title": "Controlled drugs, shared care and safe systems",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 5",
+     "heading": "Controlled drugs, shared care and safe systems",
+     "art": "cpd-adhd-prescribing.svg",
+     "lines": [
+      {
+       "text": "In this final module, we bring together the systems that keep ADHD prescribing safe over time."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Schedule 2 prescriptions",
+     "items": [
+      "Name and address",
+      "Form and strength",
+      "Dose",
+      "Total quantity in words and figures",
+      "Signed and dated",
+      "Valid 28 days",
+      "Usually no more than 30 days' supply",
+      "No repeat dispensing"
+     ],
+     "lines": [
+      {
+       "text": "A schedule two prescription needs the patient's name and address, the medicine's form and strength, the dose, and the total quantity in both words and figures. It must be signed and dated."
+      },
+      {
+       "text": "It's valid for twenty-eight days from the date on it."
+      },
+      {
+       "text": "Good practice is no more than thirty days' supply at a time, unless there's a clear, documented reason, and schedule two drugs can't be on repeat dispensing."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Misuse and diversion",
+     "items": [
+      "Assess risk at baseline",
+      "Ask about the household and storage",
+      "Early requests, “lost” prescriptions",
+      "Rising doses without benefit",
+      "Know your CD Accountable Officer"
+     ],
+     "lines": [
+      {
+       "text": "Assess the risk of misuse and diversion at baseline, and review it."
+      },
+      {
+       "text": "Ask about others in the household and safe storage."
+      },
+      {
+       "text": "Watch for early requests, lost prescriptions, requests for immediate-release products only, and rising doses without clear benefit."
+      },
+      {
+       "text": "And know how to report concerns to your organisation's Controlled Drugs Accountable Officer."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Shared care",
+     "items": [
+      "Specialist starts and stabilises",
+      "Clear agreement sent to the GP",
+      "GP accepts, or declines with reasons",
+      "Specialist responsible until accepted",
+      "Annual specialist review"
+     ],
+     "lines": [
+      {
+       "text": "Under shared care, the specialist starts and stabilises treatment."
+      },
+      {
+       "text": "Then sends the GP a clear agreement: the report, baseline and titration records, the stable dose, the monitoring plan, and contact details for advice."
+      },
+      {
+       "text": "A GP should only take on prescribing they're competent and willing to manage, and can decline, but must say why."
+      },
+      {
+       "text": "The specialist keeps responsibility until the agreement is accepted, and there's an annual specialist review."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Lucy, 27",
+     "text": "Assessed and titrated by a Right to Choose provider. GP declines shared care: no capacity to monitor. Three weeks of medicine left. Her provider only offers titration.",
+     "ask": "What should have happened before she started?",
+     "lines": [
+      {
+       "text": "Think about Lucy, who is twenty-seven. She was assessed and titrated by a Right to Choose provider."
+      },
+      {
+       "text": "Her GP has declined shared care, she has three weeks of medicine left, and her provider says it only offers titration."
+      },
+      {
+       "text": "What should have happened before Lucy started, and what can be done now, and by whom? Plan for this before you start, and never start a medicine you can't safely continue."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Course complete",
+     "items": [
+      "Competent, not just legal",
+      "Follow NG87 and the BNF",
+      "Careful baseline and titration",
+      "Monitor and act on readings",
+      "Safe systems and shared care"
+     ],
+     "lines": [
+      {
+       "text": "That's the end of the videos for this course."
+      },
+      {
+       "text": "Be competent, not just legally able. Follow NICE and the BNF. Take a careful baseline and titrate step by step. Monitor and act on abnormal readings. And build safe systems, with shared care planned from the start."
+      },
+      {
+       "text": "Complete the final quiz to get your certificate of participation."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

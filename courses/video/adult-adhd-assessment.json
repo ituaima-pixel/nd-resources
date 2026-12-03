@@ -1,0 +1,680 @@
+{
+ "course": "adult-adhd-assessment",
+ "voice": "Clara V - Warm, Articulate (ElevenLabs 0ggs85h7hrWz8ExXnsBc, eleven_multilingual_v2)",
+ "modules": [
+  {
+   "module": 1,
+   "title": "Adult ADHD in the UK: the framework",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 1",
+     "heading": "Adult ADHD in the UK: the framework",
+     "art": "cpd-adult-adhd.svg",
+     "lines": [
+      {
+       "text": "Welcome to Adult ADHD assessment."
+      },
+      {
+       "text": "In this first module, we'll look at the guidance, the diagnostic criteria, and four questions every adult assessment must answer."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Careful assessments matter more than ever",
+     "sub": "Demand has grown fast: long NHS waits, Right to Choose, and public debate about over- and under-diagnosis.",
+     "lines": [
+      {
+       "text": "Twenty years ago, adult ADHD was barely recognised in UK services."
+      },
+      {
+       "text": "Now it is one of the most requested assessments in mental health, with long waits and a fast-growing private sector."
+      },
+      {
+       "text": "In this setting, careful and defensible assessments matter more than ever."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "What NICE NG87 says",
+     "items": [
+      "Diagnosis by a trained specialist",
+      "A full clinical and psychosocial assessment",
+      "Never on rating scales alone",
+      "At least moderate impairment",
+      "Symptoms in two or more settings"
+     ],
+     "lines": [
+      {
+       "text": "NICE guideline NG87 covers children, young people and adults.",
+       "say": "NICE guideline N G eighty-seven covers children, young people and adults."
+      },
+      {
+       "text": "ADHD should only be diagnosed by a specialist with training and expertise in ADHD diagnosis,"
+      },
+      {
+       "text": "based on a full clinical and psychosocial assessment, with a developmental and psychiatric history and observer reports."
+      },
+      {
+       "text": "It should never be made on rating scales or observation alone."
+      },
+      {
+       "text": "Symptoms must cause at least moderate impairment,"
+      },
+      {
+       "text": "and be pervasive, which means they appear in two or more important settings."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "The criteria for adults",
+     "left": {
+      "title": "DSM-5-TR",
+      "items": [
+       "5 or more symptoms in either domain",
+       "Several present before age 12",
+       "In two or more settings",
+       "Clear impact on functioning"
+      ]
+     },
+     "right": {
+      "title": "ICD-11 (6A05)",
+      "items": [
+       "The same condition",
+       "No exact symptom counts",
+       "More room for clinical judgement",
+       "So explain your reasoning"
+      ]
+     },
+     "lines": [
+      {
+       "text": "DSM-5-TR lists nine inattentive and nine hyperactive-impulsive symptoms.",
+       "say": "D S M five T R lists nine inattentive and nine hyperactive-impulsive symptoms."
+      },
+      {
+       "text": "Adults need five or more in either domain, several of them present before age twelve, in two or more settings, with a clear impact on everyday life."
+      },
+      {
+       "text": "ICD-11 describes the same condition without exact symptom counts. That gives more room for judgement, so explaining your reasoning matters even more.",
+       "say": "I C D eleven describes the same condition without exact symptom counts. That gives more room for judgement, so explaining your reasoning matters even more."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Four questions every assessment must answer",
+     "items": [
+      "Symptoms: enough, now?",
+      "Onset: several before 12?",
+      "Impairment: in more than one area?",
+      "Explanation: is ADHD the best fit?"
+     ],
+     "lines": [
+      {
+       "text": "Every adult assessment must answer four questions."
+      },
+      {
+       "text": "Symptoms: are there enough ADHD symptoms now?"
+      },
+      {
+       "text": "Onset: were several present in childhood, before twelve?"
+      },
+      {
+       "text": "Pervasiveness and impairment: do they cause real difficulties in more than one area of life?"
+      },
+      {
+       "text": "And explanation: is ADHD the best explanation, or is something else, or something as well, going on?"
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Tom, 29",
+     "text": "A 45-minute video call and a questionnaire. Diagnosed with combined ADHD. Nothing about childhood, no informant, and no mention of his daily cannabis use.",
+     "ask": "Which of the four questions is unanswered?",
+     "lines": [
+      {
+       "text": "Think about Tom. He completes an online questionnaire, has a forty-five minute video call, and is diagnosed with combined ADHD."
+      },
+      {
+       "text": "The report says nothing about his childhood, has no information from anyone else, and doesn't mention his daily cannabis use. His GP declines shared care."
+      },
+      {
+       "text": "Which of the four questions has the assessment not answered? Keep that in mind as you read the lesson."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Now, over to you",
+     "items": [
+      "Read the lesson",
+      "Try the quick questions",
+      "Write your reflection"
+     ],
+     "lines": [
+      {
+       "text": "Next, read through the lesson and try the quick questions."
+      },
+      {
+       "text": "Then reflect on how well your own service answers all four questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 2,
+   "title": "The lifetime history",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 2",
+     "heading": "The lifetime history",
+     "art": "cpd-adult-adhd.svg",
+     "lines": [
+      {
+       "text": "The clinical interview is the heart of an adult ADHD assessment."
+      },
+      {
+       "text": "In this module, we'll look at how to build a picture of the person across their whole life."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Structure the interview",
+     "left": {
+      "title": "DIVA-5",
+      "items": [
+       "Based on DSM-5 criteria",
+       "Childhood and adult examples",
+       "Many languages, and an ID version"
+      ]
+     },
+     "right": {
+      "title": "ACE+",
+      "items": [
+       "From UKAAN",
+       "Prompts for co-occurring conditions",
+       "And for differential diagnoses"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Most experienced assessors use a structured or semi-structured format, so every symptom is asked about in childhood and adulthood."
+      },
+      {
+       "text": "DIVA-5 is based on DSM-5 criteria, with examples for each symptom in childhood and adulthood.",
+       "say": "DIVA five is based on D S M five criteria, with examples for each symptom in childhood and adulthood."
+      },
+      {
+       "text": "ACE+, from the UK Adult ADHD Network, also prompts for co-occurring conditions and differential diagnoses. Use both as frameworks for a conversation, not forms to read out.",
+       "say": "ACE plus, from the UK Adult ADHD Network, also prompts for co-occurring conditions and differential diagnoses. Use both as frameworks for a conversation, not forms to read out."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Ask for examples, not labels",
+     "sub": "“Tell me about the last time you missed a deadline. What happened?”",
+     "lines": [
+      {
+       "text": "Many adults arrive describing themselves in the language of the criteria: I'm easily distracted, I hyperfocus."
+      },
+      {
+       "text": "That's useful, but you need examples that show frequency, severity and impact. Tell me about the last time you missed a deadline. How do you manage bills and post?"
+      },
+      {
+       "text": "And ask about coping strategies. Alarms, lists, working late, or relying on a partner can hide difficulties at a high cost."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Evidence of childhood onset",
+     "items": [
+      "School reports",
+      "A parent or older relative",
+      "Specific memories",
+      "Impairment may start later"
+     ],
+     "lines": [
+      {
+       "text": "You need evidence that several symptoms were present before age twelve."
+      },
+      {
+       "text": "School reports are often revealing: could do better if he concentrated, chatty, daydreams."
+      },
+      {
+       "text": "A parent or older relative who knew them as a child can help,"
+      },
+      {
+       "text": "as can specific memories, such as being moved to the front of the class, or losing belongings."
+      },
+      {
+       "text": "Symptoms may only become impairing later, when structure falls away. What matters is that the underlying pattern started early."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Impairment and informants now",
+     "items": [
+      "Work or study",
+      "Home and money",
+      "Relationships and parenting",
+      "Driving and safety",
+      "Someone who knows them well"
+     ],
+     "lines": [
+      {
+       "text": "Ask about each area of life: work or study, home and money, relationships, and driving and safety."
+      },
+      {
+       "text": "Impairment is what turns traits into a diagnosis."
+      },
+      {
+       "text": "With consent, someone who knows the person well now is one of the most useful parts of the assessment. A missing informant doesn't rule out a diagnosis, but be cautious about your conclusions."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Aisha, 38",
+     "text": "A senior solicitor who has never missed a deadline. She works until 2am most nights, has a cleaner and an assistant, and her school reports said “bright but scatty”.",
+     "ask": "How would you describe her impairment?",
+     "lines": [
+      {
+       "text": "Think about Aisha, a senior solicitor who says she's always been disorganised, but has never missed a deadline."
+      },
+      {
+       "text": "She works until two in the morning most nights, has a cleaner and an assistant who keep her life running, and her school reports said bright but scatty."
+      },
+      {
+       "text": "How would you describe her impairment? Read the lesson, then write your reflection."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 3,
+   "title": "Rating scales: useful, but not the answer",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 3",
+     "heading": "Rating scales: useful, not the answer",
+     "art": "cpd-adult-adhd.svg",
+     "lines": [
+      {
+       "text": "Rating scales are quick, cheap and familiar to patients. They're also easy to rely on too much."
+      },
+      {
+       "text": "In this module, we'll look at how to use them well."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Common scales",
+     "items": [
+      "ASRS v1.1: self-report screen",
+      "CAARS-2: self and observer, with norms",
+      "BAARS-IV: now and in childhood",
+      "WFIRS: impairment, not symptoms",
+      "WURS: childhood, prone to recall bias"
+     ],
+     "lines": [
+      {
+       "text": "Common scales include the ASRS, a self-report screen developed with the World Health Organization,",
+       "say": "Common scales include the A S R S, a self-report screen developed with the World Health Organization,"
+      },
+      {
+       "text": "the CAARS-2, with self and observer versions,",
+       "say": "the CAARS two, with self and observer versions,"
+      },
+      {
+       "text": "and the BAARS-IV, which covers current and childhood symptoms.",
+       "say": "and the BAARS four, which covers current and childhood symptoms."
+      },
+      {
+       "text": "The Weiss scale helps describe impairment rather than symptoms,"
+      },
+      {
+       "text": "and the Wender Utah scale looks back at childhood, but is prone to recall bias. Always use official versions, and never photocopy commercial scales."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Reading the scores",
+     "left": {
+      "title": "High scores",
+      "items": [
+       "Common in anxiety and depression",
+       "And in trauma, sleep problems, autism"
+      ]
+     },
+     "right": {
+      "title": "Low scores",
+      "items": [
+       "Don't rule ADHD out",
+       "Some people under-report",
+       "Look at items, not just totals"
+      ]
+     },
+     "lines": [
+      {
+       "text": "High self-report scores are not specific to ADHD. They're common in anxiety, depression, trauma and sleep problems."
+      },
+      {
+       "text": "Low scores don't rule ADHD out, especially when someone has lived with symptoms all their life."
+      },
+      {
+       "text": "Look at the individual items, and compare self and informant ratings. Large gaps are worth exploring, not dismissing."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Objective tests support, not replace",
+     "sub": "Continuous performance tests such as the QbTest add information. NICE DG60 is clear they don't replace clinical assessment, and there is less evidence in adults.",
+     "lines": [
+      {
+       "text": "Computerised tests, such as the QbTest, measure attention, impulsivity and activity."
+      },
+      {
+       "text": "They can add information, but they don't diagnose ADHD on their own. NICE guidance DG60 is clear that they support, not replace, clinical assessment.",
+       "say": "They can add information, but they don't diagnose ADHD on their own. NICE guidance D G sixty is clear that they support, not replace, clinical assessment."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Symptom validity, without accusing",
+     "items": [
+      "Check consistency across sources",
+      "Be curious about very high scores",
+      "Notice requests for a specific medicine",
+      "Ask for examples, and document"
+     ],
+     "lines": [
+      {
+       "text": "Most people are honest about their difficulties, but self-report scales are easy to exaggerate."
+      },
+      {
+       "text": "Look for consistency between the history, examples, informants and records."
+      },
+      {
+       "text": "Be curious about very high scores on every item,"
+      },
+      {
+       "text": "and about requests for a specific medicine."
+      },
+      {
+       "text": "Never accuse. Explain that you need examples to make a safe decision, and document your reasoning."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Jordan, 22",
+     "text": "ASRS 70 out of 72, but their partner rates them as mild. Final year of a degree, four hours' sleep in exams, heavy weekend drinking. Asks for lisdexamfetamine.",
+     "ask": "How would you explore the gap?",
+     "lines": [
+      {
+       "text": "Think about Jordan. They score seventy out of seventy-two on the ASRS, but their partner rates them in the mild range.",
+       "say": "Think about Jordan. They score seventy out of seventy-two on the A S R S, but their partner rates them in the mild range."
+      },
+      {
+       "text": "Jordan sleeps four hours a night during exams, drinks heavily at weekends, and asks specifically for lisdexamfetamine."
+      },
+      {
+       "text": "How would you explore the gap between the two ratings? Read the lesson, then try the sorting task."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 4,
+   "title": "What else could it be?",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 4",
+     "heading": "What else could it be?",
+     "art": "cpd-differential.svg",
+     "lines": [
+      {
+       "text": "In adults, ADHD rarely comes alone. And many conditions can cause poor concentration, restlessness and impulsivity."
+      },
+      {
+       "text": "In this module, we'll separate two questions: is this ADHD, and what else is here?"
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "The key test: lifelong and trait-like",
+     "sub": "ADHD starts in childhood and is fairly stable over time. Most mimics come and go, or start later in life.",
+     "lines": [
+      {
+       "text": "ADHD is a neurodevelopmental condition. Its symptoms start in childhood and are fairly stable, even though they change how they look."
+      },
+      {
+       "text": "Most mimics are episodic, or have a clear start later in life."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Common mimics",
+     "items": [
+      "Anxiety: worry drives it",
+      "Depression: clear episodes",
+      "Bipolar: less need for sleep",
+      "Trauma: began after the event",
+      "Substance use: tracks use",
+      "Sleep and physical causes"
+     ],
+     "lines": [
+      {
+       "text": "With anxiety, worry is the driver, and symptoms ease when anxiety is low."
+      },
+      {
+       "text": "Depression comes in episodes with a clear start, and concentration recovers between them."
+      },
+      {
+       "text": "In hypomania, there's a reduced need for sleep without tiredness, and distinct episodes."
+      },
+      {
+       "text": "Trauma symptoms began after the event, with intrusive memories and avoidance."
+      },
+      {
+       "text": "Substance use symptoms track use and withdrawal, though ADHD also raises the risk of substance use."
+      },
+      {
+       "text": "And always think about sleep disorders, thyroid disease, anaemia, perimenopause and medicines."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Check what else is there",
+     "items": [
+      "Autism",
+      "Dyslexia, dyspraxia, dyscalculia",
+      "Anxiety and depression",
+      "Substance use and sleep",
+      "Tics and eating disorders"
+     ],
+     "lines": [
+      {
+       "text": "Then check for co-occurring conditions."
+      },
+      {
+       "text": "Autism and ADHD can be diagnosed together, and many adults have both."
+      },
+      {
+       "text": "Specific learning difficulties often explain problems with reading, coordination or numbers."
+      },
+      {
+       "text": "Anxiety and depression are often secondary to years of struggling without an explanation."
+      },
+      {
+       "text": "And ask about substance use, sleep, tics and eating difficulties."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Rachel, 45",
+     "text": "Her concentration has “fallen apart” in the last two years. Excellent school reports. Irregular periods, waking at 3am most nights.",
+     "ask": "Is this a lifelong pattern?",
+     "lines": [
+      {
+       "text": "Think about Rachel. Her concentration has fallen apart over the last two years, and she's making mistakes at work for the first time."
+      },
+      {
+       "text": "Her school reports were excellent. Her periods have become irregular, and she wakes at three most mornings."
+      },
+      {
+       "text": "What might be going on? Read the lesson, then try the sorting task."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 5,
+   "title": "Reaching an outcome and the common pitfalls",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 5",
+     "heading": "Reaching an outcome",
+     "art": "cpd-report-writing.svg",
+     "lines": [
+      {
+       "text": "Your report may be read by GPs deciding on shared care, by employers, and by future clinicians."
+      },
+      {
+       "text": "In this final module, we'll look at reaching an outcome, the common pitfalls, and a report others can rely on."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Three honest outcomes",
+     "items": [
+      "ADHD: presentation, impact, strengths",
+      "Not ADHD: what you did find",
+      "Uncertain: what would help, and a review"
+     ],
+     "lines": [
+      {
+       "text": "Go back to the four questions, and write down the strongest evidence and any gaps for each."
+      },
+      {
+       "text": "If ADHD is diagnosed, explain the presentation, the impact and the strengths, and the treatment options."
+      },
+      {
+       "text": "If not, say what you found and what you think explains it. Be clear that their difficulties are real."
+      },
+      {
+       "text": "And if you're uncertain, say what would help, such as school reports or treating another condition first, and plan a review."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Pitfalls",
+     "left": {
+      "title": "Under-diagnosis",
+      "items": [
+       "“You did well at school”",
+       "“You can focus on games”",
+       "Expecting hyperactive boys",
+       "Blaming everything on anxiety"
+      ]
+     },
+     "right": {
+      "title": "Over-diagnosis",
+      "items": [
+       "No childhood onset",
+       "Scales alone",
+       "Ignoring mood, trauma, substances",
+       "Rushed, no collateral"
+      ]
+     },
+     "lines": [
+      {
+       "text": "There are pitfalls in both directions."
+      },
+      {
+       "text": "Under-diagnosis: high ability can mask ADHD for years, hyperfocus on interesting tasks is typical, and women rarely look like hyperactive boys."
+      },
+      {
+       "text": "Over-diagnosis: current symptoms with no childhood onset, relying on questionnaires, and rushed assessments with no information from anyone else."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "A report others can rely on",
+     "items": [
+      "Sources, including informants",
+      "Evidence for each criterion",
+      "Impairment in each area",
+      "Differentials considered",
+      "Baseline health for treatment",
+      "A clear plan: who does what"
+     ],
+     "lines": [
+      {
+       "text": "A good report lists the sources you used,"
+      },
+      {
+       "text": "the evidence for each criterion, in childhood and now,"
+      },
+      {
+       "text": "the impairment in each area of life,"
+      },
+      {
+       "text": "the differential diagnoses you considered,"
+      },
+      {
+       "text": "baseline information relevant to treatment, such as heart history, blood pressure and weight,"
+      },
+      {
+       "text": "and a clear plan, saying who is responsible for what."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Mark, 52",
+     "text": "Recognised himself when his grandson was diagnosed. 14 jobs, two divorces, driving convictions. His mother remembers “a whirlwind”. Four pints most evenings “to switch off”.",
+     "ask": "How would you weigh the alcohol?",
+     "lines": [
+      {
+       "text": "Think about Mark, who recognised himself when his grandson was diagnosed. He's had fourteen jobs, two divorces and several driving convictions."
+      },
+      {
+       "text": "His mother remembers a whirlwind who was often sent out of class. He drinks four pints most evenings to switch off."
+      },
+      {
+       "text": "How would you weigh the alcohol use? Read the lesson, write your reflection, and take the quiz to get your certificate of participation."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

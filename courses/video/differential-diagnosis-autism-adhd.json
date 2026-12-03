@@ -1,0 +1,669 @@
+{
+ "course": "differential-diagnosis-autism-adhd",
+ "voice": "Clara V - Warm, Articulate (ElevenLabs 0ggs85h7hrWz8ExXnsBc, eleven_multilingual_v2)",
+ "modules": [
+  {
+   "module": 1,
+   "title": "A way of thinking about differential diagnosis",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 1",
+     "heading": "A way of thinking about differential diagnosis",
+     "art": "cpd-differential.svg",
+     "lines": [
+      {
+       "text": "Welcome to Differential diagnosis: autism or ADHD?"
+      },
+      {
+       "text": "In this first module, we'll look at a way of thinking that works across every age and every referral."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Two questions, held at once",
+     "left": {
+      "title": "Instead of?",
+      "items": [
+       "Could something else explain the whole picture better?",
+       "Getting this wrong means misdiagnosis"
+      ]
+     },
+     "right": {
+      "title": "As well as?",
+      "items": [
+       "What else is present alongside?",
+       "Getting this wrong leaves real needs unmet"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Attention, social, emotional and sensory difficulties can each have several causes, so a good assessor holds two questions at once."
+      },
+      {
+       "text": "Instead of: could another condition explain the whole picture better? Getting this wrong leads to misdiagnosis."
+      },
+      {
+       "text": "As well as: what else is present alongside? Getting this wrong leaves people without help for needs that are real."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Co-occurrence is the rule",
+     "sub": "Most autistic people and most people with ADHD have at least one other condition. Finding one doesn't rule out the other.",
+     "lines": [
+      {
+       "text": "Most autistic people, and most people with ADHD, have at least one other condition."
+      },
+      {
+       "text": "So when you find another condition, don't assume it rules out autism or ADHD. And when you diagnose one, keep asking what else is there."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Five steps",
+     "items": [
+      "Timeline",
+      "Pervasiveness",
+      "Function",
+      "Quality of difference",
+      "Response to change"
+     ],
+     "lines": [
+      {
+       "text": "A structured approach has five steps."
+      },
+      {
+       "text": "Timeline: neurodevelopmental conditions start early and are trait-like. Many mental health conditions come and go."
+      },
+      {
+       "text": "Pervasiveness: does it happen in every setting, or only some?"
+      },
+      {
+       "text": "Function: why does the person do it? Avoiding a busy room can mean sensory overload, fear of judgement or a trauma reminder."
+      },
+      {
+       "text": "Quality of difference: look closely at how they communicate, and at the nature of their interests."
+      },
+      {
+       "text": "And response to change: did things improve with a new school, a stable placement, or treatment for anxiety?"
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Avoid diagnostic overshadowing",
+     "items": [
+      "“She's anxious because she's autistic”",
+      "“That's just his ADHD”",
+      "“It's because of her trauma”",
+      "Missing pain in someone with a learning disability"
+     ],
+     "lines": [
+      {
+       "text": "Diagnostic overshadowing is when one known condition is used to explain everything."
+      },
+      {
+       "text": "She's anxious because she's autistic, and a treatable anxiety disorder is missed."
+      },
+      {
+       "text": "That's just his ADHD, and dyslexia or a language disorder is missed."
+      },
+      {
+       "text": "It's because of her trauma, and autism is missed in a care-experienced child."
+      },
+      {
+       "text": "Or a change in behaviour in someone with a learning disability is put down to their disability, and pain is missed."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Ellie, 11",
+     "text": "Diagnosed with generalised anxiety. Few friends, struggles at lunchtime, the same food every day, distressed by noisy classrooms. CBT helped a little.",
+     "ask": "Is anxiety the whole picture?",
+     "lines": [
+      {
+       "text": "Think about Ellie. She has a diagnosis of generalised anxiety, very few friends, insists on the same food every day, and is distressed by noisy classrooms."
+      },
+      {
+       "text": "CBT has helped a little, but school describes her as rigid, and in her own world."
+      },
+      {
+       "text": "Is anxiety the whole picture? Use the five steps as you read the lesson."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 2,
+   "title": "Autism, ADHD or both?",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 2",
+     "heading": "Autism, ADHD or both?",
+     "art": "cpd-differential.svg",
+     "lines": [
+      {
+       "text": "Since DSM-5, autism and ADHD can be diagnosed together, and the overlap is large.",
+       "say": "Since D S M five, autism and ADHD can be diagnosed together, and the overlap is large."
+      },
+      {
+       "text": "In this module, we'll look at where they look alike, where they differ, and how to recognise both."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Where they look alike",
+     "items": [
+      "Social difficulties",
+      "Seeming not to listen",
+      "Meltdowns and shutdowns",
+      "Sensory differences",
+      "Executive function"
+     ],
+     "lines": [
+      {
+       "text": "Both can struggle with friendships and conversations,"
+      },
+      {
+       "text": "both can seem not to listen, or be in their own world,"
+      },
+      {
+       "text": "both can have meltdowns, outbursts or shutdowns,"
+      },
+      {
+       "text": "and sensory differences and executive function difficulties are common in both."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "The why behind the behaviour",
+     "left": {
+      "title": "More typical of autism",
+      "items": [
+       "Different understanding of social rules",
+       "One-sided, literal conversation",
+       "Prefers sameness",
+       "Long-lasting, intense interests"
+      ]
+     },
+     "right": {
+      "title": "More typical of ADHD",
+      "items": [
+       "Knows the rules, struggles in the moment",
+       "Jumps between topics",
+       "Seeks novelty",
+       "Intense but short-lived interests"
+      ]
+     },
+     "lines": [
+      {
+       "text": "The difference is usually in the why."
+      },
+      {
+       "text": "In autism, there are differences in understanding social rules, conversation is often one-sided and literal, sameness is comforting, and interests are intense and long-lasting."
+      },
+      {
+       "text": "In ADHD, the person understands the rules but struggles to apply them in the moment, jumps between topics, seeks novelty, and hops between interests. These are tendencies, not rules."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "A tug of war",
+     "sub": "People with both often describe wanting routine and craving novelty, needing quiet but seeking stimulation.",
+     "lines": [
+      {
+       "text": "People with both often describe a tug of war: wanting routine but craving novelty, needing quiet but seeking stimulation."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Recognising both",
+     "items": [
+      "Assess both when either is suspected",
+      "Look for each pattern across the lifespan",
+      "Medication can make autistic traits clearer"
+     ],
+     "lines": [
+      {
+       "text": "Assess both conditions when either is suspected."
+      },
+      {
+       "text": "Look for the pattern of each across the lifespan, not just the most obvious one."
+      },
+      {
+       "text": "And remember that ADHD medication sometimes makes autistic traits clearer, and autism can be missed behind obvious hyperactivity."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Noah, 8",
+     "text": "Diagnosed with ADHD at 6, now on methylphenidate. Attention is better, but he plays alone, talks at length about planets, and is very distressed when the timetable changes.",
+     "ask": "What would you do next?",
+     "lines": [
+      {
+       "text": "Think about Noah. He was diagnosed with ADHD at six, and his attention has improved on methylphenidate."
+      },
+      {
+       "text": "But now his teacher notices he plays alone, talks at length about planets, and is very distressed when the timetable changes."
+      },
+      {
+       "text": "What would you do next? Read the lesson, then try the sorting task."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 3,
+   "title": "Developmental trauma and attachment",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 3",
+     "heading": "Developmental trauma and attachment",
+     "art": "cpd-differential.svg",
+     "lines": [
+      {
+       "text": "Early neglect, abuse or disrupted care can cause difficulties that look very like autism or ADHD."
+      },
+      {
+       "text": "In this module, we'll look at one of the hardest differentials in practice."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Both can be true",
+     "sub": "Care-experienced and adopted children have higher rates of neurodevelopmental conditions. The question is often not which, but how much of each.",
+     "lines": [
+      {
+       "text": "Both can show difficulties with relationships, regulation, control, attention and sensory processing."
+      },
+      {
+       "text": "And autistic children can also experience trauma. Care-experienced and adopted children have higher rates of neurodevelopmental conditions. So the question is often not which, but how much of each."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "The Coventry Grid",
+     "left": {
+      "title": "More suggestive of autism",
+      "items": [
+       "Interests in facts, systems, objects",
+       "Little interest in what others think",
+       "Distressed by change in routine",
+       "Core differences persist with good care"
+      ]
+     },
+     "right": {
+      "title": "More suggestive of attachment",
+      "items": [
+       "Interests tied to people and attention",
+       "Very aware of adults' reactions",
+       "Distressed by changes in carers",
+       "Difficulties ease with stable care"
+      ]
+     },
+     "lines": [
+      {
+       "text": "The Coventry Grid is a free clinical tool that sets out the differences."
+      },
+      {
+       "text": "In autism, interests are in facts, systems or objects, there's little interest in what others think, and core differences persist with stable care."
+      },
+      {
+       "text": "With attachment difficulties, interests are often tied to people, the child is very aware of adults' reactions, and difficulties often ease with stable, attuned care. It organises your thinking. It isn't a scoring tool."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "A practical approach",
+     "items": [
+      "Get the history, from every source",
+      "Look at response over time",
+      "Observe in different relationships",
+      "Consider both",
+      "Offer support while you wait"
+     ],
+     "lines": [
+      {
+       "text": "Get the history, using social care records, previous carers and health records."
+      },
+      {
+       "text": "Look at the response over time. What changed with stable care, and what didn't?"
+      },
+      {
+       "text": "Observe the child with a trusted carer and with an unfamiliar adult."
+      },
+      {
+       "text": "Consider both, and be cautious about attachment disorder diagnoses. Reactive attachment disorder is rare."
+      },
+      {
+       "text": "And don't leave the child waiting without help. Offer support based on needs while the picture becomes clearer."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Think about FASD",
+     "sub": "Foetal alcohol spectrum disorder is under-recognised in the UK, especially in care-experienced and adopted children. Ask about prenatal alcohol exposure.",
+     "lines": [
+      {
+       "text": "Foetal alcohol spectrum disorder is often under-recognised in the UK, especially in care-experienced children."
+      },
+      {
+       "text": "Ask about prenatal alcohol exposure where it may be relevant."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Jayden, 7",
+     "text": "Adopted at 3 after neglect. Frequent meltdowns, hugs strangers, “controlling” with other children. Loves sharing his Lego with his adoptive mum. Speech and relationships much better after two years.",
+     "ask": "What points which way?",
+     "lines": [
+      {
+       "text": "Think about Jayden, adopted at three after neglect. He has frequent meltdowns, hugs strangers, and is described as controlling with other children."
+      },
+      {
+       "text": "He loves sharing his Lego with his adoptive mum, and over two years his speech and relationships have improved a lot."
+      },
+      {
+       "text": "What points towards attachment difficulties, and what might point towards autism? Try the sorting task after the lesson."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 4,
+   "title": "Anxiety, OCD, language and learning",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 4",
+     "heading": "Anxiety, OCD, language and learning",
+     "art": "cpd-differential.svg",
+     "lines": [
+      {
+       "text": "Some conditions overlap with autism and ADHD in ways where the detail decides."
+      },
+      {
+       "text": "In this module, we'll look at social anxiety, selective mutism, OCD, language disorder and intellectual disability."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Social anxiety or autism?",
+     "left": {
+      "title": "Social anxiety",
+      "items": [
+       "Understands social rules",
+       "Fears being judged",
+       "Fluent with familiar people"
+      ]
+     },
+     "right": {
+      "title": "Autism",
+      "items": [
+       "Differences even with familiar people",
+       "Present from early childhood",
+       "Social anxiety can develop later"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Both may avoid social situations. The difference is in the why, and in the skills."
+      },
+      {
+       "text": "In social anxiety, the person understands social rules and fears judgement, and is fluent and reciprocal with familiar people."
+      },
+      {
+       "text": "In autism, differences are present even with familiar people, from early childhood. And many autistic people develop social anxiety too. With selective mutism, ask how the child communicates when relaxed at home."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "OCD or autistic routines?",
+     "left": {
+      "title": "Autistic routines",
+      "items": [
+       "Comforting or enjoyable",
+       "For predictability and regulation",
+       "Part of who they are",
+       "From early childhood"
+      ]
+     },
+     "right": {
+      "title": "OCD",
+      "items": [
+       "Unwanted, driven by intrusive thoughts",
+       "To prevent a feared outcome",
+       "Often seen as excessive",
+       "Often a clear start"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Autistic routines and interests usually feel comforting or enjoyable, and distress comes when they're interrupted."
+      },
+      {
+       "text": "OCD rituals feel unwanted, and are driven by intrusive thoughts and the need to prevent something bad."
+      },
+      {
+       "text": "OCD often has a clear start, while autistic routines go back to early childhood. And the two can occur together."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Clues to language disorder",
+     "items": [
+      "Good gesture and facial expression",
+      "Wants to interact and share",
+      "Struggles when language demands are high",
+      "Always get an SLT assessment"
+     ],
+     "lines": [
+      {
+       "text": "Developmental language disorder affects around two in every thirty children, and can look like autism or inattentive ADHD."
+      },
+      {
+       "text": "Clues include good use of gesture and facial expression,"
+      },
+      {
+       "text": "wanting to interact and share enjoyment despite limited language,"
+      },
+      {
+       "text": "and difficulties mainly when language demands are high."
+      },
+      {
+       "text": "A speech and language therapy assessment is essential."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Intellectual disability: judge by developmental level",
+     "sub": "Autism is diagnosed when social communication differences are greater than expected for the person's overall development.",
+     "lines": [
+      {
+       "text": "When someone has an intellectual disability, judge social communication, attention and activity against their developmental level, not their age."
+      },
+      {
+       "text": "Autism is diagnosed when the differences are greater than would be expected for their overall development."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Zara, 14",
+     "text": "Washes her hands many times a day, “or something bad will happen to Mum”. Close friends, loves drama club, typical early development.",
+     "ask": "OCD or autistic routine?",
+     "lines": [
+      {
+       "text": "Think about Zara. She washes her hands many times a day, or something bad will happen to Mum."
+      },
+      {
+       "text": "She has close friends, loves drama club, and had typical early development."
+      },
+      {
+       "text": "Which features point to OCD rather than autistic routines? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 5,
+   "title": "Adult differentials",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 5",
+     "heading": "Adult differentials",
+     "art": "cpd-differential.svg",
+     "lines": [
+      {
+       "text": "Many adults seeking assessment already have other diagnoses. Some are correct, and some may have been given instead."
+      },
+      {
+       "text": "In this final module, we'll look at personality, psychosis, mood and more, and how to respect previous diagnoses."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "EUPD or autism?",
+     "items": [
+      "Lifelong social differences",
+      "Distress from sensory overload or change",
+      "Identity confusion from masking",
+      "The two can co-occur"
+     ],
+     "lines": [
+      {
+       "text": "Autistic women are sometimes diagnosed with EUPD before autism is recognised.",
+       "say": "Autistic women are sometimes diagnosed with E U P D before autism is recognised."
+      },
+      {
+       "text": "Clues that point towards autism include lifelong social communication differences, present before adolescence,"
+      },
+      {
+       "text": "distress linked to sensory overload, change or misunderstanding, rather than fear of abandonment,"
+      },
+      {
+       "text": "and identity confusion that comes from masking and not fitting in."
+      },
+      {
+       "text": "The two can co-occur, and ADHD and EUPD also overlap in impulsivity and emotional dysregulation.",
+       "say": "The two can co-occur, and ADHD and E U P D also overlap in impulsivity and emotional dysregulation."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Psychosis and the schizophrenia spectrum",
+     "items": [
+      "Negative symptoms are a change",
+      "Literal thinking isn't thought disorder",
+      "Intense interests aren't delusions",
+      "Both can be present"
+     ],
+     "lines": [
+      {
+       "text": "Negative symptoms of schizophrenia can look like autism, but in psychosis they're usually a change from earlier functioning."
+      },
+      {
+       "text": "Literal or unusual thinking can be mistaken for thought disorder,"
+      },
+      {
+       "text": "and intense interests can be mistaken for delusions. Check whether beliefs are fixed and false, and when they started."
+      },
+      {
+       "text": "Autistic people do have higher rates of psychosis, so both can be present."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Bipolar disorder or ADHD?",
+     "left": {
+      "title": "Bipolar disorder",
+      "items": [
+       "Episodic",
+       "Clear change from usual self",
+       "Reduced need for sleep"
+      ]
+     },
+     "right": {
+      "title": "ADHD",
+      "items": [
+       "Continuous and trait-like",
+       "Present since childhood",
+       "Both can co-occur"
+      ]
+     },
+     "lines": [
+      {
+       "text": "For ADHD, the main mood differential is bipolar disorder."
+      },
+      {
+       "text": "Bipolar disorder is episodic, with periods of elevated mood and reduced need for sleep that are a clear change from the person's usual self."
+      },
+      {
+       "text": "ADHD is continuous and trait-like. The two can co-occur, and stimulants need care in bipolar disorder."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Respect previous diagnoses",
+     "sub": "Explain your reasoning clearly and kindly. Don't blame previous clinicians. Recommend a review by the team responsible.",
+     "lines": [
+      {
+       "text": "Also think about eating disorders, gender diversity, brain injury, and hearing and vision loss."
+      },
+      {
+       "text": "When a previous diagnosis doesn't fit, explain your reasoning clearly and kindly. Avoid blaming previous clinicians, and recommend a review by the team responsible."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Hannah, 31",
+     "text": "Diagnosed with EUPD at 19. No lasting close friendships, “studies people” to learn how to behave, shops online to avoid supermarkets. Always lined things up as a child.",
+     "ask": "How would you approach it?",
+     "lines": [
+      {
+       "text": "Think about Hannah, diagnosed with EUPD at nineteen. She's never had a close friendship that lasted, and describes studying people to learn how to behave.",
+       "say": "Think about Hannah, diagnosed with E U P D at nineteen. She's never had a close friendship that lasted, and describes studying people to learn how to behave."
+      },
+      {
+       "text": "Supermarkets are so overwhelming she shops online, and her mother says she always lined things up and had to have the same cup."
+      },
+      {
+       "text": "How would you write about her previous diagnosis? Read the lesson, write your reflection, and take the quiz."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

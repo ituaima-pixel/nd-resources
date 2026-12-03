@@ -1,0 +1,550 @@
+{
+ "course": "writing-assessment-reports",
+ "voice": "Clara V - Warm, Articulate (ElevenLabs 0ggs85h7hrWz8ExXnsBc, eleven_multilingual_v2)",
+ "modules": [
+  {
+   "module": 1,
+   "title": "Who reads your report",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 1",
+     "heading": "Who reads your report, and what they need",
+     "art": "cpd-report-writing.svg",
+     "lines": [
+      {
+       "text": "Welcome to Writing clear, neurodiversity-affirming assessment reports."
+      },
+      {
+       "text": "In this first module, we'll think about everyone who reads your report, and how to write one that works for all of them."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Many readers",
+     "items": [
+      "The person and family",
+      "The GP",
+      "School or college",
+      "Employer or Access to Work",
+      "Future clinicians"
+     ],
+     "lines": [
+      {
+       "text": "The person and their family want a clear answer, an explanation they recognise, their strengths, and what to do next."
+      },
+      {
+       "text": "The GP needs the outcome and diagnostic code, how the assessment met NICE, co-occurring conditions and any treatment plan."
+      },
+      {
+       "text": "A school or college needs to know how the person learns and communicates, and what specific adjustments help."
+      },
+      {
+       "text": "An employer, or Access to Work, needs practical adjustments written for the workplace, shared only with the person's consent."
+      },
+      {
+       "text": "And future clinicians need the evidence, the reasoning, the tools used and the other explanations you considered."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Written for the person first",
+     "sub": "A good report works for every reader, but the person is the most important one.",
+     "lines": [
+      {
+       "text": "A good report works for all of these readers."
+      },
+      {
+       "text": "But it is written for the person first. They will live with it for the rest of their life."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "A structure that works",
+     "items": [
+      "One-page summary",
+      "Referral and process",
+      "Background",
+      "Findings and differentials",
+      "Profile and strengths",
+      "Outcome and recommendations"
+     ],
+     "lines": [
+      {
+       "text": "Start with a one-page summary: the outcome, the diagnostic system and code, the main reasons in plain language, and the top recommendations."
+      },
+      {
+       "text": "Then the reason for referral, the assessment process, and the relevant background."
+      },
+      {
+       "text": "Then the findings against the criteria, the differential diagnosis, and the person's profile, including strengths, interests and sensory needs."
+      },
+      {
+       "text": "Finish with the outcome and formulation, and recommendations grouped by setting. Put the summary first, because many readers will read nothing else."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "A summary, rewritten",
+     "left": {
+      "title": "Before",
+      "items": [
+       "“Findings are consistent with a diagnosis of ASD (F84.0)…”",
+       "Tool names and codes",
+       "Written about the person"
+      ]
+     },
+     "right": {
+      "title": "After",
+      "items": [
+       "“We found that you are autistic.”",
+       "What it means, in everyday words",
+       "Strengths and next steps"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Here is a summary written the traditional way: findings are consistent with a diagnosis of ASD, without accompanying intellectual or language impairment."
+      },
+      {
+       "text": "And here it is rewritten: we found that you are autistic. It explains what that means in everyday words, names the person's strengths, and says what comes next."
+      },
+      {
+       "text": "Use short sentences, explain technical terms, and avoid phrases like presented as, denied, or poor historian."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Now, over to you",
+     "items": [
+      "Read the lesson",
+      "Try the quick questions",
+      "Look at one of your own summaries"
+     ],
+     "lines": [
+      {
+       "text": "Next, read the lesson and try the quick questions."
+      },
+      {
+       "text": "Then look at the summary of a recent report of yours. Would the person understand it on the first read?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 2,
+   "title": "Evidence that others can rely on",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 2",
+     "heading": "Evidence that others can rely on",
+     "art": "cpd-report-writing.svg",
+     "lines": [
+      {
+       "text": "Your report is the only record of the reasoning behind a diagnosis."
+      },
+      {
+       "text": "GPs deciding on shared care, NHS services, and future clinicians all depend on it. In this module, we'll look at how to make that evidence clear."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "heading": "Evidence against each criterion",
+     "items": [
+      "Early in life",
+      "Now",
+      "Across settings",
+      "From more than one source"
+     ],
+     "lines": [
+      {
+       "text": "For each criterion, give clear examples."
+      },
+      {
+       "text": "Show that differences were present early in life,"
+      },
+      {
+       "text": "that they are present now,"
+      },
+      {
+       "text": "and that they happen across settings, using more than one source of information wherever you can."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Example: criterion A1",
+     "text": "Rarely brought things to show her parents (mother). Talked at length about insects (Year 4 report). Rarely asked questions in assessment (observation). “Like a game where everyone else knows the rules” (Sara).",
+     "ask": "Why is this more convincing than a tick box?",
+     "lines": [
+      {
+       "text": "Here's an example for one criterion, social and emotional reciprocity."
+      },
+      {
+       "text": "As a young child, Sara rarely brought things to show her parents. At school she talked at length about insects. In the assessment, she answered questions but rarely asked any. And she described conversations as like a game where everyone else knows the rules."
+      },
+      {
+       "text": "Four sources, early and now, in different settings. It's longer than a tick box, but far more useful and far more convincing."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Be honest about tools and limits",
+     "items": [
+      "Name the tools and how they were used",
+      "Summarise results in words",
+      "Never include test items or protocols",
+      "Note limitations"
+     ],
+     "lines": [
+      {
+       "text": "Name the tools you used and how, for example in person or online."
+      },
+      {
+       "text": "Summarise results in words, and follow the publisher's rules on sharing scores."
+      },
+      {
+       "text": "Never copy test items or protocols into the report."
+      },
+      {
+       "text": "And note limitations honestly: no early informant, an interpreter, an online assessment, or a person who was unwell on the day."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "When the answer is not a diagnosis",
+     "left": {
+      "title": "Not autistic or not ADHD",
+      "items": [
+       "Explain kindly why",
+       "Say what does explain it",
+       "Validate and still recommend"
+      ]
+     },
+     "right": {
+      "title": "Uncertain",
+      "items": [
+       "What is uncertain, and why",
+       "What would help",
+       "Who does what next"
+      ]
+     },
+     "lines": [
+      {
+       "text": "When the answer is not autistic, or not ADHD, explain clearly and kindly why the criteria weren't met. Describe what does explain the difficulties, validate that they are real, and give practical recommendations anyway."
+      },
+      {
+       "text": "When the answer is uncertain, explain what is uncertain and why, what further information would help, and who is responsible for the next step. Support should not wait for a diagnosis."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Ben, 16",
+     "text": "Does not meet criteria for autism. Has significant social anxiety and a language disorder that was never identified. His parents were sure he is autistic.",
+     "ask": "How will his parents feel heard?",
+     "lines": [
+      {
+       "text": "Think about Ben, who is sixteen. His assessment found he isn't autistic, but he has significant social anxiety and a language disorder that was never identified."
+      },
+      {
+       "text": "His parents were sure he is autistic."
+      },
+      {
+       "text": "How would you write the first three sentences of his summary, so his parents feel heard? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 3,
+   "title": "Respectful, strengths-based language",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 3",
+     "heading": "Respectful, strengths-based language",
+     "art": "cpd-report-writing.svg",
+     "lines": [
+      {
+       "text": "The words in a report shape how the person sees themselves, and how others treat them."
+      },
+      {
+       "text": "In this module, we'll look at how to be accurate and respectful at the same time."
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "heading": "Ask the person",
+     "sub": "Many autistic adults prefer “autistic person”. Preferences vary, so ask and use their choice throughout.",
+     "lines": [
+      {
+       "text": "A UK survey by Kenny and colleagues found that autistic was the term most preferred by autistic adults, while many professionals preferred person with autism."
+      },
+      {
+       "text": "Preferences vary. The best approach is to ask the person, and use their preference throughout the report."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "From deficits to differences",
+     "left": {
+      "title": "Instead of",
+      "items": [
+       "Suffers from autism",
+       "Obsessions",
+       "Challenging behaviour",
+       "Low-functioning",
+       "Refused, denied"
+      ]
+     },
+     "right": {
+      "title": "Consider",
+      "items": [
+       "Is autistic",
+       "Intense or focused interests",
+       "Distressed behaviour, and why",
+       "Specific strengths and needs",
+       "Did not, said that"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Instead of suffers from autism, write is autistic."
+      },
+      {
+       "text": "Instead of obsessions, write intense or focused interests. Instead of challenging behaviour, describe the distress, and why it happens."
+      },
+      {
+       "text": "Replace functioning labels with specific strengths and support needs, and replace refused or denied with did not, or said that."
+      },
+      {
+       "text": "You can still quote the criteria accurately, and then describe the person respectfully."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Strengths, specifically",
+     "items": [
+      "Memory for detail",
+      "Honesty",
+      "Deep knowledge of an interest",
+      "Creativity and humour",
+      "Pattern recognition"
+     ],
+     "lines": [
+      {
+       "text": "She has many strengths is not enough. Name them."
+      },
+      {
+       "text": "Memory for detail, honesty, deep knowledge of an interest, creativity, humour, pattern recognition."
+      },
+      {
+       "text": "Strengths aren't just kind. They're clinically useful, because support works best when it builds on them."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Through the person's experience",
+     "left": {
+      "title": "What others see",
+      "items": [
+       "Covers her ears",
+       "Leaves the dining hall"
+      ]
+     },
+     "right": {
+      "title": "What Mia experiences",
+      "items": [
+       "The noise is painful",
+       "She leaves to protect herself",
+       "A quieter place would help"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Mia covers her ears and leaves the dining hall. That's what others see."
+      },
+      {
+       "text": "Far more useful is what Mia experiences: the noise is painful and overwhelming, she leaves to protect herself, and a quieter place to eat would help."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Jake",
+     "text": "“Presents with severe deficits in social reciprocity and engages in repetitive, obsessive behaviours, including perseverative talk about trains. Poor eye contact and frequent tantrums.”",
+     "ask": "How would you rewrite it for Jake's school?",
+     "lines": [
+      {
+       "text": "Here's a sentence, in a style many reports still use, about a boy called Jake."
+      },
+      {
+       "text": "Presents with severe deficits in social reciprocity, and engages in repetitive, obsessive behaviours, including perseverative talk about trains."
+      },
+      {
+       "text": "Remember Jake may read this one day. How would you rewrite it so it's accurate, respectful, and useful to his school? Read the lesson, then try the quick questions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "module": 4,
+   "title": "Recommendations and information governance",
+   "scenes": [
+    {
+     "type": "title",
+     "kicker": "Module 4",
+     "heading": "Recommendations and information governance",
+     "art": "cpd-report-writing.svg",
+     "lines": [
+      {
+       "text": "Recommendations are often the part of the report that changes most for the person."
+      },
+      {
+       "text": "In this final module, we'll make them specific, and look at how to keep the report safe."
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "heading": "Make recommendations specific",
+     "left": {
+      "title": "Vague",
+      "items": [
+       "“Would benefit from support”",
+       "40 bullet points"
+      ]
+     },
+     "right": {
+      "title": "Specific",
+      "items": [
+       "What, who, when, where",
+       "Linked to a need",
+       "A short, prioritised list"
+      ]
+     },
+     "lines": [
+      {
+       "text": "Would benefit from support is easy to write, and easy to ignore."
+      },
+      {
+       "text": "Link each recommendation to a need in the report, and say what, who, when and where. For example: give Leo a written timetable each morning, and tell him about changes the day before."
+      },
+      {
+       "text": "Prioritise. A short list of the most important changes is far more likely to happen than forty bullet points."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Different settings",
+     "items": [
+      "School: needs and quantified provision",
+      "EHCP evidence: “needs”, not “would benefit”",
+      "Work: reasonable adjustments",
+      "GP: code, health needs, treatment plan"
+     ],
+     "lines": [
+      {
+       "text": "For school, describe needs clearly, and recommend specific provision where you have the expertise."
+      },
+      {
+       "text": "If an Education, Health and Care plan may be needed, use needs where the evidence supports it. Would benefit from tends to get lost."
+      },
+      {
+       "text": "For adults at work, write reasonable adjustments that can be shared with an employer, or used for Access to Work, if the person chooses."
+      },
+      {
+       "text": "And for the GP, give the diagnosis and code, health considerations, and for ADHD, the treatment plan and who is responsible for monitoring."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "heading": "Keep it safe",
+     "items": [
+      "Agree who receives it",
+      "Care with third-party information",
+      "Let people correct factual errors",
+      "No test items or record forms",
+      "UK GDPR and secure sending"
+     ],
+     "lines": [
+      {
+       "text": "Agree who receives the report. For adults, the person decides, apart from legal duties like safeguarding."
+      },
+      {
+       "text": "Be careful with sensitive information about family members."
+      },
+      {
+       "text": "Give people a chance to correct factual errors before the final version."
+      },
+      {
+       "text": "Never include test items, protocols or record forms."
+      },
+      {
+       "text": "Follow UK GDPR, register with the ICO if you're in private practice, and send reports securely.",
+       "say": "Follow UK G D P R, register with the ICO if you're in private practice, and send reports securely."
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "name": "Lily, 9",
+     "text": "Autistic. Finds the noise and unpredictability of her classroom very hard. Masks all day and has meltdowns at home. Her parents plan to request an EHC needs assessment.",
+     "ask": "Write three specific recommendations",
+     "lines": [
+      {
+       "text": "Think about Lily, who is nine. She finds the noise and unpredictability of her classroom very hard. She masks all day, and has meltdowns at home."
+      },
+      {
+       "text": "Her parents plan to request an EHC needs assessment.",
+       "say": "Her parents plan to request an E H C needs assessment."
+      },
+      {
+       "text": "What three specific recommendations would you write for her school, each linked to a need? Read the lesson, then try the quick questions."
+      }
+     ]
+    },
+    {
+     "type": "outro",
+     "heading": "Course complete",
+     "items": [
+      "Summary first, in plain words",
+      "Evidence from many sources",
+      "Respectful, specific language",
+      "Specific, prioritised recommendations"
+     ],
+     "lines": [
+      {
+       "text": "That's the end of the videos for this course."
+      },
+      {
+       "text": "Put the summary first, in plain words. Show evidence from more than one source. Use respectful, specific language. And make recommendations specific and prioritised."
+      },
+      {
+       "text": "Complete the final quiz to get your certificate of participation."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
