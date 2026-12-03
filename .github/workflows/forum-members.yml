@@ -1,0 +1,26 @@
+name: Forum members' lounge setup
+
+# Creates the forum "members" group and the private Members' lounge. Safe to re-run.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/forum/members-setup.cjs"
+      - ".github/workflows/forum-members.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Set up the members group and lounge
+        env:
+          DISCOURSE_API_KEY: ${{ secrets.DISCOURSE_API_KEY }}
+        run: node scripts/forum/members-setup.cjs

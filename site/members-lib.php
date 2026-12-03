@@ -98,7 +98,7 @@ function mem_discourse(string $method, string $path, array $form = []): array {
     if ($key === '' || !function_exists('curl_init')) return [0, null];
     $ch = curl_init(MEM_FORUM . $path);
     curl_setopt_array($ch, [CURLOPT_CUSTOMREQUEST => $method, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20,
-        CURLOPT_HTTPHEADER => ['Api-Key: ' . $key, 'Api-Username: system', 'Accept: application/json']]);
+        CURLOPT_HTTPHEADER => ['Api-Key: ' . $key, 'Api-Username: NDresources', 'Accept: application/json']]);
     if ($form) curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($form));
     $body = curl_exec($ch);
     $code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
