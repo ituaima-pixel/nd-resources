@@ -29,6 +29,8 @@ const readJson = (f) => JSON.parse(fs.readFileSync(path.join(SRC, f), "utf8"));
 const products = readJson("products.json");
 const guides = fs.existsSync(path.join(SRC, "guides.json")) ? readJson("guides.json") : [];
 // News posts (site/news.json). Only "published" posts get a page; drafts wait for approval. Newest first.
+// Self-reflection quizzes (site/quizzes.json): a hub at /quizzes/ and one page per quiz at /quizzes/<id>/
+const quizzes = fs.existsSync(path.join(SRC, "quizzes.json")) ? readJson("quizzes.json") : [];
 const news = (fs.existsSync(path.join(SRC, "news.json")) ? readJson("news.json") : []).filter((n) => n.status === "published").sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 const NEWS_CATS = { stories: "Inspiring stories", nhs: "NHS and assessments", policy: "Government and policy", research: "Research", education: "Education and SEND", work: "Work and benefits", community: "Community and events" };
 const dirData = fs.existsSync(path.join(SRC, "clinicians.json")) ? readJson("clinicians.json") : { listings: [] };
@@ -161,6 +163,19 @@ const pages = [
     description: "Sign up to the free ND Resources newsletter: new autism and ADHD guides, free worksheets, recommended books and community news, about once a month. Families or professionals.",
     ld: [crumbs([["Home", "/"], ["Newsletter", "/newsletter/"]])],
   },
+  ...(quizzes.length ? [{
+    url: "/quizzes/", title: "Could it be ADHD or autism? Free self-reflection quizzes (UK)", lastmod: "2026-12-03",
+    description: "Free, private self-reflection quizzes for adults and parents: could I have ADHD, could I be autistic, could my child be autistic or have ADHD, and am I in burnout. Not a diagnosis.",
+    shareArt: "quiz-adhd-adults", shareLabel: "Self-reflection quizzes",
+    ld: [crumbs([["Home", "/"], ["For you and your family", "/families/"], ["Quizzes", "/quizzes/"]]), { "@context": "https://schema.org", "@type": "ItemList", name: "ND Resources self-reflection quizzes", itemListElement: quizzes.map((q, i) => ({ "@type": "ListItem", position: i + 1, url: `${ORIGIN}/quizzes/${q.id}/`, name: q.title })) }],
+  }] : []),
+  ...quizzes.map((q) => {
+    const url = `/quizzes/${encodeURIComponent(q.id)}/`;
+    const lastmod = isoDate(q.checked || "3 December 2026");
+    const webPage = { "@context": "https://schema.org", "@type": "WebPage", name: q.title, description: q.description, url: ORIGIN + url, inLanguage: "en-GB", dateModified: lastmod, isPartOf: { "@id": ORIGIN + "/#site" }, publisher: { "@id": ORIGIN + "/#org" }, about: q.who === "child" ? "Parents and carers reflecting on their child" : "Adults reflecting on their own experiences", citation: (q.sources || []).map((x) => x.url) };
+    const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: (q.faq || []).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
+    return { url, lastmod, quiz: q, title: fitTitle([q.metaTitle, `${q.cardTitle} Free quiz | ${SITE_NAME}`]), description: clip(q.description), shareArt: q.art, shareLabel: q.label, shareHeading: q.cardTitle, ld: [webPage, crumbs([["Home", "/"], ["Quizzes", "/quizzes/"], [q.cardTitle, url]]), faqLd] };
+  }),
   {
     url: "/privacy/", title: "Privacy and cookies | ND Resources",
     description: "How ND Resources looks after your information: no accounts, no tracking cookies, comfort settings kept on your device, and your rights under UK GDPR.",
@@ -278,9 +293,9 @@ for (const pg of pages) {
   const g = guides.find((x) => pg.url.endsWith(`/${encodeURIComponent(x.id)}/`) && pg.url.startsWith(`/${x.parent}/`));
   const firstArt = g ? ((g.sections || []).map((x) => x.html).join(" ").match(/\/images\/illustrations\/([a-z0-9-]+)\.svg/) || [])[1] : null;
   pg.shareImage = `/images/share/${slugOf(pg.url)}.jpg`;
-  pg.shareHeading = g ? g.title : pg.news ? pg.news.title : pg.title.replace(/ \| ND Resources$/, "");
-  pg.shareLabel = g ? g.label : pg.news ? "News: " + (NEWS_CATS[pg.news.category] || "UK") : pg.url === "/news/" ? "News" : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : pg.url.startsWith("/find-a-clinician") ? "Clinician directory" : "ND Resources";
-  pg.shareArt = firstArt || (pg.news ? pg.news.image || null : pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : pg.url.startsWith("/find-a-clinician") ? "clinic" : null);
+  pg.shareHeading = pg.shareHeading ? pg.shareHeading : g ? g.title : pg.news ? pg.news.title : pg.title.replace(/ \| ND Resources$/, "");
+  pg.shareLabel = pg.shareLabel ? pg.shareLabel : g ? g.label : pg.news ? "News: " + (NEWS_CATS[pg.news.category] || "UK") : pg.url === "/news/" ? "News" : pg.url === "/" ? "Autism, ADHD and neurodivergence" : pg.url.startsWith("/shop/") ? "Recommended books and products" : pg.url.startsWith("/find-a-clinician") ? "Clinician directory" : "ND Resources";
+  pg.shareArt = pg.shareArt || firstArt || (pg.news ? pg.news.image || null : pg.url === "/" ? "home-signpost" : pg.url.startsWith("/community") ? "community-gathering" : pg.url.startsWith("/find-a-clinician") ? "clinic" : null);
   pg.shareAlt = `${pg.shareHeading}, from ND Resources`;
   if (!pg.shareArt && pg.url.startsWith("/shop/")) {
     const cid = pg.url.split("/")[2];

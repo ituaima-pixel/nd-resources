@@ -752,6 +752,64 @@ footer .news-foot p { margin: 0; }
 .shop-results { margin-top: 1rem; }
 .shop-results:empty { display: none; }
 @media print { .util-search, .finder, .shop-tools, .shop-search { display: none; } }
+/* Self-reflection quizzes */
+.quiz-facts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.quiz-facts li { font-size: .88rem; padding: .25rem .7rem; border-radius: 999px; background: var(--tint-teal); border: 1px solid var(--line); }
+.quiz-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 2rem; align-items: center; margin-bottom: 2rem; }
+.quiz-art { margin: 0; } .quiz-art img { display: block; width: 100%; height: auto; border-radius: 16px; }
+@media (max-width: 760px) { .quiz-head { grid-template-columns: minmax(0, 1fr); } .quiz-art { max-width: 320px; } }
+.quiz-wrap { max-width: 50rem; display: grid; gap: 2rem; }
+.quiz-wrap > .notice { margin: 0; }
+.quiz-form { display: grid; gap: 1.75rem; }
+.quiz-area { display: grid; gap: .85rem; }
+.quiz-area h2 { font-size: calc(1.3rem * var(--step)); margin: .5rem 0 0; }
+.quiz-area h2 .muted { font-weight: 400; font-size: .85em; }
+fieldset.q { margin: 0; padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); display: grid; gap: .75rem; scroll-margin-top: 6rem; }
+fieldset.q legend { float: left; width: 100%; padding: 0; font-weight: 700; line-height: 1.45; }
+fieldset.q legend + * { clear: both; }
+.q-n { color: var(--accent); font-family: var(--font-display); }
+.q-opt { font-weight: 400; font-size: .9rem; }
+.q-opts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; }
+.q-opts label { display: flex; align-items: center; gap: .5rem; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); cursor: pointer; line-height: 1.25; font-size: .95rem; min-height: 2.75rem; }
+.q-opts input { width: 1.15rem; height: 1.15rem; flex: none; margin: 0; accent-color: var(--accent); }
+.q-opts label:hover { border-color: var(--accent); }
+.q-opts label:has(input:checked) { border-color: var(--accent); background: var(--tint-teal); font-weight: 700; }
+.q-opts label:has(input:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) { .q-opts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+fieldset.q.q-missing { border-color: var(--ochre); border-width: 2px; background: var(--notice); }
+fieldset.q.q-missing legend::after { content: " (not answered yet)"; font-weight: 400; color: var(--muted); font-size: .9rem; }
+.quiz-bar { position: sticky; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; padding: .8rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 -4px 14px rgba(0,0,0,.06); }
+.quiz-progress { margin: 0; font-size: .95rem; }
+.quiz-bar progress { flex: 1 1 8rem; height: .6rem; accent-color: var(--accent); }
+.quiz-msg { flex-basis: 100%; margin: 0; } .quiz-msg:empty { display: none; }
+.quiz-results { display: grid; gap: 1rem; padding: clamp(1rem, 3vw, 1.75rem); background: var(--surface); border: 2px solid var(--accent); border-radius: 16px; scroll-margin-top: 5rem; }
+.quiz-results:focus { outline: none; }
+.quiz-results > h2 { margin: 0; }
+.quiz-sub { margin: 1rem 0 0; }
+.quiz-band { border-left: 4px solid var(--accent); background: var(--tint-teal); border-radius: 0 var(--radius) var(--radius) 0; padding: 1rem 1.2rem; display: grid; gap: .6rem; }
+.quiz-band h3, .quiz-band p { margin: 0; }
+.quiz-areas { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.quiz-areas > li { border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem; display: grid; gap: .5rem; background: var(--bg); }
+.quiz-areas p { margin: 0; }
+.qa-top { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; flex-wrap: wrap; }
+.qa-top h4 { margin: 0; }
+.qa-n { font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.qa-meter { height: .55rem; border-radius: 999px; background: var(--sunk); overflow: hidden; }
+.qa-meter span { display: block; height: 100%; background: var(--accent); border-radius: 999px; min-width: .55rem; }
+.qa-guides { margin: 0; padding-left: 1.2rem; display: grid; gap: .25rem; }
+.quiz-next { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .8rem; }
+.quiz-next > div { border: 1px solid var(--line); border-left: 4px solid var(--ochre); border-radius: 0 var(--radius) var(--radius) 0; padding: .9rem 1rem; background: var(--bg); }
+.quiz-next h4 { margin: 0 0 .4rem; } .quiz-next p { margin: 0; }
+.quiz-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .5rem; }
+.quiz-safety p { margin: .4rem 0 0; }
+.quiz-band, .quiz-promo { max-width: 70ch; }
+.quiz-promo { display: grid; gap: .6rem; padding: 1rem 1.2rem; background: var(--tint-teal); border: 1px solid var(--line); border-radius: var(--radius); }
+.quiz-promo p { margin: 0; }
+section.quiz-strip { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem 2rem; align-items: center; margin: 0 0 2.5rem; padding: 1.2rem 1.4rem; background: var(--tint-teal); border: 1px solid var(--line); border-radius: 16px; border-left: 4px solid var(--accent); }
+section.quiz-strip h2 { margin: .2rem 0 .3rem; } section.quiz-strip p { margin: 0; }
+@media (max-width: 760px) { section.quiz-strip { grid-template-columns: minmax(0, 1fr); } }
+.quiz-about { margin-top: 0; }
+@media print { header, footer, .util, .quiz-form, .quiz-actions, .quiz-results .news-box, .quiz-about, .quiz-wrap > section, .quiz-head .quiz-art, .crumbs, #xmas-snow { display: none !important; } .quiz-results { border: 0; padding: 0; } }
 </style>
 <noscript><style>.needs-js, .util-panel { display: none !important; }</style></noscript>
 <style>html{color-scheme:light}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
@@ -841,6 +899,7 @@ footer .news-foot p { margin: 0; }
       <li><a href="/community/">Community</a></li>
       <li><a href="/members/">Members</a></li>
       <li><a href="/news/">News</a></li>
+      <li><a href="/quizzes/">Quizzes</a></li>
       <li><a href="/printables/">Printables</a></li>
       <li><a href="/newsletter/">Newsletter</a></li>
       <li><a href="/about/">About</a></li>
@@ -860,7 +919,7 @@ footer .news-foot p { margin: 0; }
 
 <script>
 (function () {
-  var products = [], guides = [], news = [], resources = null, site = { retailers: {} }, filter = "all", topic = "all";
+  var products = [], guides = [], quizzes = [], news = [], resources = null, site = { retailers: {} }, filter = "all", topic = "all";
   var packs = { packs: [], freebies: [] };
   try { var qf = new URLSearchParams(location.search).get("for"); if (qf) filter = qf; } catch (e) {}
   var view = document.getElementById("view");
@@ -1060,6 +1119,7 @@ footer .news-foot p { margin: 0; }
             chips(cats.map(function (c) { return ["/shop/" + c.id + "/", c.name]; }).concat(icats.length ? [["/shop/#shop-items-h", "Everyday products"]] : []), "Shop categories") +
             '<a class="btn btn-alt" href="/shop/">Browse the shop</a></div>' +
         '</div></section>' +
+        (quizzes.length ? '<section aria-labelledby="hquiz-h"><div class="sec-head"><h2 id="hquiz-h">Could it be ADHD or autism? Try a quiz</h2><a href="/quizzes/">All quizzes</a><p class="muted">Free, private self-reflection quizzes for adults and parents. Not a diagnosis: they point you to the right guides and UK next steps.</p></div><div class="gcards quiz-cards">' + quizzes.map(quizCard).join("") + '</div></section>' : "") +
         (news.length ? '<section class="home-news" aria-labelledby="hlatest-h"><div class="sec-head"><h2 id="hlatest-h">Latest news</h2><a href="/news/">All news</a><p class="muted">Inspiring stories and UK news about all kinds of neurodivergence, in plain language.</p></div><ul class="news-list">' + news.slice(0, 3).map(function (n) { return newsCard(n); }).join("") + '</ul></section>' : "") +
         dirSec + commSec + newsSec +
         (featured.length ? '<section aria-labelledby="feat-h"><div class="sec-head"><h2 id="feat-h">Popular guides</h2><a href="/families/">All family guides</a></div><div class="gcards">' + featured.map(function (g) {
@@ -1132,6 +1192,7 @@ footer .news-foot p { margin: 0; }
     families: function () {
       var r = resources ? resources.families : [];
       return '<div class="res-intro"><span class="label">Resources</span><h1>For you and your family</h1><p class="prose muted">Whether you have just been diagnosed, are waiting for an assessment, or are supporting someone you love, these are good places to start. Links open in a new tab, and all of them are free except the courses on our sister site, I Am Autistic.</p></div>' +
+        (quizzes.length ? '<section class="quiz-strip" aria-labelledby="quiz-band-h"><div><span class="label">New: self-reflection quizzes</span><h2 id="quiz-band-h">Could it be ADHD or autism?</h2><p class="muted">Short, private quizzes for adults and parents. Not a diagnosis: they point you to the right guides and next steps.</p></div><ul class="route-chips">' + quizzes.map(function (q) { return '<li><a href="' + quizUrl(q) + '">' + esc(q.cardTitle) + '</a></li>'; }).join("") + '<li><a href="/quizzes/">All quizzes</a></li></ul></section>' : "") +
         FAM_GROUPS.map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
@@ -1288,7 +1349,7 @@ footer .news-foot p { margin: 0; }
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/' + esc(g.parent) + '/">' + esc(parentName) + '</a>' + (hubG ? ' <span class="muted">/</span> <a href="' + guideUrl(hubG) + '">' + esc(hubG.title) + '</a>' : "") + ' <span class="muted">/ ' + esc(g.title) + '</span></p>' +
         '<div class="guide-head"><span class="label">' + esc(g.label) + '</span><h1>' + esc(g.title) + '</h1><p class="lede">' + esc(g.lede) + '</p><p class="muted" style="font-size:.9rem">Written and checked by the <a href="/about/#how-we-check">ND Resources team</a>. Last checked ' + esc(g.checked) + '. ' + esc(g.checkedNote || "Fees and pay change often, so always confirm with the provider.") + '</p>' + (g.download ? '<p><a class="btn" href="' + esc(g.download.url) + '" download>' + esc(g.download.label) + '</a> <span class="muted" style="font-size:.9rem;margin-left:.5rem">' + esc(g.download.note || "") + '</span></p>' : "") + '</div>' +
         '<div class="guide"><div class="guide-body">' +
-          (g.summary && g.summary.length ? '<section class="glance" aria-labelledby="glance-h"><h2 id="glance-h" style="font-size:calc(1.2rem * var(--step))">At a glance</h2>' + list(g.summary) + '</section>' : "") +
+          (g.summary && g.summary.length ? '<section class="glance" aria-labelledby="glance-h"><h2 id="glance-h" style="font-size:calc(1.2rem * var(--step))">At a glance</h2>' + list(g.summary) + '</section>' : "") + quizPromo(g) +
           (kids.length ? '<section class="guide-sec" id="articles" aria-labelledby="articles-h" style="max-width:none"><h2 id="articles-h">' + esc(g.articlesHeading || "Articles") + '</h2><div class="features">' + kids.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(k.lede) + '</p><span class="go">Read the article &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
           g.sections.map(function (s) { return '<section class="guide-sec" id="' + esc(s.id) + '" aria-labelledby="' + esc(s.id) + '-h"><h2 id="' + esc(s.id) + '-h">' + esc(s.heading) + '</h2>' + s.html + '</section>'; }).join("") +
           (books.length || groups.length ? '<section class="guide-sec" id="books" aria-labelledby="books-h" style="max-width:none"><h2 id="books-h">' + esc(booksTitle) + '</h2><p class="muted">' + esc(g.booksIntro || "Reading we recommend from the shop.") + '</p>' +
@@ -1486,6 +1547,8 @@ footer .news-foot p { margin: 0; }
     SHOP_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Books: " + c[1], sub: n + " recommended books", t: norm("books " + c[1] + " " + (AUD[c[0]] || "")), m: norm("shop category"), b: " " }); });
     ITEM_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Products: " + c[1], sub: n + " recommended products", t: norm("products " + c[1]), m: norm("shop category products tools aids"), b: " " }); });
     guides.forEach(function (g) { docs.push({ k: "guide", url: guideUrl(g), title: g.title, sub: clip(g.lede, 150), label: g.label, t: norm(g.title + " " + (g.navTitle || "")), m: norm([g.label, g.lede, g.description].join(" ") + " " + (g.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((g.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
+    if (quizzes.length) docs.push({ k: "page", url: "/quizzes/", title: "Self-reflection quizzes", sub: "Could it be ADHD or autism? Free, private quizzes for adults and parents.", t: norm("quizzes quiz test"), m: norm("self reflection could i have adhd am i autistic my child"), b: " " });
+    quizzes.forEach(function (q) { docs.push({ k: "guide", url: quizUrl(q), title: q.title, sub: clip(q.lede, 150), label: q.label, t: norm(q.title + " quiz test " + q.navTitle), m: norm([q.label, q.lede, q.description].join(" ") + " " + q.areas.map(function (a) { return a.heading; }).join(" ")), b: norm(q.areas.map(function (a) { return a.items.join(" "); }).join(" ")) }); });
     news.forEach(function (n) { docs.push({ k: "guide", url: "/news/" + n.id + "/", title: n.title, sub: longDate(n.date) + " · " + clip(n.summary, 120), label: "News", t: norm(n.title + " news"), m: norm([newsCat(n.category), n.summary, n.lede].concat(n.points || []).join(" ") + " " + (n.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((n.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
     products.forEach(function (p) { docs.push({ k: "book", url: pUrl(p), id: p.id, title: p.title, sub: [p.author || p.brand, aud(p)].filter(Boolean).join(" · "), t: norm(p.title + " " + (p.subtitle || "")), m: norm([isItem(p) ? "product products" : "book books", p.author, p.brand, p.topic, aud(p), (p.tags || []).join(" ")].join(" ")), b: norm(p.summary) }); });
     if (resources) ["families", "professionals"].forEach(function (k) { (resources[k] || []).forEach(function (grp) { grp.items.forEach(function (r) {
@@ -2028,6 +2091,160 @@ footer .news-foot p { margin: 0; }
     var f = document.getElementById("dir-filters"); DIR_FILTERS.forEach(function (x) { f.elements[x[0]].value = ""; }); dirRefresh(); f.elements.profession.focus();
   });
 
+  // ---- Self-reflection quizzes (data in quizzes.json). Answers stay in the page: nothing is saved or sent. ----
+  var QUIZ_SCALE = ["Rarely or never", "Sometimes", "Often", "Very often"];
+  var QUIZ_IMPACT = ["Not at all", "A little", "Quite a lot", "A great deal"];
+  function quizUrl(q) { return "/quizzes/" + esc(q.id) + "/"; }
+  function quizCount(q) { return q.areas.reduce(function (n, a) { return n + a.items.length; }, 0); }
+  function quizCard(q) {
+    return '<a class="gcard quiz-card" href="' + quizUrl(q) + '"><img src="/images/illustrations/' + esc(q.art) + '.svg" alt="" loading="lazy" width="400" height="240"><div class="gcard-body"><span class="label">' + esc(q.label) + '</span><h3>' + esc(q.cardTitle) + '</h3><p class="muted">' + quizCount(q) + ' statements · about ' + q.minutes + ' minutes</p><span class="go">Start the quiz &rarr;</span></div></a>';
+  }
+  function quizGuide(id) { return guides.filter(function (g) { return g.id === id && !g.hub; })[0]; }
+  var HELP_NOW = '<section class="help-strip" aria-labelledby="qhelp-h">' + '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg>' +
+    '<div><h2 id="qhelp-h" style="font-size:calc(1.1rem * var(--step))">Need help now?</h2><p>In an emergency call 999. For emotional support at any time, call Samaritans free on <strong>116 123</strong> or text SHOUT to <strong>85258</strong>. In England you can also call NHS 111 and choose the mental health option.</p></div></section>';
+  pages.quizzes = function () {
+    var self = quizzes.filter(function (q) { return q.who === "self"; }), kids = quizzes.filter(function (q) { return q.who === "child"; });
+    return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/families/">For you and your family</a> <span class="muted">/ Quizzes</span></p>' +
+      '<div class="guide-head"><span class="label">Self-reflection quizzes</span><h1>Could it be ADHD or autism? Free self-reflection quizzes</h1>' +
+      '<p class="lede">Short, private quizzes for adults and for parents and carers. Notice which everyday experiences sound familiar, then find the guides that fit and the next steps in the UK.</p>' +
+      '<ul class="quiz-facts"><li>Free</li><li>Private: answers stay on your device</li><li>A few minutes each</li><li>Not a diagnosis</li></ul></div>' +
+      '<section aria-labelledby="qz-self-h" style="margin-bottom:2.5rem"><h2 id="qz-self-h" style="margin-bottom:1rem">For adults</h2><div class="gcards">' + self.map(quizCard).join("") + '</div></section>' +
+      '<section aria-labelledby="qz-kid-h" style="margin-bottom:2.5rem"><h2 id="qz-kid-h" style="margin-bottom:1rem">For parents and carers</h2><div class="gcards">' + kids.map(quizCard).join("") + '</div>' +
+        '<p class="muted" style="margin-top:1rem">Child under 4? Read <a href="/families/early-signs-of-autism/">early signs of autism in babies and toddlers</a> instead.</p></section>' +
+      '<div class="prose"><h2>How these quizzes work</h2>' +
+        '<p>Each quiz is a list of everyday statements, grouped into areas such as attention, routines or senses. You choose how often each one is true. At the end you see which areas stood out, with links to our guides on each one, and UK next steps.</p>' +
+        '<p>We wrote every question ourselves, using NHS and NICE information about how autism and ADHD can show up. They are <strong>not</strong> the screening questionnaires that GPs and clinics use, and they can\'t tell you whether you or your child are autistic or have ADHD. Only a qualified clinician can do that, after a full assessment.</p>' +
+        '<p>Your answers stay in your browser. We don\'t save them, send them anywhere or use them for adverts. Close the page and they are gone.</p>' +
+        '<p>Professionals: our <a href="/professionals/screening-tools/">screening tools guide</a> lists the validated tools, with links to official versions.</p></div>' +
+      HELP_NOW;
+  };
+  pages.quiz = function (id) {
+    var q = quizzes.filter(function (x) { return x.id === id; })[0];
+    if (!q) return pages.notfound();
+    var n = quizCount(q), qi = 0;
+    var radios = function (name, opts, legend, num) {
+      return '<fieldset class="q" data-q="' + name + '"><legend>' + (num ? '<span class="q-n">' + num + '.</span> ' : "") + legend + '</legend><div class="q-opts">' + opts.map(function (o, i) {
+        return '<label><input type="radio" name="' + name + '" value="' + i + '"> <span>' + esc(o) + '</span></label>';
+      }).join("") + '</div></fieldset>';
+    };
+    var rel = [];
+    q.areas.forEach(function (a) { a.guides.forEach(function (gid) { if (rel.indexOf(gid) < 0) rel.push(gid); }); });
+    rel = rel.map(quizGuide).filter(Boolean);
+    var others = quizzes.filter(function (x) { return x.id !== q.id; });
+    var you = q.who === "child" ? "your child" : "you";
+    return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/quizzes/">Quizzes</a> <span class="muted">/ ' + esc(q.cardTitle) + '</span></p>' +
+      '<div class="quiz-head"><div class="guide-head" style="margin:0"><span class="label">' + esc(q.label) + '</span><h1>' + esc(q.title) + '</h1><p class="lede">' + esc(q.lede) + '</p>' +
+        '<ul class="quiz-facts"><li>' + n + ' statements</li><li>About ' + q.minutes + ' minutes</li><li>Private: answers stay on your device</li><li>Not a diagnosis</li></ul></div>' +
+        '<figure class="quiz-art"><img src="/images/illustrations/' + esc(q.art) + '.svg" alt="" width="480" height="360"></figure></div>' +
+      '<div class="quiz-wrap"><p class="notice"><strong>This is not a test or a diagnosis.</strong> It is a way to reflect on everyday experiences and find information that may help ' + you + '. Only a qualified clinician can diagnose autism or ADHD.</p>' +
+      '<form id="quiz-form" class="quiz-form" data-quiz="' + esc(q.id) + '" novalidate><p>' + esc(q.intro) + '</p>' +
+        q.areas.map(function (a, ai) {
+          return '<section class="quiz-area" aria-labelledby="qa-' + esc(a.id) + '"><h2 id="qa-' + esc(a.id) + '"><span class="muted">Part ' + (ai + 1) + ' of ' + q.areas.length + ':</span> ' + esc(a.heading) + '</h2>' +
+            a.items.map(function (t, ii) { qi++; return radios("a-" + a.id + "-" + ii, QUIZ_SCALE, esc(t), qi); }).join("") + '</section>';
+        }).join("") +
+        '<section class="quiz-area" aria-labelledby="qa-more"><h2 id="qa-more"><span class="muted">Last part:</span> ' + (q.context ? "Where and when" : "How it affects " + you) + '</h2>' +
+          (q.context || []).map(function (c) { return radios("c-" + c.id, c.options, esc(c.q)); }).join("") +
+          (q.safety ? radios("safety", QUIZ_SCALE, esc(q.safety) + ' <span class="muted q-opt">(optional)</span>') : "") +
+          radios("impact", QUIZ_IMPACT, esc(q.impact) + ' <span class="muted q-opt">(optional)</span>') + '</section>' +
+        '<div class="quiz-bar"><p class="quiz-progress"><span id="quiz-count">0</span> of ' + n + ' statements answered</p><progress id="quiz-prog" max="' + n + '" value="0" aria-hidden="true"></progress>' +
+          '<button class="btn" type="submit">See my results</button><p class="quiz-msg" id="quiz-msg" role="alert"></p></div>' +
+        '<p class="muted" style="font-size:.9rem">Your answers stay in this browser tab. We don\'t save or send them.</p></form>' +
+      '<div id="quiz-results" class="quiz-results" tabindex="-1" hidden></div>' +
+      '<div class="prose quiz-about"><h2 id="about-quiz">About this quiz</h2><p>We wrote these statements ourselves, based on NHS and NICE descriptions of how ' + (/adhd/.test(q.id) ? "ADHD" : q.id === "burnout" ? "burnout is described by autistic and ADHD adults" : "autism") + (q.id === "burnout" ? "" : " can show up") + '. They are not a validated screening questionnaire and the results are not a score or a diagnosis. They show which areas you said happen often, so you can read more and decide what to do next.</p>' +
+        '<p>Last checked ' + esc(q.checked || "3 December 2026") + ' by the <a href="/about/#how-we-check">ND Resources team</a>.</p></div>' +
+      '<section class="guide-sec faq" id="questions" aria-labelledby="questions-h"><h2 id="questions-h">Common questions</h2><div>' + q.faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div></section>' +
+      (rel.length ? '<section class="guide-sec see-also" aria-labelledby="qrel-h" style="max-width:none"><h2 id="qrel-h">Guides linked to this quiz</h2><div class="features">' + rel.slice(0, 6).map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
+      '<section class="guide-sec" aria-labelledby="qother-h" style="max-width:none"><h2 id="qother-h">Other quizzes</h2><ul class="route-chips">' + others.map(function (o) { return '<li><a href="' + quizUrl(o) + '">' + esc(o.cardTitle) + '</a></li>'; }).join("") + '</ul></section>' +
+      '<section class="guide-sec" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p class="muted">Links open in a new tab.</p>' + resList(q.sources) +
+        '<p class="notice">This quiz is general information, not medical advice. If you are worried about yourself or someone you care for, talk to your GP.</p></section>' +
+      HELP_NOW + '</div>';
+  };
+  function quizAnswers(form) {
+    var q = quizzes.filter(function (x) { return x.id === form.dataset.quiz; })[0];
+    var val = function (name) { var el = form.querySelector('input[name="' + name + '"]:checked'); return el ? Number(el.value) : null; };
+    var missing = [], often = 0, total = 0;
+    var areas = q ? q.areas.map(function (a) {
+      var o = 0; a.items.forEach(function (t, i) { var v = val("a-" + a.id + "-" + i); total++; if (v == null) missing.push("a-" + a.id + "-" + i); else if (v >= 2) o++; });
+      often += o; return { a: a, often: o, n: a.items.length };
+    }) : [];
+    return { q: q, areas: areas, often: often, total: total, missing: missing, impact: val("impact"), safety: val("safety"), context: (q && q.context || []).map(function (c) { return { c: c, v: val("c-" + c.id) }; }) };
+  }
+  function quizProgress(form) {
+    var n = form.querySelectorAll("fieldset.q[data-q^='a-']").length, done = form.querySelectorAll("fieldset.q[data-q^='a-'] input:checked").length;
+    var c = document.getElementById("quiz-count"), p = document.getElementById("quiz-prog");
+    if (c) c.textContent = done; if (p) p.value = done;
+    return n - done;
+  }
+  function quizResults(r) {
+    var q = r.q, frac = r.total ? r.often / r.total : 0, band = frac < 0.3 ? "low" : frac < 0.6 ? "some" : "many", res = q.results[band];
+    var you = q.who === "child" ? "your child" : "you";
+    var sorted = r.areas.slice().sort(function (a, b) { return b.often / b.n - a.often / a.n; });
+    var gl = function (gid) { var g = quizGuide(gid); return g ? '<li><a href="' + guideUrl(g) + '">' + esc(g.title) + '</a></li>' : ""; };
+    var origin = location.origin.indexOf("http") === 0 ? location.origin : "https://www.neurodivergentresources.co.uk";
+    var lines = [q.title, "My results from " + new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }), "", res.h + ".", "I answered 'often' or 'very often' to " + r.often + " of " + r.total + " statements.", ""];
+    sorted.forEach(function (x) { lines.push("- " + x.a.heading + ": " + x.often + " of " + x.n); });
+    lines.push("", "Guides to read:");
+    sorted.slice(0, 3).forEach(function (x) { var g = quizGuide(x.a.guides[0]); if (g) lines.push(g.title + ": " + origin + guideUrl(g).replace(/&amp;/g, "&")); });
+    lines.push("", "Next steps in the UK: " + origin + "/quizzes/" + q.id + "/#quiz-results", "", "This was a self-reflection quiz from ND Resources, not a test or a diagnosis. Only a qualified clinician can diagnose autism or ADHD.");
+    var mail = "mailto:?subject=" + encodeURIComponent("My results: " + q.cardTitle) + "&body=" + encodeURIComponent(lines.join("\n"));
+    return '<h2 id="quiz-results-h">Your results</h2>' +
+      (r.safety != null && r.safety > 0 ? '<div class="urgent quiz-safety"><h3 style="margin-top:0">You don\'t have to cope with this alone</h3><p>You said you have felt hopeless or had thoughts that you would be better off not here. Please talk to someone today. Call Samaritans free on <strong>116 123</strong>, any time, or text SHOUT to <strong>85258</strong>. In England, call NHS 111 and choose the mental health option. If you are in danger now, call <strong>999</strong>. Your GP can help too.</p></div>' : "") +
+      '<div class="quiz-band band-' + band + '"><h3>' + esc(res.h) + '</h3><p>' + esc(res.p) + '</p>' +
+        '<p class="muted">' + (q.who === "child" ? "You said" : "You answered") + ' “often” or “very often” to <strong>' + r.often + ' of ' + r.total + '</strong> statements.' + (r.impact != null ? ' You said these things affect ' + (q.who === "child" ? "your child's" : "your") + ' daily life <strong>' + esc(QUIZ_IMPACT[r.impact].toLowerCase()) + '</strong>.' : "") + '</p>' +
+        (r.impact != null && r.impact >= 2 && band !== "low" ? '<p><strong>Because these things affect ' + (q.who === "child" ? "your child's" : "your") + ' daily life, it is worth talking to ' + (q.who === "child" ? "your GP and your child's school" : "your GP") + '.</strong></p>' : "") +
+        r.context.filter(function (x) { return x.v != null && x.c.notes && x.c.notes[x.v]; }).map(function (x) { return '<p>' + esc(x.c.notes[x.v]) + '</p>'; }).join("") + '</div>' +
+      '<h3 class="quiz-sub">Area by area</h3><p class="muted">Areas where ' + (q.who === "child" ? "you said things happen" : "you said things happen") + ' most often come first.</p><ul class="quiz-areas">' + sorted.map(function (x) {
+        var pct = Math.round(x.often / x.n * 100);
+        return '<li><div class="qa-top"><h4>' + esc(x.a.heading) + '</h4><span class="qa-n">' + x.often + ' of ' + x.n + ' often</span></div><div class="qa-meter" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
+          '<p>' + esc(x.a.about) + '</p><ul class="qa-guides">' + x.a.guides.map(gl).join("") + '</ul></li>';
+      }).join("") + '</ul>' +
+      '<h3 class="quiz-sub">Good to know</h3>' + list(q.goodToKnow) +
+      '<h3 class="quiz-sub">What you could do next</h3><div class="quiz-next">' + q.next.map(function (s) { return '<div><h4>' + esc(s.h) + '</h4>' + s.html + '</div>'; }).join("") + '</div>' +
+      '<div class="quiz-actions"><a class="btn" href="' + esc(mail) + '">Email my results to myself</a><button type="button" class="btn btn-alt" data-quizact="print">Print or save as PDF</button><button type="button" class="btn btn-alt" data-quizact="edit">Change my answers</button><button type="button" class="btn btn-alt" data-quizact="reset">Start again</button></div>' +
+      '<p class="muted" style="font-size:.9rem">“Email my results” opens your own email app with a short summary, ready to send to yourself. It doesn\'t go through our website, and we never see your answers.</p>' +
+      '<section class="news-box slim" aria-labelledby="qnews-h" style="margin-top:1.5rem"><div class="news-text"><h2 id="qnews-h">Get new guides by email</h2><p class="muted">Our free newsletter sends new guides, free worksheets and books we recommend, twice a month. It doesn\'t include your quiz answers.</p>' + newsForm("qnews", ["family"]) + '</div></section>';
+  }
+  function showQuizResults(form, focus) {
+    var r = quizAnswers(form), out = document.getElementById("quiz-results"), msg = document.getElementById("quiz-msg");
+    if (!r.q || !out) return;
+    if (r.missing.length) {
+      out.hidden = true;
+      msg.innerHTML = (r.missing.length === 1 ? "1 statement still needs an answer. " : r.missing.length + " statements still need an answer. ") + '<a href="#" data-quizact="first">Go to the first one</a>';
+      form.querySelectorAll("fieldset.q").forEach(function (f) { f.classList.toggle("q-missing", r.missing.indexOf(f.dataset.q) > -1); });
+      return;
+    }
+    msg.textContent = ""; form.querySelectorAll(".q-missing").forEach(function (f) { f.classList.remove("q-missing"); });
+    out.innerHTML = quizResults(r); out.hidden = false;
+    if (focus) { out.focus(); out.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+  }
+  document.addEventListener("change", function (e) {
+    var form = e.target.closest && e.target.closest("#quiz-form"); if (!form) return;
+    quizProgress(form);
+    var fs = e.target.closest("fieldset.q"); if (fs) fs.classList.remove("q-missing");
+    var out = document.getElementById("quiz-results");
+    if (out && !out.hidden) loadData().then(function () { showQuizResults(form, false); });
+  });
+  document.addEventListener("submit", function (e) {
+    var form = e.target.closest && e.target.closest("#quiz-form"); if (!form) return;
+    e.preventDefault();
+    loadData().then(function () { showQuizResults(form, true); });
+  });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-quizact]"); if (!b) return;
+    var form = document.getElementById("quiz-form"), act = b.dataset.quizact; if (!form) return;
+    if (act === "print") { window.print(); return; }
+    e.preventDefault();
+    if (act === "first") { var m = form.querySelector(".q-missing input"); if (m) { m.closest("fieldset").scrollIntoView({ block: "center" }); m.focus(); } return; }
+    if (act === "edit") { var f1 = form.querySelector("input"); form.scrollIntoView(); if (f1) f1.focus(); return; }
+    if (act === "reset") { form.reset(); quizProgress(form); var out = document.getElementById("quiz-results"); out.hidden = true; out.innerHTML = ""; form.scrollIntoView(); form.querySelector("input").focus(); }
+  });
+  // A short box on matching guides that points to a quiz
+  function quizPromo(g) {
+    var qs = quizzes.filter(function (q) { return (q.promoteOn || []).indexOf(g.id) > -1; });
+    if (!qs.length) return "";
+    return '<aside class="quiz-promo" aria-label="Self-reflection quiz"><span class="label">Quiz</span><p><strong>Wondering if this sounds like ' + (qs[0].who === "child" ? "your child" : "you") + '?</strong> Try our free, private self-reflection quiz' + (qs.length > 1 ? "zes" : "") + '. Not a diagnosis, just a way to notice what fits.</p><ul class="route-chips">' + qs.map(function (q) { return '<li><a href="' + quizUrl(q) + '">' + esc(q.cardTitle) + '</a></li>'; }).join("") + '</ul></aside>';
+  }
+
   // Each section and book has its own address (/shop/, /books/<id>/). The build script saves a ready-made copy of every page.
   var prerendered = view.hasAttribute("data-prerendered"), firstRoute = true;
   function current() {
@@ -2039,10 +2256,11 @@ footer .news-foot p { margin: 0; }
     if (parts[0] === "training") return parts[1] === "terms" ? { page: "cpdTerms", nav: "professionals" } : parts[1] ? { page: "cpdCourse", id: decodeURIComponent(parts[1]), nav: "professionals" } : { page: "cpd", nav: "professionals" };
     if (parts[0] === "find-a-clinician") return parts[1] === "list-your-practice" ? { page: "dirJoin", nav: "directory" } : parts[1] === "terms" ? { page: "dirTerms", nav: "directory" } : parts[1] ? { page: "clinician", id: decodeURIComponent(parts[1]), nav: "directory" } : { page: "directory", nav: "directory" };
     if (parts[0] === "news" && parts[1]) return { page: "newsPost", id: decodeURIComponent(parts[1]), nav: "news" };
+    if (parts[0] === "quizzes") return parts[1] ? { page: "quiz", id: decodeURIComponent(parts[1]), nav: "families" } : { page: "quizzes", nav: "families" };
     if (parts[0] === "404" || document.documentElement.hasAttribute("data-not-found")) return { page: "notfound", nav: "" };
     if (parts[0] === "community" && parts[1] === "privacy") return { page: "communityPrivacy", nav: "community" };
     if (parts[0] === "members" && parts[1] === "terms") return { page: "membersTerms", nav: "members" };
-    if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "newsPost" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
+    if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "newsPost" && parts[0] !== "quiz" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
     return { page: "home", nav: "home" };
   }
   function route(keepScroll) {
@@ -2054,7 +2272,7 @@ footer .news-foot p { margin: 0; }
     var keep = {}, ae = document.activeElement, aeId = ae && ae.id && view.contains(ae) ? ae.id : "", caret = null;
     view.querySelectorAll("[data-keep]").forEach(function (el) { if (el.value) keep[el.id] = el.value; });
     try { if (aeId && ae.selectionStart != null) caret = ae.selectionStart; } catch (err) {}
-    if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : c.page === "cpdCourse" ? pages.cpdCourse(c.id) : c.page === "newsPost" ? pages.newsPost(c.id) : pages[c.page]();
+    if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : c.page === "cpdCourse" ? pages.cpdCourse(c.id) : c.page === "newsPost" ? pages.newsPost(c.id) : c.page === "quiz" ? pages.quiz(c.id) : pages[c.page]();
     if (fresh) {
       Object.keys(keep).forEach(function (id) { var el = document.getElementById(id); if (!el) return; el.value = keep[id]; (id === "find-q" ? applyFind : id === "shop-q" ? applyShopFind : applyShopAll)(el); });
       if (aeId && aeId !== "topic-filter") { var fe = document.getElementById(aeId); if (fe && fe !== document.activeElement) { fe.focus(); try { if (caret != null) fe.setSelectionRange(caret, caret); } catch (err) {} } }
@@ -2221,8 +2439,8 @@ footer .news-foot p { margin: 0; }
     if (dataP) return dataP;
     var v = BUILD.indexOf("__") === 0 ? String(Date.now()) : BUILD;
     var get = function (f, fb) { return fetch("/" + f + "?v=" + v).then(function (r) { return r.json(); }).catch(function () { return fb; }); };
-    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), get("news.json", []), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; }), get("courses.json", { courses: [], bundles: [], faq: [] }), get("packs.json", { packs: [], freebies: [] })])
-      .then(function (res) { cpd = res[7]; products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; news = (res[5] || []).filter(function (n) { return n.status === "published"; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }); sIndex = null;
+    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), get("news.json", []), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; }), get("courses.json", { courses: [], bundles: [], faq: [] }), get("packs.json", { packs: [], freebies: [] }), get("quizzes.json", [])])
+      .then(function (res) { cpd = res[7]; quizzes = res[9] || []; products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; news = (res[5] || []).filter(function (n) { return n.status === "published"; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }); sIndex = null;
         // Listings published by the server (approved clinicians and their own edits) replace any with the same id
         packs = res[8] || packs; var live = (res[6] && res[6].listings) || [], ids = {};
         live.forEach(function (l) { ids[l.id] = 1; });
