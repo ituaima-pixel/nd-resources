@@ -279,5 +279,67 @@
       "private-autism-assessment",
       "combined-adhd"
     ]
+  },
+  {
+    "id": "first-welsh-language-dyslexia-tests",
+    "status": "published",
+    "date": "2026-12-03",
+    "category": "education",
+    "audience": [
+      "families",
+      "professionals"
+    ],
+    "title": "First dyslexia tests in Welsh, built by a former teacher",
+    "metaTitle": "First Welsh-language dyslexia tests for pupils",
+    "summary": "A former teacher's PhD research has produced the first dyslexia tests in Welsh, so Welsh-speaking pupils no longer have to be assessed in English.",
+    "lede": "Pupils who learn in Welsh can now be checked for dyslexia in their own language. The first Welsh-language dyslexia tests have been published for schools, built from the doctoral research of a former teacher from Caerphilly.",
+    "points": [
+      "Until now, there were no dyslexia tests in Welsh, so many Welsh-speaking pupils were assessed in English.",
+      "The new tests are for pupils aged about 11 to 16 in Welsh-medium and bilingual schools.",
+      "They look at reading and spelling, and skills underneath them such as phonological awareness and processing speed.",
+      "They were published on Hwb, the Welsh Government's learning platform, with a guide for teachers.",
+      "Work has started to extend them to younger children and to make digital versions."
+    ],
+    "sections": [
+      {
+        "id": "what-happened",
+        "heading": "What happened",
+        "html": "<p>Dr Marjorie Thomas, who taught for more than 20 years and now works as a senior additional learning needs (ALN) adviser, developed a set of Welsh-language diagnostic tests through her PhD. Her doctorate was supported by the Coleg Cymraeg Cenedlaethol's research scholarship scheme, and she was supervised by researchers at Cardiff Metropolitan University and Bangor University.</p><p>The tests were published on Hwb with Welsh Government support. Nation.Cymru reported them as the first dyslexia tests ever available in Welsh.</p>"
+      },
+      {
+        "id": "what-the-tests-do",
+        "heading": "What the tests do",
+        "html": "<p>ALN teachers can use them to spot literacy difficulties in secondary-age pupils. They cover spelling and reading, and also the skills that sit underneath, such as hearing the sounds in words (phonological awareness) and how quickly a pupil processes information. Dr Thomas also wrote a guide to help teachers use them.</p>"
+      },
+      {
+        "id": "in-her-words",
+        "heading": "In her words",
+        "html": "<p>Dr Thomas, who grew up in a home where Welsh was not spoken, called the publication \"a very special moment\". She said she hopes \"more Welsh-speaking pupils will get the right support\".</p>"
+      },
+      {
+        "id": "what-it-means",
+        "heading": "What it means for you",
+        "html": "<h3>If your child learns in Welsh</h3><p>A test in the language your child reads and writes in every day can give a fairer picture of their skills. If you think your child may be dyslexic, you can ask their school's ALN coordinator (ALNCo) whether they use the new Welsh-language tests.</p><h3>If you work in a Welsh-medium or bilingual school</h3><p>Look for the tests and the teachers' guide on Hwb. They are screening and diagnostic tools for ALN staff, so check the guidance on who should give them and how to read the results.</p><p>Our <a href=\"/families/dyslexia/\">dyslexia guide</a> explains signs, assessments and support across the UK.</p>"
+      },
+      {
+        "id": "what-happens-next",
+        "heading": "What happens next",
+        "html": "<p>Further work led by Dr Rhiannon Packer at Cardiff Metropolitan University is extending the tests to children aged 3 to 13 and creating digital versions. In 2024 the Welsh Government put more than £100,000 into Welsh-medium literacy assessment work by the Cardiff Met team.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nation.Cymru. Innovative research by former teacher leads to first Welsh language dyslexia tests, 3 December 2026",
+        "url": "https://nation.cymru/news/innovative-research-by-former-teacher-leads-to-first-welsh-language-dyslexia-tests/"
+      },
+      {
+        "title": "Welsh Government. New tool to support dyslexia in Welsh medium learners, 15 October 2024",
+        "url": "https://www.gov.wales/new-tool-support-dyslexia-welsh-medium-learners"
+      }
+    ],
+    "related": [
+      "dyslexia",
+      "send-classroom-support"
+    ]
   }
 ]
