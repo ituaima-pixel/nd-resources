@@ -341,5 +341,71 @@
       "dyslexia",
       "send-classroom-support"
     ]
+  },
+  {
+    "id": "adhd-medication-pregnancy-bmj-study",
+    "status": "published",
+    "date": "2026-12-03",
+    "category": "research",
+    "audience": [
+      "families",
+      "professionals"
+    ],
+    "title": "ADHD medicine in pregnancy not linked to autism or ADHD in children",
+    "metaTitle": "ADHD medication in pregnancy: large BMJ study",
+    "summary": "A study of 3.6 million children found no higher risk of autism, ADHD or other developmental conditions after ADHD medicine in pregnancy.",
+    "lede": "A very large study published in The BMJ has found that children whose mothers took ADHD medicine during pregnancy were not more likely to be diagnosed with autism, ADHD or other developmental conditions. The researchers say this fear alone should not be a reason to stop treatment.",
+    "points": [
+      "Researchers used national health records for more than 3.6 million children born in Denmark, Norway and Sweden between 2000 and 2021.",
+      "About 7,600 children (0.2%) were exposed to ADHD medicine in the womb, mostly methylphenidate.",
+      "After allowing for other factors, there was no higher risk of autism, ADHD, learning, speech and language or behavioural conditions.",
+      "It is an observational study, so it cannot rule out every other explanation.",
+      "Nothing changes on its own: decisions about medicine in pregnancy are made with your prescriber."
+    ],
+    "sections": [
+      {
+        "id": "what-happened",
+        "heading": "What the study did",
+        "html": "<p>The study, published in The BMJ on 25 November 2026, linked prescription and diagnosis records from Denmark, Norway and Sweden. It followed 3,643,376 children for around 9 to 10 years on average.</p><p>Of these children, 7,595 were exposed to ADHD medicine during pregnancy: methylphenidate (69%), amphetamines (20%), atomoxetine (7%) or more than one medicine (4%). About 2,400 were exposed later in pregnancy, in the second or third trimester.</p><p>The researchers compared these children with others, taking into account things like the mother's age, education, smoking, her own ADHD diagnosis and other medicines.</p>"
+      },
+      {
+        "id": "what-they-found",
+        "heading": "What they found",
+        "html": "<p>Once those factors were accounted for, exposure to ADHD medicine in pregnancy, at any stage and for any of the medicines, was not linked to a higher risk of:</p><ul><li>autism</li><li>ADHD</li><li>intellectual, speech, language and learning conditions</li><li>behavioural and emotional conditions</li></ul><p>A few raised risks showed up for later-pregnancy exposure to some medicines, but the authors say these may be down to chance. They describe the results as \"largely reassuring\".</p>"
+      },
+      {
+        "id": "limits",
+        "heading": "What the study cannot tell us",
+        "html": "<p>This was an observational study, not a trial. Things that were not measured, such as how severe a parent's ADHD is or shared genes, could still play a part. Because few pregnancies were exposed, the numbers for some conditions were small. The study also looked at child development, not at other pregnancy outcomes.</p>"
+      },
+      {
+        "id": "what-it-means",
+        "heading": "What it means for you",
+        "html": "<h3>If you take ADHD medicine and are pregnant or planning a pregnancy</h3><p>The authors say worries about a child's future development \"do not justify discontinuation\" of ADHD medicine in pregnancy. The lead researcher also pointed out that stopping can affect a woman's mental health, daily life and family. This is one piece of evidence to help you and your prescriber weigh the benefits and risks together. Please do not stop or change your medicine without talking to them first.</p><h3>If you are a prescriber or pharmacist</h3><p>This adds large, long-term data on neurodevelopmental outcomes to shared decision-making conversations. A UK GP practice pharmacist quoted in The Pharmaceutical Journal called the results reassuring, while noting that some uncertainty remains and that these decisions deserve time in the consultation.</p><p>Our <a href=\"/families/adhd-medication-uk/\">ADHD medication guide</a> explains how ADHD medicine is prescribed and reviewed in the UK.</p>"
+      },
+      {
+        "id": "what-happens-next",
+        "heading": "What happens next",
+        "html": "<p>Nothing changes in UK guidance today. The BMJ published an editorial alongside the study, and findings like these usually feed into future reviews of advice on medicines in pregnancy.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The BMJ. Prenatal exposure to drug treatment for attention deficit/hyperactivity disorder and risk of neurodevelopmental disorders: Scandinavian multinational cohort study, 25 November 2026 (doi 10.1136/bmj-2026-101236)",
+        "url": "https://www.bmj.com/content/395/bmj-2026-101236"
+      },
+      {
+        "title": "BMJ Group press release via EurekAlert, 25 November 2026",
+        "url": "https://www.eurekalert.org/news-releases/1153066"
+      },
+      {
+        "title": "The Pharmaceutical Journal. ADHD medication in pregnancy not linked to neurodevelopmental disorders in children, 30 November 2026",
+        "url": "https://pharmaceutical-journal.com/article/news/adhd-medication-in-pregnancy-not-linked-to-neurodevelopmental-disorders-in-children"
+      }
+    ],
+    "related": [
+      "adhd-medication-uk",
+      "combined-adhd"
+    ]
   }
 ]
