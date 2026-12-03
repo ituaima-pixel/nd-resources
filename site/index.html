@@ -586,6 +586,34 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .news-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.25rem; }
 .news-how { max-width: 50rem; font-size: .92rem; margin-top: 1.5rem; }
 .home-news { margin-top: 2.5rem; }
+/* Printables: our own paid packs (/printables/, shop, guide promo) */
+.pack-teal { --pk: #2c6a66; } .pack-amber { --pk: #9a6413; } .pack-blue { --pk: #38557a; } .pack-plum { --pk: #6b3f6e; } .pack-green { --pk: #3d6f47; }
+:root[data-theme="dark"] .pack, :root[data-theme="dark"] .pack-promo { --pk: var(--accent); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pack, :root:not([data-theme="light"]) .pack-promo { --pk: var(--accent); } }
+.pack-perks { margin: 1rem 0 .5rem; }
+.packs { display: grid; gap: 1.25rem; }
+.pack { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 1.5rem; align-items: start; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--pk, var(--accent)); border-radius: var(--radius); padding: 1.25rem; }
+.pack h3 { font-size: 1.3rem; margin: .2rem 0 .5rem; }
+.pack-text { display: grid; gap: .6rem; justify-items: start; }
+.pack-text p { margin: 0; }
+.pack-price strong { font-family: var(--font-display); font-size: 1.5rem; color: var(--pk, var(--accent)); margin-right: .35rem; }
+.pack details { width: 100%; } .pack summary { cursor: pointer; font-family: var(--font-display); color: var(--accent); }
+.pack details ol { margin: .5rem 0 0; padding-left: 1.3rem; font-size: .95rem; }
+.pack-pics { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.pack-pics img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.pack-promo { display: flex; gap: 1.25rem; align-items: center; background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--pk, var(--accent)); border-radius: var(--radius); padding: 1rem 1.25rem; margin: 2rem 0; max-width: 50rem; }
+.pack-promo img { width: 96px; height: auto; flex: none; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+.pack-promo h2 { font-size: 1.2rem; margin: .2rem 0 .3rem; }
+.pack-promo p { margin: 0; } .pack-actions { margin-top: .75rem !important; }
+.pack-free { margin-top: 2rem; grid-template-columns: minmax(0, 1fr) !important; }
+.pack-freelist { list-style: none; padding: 0; margin: .5rem 0; display: grid; gap: .75rem; }
+.pack-freelist li { display: flex; max-width: 36rem; gap: .85rem; align-items: center; }
+.news-box .pack-freelist img { width: 64px; max-width: 64px; height: auto; flex: none; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+.cat img.cat-pack { width: 46px; height: auto; flex: none; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
+@media (max-width: 680px) {
+  .pack { grid-template-columns: 1fr; padding: 1rem; }
+  .pack-promo { flex-direction: column; align-items: flex-start; }
+}
 /* Newsletter sign-up (footer, home page, end of guides, /newsletter/) */
 .news-form { display: grid; gap: .75rem; max-width: 36rem; }
 .news-form label.news-email { font-family: var(--font-display); font-weight: 600; }
@@ -751,7 +779,7 @@ footer .news-foot p { margin: 0; }
 <footer>
   <div class="wrap">
     <section class="news-foot" aria-labelledby="news-foot-h">
-      <div><h2 id="news-foot-h">Get our free newsletter</h2><p class="muted">New guides, free worksheets, books we recommend and community news. Two emails a month.</p></div>
+      <div><h2 id="news-foot-h">Get our free newsletter</h2><p class="muted">New guides, free worksheets, books we recommend and community news. Two emails a month, plus a <a href="/printables/#free">free printable</a> when you join.</p></div>
       <form class="news-form" action="/subscribe.php" method="post" data-news novalidate>
         <input type="hidden" name="source" value="/">
         <label class="news-email" for="news-foot-email">Your email address</label>
@@ -770,6 +798,7 @@ footer .news-foot p { margin: 0; }
       <li><a href="/find-a-clinician/">Find a clinician</a></li>
       <li><a href="/community/">Community</a></li>
       <li><a href="/news/">News</a></li>
+      <li><a href="/printables/">Printables</a></li>
       <li><a href="/newsletter/">Newsletter</a></li>
       <li><a href="/about/">About</a></li>
       <li><a href="/privacy/">Privacy and cookies</a></li>
@@ -789,6 +818,7 @@ footer .news-foot p { margin: 0; }
 <script>
 (function () {
   var products = [], guides = [], news = [], resources = null, site = { retailers: {} }, filter = "all", topic = "all";
+  var packs = { packs: [], freebies: [] };
   try { var qf = new URLSearchParams(location.search).get("for"); if (qf) filter = qf; } catch (e) {}
   var view = document.getElementById("view");
   document.getElementById("year").textContent = new Date().getFullYear();
@@ -885,6 +915,7 @@ footer .news-foot p { margin: 0; }
     return '<div class="shop-head"><h1>Shop</h1><p class="muted prose">' + products.filter(isBook).length + ' books and ' + products.filter(isItem).length + ' everyday products we recommend for autism, ADHD, OCD and Tourette syndrome. Choose a category to see what is in it. Links take you to Amazon UK to buy.</p>' +
       '<form class="finder shop-search" role="search" action="/search/" method="get"><div class="finder-field"><label for="shop-all-q">Search the shop</label><input type="search" id="shop-all-q" name="q" data-keep autocomplete="off" placeholder="Book title, author, or a product like ear defenders" aria-describedby="shop-all-status"></div><p class="finder-status" id="shop-all-status" role="status" aria-live="polite"></p><div class="shop-results"></div></form></div>' +
       '<section aria-labelledby="shop-books-h" class="shop-sec"><h2 id="shop-books-h">Books</h2><p class="muted">Choose who the book is for, or a topic.</p>' + catTiles(b, "book") + '</section>' +
+      ((packs.packs || []).length ? '<section aria-labelledby="shop-packs-h" class="shop-sec"><h2 id="shop-packs-h">Printable packs from ND Resources</h2><p class="muted">Our own worksheets, planners and templates to print and fill in. Instant PDF download.</p><ul class="cats shop-cats">' + packs.packs.map(function (p) { return '<li><a class="cat" href="/printables/#' + esc(p.id) + '"><img class="cat-pack" src="/images/packs/' + esc((p.bundle ? p.bundle[0] : p.id)) + '-1.jpg?v=' + BUILD + '" alt="" width="397" height="562" loading="lazy"><span><strong>' + esc(p.title) + '</strong><span class="n">' + money(p.price) + ', ' + p.pages + ' pages</span><span class="blurb">' + esc(p.for) + '</span></span></a></li>'; }).join("") + '</ul><p><a class="btn btn-alt" href="/printables/">All printables, and a free one</a></p></section>' : "") +
       (it.length ? '<section aria-labelledby="shop-items-h" class="shop-sec"><h2 id="shop-items-h">Everyday products</h2><p class="muted">Well-reviewed tools and aids chosen for autistic and ADHD people, families and professionals.</p>' + catTiles(it, "product") + '</section>' : "") +
       '<p class="muted" style="font-size:.9rem">' + DISCLOSURE + '</p>';
   }
@@ -965,7 +996,7 @@ footer .news-foot p { margin: 0; }
       var newsSec = '<section class="news-box" id="newsletter" aria-labelledby="hnews-h"><figure><img src="/images/illustrations/newsletter-letter.svg" alt="" loading="lazy" width="480" height="360"></figure>' +
         '<div class="news-text"><span class="label">Free newsletter</span><h2 id="hnews-h">Calm, useful news, twice a month</h2>' +
         '<p>New guides and free worksheets, books we recommend, and news from our forum and clinician directory. Pick what suits you.</p>' +
-        '<ul class="news-perks"><li>Free</li><li>Twice a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("hnews", ["family"]) + '</div></section>';
+        '<ul class="news-perks"><li>Free</li><li>Twice a month</li><li>No spam</li><li>Leave any time</li><li><a href="/printables/#free">Free printable when you join</a></li></ul>' + newsForm("hnews", ["family"]) + '</div></section>';
       return '<div class="home">' +
         '<section class="home-hero" aria-labelledby="hero-h"><div class="hero-text"><span class="label">Autism, ADHD and neurodivergence</span>' +
           '<h1 id="hero-h">Clear, calm help for neurodivergent people, families and professionals</h1>' +
@@ -1137,10 +1168,11 @@ footer .news-foot p { margin: 0; }
         '<section class="news-box" aria-labelledby="news-h" style="margin-top:1rem"><figure><img src="/images/illustrations/newsletter-letter.svg" alt="" width="480" height="360"></figure>' +
         '<div class="news-text"><span class="label">Free newsletter</span><h1 id="news-h" style="margin:0">The ND Resources newsletter</h1>' +
         '<p class="lede">Calm, useful news about autism, ADHD and neurodivergence, twice a month.</p>' +
-        '<ul class="news-perks"><li>Free</li><li>Twice a month</li><li>No spam</li><li>Leave any time</li></ul>' + newsForm("pnews", ["family"]) + '</div></section>' +
+        '<ul class="news-perks"><li>Free</li><li>Twice a month</li><li>No spam</li><li>Leave any time</li><li><a href="/printables/#free">Free printable when you join</a></li></ul>' + newsForm("pnews", ["family"]) + '</div></section>' +
         '<div class="prose" style="margin-top:2rem"><h2>What you get</h2><ul>' +
           '<li><strong>Families and everyday life:</strong> new plain-language guides, free worksheets, books and products we recommend, and news from our community forum. For neurodivergent adults, parents and carers.</li>' +
           '<li><strong>Professionals:</strong> new career guides, assessment and screening updates, books for your practice and news about Find a clinician. For assessors, clinicians, prescribers, teachers and support workers.</li></ul>' +
+        '<p><strong>A free printable to say thank you:</strong> when you confirm your email, you get our <em>Calm kit starter</em> (families: 30 calm-down ideas, break cards and a calm kit checklist) or our <em>Assessment appointment checklist</em> (professionals), or both. <a href="/printables/">See all printables</a>.</p>' +
         '<p>Tick one or both. We never sell or share your email address, and we never send adverts from other companies.</p>' +
         '<h2>How it works</h2><ol><li>Enter your email address and choose your topics.</li><li>We send you an email with a link. Click it to confirm. This stops anyone signing you up without asking.</li><li>We send you a short welcome email, then a newsletter twice a month.</li></ol>' +
         '<p>Every email has a link at the bottom to leave. Read how we look after your email address in our <a href="/privacy/#newsletter">privacy notice</a>.</p></div>';
@@ -1157,6 +1189,7 @@ footer .news-foot p { margin: 0; }
         '<h2>Cookies and storage on your device</h2><p>This site does not set cookies. If you change Comfort settings (text size, spacing or softer colours), your choice is saved in your browser\'s local storage so it is remembered next time. It never leaves your device, and you can clear it in your browser settings. Fonts, images and videos are served from our own website.</p>' +
         '<h2>Links to Amazon and other sites</h2><p>Book and product links go to Amazon UK. As an Amazon Associate we earn from qualifying purchases. When you click a link, Amazon may set its own cookies to record that you came from our site, under Amazon\'s own privacy notice. We do not receive your name or what else you buy. Free resource links go to other organisations, whose own privacy policies apply.</p>' +
         '<h2>Clinician directory</h2><p>If you use Find a clinician, you contact clinicians directly through their own website, email or phone. We do not see or keep what you send them. If you are a clinician who applies to be listed, we use the details you send to check your registration and to publish and bill your listing (our legal basis is our contract with you, or for free listings our legitimate interest and your consent). Listing details are public by design. Payments are processed by Stripe under its own privacy notice. We keep refused applications for 6 months and delete listing data within 30 days of a listing ending, except billing records we must keep by law. See the <a href="/find-a-clinician/terms/">directory terms</a>.</p>' +
+        '<h2 id="printables">Buying a printable pack</h2><p>When you buy a printable pack, Stripe takes your payment and tells us your email address, your name if you gave it, what you bought and the amount. We never see your card details. We use this to send your download link, to help if something goes wrong, and to keep the business and tax records the law requires (usually six years). Our legal basis is the contract with you and our legal obligations. Stripe\'s own privacy notice applies to the payment.</p>' +
         '<h2 id="newsletter">Newsletter</h2><p>If you sign up to our free newsletter, we keep your email address, the topics you chose (families and everyday life, professionals, or both), the page you signed up on, and when you signed up and confirmed. We use them only to send you the newsletter and a welcome email. Our legal basis is your consent.</p>' +
         '<ul><li><strong>Double opt-in:</strong> we send you an email with a link to confirm. If you do not click it within 7 days, we delete your sign-up.</li>' +
         '<li><strong>Who sends it:</strong> we use Brevo (Sendinblue SAS, an EU company in France) to store the mailing list and send the emails, under a data processing agreement. Brevo may record whether an email was opened or a link was clicked, so we can see which topics are useful. We never sell or share your email address with anyone else.</li>' +
@@ -1221,7 +1254,8 @@ footer .news-foot p { margin: 0; }
             '<p class="muted" style="font-size:.85rem">Product pages link to Amazon UK. ' + DISCLOSURE + '</p></section>' : "") +
           (faq.length ? '<section class="guide-sec faq" id="questions" aria-labelledby="questions-h"><h2 id="questions-h">Common questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div></section>' : "") +
           (rel.length ? '<section class="guide-sec see-also" id="related" aria-labelledby="related-h" style="max-width:none"><h2 id="related-h">Related guides</h2><div class="features">' + rel.map(function (k) { return '<a class="feature" href="' + guideUrl(k) + '"><span class="label">' + esc(k.label) + '</span><h3>' + esc(k.title) + '</h3><p class="muted">' + esc(clip(k.lede, 140)) + '</p><span class="go">' + esc(k.go || "Read the guide") + ' &rarr;</span></a>'; }).join("") + '</div></section>' : "") +
-          '<section class="news-box slim" aria-labelledby="gnews-h"><div class="news-text"><h2 id="gnews-h">Want more guides like this?</h2><p class="muted">Get our free newsletter: new guides, free worksheets and books we recommend, twice a month.</p>' + newsForm("gnews", g.parent === "professionals" ? ["pro"] : ["family"]) + '</div></section>' +
+          packPromo(g.id) +
+          '<section class="news-box slim" aria-labelledby="gnews-h"><div class="news-text"><h2 id="gnews-h">Want more guides like this?</h2><p class="muted">Get our free newsletter: new guides, free worksheets and books we recommend, twice a month. Join now and get a free printable.</p>' + newsForm("gnews", g.parent === "professionals" ? ["pro"] : ["family"]) + '</div></section>' +
           (srcs.length ? '<section class="guide-sec" id="sources" aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><p class="muted">This guide summarises the sources below in our own words. Links open in a new tab.</p>' + resList(srcs) +
           (g.parent === "families" ? '<p class="notice">This guide is general information, not medical advice. If you are worried about yourself or someone you care for, talk to your GP or care team.</p></section>' : '<p class="notice">This guide is general information to help you plan, not clinical, legal or careers advice. Follow your professional body, your employer and current NICE guidance.</p></section>') : '<section class="guide-sec"><p class="notice">This page is general information, not clinical advice. Follow your professional body, your employer and current NICE guidance.</p></section>') +
         '</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><ol>' + secs.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + esc(s.heading) + '</a></li>'; }).join("") + '</ol></nav></div>';
@@ -1657,6 +1691,63 @@ footer .news-foot p { margin: 0; }
   function dirPrice(t) { return t.monthly ? '<span class="dir-price">&pound;' + t.monthly + '<small> a month</small></span><span class="muted">or &pound;' + t.annual + ' a year (save 10%)</span>' : '<span class="dir-price">Free</span><span class="muted">' + esc(t.note || "") + '</span>'; }
   function dirCrumbs(last, mid) { return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> ' + (mid ? '<a href="/find-a-clinician/">Find a clinician</a> <span class="muted">/</span> ' : "") + '<span class="muted">' + esc(last) + '</span></p>'; }
 
+  // ---- Printables: our own paid packs and newsletter freebies (site/packs.json) ----
+  function money(p) { return "£" + (p / 100).toFixed(2); }
+  function packById(id) { return (packs.packs || []).filter(function (p) { return p.id === id; })[0]; }
+  function packBuy(p, cls) {
+    return p.payLink
+      ? '<a class="btn' + (cls ? " " + cls : "") + '" href="' + esc(p.payLink) + '" rel="nofollow">Buy for ' + money(p.price) + '<span class="sr-only">: ' + esc(p.title) + '</span></a>'
+      : '<span class="btn' + (cls ? " " + cls : "") + '" aria-disabled="true">Coming soon</span>';
+  }
+  function packPics(p) {
+    var ids = p.bundle || [p.id];
+    var pics = p.bundle ? ids.map(function (id) { return id + "-1"; }) : [p.id + "-1", p.id + "-2", p.id + "-3"];
+    return '<div class="pack-pics' + (p.bundle ? " fan" : "") + '">' + pics.map(function (s, i) { return '<img src="/images/packs/' + s + '.jpg?v=' + BUILD + '" alt="' + (i === 0 && !p.bundle ? "Cover page of " + esc(p.title) : "") + '" width="397" height="562" loading="lazy">'; }).join("") + '</div>';
+  }
+  function packCard(p) {
+    var save = p.bundle ? p.bundle.reduce(function (n, id) { var x = packById(id); return n + (x ? x.price : 0); }, 0) - p.price : 0;
+    return '<article class="pack pack-' + esc(p.colour) + '" id="' + esc(p.id) + '" aria-labelledby="pack-' + esc(p.id) + '-h">' + packPics(p) +
+      '<div class="pack-text"><span class="label">' + esc(p.for) + '</span><h3 id="pack-' + esc(p.id) + '-h">' + esc(p.title) + '</h3><p>' + esc(p.blurb) + '</p>' +
+      '<p class="pack-price"><strong>' + money(p.price) + '</strong> <span class="muted">' + (save > 0 ? "save " + money(save) + " &middot; " : "") + 'PDF, ' + p.pages + ' A4 pages, instant download</span></p>' +
+      '<details><summary>What is inside</summary><ol>' + p.contents.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join("") + '</ol></details>' +
+      packBuy(p) + '</div></article>';
+  }
+  // A small box on guides that a pack goes with
+  function packPromo(guideId) {
+    var p = (packs.packs || []).filter(function (x) { return (x.guides || []).indexOf(guideId) > -1; })[0];
+    if (!p) return "";
+    return '<section class="pack-promo pack-' + esc(p.colour) + '" aria-labelledby="ppromo-h"><img src="/images/packs/' + esc(p.id) + '-1.jpg?v=' + BUILD + '" alt="" width="397" height="562" loading="lazy">' +
+      '<div><span class="label">Printable pack from ND Resources</span><h2 id="ppromo-h">' + esc(p.title) + '</h2><p class="muted">' + esc(p.blurb) + ' ' + p.pages + ' pages to print and fill in, ' + money(p.price) + '.</p>' +
+      '<p class="pack-actions"><a class="btn" href="/printables/#' + esc(p.id) + '">See what is inside</a></p></div></section>';
+  }
+  pages.printables = function () {
+    var fam = (packs.packs || []).filter(function (p) { return p.audience === "families" && !p.bundle; }), pro = (packs.packs || []).filter(function (p) { return p.audience === "professionals"; }), bun = (packs.packs || []).filter(function (p) { return p.bundle; });
+    var free = packs.freebies || [];
+    var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
+    return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/shop/">Shop</a> <span class="muted">/ Printables</span></p>' +
+      '<div class="prose"><span class="label">Made by ND Resources</span><h1>Printable packs</h1>' +
+      '<p class="lede muted">Original worksheets, planners and templates you can print and fill in, written in plain language for autistic and ADHD people, families and professionals in the UK.</p></div>' +
+      '<ul class="news-perks pack-perks"><li>Instant PDF download</li><li>Print as many copies as you need</li><li>Secure payment by Stripe</li><li>Every sale supports our free guides</li></ul>' +
+      '<section class="shop-sec" aria-labelledby="pk-fam-h"><h2 id="pk-fam-h">For you and your family</h2><div class="packs">' + fam.map(packCard).join("") + '</div></section>' +
+      (bun.length ? '<section class="shop-sec" aria-labelledby="pk-bun-h"><h2 id="pk-bun-h">Bundle and save</h2><div class="packs">' + bun.map(packCard).join("") + '</div></section>' : "") +
+      (pro.length ? '<section class="shop-sec" aria-labelledby="pk-pro-h"><h2 id="pk-pro-h">For professionals</h2><div class="packs">' + pro.map(packCard).join("") + '</div></section>' : "") +
+      (free.length ? '<section class="news-box pack-free" id="free" aria-labelledby="pk-free-h"><div class="news-text"><span class="label">Free</span><h2 id="pk-free-h" style="margin:0">Get a free printable when you join our newsletter</h2>' +
+        '<ul class="pack-freelist">' + free.map(function (f) { return '<li><img src="/images/packs/' + esc(f.id) + '-1.jpg?v=' + BUILD + '" alt="" width="397" height="562" loading="lazy"><span><strong>' + esc(f.title) + '</strong> <span class="muted">(' + (f.interest === "pro" ? "Professionals" : "Families and everyday life") + ', ' + f.pages + ' pages)</span><br>' + esc(f.blurb) + '</span></li>'; }).join("") + '</ul>' +
+        '<p class="muted">Tick the topic you want: you get the printable for it as soon as you confirm your email.</p>' + newsForm("pknews", ["family"], "Join and get it free") + '</div></section>' : "") +
+      '<p class="muted" style="margin-top:1.5rem">Looking for our free worksheets? They are in the guides, for example <a href="/families/meltdowns-and-neurodivergence/#downloads">meltdowns</a>, <a href="/families/meltdown-warning-signs/#downloads">warning signs</a> and <a href="/families/executive-functioning-adhd/#downloads">executive function</a>.</p>' +
+      '<div class="prose" style="margin-top:2rem"><h2>Common questions</h2>' +
+        '<details><summary>How do I get my pack?</summary><p>Straight after you pay, you are taken to your download page. We also email you a download link, so you can download again on another device.</p></details>' +
+        '<details><summary>Can I print it more than once?</summary><p>Yes. Print as many copies as you need for your own family, your own classroom or your own clinic. Please do not share or resell the file itself.</p></details>' +
+        '<details><summary>Is this a diagnosis or medical advice?</summary><p>No. The packs help you organise information and plan. They cannot tell you whether someone is autistic or has ADHD, and they do not replace advice from your GP or care team.</p></details>' +
+        '<details><summary>Something went wrong</summary><p>Email ' + mail + ' with the email address you used to pay. We will send your link again or put it right.</p></details>' +
+      '<h2 id="terms">Printables terms</h2>' +
+        '<p>Printables are sold by One Medic Ltd, trading as ND Resources. Prices are in pounds sterling and include any VAT due. Payment is taken by Stripe; we never see your card details.</p>' +
+        '<p><strong>Your right to cancel.</strong> Printables are digital content. When you buy, you ask us to give you the download straight away and you agree that your 14-day right to cancel ends once the download starts (Consumer Contracts Regulations 2013). If a file is faulty, missing pages or will not download, tell us and we will fix it, replace it or refund you, as the Consumer Rights Act 2015 requires.</p>' +
+        '<p><strong>Licence.</strong> You may print and copy the pages for your own personal and family use, or for use with the children, pupils or clients you support directly. You may not share, upload, sell or give away the file, or the pages as a file. Copyright remains with One Medic Ltd.</p>' +
+        '<p><strong>Your details.</strong> We keep your email address and what you bought so we can send your download and help if something goes wrong. Read more in our <a href="/privacy/">privacy notice</a>.</p>' +
+      '</div>';
+  };
+
   pages.directory = function () {
     var s = dirState();
     return '<div class="dir">' + dirCrumbs("Find a clinician") +
@@ -1796,7 +1887,7 @@ footer .news-foot p { margin: 0; }
     if (fresh && dirFocus) { var df = document.getElementById("dir-filters"); if (df && df.elements[dirFocus]) df.elements[dirFocus].focus(); }
     document.querySelectorAll("[data-nav]").forEach(function (a) { if (a.dataset.nav === c.nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     if (!prerendered) {
-      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", community: "Community", news: "News", search: "Search", directory: "Find a clinician" };
+      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", community: "Community", news: "News", printables: "Printables", search: "Search", directory: "Find a clinician" };
       document.title = (titles[c.nav] ? titles[c.nav] + " · " : "") + "ND Resources";
     }
     setRails();
@@ -1955,10 +2046,10 @@ footer .news-foot p { margin: 0; }
     if (dataP) return dataP;
     var v = BUILD.indexOf("__") === 0 ? String(Date.now()) : BUILD;
     var get = function (f, fb) { return fetch("/" + f + "?v=" + v).then(function (r) { return r.json(); }).catch(function () { return fb; }); };
-    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), get("news.json", []), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; })])
+    dataP = Promise.all([get("products.json", []), get("site.json", { retailers: {} }), get("resources.json", { families: [], professionals: [], principles: [] }), get("guides.json", []), get("clinicians.json", { listings: [] }), get("news.json", []), get("packs.json", { packs: [], freebies: [] }), fetch("/directory-listings.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : { listings: [] }; }).catch(function () { return { listings: [] }; })])
       .then(function (res) { products = res[0]; site = res[1]; resources = res[2]; guides = res[3]; clinicians = res[4]; news = (res[5] || []).filter(function (n) { return n.status === "published"; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }); sIndex = null;
         // Listings published by the server (approved clinicians and their own edits) replace any with the same id
-        var live = (res[6] && res[6].listings) || [], ids = {};
+        packs = res[6] || packs; var live = (res[7] && res[7].listings) || [], ids = {};
         live.forEach(function (l) { ids[l.id] = 1; });
         clinicians.listings = (clinicians.listings || []).filter(function (l) { return !ids[l.id]; }).concat(live); route(); document.querySelectorAll(".site-search").forEach(function (f) { if (f.q.value.trim()) renderSearch(f); }); });
     return dataP;

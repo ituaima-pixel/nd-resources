@@ -1,0 +1,146 @@
+{
+  "note": "Our own printable packs. Paid packs are sold through Stripe payment links (payLink, filled in by the Stripe packs workflow). Freebies are sent to people who confirm the newsletter. The PDFs live in private/downloads/ and are uploaded outside public_html, so nobody can download them without a link from us. price is in pence.",
+  "packs": [
+    {
+      "id": "assessment-ready",
+      "title": "Getting ready for an autism or ADHD assessment",
+      "short": "Assessment preparation pack",
+      "for": "Parents and carers, and adults seeking their own assessment",
+      "audience": "families",
+      "price": 599,
+      "pages": 10,
+      "colour": "teal",
+      "blurb": "Gather everything an assessment team will ask about, in one place, while you wait. Works for children, teens and adults, NHS or private.",
+      "contents": [
+        "How to use this pack, and what assessors look for",
+        "All about me: a one-page profile",
+        "Early years and growing up: memory prompts",
+        "What we notice now: home, school or work, and out and about",
+        "Two-week observation diary",
+        "Evidence checklist: what to collect and where to find it",
+        "Letter asking school or college for information",
+        "On the day: what to bring, adjustments to ask for, questions to ask",
+        "After the assessment: notes and next steps",
+        "Waiting list and contacts log"
+      ],
+      "guides": ["waiting-for-an-assessment", "private-autism-assessment", "right-to-choose", "early-signs-of-autism", "adult-autism-adhd-signs", "autistic-girls-and-women"],
+      "file": "assessment-ready-pack.pdf",
+      "payLink": ""
+    },
+    {
+      "id": "school-send",
+      "title": "School and SEND support pack",
+      "short": "School and SEND pack",
+      "for": "Parents and carers of autistic and ADHD children and teens",
+      "audience": "families",
+      "price": 699,
+      "pages": 10,
+      "colour": "amber",
+      "blurb": "Plan school meetings, track what was agreed, and build the evidence for SEN support or an EHC needs assessment.",
+      "contents": [
+        "How to use this pack, and SEND support in each UK nation",
+        "One-page pupil profile for teachers",
+        "School day map: lessons, breaks and energy",
+        "Support and adjustments ideas checklist",
+        "School meeting planner",
+        "Meeting notes and actions log",
+        "Home and school communication sheet",
+        "Letter outline: asking for an EHC needs assessment (England)",
+        "Evidence log",
+        "Moving up: new class or new school plan"
+      ],
+      "guides": ["ehcp-and-send-changes", "school-distress", "teenagers-autism-adhd", "executive-functioning-adhd", "dyslexia", "dyspraxia-dcd"],
+      "file": "school-send-pack.pdf",
+      "payLink": ""
+    },
+    {
+      "id": "adult-everyday",
+      "title": "Everyday life planner for autistic and ADHD adults",
+      "short": "Adult everyday life planner",
+      "for": "Autistic, ADHD and AuDHD adults, diagnosed or not",
+      "audience": "families",
+      "price": 599,
+      "pages": 10,
+      "colour": "blue",
+      "blurb": "Plan around your energy, spot burnout early, and get ready to ask for adjustments at work and at the GP.",
+      "contents": [
+        "How to use this planner",
+        "My energy: what drains me and what refills me",
+        "My week, planned around energy",
+        "My sensory profile",
+        "Masking and recovery log",
+        "Burnout early warning and recovery plan",
+        "Workplace adjustments planner (and Access to Work)",
+        "Health appointment planner",
+        "Life admin tracker",
+        "Start and end of day checklists"
+      ],
+      "guides": ["autistic-and-adhd-burnout", "work-and-access-to-work", "adult-autism-adhd-signs", "masking-or-social-skills", "audhd-autism-and-adhd", "inattentive-adhd"],
+      "file": "adult-everyday-pack.pdf",
+      "payLink": ""
+    },
+    {
+      "id": "clinician-toolkit",
+      "title": "Neurodiversity-affirming assessment toolkit for clinicians",
+      "short": "Clinician assessment toolkit",
+      "for": "Autism and ADHD assessors, clinicians and prescribers",
+      "audience": "professionals",
+      "price": 1299,
+      "pages": 10,
+      "colour": "plum",
+      "blurb": "Original checklists and templates for the parts around the assessment: preparing, adjustments, differentials, report quality, feedback and signposting.",
+      "contents": [
+        "How to use this toolkit",
+        "Pre-assessment information checklist",
+        "Appointment adjustments form (for the person you are assessing)",
+        "Assessment day plan",
+        "Differential and co-occurring conditions prompts",
+        "Report quality checklist",
+        "Affirming language quick reference",
+        "Feedback appointment plan",
+        "After-assessment signposting sheet (to give to families and adults)",
+        "CPD reflection log"
+      ],
+      "guides": ["autism-assessors", "adhd-assessors", "child-assessment", "neurodiversity-affirming-language", "screening-tools", "ados-2-and-online-observations"],
+      "file": "clinician-toolkit-pack.pdf",
+      "payLink": ""
+    },
+    {
+      "id": "family-bundle",
+      "title": "Family bundle: all three family packs",
+      "short": "Family bundle",
+      "for": "Families and adults who want everything",
+      "audience": "families",
+      "price": 1399,
+      "pages": 30,
+      "colour": "green",
+      "bundle": ["assessment-ready", "school-send", "adult-everyday"],
+      "blurb": "The assessment, school and SEND, and adult everyday life packs together, for less than buying them separately.",
+      "contents": [
+        "Getting ready for an autism or ADHD assessment (10 pages)",
+        "School and SEND support pack (10 pages)",
+        "Everyday life planner for autistic and ADHD adults (10 pages)"
+      ],
+      "guides": [],
+      "payLink": ""
+    }
+  ],
+  "freebies": [
+    {
+      "id": "calm-starter",
+      "title": "Calm kit starter",
+      "interest": "family",
+      "pages": 3,
+      "blurb": "30 calm-down ideas sorted by sense, eight cut-out break cards, and a calm kit checklist.",
+      "file": "calm-kit-starter.pdf"
+    },
+    {
+      "id": "assessment-day-checklist",
+      "title": "Assessment appointment checklist for clinicians",
+      "interest": "pro",
+      "pages": 2,
+      "blurb": "A before, on the day and after checklist for autism and ADHD assessment appointments.",
+      "file": "assessment-day-checklist.pdf"
+    }
+  ]
+}
