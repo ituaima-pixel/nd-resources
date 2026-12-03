@@ -215,6 +215,9 @@ section + section { margin-top: 3.5rem; }
 .route-links a:hover span { text-decoration: underline; }
 .route-links .count { margin-left: auto; font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .route .btn { justify-self: start; }
+.route-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; align-content: start; }
+.route-chips a { display: inline-block; font-size: .9rem; line-height: 1.3; padding: .3rem .7rem; border-radius: 999px; background: var(--sunk); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.route-chips a:hover, .route-chips a:focus-visible { border-color: var(--accent); color: var(--accent); text-decoration: underline; }
 .gcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
 .gcard { display: grid; grid-template-rows: auto 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--ink); }
 .gcard:hover { border-color: var(--accent); }
@@ -911,6 +914,9 @@ footer .news-foot p { margin: 0; }
     return '<li data-cat="' + esc(n.category) + '"><a class="news-card" href="/news/' + esc(n.id) + '/"><span class="news-meta"><span class="news-cat">' + esc(newsCat(n.category)) + '</span><time datetime="' + esc(n.date) + '">' + esc(longDate(n.date)) + '</time></span><' + h + '>' + esc(n.title) + '</' + h + '><p class="muted">' + esc(n.summary) + '</p><span class="go">Read more &rarr;</span></a></li>';
   }
 
+  // Headings on /families/ (anchor id, heading, "group" in guides.json). Add new groups here.
+  var FAM_GROUPS = [["assess-h", "Getting an assessment", "assessment"], ["school-h", "School and SEND", "school"], ["adults-h", "Adults", "adults"], ["money-h", "Money and benefits", "money"], ["learning-h", "Dyslexia, dyspraxia and more", "learning"], ["adhd-h", "ADHD", "adhd"], ["autism-h", "Autism", "autism"], ["emotions-h", "Emotions and communication", "emotions"], ["everyday-h", "Everyday life", "everyday-life"], ["sensory-h", "Sensory", "sensory"]];
+  var PRO_GROUPS = [["guides-h", "Career guides", ""], ["assess-h", "Assessment and screening tools", "assessment"], ["cooc-h", "Co-occurring conditions", "co-occurring"]];
   var pages = {
     home: function () {
       var famGuides = guides.filter(function (g) { return g.parent === "families" && !g.hub; });
@@ -920,6 +926,7 @@ footer .news-foot p { margin: 0; }
       var tiles = function (list, unit) { return '<ul class="cats">' + list.map(function (c) {
           return '<li><a class="cat" href="/shop/' + c.id + '/"><span class="cat-icon" style="--tile:var(--tint-' + c.tint + ')">' + ICON[c.icon] + '</span><span><strong>' + esc(c.name) + '</strong><span class="n">' + c.n + ' ' + unit + (c.n === 1 ? "" : "s") + '</span></span></a></li>';
         }).join("") + '</ul>'; };
+      var chips = function (list, label) { return '<ul class="route-chips" aria-label="' + label + '">' + list.map(function (x) { return '<li><a href="' + x[0] + '">' + esc(x[1]) + '</a></li>'; }).join("") + '</ul>'; };
       var gl = function (g, short) { return '<li><a href="' + guideUrl(g) + '"><span>' + esc(short || g.navTitle || g.title) + '</span></a></li>'; };
       var shortT = { "autism-assessors": "Becoming an autism assessor", "adhd-assessors": "Becoming an ADHD assessor", "non-medical-prescriber": "Becoming a non-medical prescriber", "anxiety-and-neurodivergence": "Anxiety", "ocd-and-neurodivergence": "OCD", "tics-and-neurodivergence": "Tics and Tourette syndrome", "emotions-autism-adhd": "Understanding emotions", "meltdowns-and-neurodivergence": "Meltdowns", "double-empathy-problem": "The double empathy problem", "executive-functioning-adhd": "Executive functioning in ADHD", "movement-and-body-senses": "Balance, body awareness and body signals", "five-senses-autism-adhd": "Sound, sight, touch, smell and taste" };
       var proSubs = [["Career guides", ""], ["Assessment and screening tools", "assessment"], ["Co-occurring conditions", "co-occurring"]];
@@ -968,17 +975,15 @@ footer .news-foot p { margin: 0; }
         '<section aria-labelledby="routes-h"><div class="sec-head"><h2 id="routes-h">Where would you like to start?</h2></div><div class="routes">' +
           '<div class="route"><div class="route-top"><span class="route-icon">' + ICON.family + '</span><h3><a href="/families/">For you and your family</a></h3></div>' +
             '<p class="muted">For autistic and ADHD people, and the people who love and support them.</p>' +
-            '<ul class="route-links"><li class="sub">Guides</li>' + famGuides.map(function (g) { return gl(g, shortT[g.id]); }).join("") +
-            '<li class="sub">Free help</li><li><a href="/families/#free-links"><span>Trusted UK links and support</span></a></li></ul>' +
+            chips(FAM_GROUPS.filter(function (x) { return famGuides.some(function (g) { return (g.group || "") === x[2]; }); }).map(function (x) { return ["/families/#" + x[0], x[1]]; }).concat([["/families/#free-links", "Free trusted links"]]), "Family topics") +
             '<a class="btn btn-alt" href="/families/">All family help</a></div>' +
           '<div class="route ochre"><div class="route-top"><span class="route-icon">' + ICON.professionals + '</span><h3><a href="/professionals/">For professionals</a></h3></div>' +
             '<p class="muted">For clinicians, assessors, prescribers, teachers and support workers.</p>' +
-            '<ul class="route-links">' + proSubs.map(function (sub) { var gs = proGroup(sub[1]); return gs.length ? '<li class="sub">' + sub[0] + '</li>' + gs.map(function (g) { return gl(g, shortT[g.id]); }).join("") : ""; }).join("") + '</ul>' +
+            chips(PRO_GROUPS.filter(function (x) { return proGroup(x[2]).length; }).map(function (x) { return ["/professionals/#" + x[0], x[1]]; }), "Professional topics") +
             '<a class="btn btn-alt" href="/professionals/">All for professionals</a></div>' +
           '<div class="route brown"><div class="route-top"><span class="route-icon">' + ICON.shop + '</span><h3><a href="/shop/">Shop</a></h3></div>' +
             '<p class="muted">' + products.filter(isBook).length + ' books and ' + products.filter(isItem).length + ' everyday products we recommend. Links go to Amazon UK.</p>' +
-            '<ul class="route-links"><li class="sub">Books</li>' + cats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") +
-            (icats.length ? '<li class="sub">Products</li>' + icats.map(function (c) { return '<li><a href="/shop/' + c.id + '/"><span>' + esc(c.name) + '</span><span class="count">' + c.n + '</span></a></li>'; }).join("") : "") + '</ul>' +
+            chips(cats.map(function (c) { return ["/shop/" + c.id + "/", c.name]; }).concat(icats.length ? [["/shop/#shop-items-h", "Everyday products"]] : []), "Shop categories") +
             '<a class="btn btn-alt" href="/shop/">Browse the shop</a></div>' +
         '</div></section>' +
         (news.length ? '<section class="home-news" aria-labelledby="hlatest-h"><div class="sec-head"><h2 id="hlatest-h">Latest news</h2><a href="/news/">All news</a><p class="muted">Inspiring stories and UK news about all kinds of neurodivergence, in plain language.</p></div><ul class="news-list">' + news.slice(0, 3).map(function (n) { return newsCard(n); }).join("") + '</ul></section>' : "") +
@@ -1053,7 +1058,7 @@ footer .news-foot p { margin: 0; }
     families: function () {
       var r = resources ? resources.families : [];
       return '<div class="res-intro"><span class="label">Resources</span><h1>For you and your family</h1><p class="prose muted">Whether you have just been diagnosed, are waiting for an assessment, or are supporting someone you love, these are good places to start. All links are free and open in a new tab.</p></div>' +
-        [["assess-h", "Getting an assessment", "assessment"], ["school-h", "School and SEND", "school"], ["adults-h", "Adults", "adults"], ["money-h", "Money and benefits", "money"], ["learning-h", "Dyslexia, dyspraxia and more", "learning"], ["adhd-h", "ADHD", "adhd"], ["autism-h", "Autism", "autism"], ["emotions-h", "Emotions and communication", "emotions"], ["everyday-h", "Everyday life", "everyday-life"], ["sensory-h", "Sensory", "sensory"]].map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
+        FAM_GROUPS.map(function (sec) { var gs = guides.filter(function (g) { return g.parent === "families" && !g.hub && (g.group || "") === sec[2]; }); return gs.length ? '<section aria-labelledby="' + sec[0] + '" style="margin-bottom:2rem"><h2 id="' + sec[0] + '" style="margin-bottom:1rem">' + sec[1] + '</h2><div class="features">' + gs.map(function (g) {
           return '<a class="feature" href="' + guideUrl(g) + '"><span class="label">' + esc(g.label) + '</span><h3>' + esc(g.title) + '</h3><p class="muted">' + esc(g.lede) + '</p><span class="go">' + esc(g.go || "Read the guide") + ' &rarr;</span></a>';
         }).join("") + '</div></section>' : ""; }).join("") +
         '<h2 id="free-links" class="sr-only">Free trusted links</h2><div class="two-col"><div>' + r.map(function (g) { return '<section class="res-group"><h2>' + esc(g.heading) + '</h2>' + resList(g.items) + disclose(g) + '</section>'; }).join("") + '</div>' +
