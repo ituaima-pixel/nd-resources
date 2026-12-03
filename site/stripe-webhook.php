@@ -43,7 +43,7 @@ function set_tier(array &$rec, string $tier): void {
 function first_name(array $rec): string { return preg_replace('/[\r\n]+/', ' ', (string)$rec['listing']['name']); }
 function sign_off(): string { return "\nND Resources\nOne Medic Ltd, trading as ND Resources\n"; }
 
-// CPD courses: the course payment links carry ?client_reference_id=cpd-<course or bundle id>
+// Training courses: the course payment links carry ?client_reference_id=cpd-<course or bundle id>
 if ($type === 'checkout.session.completed' && strpos((string)($obj['client_reference_id'] ?? ''), 'cpd-') === 0) {
     require_once __DIR__ . '/course-lib.php';
     $ref = substr((string)$obj['client_reference_id'], 4);
@@ -52,7 +52,7 @@ if ($type === 'checkout.session.completed' && strpos((string)($obj['client_refer
     $paid = (int)($obj['amount_total'] ?? -1);
     $session = preg_replace('/[^A-Za-z0-9_]/', '', (string)($obj['id'] ?? ''));
     if (!$un || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        dir_mail(DIR_TO, 'Check CPD payment', "Stripe sent a CPD course payment we couldn't match (reference cpd-$ref, email $email, " . number_format($paid / 100, 2) . " GBP, session $session). Nobody was given access. Give access by hand at " . DIR_SITE . "/learn.php?grant=1\n");
+        dir_mail(DIR_TO, 'Check course payment', "Stripe sent a training course payment we couldn't match (reference cpd-$ref, email $email, " . number_format($paid / 100, 2) . " GBP, session $session). Nobody was given access. Give access by hand at " . DIR_SITE . "/learn.php?grant=1\n");
         done(200, 'Unknown CPD purchase');
     }
     // Stripe can send the same event twice: only act once per checkout
@@ -61,7 +61,7 @@ if ($type === 'checkout.session.completed' && strpos((string)($obj['client_refer
     @file_put_contents($flag, json_encode(['ref' => $ref, 'email' => $email, 'paid' => $paid, 'at' => gmdate('c')]));
     // A discount code can lower the price, so only flag payments above zero that are lower than expected
     if ($paid >= 0 && $paid < $un['price'] * 100 && empty($obj['total_details']['amount_discount'])) {
-        dir_mail(DIR_TO, "Check CPD payment: $email", "$email paid " . number_format($paid / 100, 2) . " GBP for {$un['title']} (price £{$un['price']}). Access was given anyway; check it in Stripe.\n");
+        dir_mail(DIR_TO, "Check course payment: $email", "$email paid " . number_format($paid / 100, 2) . " GBP for {$un['title']} (price £{$un['price']}). Access was given anyway; check it in Stripe.\n");
     }
     cpd_grant($email, $un['courses'], 'stripe ' . $session);
     $name = trim((string)($obj['customer_details']['name'] ?? ''));

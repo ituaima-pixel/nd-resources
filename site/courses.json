@@ -55,7 +55,7 @@
     "Reach and explain a clear outcome, including when the answer is uncertain",
     "Describe what good feedback and post-diagnostic support look like"
    ],
-   "description": "A self-paced CPD course for UK clinicians on running a NICE-aligned autism diagnostic assessment for children and adults, from referral to feedback and report. 2.5 hours of learning with a certificate of participation.",
+   "description": "A self-paced training course for UK clinicians on running a NICE-aligned autism diagnostic assessment for children and adults, from referral to feedback and report. 2.5 hours of learning with a certificate of participation.",
    "checked": "December 2026",
    "sources": [
     {
@@ -121,7 +121,7 @@
     "Recognise conditions that mimic or co-occur with ADHD in adults",
     "Avoid common pitfalls, including over- and under-diagnosis and poor-quality rapid assessments"
    ],
-   "description": "A self-paced CPD course for UK clinicians on assessing ADHD in adults to NICE NG87: lifetime history, collateral information, rating scales, impairment and pitfalls. 2 hours of learning with a certificate of participation.",
+   "description": "A self-paced training course for UK clinicians on assessing ADHD in adults to NICE NG87: lifetime history, collateral information, rating scales, impairment and pitfalls. 2 hours of learning with a certificate of participation.",
    "checked": "December 2026",
    "sources": [
     {
@@ -187,7 +187,7 @@
     "Recognise how anxiety, OCD, language disorder and intellectual disability overlap with autism and ADHD",
     "Know the adult differentials, including psychosis, personality disorders and bipolar disorder"
    ],
-   "description": "A self-paced CPD course for UK clinicians on differential diagnosis and co-occurrence in autism and ADHD assessments: trauma, attachment, anxiety, OCD, language disorder, psychosis and personality. 2 hours of learning with a certificate of participation.",
+   "description": "A self-paced training course for UK clinicians on differential diagnosis and co-occurrence in autism and ADHD assessments: trauma, attachment, anxiety, OCD, language disorder, psychosis and personality. 2 hours of learning with a certificate of participation.",
    "checked": "December 2026",
    "sources": [
     {
@@ -252,7 +252,7 @@
     "Recognise presentations that are common in autistic girls and women at different life stages",
     "Adapt history-taking and observation so that masked autism is not missed"
    ],
-   "description": "A self-paced CPD course for UK clinicians on recognising and assessing autism in girls and women: camouflaging, presentation differences, misdiagnosis, life stages and adapting assessments. 1.5 hours of learning with a certificate of participation.",
+   "description": "A self-paced training course for UK clinicians on recognising and assessing autism in girls and women: camouflaging, presentation differences, misdiagnosis, life stages and adapting assessments. 1.5 hours of learning with a certificate of participation.",
    "checked": "December 2026",
    "sources": [
     {
@@ -313,7 +313,7 @@
     "Write specific, practical recommendations for home, school (including EHCPs), work and the GP",
     "Handle consent, sharing, test material and records safely"
    ],
-   "description": "A self-paced CPD course for UK clinicians on writing autism and ADHD assessment reports: structure, evidence, neurodiversity-affirming language, recommendations for school, work and GPs, and information governance. 1.5 hours of learning with a certificate of participation.",
+   "description": "A self-paced training course for UK clinicians on writing autism and ADHD assessment reports: structure, evidence, neurodiversity-affirming language, recommendations for school, work and GPs, and information governance. 1.5 hours of learning with a certificate of participation.",
    "checked": "December 2026",
    "sources": [
     {
@@ -374,7 +374,7 @@
     "Plan safe titration and ongoing monitoring of growth, weight, blood pressure, heart rate and side effects",
     "Manage special situations, controlled drug prescribing, driving advice and shared care safely"
    ],
-   "description": "A self-paced CPD course for UK non-medical prescribers on ADHD medication: legal and professional framework, NICE NG87 medicine choices, baseline checks, titration, monitoring, controlled drugs, special situations and shared care. 2.5 hours of learning with a certificate of participation.",
+   "description": "A self-paced training course for UK non-medical prescribers on ADHD medication: legal and professional framework, NICE NG87 medicine choices, baseline checks, titration, monitoring, controlled drugs, special situations and shared care. 2.5 hours of learning with a certificate of participation.",
    "checked": "December 2026",
    "sources": [
     {
@@ -447,7 +447,7 @@
   },
   {
    "id": "all-courses",
-   "title": "All six CPD courses",
+   "title": "All six training courses",
    "price": 199,
    "hours": 12,
    "courses": [

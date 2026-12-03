@@ -1,4 +1,4 @@
-// CPD courses: turns the course files in courses/ into
+// Training courses: turns the course files in courses/ into
 //   site/courses.json      the public catalogue (titles, prices, outcomes, lesson titles, the free first lesson, payment links)
 //   .course-content/*.json the full courses with every lesson and quiz. The deploy uploads these one folder ABOVE
 //                          public_html (course-content/), so only learn.php can read them, for people who bought the course.

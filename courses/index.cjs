@@ -1,4 +1,4 @@
-// CPD courses: order on the site, bundles, Stripe payment links and the questions on /cpd/.
+// Training courses: order on the site, bundles, Stripe payment links and the questions on /training/.
 // Payment links: create one Stripe payment link per course and bundle (one-time price in GBP), then paste it below.
 // The site adds ?client_reference_id=cpd-<id> to each link so the Stripe webhook knows what was bought.
 // Leave a link empty and its button says "Coming soon".
@@ -13,7 +13,7 @@ module.exports = {
   ],
   bundles: [
     { id: "assessor-bundle", title: "Assessor bundle: all five assessment courses", price: 169, hours: 9.5, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports"], note: "Save £56" },
-    { id: "all-courses", title: "All six CPD courses", price: 199, hours: 12, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports", "adhd-prescribing-for-nmps"], note: "Save £85" },
+    { id: "all-courses", title: "All six training courses", price: 199, hours: 12, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports", "adhd-prescribing-for-nmps"], note: "Save £85" },
   ],
   payLinks: {
     // "autism-assessment-in-practice": "https://buy.stripe.com/...",

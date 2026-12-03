@@ -3,7 +3,7 @@ module.exports = {
   id: "autism-assessment-in-practice",
   title: "Autism assessment in practice: from referral to report",
   short: "How a good UK autism assessment runs, for children and adults: what NICE expects, gathering evidence, observation, deciding and giving feedback.",
-  description: "A self-paced CPD course for UK clinicians on running a NICE-aligned autism diagnostic assessment for children and adults, from referral to feedback and report. 2.5 hours of learning with a certificate of participation.",
+  description: "A self-paced training course for UK clinicians on running a NICE-aligned autism diagnostic assessment for children and adults, from referral to feedback and report. 2.5 hours of learning with a certificate of participation.",
   audience: "assessors",
   for: "Clinicians who assess, or are training to assess, autistic children, young people or adults",
   hours: 2.5,

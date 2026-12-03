@@ -1,5 +1,5 @@
 <?php
-// CPD courses: shared settings and helpers for learn.php (the learning area) and stripe-webhook.php (payments).
+// Training courses: shared settings and helpers for learn.php (the learning area) and stripe-webhook.php (payments).
 // Course lessons and quizzes live one folder above public_html in course-content/ (uploaded by the deploy),
 // so only people who bought a course can read them. Learner records are kept in course-learners/, also outside public_html.
 if (basename($_SERVER['SCRIPT_FILENAME'] ?? '') === basename(__FILE__)) { http_response_code(404); exit; }

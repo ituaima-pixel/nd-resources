@@ -3,7 +3,7 @@ module.exports = {
   id: "adult-adhd-assessment",
   title: "Adult ADHD assessment: history, rating scales and pitfalls",
   short: "How to assess ADHD in adults well: what NICE NG87 expects, taking a lifetime history, using rating scales properly and avoiding the common mistakes.",
-  description: "A self-paced CPD course for UK clinicians on assessing ADHD in adults to NICE NG87: lifetime history, collateral information, rating scales, impairment and pitfalls. 2 hours of learning with a certificate of participation.",
+  description: "A self-paced training course for UK clinicians on assessing ADHD in adults to NICE NG87: lifetime history, collateral information, rating scales, impairment and pitfalls. 2 hours of learning with a certificate of participation.",
   audience: "assessors",
   for: "Clinicians who assess, or are training to assess, adults for ADHD, in NHS, Right to Choose or private services",
   hours: 2,

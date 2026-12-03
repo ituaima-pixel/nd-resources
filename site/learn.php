@@ -1,5 +1,5 @@
 <?php
-// CPD courses: the learning area. Learners log in with an emailed link (no passwords), read lessons,
+// Training courses: the learning area. Learners log in with an emailed link (no passwords), read lessons,
 // write reflections, take the quiz and download their certificate and reflective log as a PDF.
 // Anyone can check a certificate at /learn.php?verify=<number>.
 //
@@ -26,7 +26,7 @@ const CPD_CSS = '.main{max-width:48rem}.crumbs{font-size:.92rem;color:var(--mute
   . 'fieldset.q{display:block;margin:0 0 1.2rem}fieldset.q legend{font-weight:700;line-height:1.4;padding:0 .3rem}fieldset.q label.c{margin:.45rem 0}.right{color:var(--accent);font-weight:700}.wrong{color:#a4372b;font-weight:700}'
   . 'select{font:inherit;padding:.55rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);max-width:100%}';
 function page(string $title, string $html): void {
-    dir_page($title, $html, CPD_CSS, "<a href='/cpd/'>CPD courses</a>", "<a href='/cpd/'>CPD courses</a><a href='/cpd/terms/'>Course terms</a>");
+    dir_page($title, $html, CPD_CSS, "<a href='/training/'>Training courses</a>", "<a href='/training/'>Training courses</a><a href='/training/terms/'>Course terms</a>");
 }
 
 // ---- Public: check a certificate ----
@@ -60,8 +60,8 @@ if ($email === '') {
             $throttle = cpd_sub('logins') . '/sent-' . cpd_key($to);
             if (!is_file($throttle) || filemtime($throttle) < time() - 60) {
                 @touch($throttle);
-                dir_mail($to, 'Your log-in link: ND Resources CPD courses',
-                    "Hello,\n\nUse this link to log in to your ND Resources CPD courses:\n" . cpd_login_link($to) . "\n\n"
+                dir_mail($to, 'Your log-in link: ND Resources training courses',
+                    "Hello,\n\nUse this link to log in to your ND Resources training courses:\n" . cpd_login_link($to) . "\n\n"
                     . "The link works once, for 30 minutes. After that you stay logged in on that device for 30 days.\n"
                     . "If you didn't ask for it, you can ignore this email.\n\nND Resources\nOne Medic Ltd, trading as ND Resources\n");
             }
@@ -69,9 +69,9 @@ if ($email === '') {
         page('Check your email', "<h1>Check your email</h1><p>If <strong>{$h($to)}</strong> has bought a course, we have emailed it a log-in link. It works once, for 30 minutes.</p><p class=note>Use the email address you paid with. Can't find the email? Check your spam folder, or email <a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a>.</p>");
     }
     page('Log in', (isset($_GET['bye']) ? "<p class=ok>You have logged out.</p>" : '')
-        . "<h1>Your CPD courses</h1><p>Enter the email address you paid with and we'll email you a log-in link. No password needed.</p>"
+        . "<h1>Your training courses</h1><p>Enter the email address you paid with and we'll email you a log-in link. No password needed.</p>"
         . "<form method=post><label class=f><span>Your email</span><input type=email name=email required autocomplete=email></label><button>Email me a log-in link</button></form>"
-        . "<p><small>Not bought a course yet? <a href='/cpd/'>See the CPD courses</a>.</small></p>");
+        . "<p><small>Not bought a course yet? <a href='/training/'>See the training courses</a>.</small></p>");
 }
 
 $me = cpd_learner($email);
@@ -115,14 +115,14 @@ if ($cid === '') {
         $status = !empty($pr['passed']) ? "<strong class=right>Passed</strong> · <a href='$self?c={$meta['id']}&cert=1'>Download certificate of participation and reflective log (PDF)</a>" : ($done >= $n ? "<a class=btn href='$self?c={$meta['id']}&quiz=1'>Take the quiz</a>" : "<a class=btn href='$self?c={$meta['id']}&l=" . min($done, $n - 1) . "'>" . ($done ? 'Carry on' : 'Start') . "</a>");
         $cards .= "<div class=card><h2>{$h($meta['title'])}</h2><p class=muted style='margin:0'>" . cpd_hours((float)$meta['hours']) . " of learning · $n lessons · {$h($until)}</p><div class=bar role=img aria-label='$done of $n lessons done'><span style='width:$pct%'></span></div><div class=row>$status</div></div>";
     }
-    if ($cards === '') $cards = "<p class=note>No courses on this email address yet. <a href='/cpd/'>See the CPD courses</a>, or email <a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a> if you have paid and nothing shows here.</p>";
-    page('My courses', $out . "<h1>My CPD courses</h1><p class=muted>Logged in as {$h($email)}.</p><div class=cards>$cards</div>"
+    if ($cards === '') $cards = "<p class=note>No courses on this email address yet. <a href='/training/'>See the training courses</a>, or email <a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a> if you have paid and nothing shows here.</p>";
+    page('My courses', $out . "<h1>My training courses</h1><p class=muted>Logged in as {$h($email)}.</p><div class=cards>$cards</div>"
         . (cpd_is_admin($email) ? "<p><a href='$self?grant=1'>Give someone a course</a></p>" : '')
         . "<p class=muted>Certificates can be checked by anyone at <a href='$self?verify='>this page</a> using the certificate number.</p>");
 }
 
 $meta = cpd_course_meta($cid);
-if (!$meta || !cpd_has($me, $cid)) page('No access', $out . "<h1>You don't have this course</h1><p>It may have ended, or it was bought with another email address. <a href='/cpd/'>See the CPD courses</a>.</p>");
+if (!$meta || !cpd_has($me, $cid)) page('No access', $out . "<h1>You don't have this course</h1><p>It may have ended, or it was bought with another email address. <a href='/training/'>See the training courses</a>.</p>");
 $course = cpd_course($cid);
 if (!$course) page('Not ready', $out . "<h1>This course is being updated</h1><p>Please try again in a few minutes.</p>");
 $pr = $me['progress'][$cid] ?? ['done' => [], 'reflections' => [], 'attempts' => 0];
