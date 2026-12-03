@@ -79,9 +79,20 @@ Post format in `site/news.json` (newest can go anywhere; the site sorts by date)
 }
 ```
 
-## 3. Approval (Elina says "go")
+## 3. Approval (one daily digest, "approve all")
 
-Drafts are committed with `"status": "published"` on the thread branch and opened as a pull request,
-with computer and phone screenshots sent to Elina in the project thread. Nothing reaches the live site
-until she says go and the pull request is merged (the merge deploys automatically).
-Build and check locally with `node scripts/build_pages.cjs` before opening the pull request.
+Since 3 Dec 2026 Elina gets **one digest a day** instead of a message per run:
+
+- The 8:35 AM and 1:35 PM runs draft quietly: they add posts to the one open news pull request
+  on the news thread's branch, and do not message her.
+- The 6:35 PM run drafts too, then posts the digest: every post waiting in the open news pull request
+  (numbered, headline, one line on why it matters, phone screenshot), the social post drafts for anything
+  that went live since the last digest (see `scripts/social/README.md`), and a short list of any other
+  open pull requests waiting for her.
+- Elina replies **"approve all"** (merge every waiting post), **"approve 1 and 3"**, or **"approve all except 2"**.
+  Before merging, posts she left out are moved off the branch (kept for the next digest unless she says drop them).
+- If nothing is waiting and nothing went live, the 6:35 PM run sends nothing.
+
+Drafts are committed with `"status": "published"` on the thread branch, in a pull request. Nothing
+reaches the live site until she approves and the pull request is merged (the merge deploys automatically).
+Build and check locally with `node scripts/build_pages.cjs` before updating the pull request.

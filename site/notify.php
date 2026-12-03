@@ -56,5 +56,78 @@ foreach (dir_listings_all() as $rec) {
         if ($stage === 'ended') dir_mail(DIR_TO, "Featured offer ended: {$l['name']}", "{$l['name']}'s free Featured listing ended on $date. The website now shows them as Basic automatically. They have been emailed how to renew.\n");
     }
 }
+
+// ---- Directory upkeep (added 3 Dec 2026) ----
+// Each email goes once: its key is saved in reminders-sent.txt.
+function once(string $key, string $to, string $subject, string $body): bool {
+    global $sent, $sentFile, $count;
+    if (isset($sent[$key])) return false;
+    if (!dir_mail($to, $subject, $body . "ND Resources\nOne Medic Ltd, trading as ND Resources\n")) return false;
+    @file_put_contents($sentFile, $key . "\n", FILE_APPEND);
+    $sent[$key] = 1;
+    $count++;
+    return true;
+}
+$due = [];   // registration rechecks for the owner
+foreach (dir_listings_all() as $rec) {
+    if (($rec['status'] ?? '') !== 'live' || empty($rec['created'])) continue;
+    $l = $rec['listing'] ?? [];
+    $first = preg_replace('/[\r\n]+/', ' ', (string)($l['name'] ?? ''));
+    $url = DIR_SITE . "/find-a-clinician/{$rec['id']}/";
+    $age = (int)(new DateTimeImmutable(substr($rec['created'], 0, 10)))->diff($today)->format('%a');
+    $plan = $rec['plan'] ?? 'Basic';
+    $stripe = $rec['stripe'] ?? [];
+
+    // 1. Approved for a paid plan but never paid: two friendly nudges, 7 and 21 days after approval
+    if (isset(DIR_PRICES[$plan]) && empty($stripe) && empty($l['featuredUntil']) && empty($l['offerEnded']) && ($l['tier'] ?? 'basic') === 'basic') {
+        foreach ([7, 21] as $n) {
+            if ($age >= $n && $age < $n + 7 && ($pay = dir_pay_text($plan, $rec['billing'] ?? 'Monthly', $rec['id'], $rec['email']))) {
+                once("{$rec['id']}|unpaid|$n", $rec['email'], "Finish setting up your $plan listing",
+                    "Dear $first,\n\nYour listing in Find a clinician is live as a free Basic listing: $url\n\n"
+                    . "You chose the $plan plan, which adds your photo, bio, contact details and higher placement. It switches on as soon as you pay:\n$pay\n\n"
+                    . "Happy to stay on Basic? Then there is nothing to do, and we won't remind you again" . ($n === 21 ? '' : ' after one more note') . ".\n\n");
+            }
+        }
+    }
+
+    // 2. Yearly plans: a heads-up 14 days before Stripe renews (renewal = the anniversary of the first payment)
+    if (!empty($stripe['active']) && ($stripe['billing'] ?? '') === 'Yearly' && !empty($stripe['since'])) {
+        $since = new DateTimeImmutable($stripe['since'], new DateTimeZone('Europe/London'));
+        $years = max(1, (int)$since->diff($today)->format('%y') + 1);
+        $renew = $since->modify("+$years years");
+        $left = (int)$today->diff($renew)->format('%r%a');
+        if ($left >= 0 && $left <= 14) {
+            $price = number_format(DIR_PRICES[$stripe['plan']][1] / 100, 0);
+            once("{$rec['id']}|renew|" . $renew->format('Y-m-d'), $rec['email'], "Your yearly listing renews on " . dir_nice_date($renew->format('Y-m-d')),
+                "Dear $first,\n\nThis is a reminder that your yearly {$stripe['plan']} listing in Find a clinician renews on " . dir_nice_date($renew->format('Y-m-d')) . " for £$price. Stripe takes the payment automatically, so there is nothing to do if you would like to stay listed.\n\n"
+                . "Your listing: $url\nTo change your card or plan, or to cancel before it renews: " . DIR_PORTAL_LINK . "\n\n");
+        }
+    }
+
+    // 3. Once a year, ask the clinician to check their details are still right
+    if ($age >= 365 && $age % 365 < 7) {
+        $yr = intdiv($age, 365);
+        once("{$rec['id']}|details|$yr", $rec['email'], 'Are your Find a clinician details still right?',
+            "Dear $first,\n\nIt's been " . ($yr === 1 ? 'a year' : "$yr years") . " since your listing went live in Find a clinician: $url\n\n"
+            . "Please take a minute to check that your services, fees, waiting time and contact details are still right. Log in with your email (no password needed) at " . DIR_SITE . "/account.php\n\nIf you no longer want to be listed, just reply and we will remove it.\n\n");
+    }
+
+    // 4. Registration checked more than 11 months ago: remind the owner to recheck (one email lists them all)
+    $checked = !empty($l['checked']) ? DateTimeImmutable::createFromFormat('!F Y', $l['checked'], new DateTimeZone('Europe/London')) : false;
+    if ($checked && $checked->modify('+11 months') <= $today) $due[] = $rec;
+}
+if ($due) {
+    $lines = '';
+    foreach ($due as $rec) {
+        $l = $rec['listing'];
+        $app = dir_load((string)($rec['app'] ?? ''));
+        $reg = $app ? trim(($app['data']['register'] ?? '') . ' ' . ($app['data']['regnumber'] ?? '')) : ($l['register'] ?? '');
+        $lines .= "- {$l['name']} ({$l['profession']}), last checked {$l['checked']}. Register: $reg " . ($app ? dir_register_url($app['data']['register'] ?? '') : '') . "\n";
+    }
+    once('recheck|' . $today->format('Y-m'), DIR_TO, 'Directory: ' . count($due) . ' registration check' . (count($due) === 1 ? '' : 's') . ' due',
+        "These Find a clinician listings were last checked against their register 11 or more months ago. Please check each one is still registered:\n\n$lines\n"
+        . "If someone is no longer registered, use Hide on their review page (the link in their original application email). To record a new check, tell Claude in the project, which updates the \"checked\" month.\n\n");
+}
+
 if ($changed) dir_publish();
 echo "Reminders sent: $count\n";

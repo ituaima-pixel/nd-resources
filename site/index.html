@@ -1148,11 +1148,12 @@ footer .news-foot p { margin: 0; }
     privacy: function () {
       var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/ Privacy and cookies</span></p>' +
-        '<div class="prose"><span class="label">Privacy</span><h1>Privacy and cookies</h1><p class="lede muted">How we look after your information when you use this website. Last updated 30 November 2026.</p>' +
-        '<h2>The short version</h2><ul><li>You can use the whole site without an account or giving us any personal details.</li><li>If you sign up to our free newsletter, we use your email address only to send it, and you can leave at any time.</li><li>We do not use analytics, advertising or tracking cookies.</li><li>Your comfort settings are saved only in your own browser.</li><li>When you follow a link to Amazon or another site, that site\'s own privacy policy applies.</li></ul>' +
+        '<div class="prose"><span class="label">Privacy</span><h1>Privacy and cookies</h1><p class="lede muted">How we look after your information when you use this website. Last updated 3 December 2026.</p>' +
+        '<h2>The short version</h2><ul><li>You can use the whole site without an account or giving us any personal details.</li><li>If you sign up to our free newsletter, we use your email address only to send it, and you can leave at any time.</li><li>We do not use cookies for analytics, advertising or tracking. We count visits with our own simple, cookie-free counter.</li><li>Your comfort settings are saved only in your own browser.</li><li>When you follow a link to Amazon or another site, that site\'s own privacy policy applies.</li></ul>' +
         '<h2>Who we are</h2><p>This website is run by One Medic Ltd, trading as ND Resources, which is the data controller for it. We are registered with the Information Commissioner\'s Office (registration number ZB860289). Contact: ' + mail + '.</p>' +
         '<h2>What we collect</h2><ul><li><strong>Server logs:</strong> like every website, our hosting company (SiteGround) records technical details of each visit, such as your IP address, browser type, the page requested and the time. These logs keep the site secure and working, and are kept for a limited time. Our legal basis is our legitimate interest in running a secure website.</li>' +
         '<li><strong>Emails you send us:</strong> if you email us, we use your email address and message only to reply, and keep them for as long as needed to deal with your message. Our legal basis is our legitimate interest in answering you.</li></ul>' +
+        '<h2 id="visit-counts">Visit counts</h2><p>To see which pages help people, our own website counts page visits and clicks on shop links. For each visit it keeps the page, the date and time, the name of the website you came from (for example google.com), whether you use a phone or a computer, and, for shop links, which shop and item. To count visitors without counting anyone twice, it makes a code from your connection and browser that changes every day and cannot be traced back to you. We do not store your IP address, use cookies or share these counts with anyone. Counts are kept for 13 months. If your browser sends a Do Not Track or Global Privacy Control signal, nothing is counted. Our legal basis is our legitimate interest in improving the site.</p>' +
         '<h2>Cookies and storage on your device</h2><p>This site does not set cookies. If you change Comfort settings (text size, spacing or softer colours), your choice is saved in your browser\'s local storage so it is remembered next time. It never leaves your device, and you can clear it in your browser settings. Fonts, images and videos are served from our own website.</p>' +
         '<h2>Links to Amazon and other sites</h2><p>Book and product links go to Amazon UK. As an Amazon Associate we earn from qualifying purchases. When you click a link, Amazon may set its own cookies to record that you came from our site, under Amazon\'s own privacy notice. We do not receive your name or what else you buy. Free resource links go to other organisations, whose own privacy policies apply.</p>' +
         '<h2>Clinician directory</h2><p>If you use Find a clinician, you contact clinicians directly through their own website, email or phone. We do not see or keep what you send them. If you are a clinician who applies to be listed, we use the details you send to check your registration and to publish and bill your listing (our legal basis is our contract with you, or for free listings our legitimate interest and your consent). Listing details are public by design. Payments are processed by Stripe under its own privacy notice. We keep refused applications for 6 months and delete listing data within 30 days of a listing ending, except billing records we must keep by law. See the <a href="/find-a-clinician/terms/">directory terms</a>.</p>' +
@@ -1970,6 +1971,25 @@ footer .news-foot p { margin: 0; }
     if (document.readyState === "complete") later(); else window.addEventListener("load", later);
     ["focusin", "pointerdown", "keydown"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest(".site-search, .shop-search, [data-filter], #topic-filter, #dir-filters")) loadData(); }, true); });
   }
+})();
+</script>
+<script>
+/* Visit counts: our own cookie-free counter (see /privacy/#visit-counts). One beacon per page, one per shop link click. */
+(function () {
+  if (location.hostname !== "www.neurodivergentresources.co.uk" || !navigator.sendBeacon) return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
+  function send(d) { try { navigator.sendBeacon("/hit.php", new Blob([JSON.stringify(d)], { type: "text/plain" })); } catch (e) {} }
+  var u = (location.search.match(/[?&]utm_source=([^&]+)/) || [])[1] || "", r = "";
+  try { r = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+  send({ k: "v", p: location.pathname, r: r, u: decodeURIComponent(u) });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href^='http']");
+    if (!a || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, ""), item = a.pathname;
+    var asin = a.href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/);
+    if (asin) item = asin[1];
+    send({ k: "c", p: location.pathname, s: h, i: item.slice(0, 120) });
+  }, true);
 })();
 </script>
 
