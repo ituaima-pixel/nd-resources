@@ -70,6 +70,7 @@ if ($email === '') {
         page('Check your email', "<h1>Check your email</h1><p>If <strong>{$h($to)}</strong> has bought a course, we have emailed it a log-in link. It works once, for 30 minutes.</p><p class=note>Use the email address you paid with. Can't find the email? Check your spam folder, or email <a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a>.</p>");
     }
     page('Log in', (isset($_GET['bye']) ? "<p class=ok>You have logged out.</p>" : '')
+        . (isset($_GET['paid']) ? "<p class=ok><strong>Thank you for your payment.</strong> We've emailed you a log-in link to start your course straight away (it can take a minute to arrive). It goes to the email address you paid with.</p>" : '')
         . "<h1>Your training courses</h1><p>Enter the email address you paid with and we'll email you a log-in link. No password needed.</p>"
         . "<form method=post><label class=f><span>Your email</span><input type=email name=email required autocomplete=email></label><button>Email me a log-in link</button></form>"
         . "<p><small>Not bought a course yet? <a href='/training/'>See the training courses</a>.</small></p>");
@@ -81,6 +82,7 @@ $post = $_SERVER['REQUEST_METHOD'] === 'POST';
 if ($post && !hash_equals($csrf, (string)($_POST['csrf'] ?? ''))) page('Try again', "<h1>Please try again</h1><p>That form had expired. <a href='$self'>Go back to your courses</a>.</p>");
 $hidden = "<input type=hidden name=csrf value='$csrf'>";
 $out = "<p class=crumbs><a href='$self'>My courses</a> · <a href='$self?logout=1'>Log out</a></p>";
+if (isset($_GET['paid'])) $out .= "<p class=ok><strong>Thank you for your payment.</strong> Your new course shows below within a minute. If it isn't there yet, refresh the page.</p>";
 
 // ---- Admins: give someone a course ----
 if (isset($_GET['grant']) && cpd_is_admin($email)) {

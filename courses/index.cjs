@@ -1,7 +1,10 @@
 // Training courses: order on the site, bundles, Stripe payment links and the questions on /training/.
-// Payment links: create one Stripe payment link per course and bundle (one-time price in GBP), then paste it below.
+// Payment links: made automatically by scripts/stripe/courses.cjs (run in every deploy when the STRIPE_SECRET_KEY
+// secret is set) and saved in courses/paylinks.json. A link pasted below wins over that file.
 // The site adds ?client_reference_id=cpd-<id> to each link so the Stripe webhook knows what was bought.
-// Leave a link empty and its button says "Coming soon".
+// No link and the button says "Coming soon".
+const fs = require("fs"), path = require("path");
+const made = fs.existsSync(path.join(__dirname, "paylinks.json")) ? JSON.parse(fs.readFileSync(path.join(__dirname, "paylinks.json"), "utf8")).links || {} : {};
 module.exports = {
   order: [
     "autism-assessment-in-practice",
@@ -15,9 +18,9 @@ module.exports = {
     { id: "assessor-bundle", title: "Assessor bundle: all five assessment courses", price: 169, hours: 9.5, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports"], note: "Save £56" },
     { id: "all-courses", title: "All six training courses", price: 199, hours: 12, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports", "adhd-prescribing-for-nmps"], note: "Save £85" },
   ],
-  payLinks: {
+  payLinks: Object.assign({}, made, {
     // "autism-assessment-in-practice": "https://buy.stripe.com/...",
-  },
+  }),
   intro: "Short, self-paced online courses for UK clinicians who assess for autism and ADHD or prescribe ADHD medication. Written to NICE guidance, with real-world case examples, reflective activities and a quiz. Pass the quiz to download a certificate of participation and a reflective log you can use for revalidation.",
   faq: [
     { q: "Who are the courses for?", a: "Registered UK health and care professionals who assess for autism or ADHD, or who prescribe or monitor ADHD medication: nurses, psychologists, doctors, speech and language therapists, occupational therapists, pharmacists and others working towards these roles. They are not a qualification to assess or prescribe. Always work within your own competence, your professional code and your employer's policies." },
