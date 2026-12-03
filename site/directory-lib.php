@@ -115,7 +115,7 @@ function dir_page(string $title, string $html): void {
        . ".foot{border-top:1px solid var(--line);background:var(--surface);padding:1.4rem 0}.foot .in{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.92rem;color:var(--muted)}"
        . "</style></head><body><header class=top><div class=in><a class=brand href='/'>$mark<span>ND Resources</span></a><nav aria-label='Directory'><a href='/find-a-clinician/'>Find a clinician</a></nav></div></header>"
        . "<main class=main id=content>$html</main>"
-       . "<footer class=foot><div class=in><span>&copy; " . date('Y') . " ND Resources</span><a href='/find-a-clinician/'>Find a clinician</a><a href='/find-a-clinician/terms/'>Directory terms</a><a href='/privacy/'>Privacy</a><a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a></div></footer></body></html>";
+       . "<footer class=foot><div class=in><span>&copy; " . date('Y') . " One Medic Ltd. All rights reserved.</span><a href='https://imaelinakreismane.org/'>A One Medic Ltd company</a><a href='/find-a-clinician/'>Find a clinician</a><a href='/find-a-clinician/terms/'>Directory terms</a><a href='/privacy/'>Privacy</a><a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a></div></footer></body></html>";
     exit;
 }
 
