@@ -102,6 +102,7 @@ I = {
  "plate": '<circle cx="100" cy="102" r="44"/><path d="M100 58v44M100 102l38 22M100 102l-38 22"/>',
  "lunchbox": '<rect x="56" y="70" width="88" height="66" rx="10"/><path d="M100 70v66M56 104h44M120 70v66"/>',
  "toothbrush": '<path d="M60 136l58-58"/><rect x="110" y="56" width="20" height="34" rx="6" transform="rotate(45 120 73)"/><path d="M128 70l8-8M134 76l8-8M122 64l8-8"/>',
+ "calmdevice": '<rect x="78" y="52" width="44" height="96" rx="22"/><path d="M90 72h20"/><path d="M60 92c-8 8-8 22 0 30M48 84c-14 14-14 32 0 46M140 92c8 8 8 22 0 30M152 84c14 14 14 32 0 46"/>',
  "toothpaste": '<path d="M60 118l60-40 16 24-60 40z"/><path d="M120 78l10-8 14 20-8 8"/><path d="M78 124l-8-12"/>'
 }
 
