@@ -1,0 +1,31 @@
+name: Forum starter posts
+
+# Posts the approved starter conversations and sets up "Ask a clinician" on the forum.
+# Runs when forum-seed/ changes on main, or by hand. Safe to re-run: nothing is posted twice.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "forum-seed/**"
+      - "scripts/forum/**"
+  workflow_dispatch:
+
+concurrency:
+  group: forum-seed
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Post to the forum
+        env:
+          DISCOURSE_API_KEY: ${{ secrets.DISCOURSE_API_KEY }}
+        run: node scripts/forum/seed.cjs

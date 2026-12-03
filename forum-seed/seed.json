@@ -1,0 +1,134 @@
+{
+  "note": "Starter conversations and the Ask a clinician category for forum.neurodivergentresources.co.uk. Posted by .github/workflows/forum-seed.yml as the NDresources admin account. Each topic has an externalId, so re-running never posts twice. Set approved to true only after Elina approves.",
+  "approved": false,
+  "postAs": "NDresources",
+  "group": {
+    "name": "clinicians",
+    "full_name": "Clinicians",
+    "title": "Clinician",
+    "flair_icon": "stethoscope",
+    "flair_bg_color": "2F6F73",
+    "flair_color": "FFFFFF",
+    "bio_raw": "Registered health and care professionals who answer questions in Ask a clinician. Every member of this group has been checked against their professional register by the ND Resources team."
+  },
+  "category": {
+    "name": "Ask a clinician",
+    "slug": "ask-a-clinician",
+    "color": "2F6F73",
+    "text_color": "FFFFFF",
+    "requireTopicApproval": true,
+    "about": "Ask a general question about autism, ADHD and other neurodivergence, and a registered clinician will reply. General information only, not personal medical advice. In an emergency call 999. For urgent help call NHS 111.\n\nPlease read [How Ask a clinician works]({{topic:seed-ask-a-clinician-rules}}) before you post. New questions are checked by a moderator before they appear, so it can take a little while for yours to show."
+  },
+  "topics": [
+    {
+      "externalId": "seed-ask-a-clinician-rules",
+      "category": "Ask a clinician",
+      "pin": "category",
+      "title": "How Ask a clinician works (please read before posting)",
+      "raw": "Welcome to **Ask a clinician**. This is a place to ask general questions about autism, ADHD and other kinds of neurodivergence, and get a reply from someone who works in the field.\n\n### Who answers\n\nQuestions are answered by Elina, who runs ND Resources, and by registered health and care professionals we invite. Everyone who answers has a **Clinician** badge next to their name. We check each one against their professional register (for example the GMC, NMC, HCPC or GPhC) before they get the badge, and their reply says what their profession is.\n\nOther members are welcome to share their own experience in the replies too. Please remember that only replies with the Clinician badge come from a professional.\n\n### What you can ask\n\nGeneral questions, such as:\n\n* What happens at an autism or ADHD assessment?\n* What is the difference between a GP referral and Right to Choose?\n* What does shared care mean for ADHD medication?\n* Which reasonable adjustments could someone ask for at work or school?\n* What do sensory or occupational therapy assessments look at?\n\n### What we can't do here\n\n* **We can't give personal medical advice.** We can't diagnose you or your child, say whether you should start, stop or change a medicine or a dose, or interpret your own test results or reports. For that, please talk to your GP, prescriber, pharmacist or care team.\n* **This is not for emergencies.** Replies can take a few days.\n* **We can't look at private information.** Please don't post reports, letters, photos, full names, dates of birth, school names or anything else that could identify you or your child.\n\n### If you need help now\n\n* **Call 999** if someone is in danger or seriously unwell.\n* **Call NHS 111** (or use 111.nhs.uk) for urgent medical help that isn't an emergency.\n* **Samaritans**: call 116 123, free, any time.\n* **Shout**: text SHOUT to 85258, free, any time.\n* For anything else, your GP is the best first step.\n\n### How it works\n\n1. Start a new topic in this category with a clear title, such as *\"How long do NHS ADHD waiting lists take?\"*\n2. A moderator checks it before it appears. This keeps everyone's details safe. We may edit out personal details, or reply privately if a question needs a GP rather than the forum.\n3. A clinician aims to reply within **7 days**. When a reply answers your question, you can mark it as the solution so others can find it.\n\nAnswers here are general information to help you understand your options and prepare for appointments. They don't create a clinician and patient relationship, and they don't replace care from your own GP or team.\n\nThe usual [forum rules](/t/16) apply. Thank you for asking. Your question will probably help someone else too.\n\n*The ND Resources team*"
+    },
+    {
+      "externalId": "seed-welcome",
+      "category": "Start here",
+      "title": "Welcome to the ND Resources Community",
+      "raw": "Hello, and welcome! We're really glad you're here.\n\nThis is a friendly space for neurodivergent adults, people who think they might be neurodivergent, and the parents and carers of neurodivergent children and young people. You don't need a diagnosis to join in, and you don't need to share one either.\n\n### Some places to start\n\n* **[Introductions](/c/introductions)**: say hello, if you'd like to.\n* **Autism, ADHD, AuDHD and Late diagnosis**: chat with people who get it.\n* **Work and study** and **Everyday life**: swap practical tips.\n* **Parents and carers**: a separate space for families.\n* **Ask a clinician**: general questions answered by registered professionals.\n* **Off-topic**: for everything else, especially special interests!\n\n### A few things to know\n\n* Please use a nickname if you prefer. Nobody here needs your real name.\n* Be kind. Everyone's experience is different, and all of them are valid.\n* Don't share personal details about yourself or anyone else, especially children.\n* If things feel too much, the [crisis and support topic](/t/17) has numbers you can call or text any time.\n\nThe forum is new and still small, so every post really does make a difference. If you're not sure what to say, the starter topics in each category are a good place to begin.\n\n*The ND Resources team*"
+    },
+    {
+      "externalId": "seed-introductions",
+      "category": "Introductions",
+      "title": "Say hello! Introduce yourself here",
+      "raw": "This is the place to say hello. Share as much or as little as you like. Here are a few ideas if you're stuck:\n\n* What would you like us to call you?\n* What brought you to the forum?\n* Something you love, or a special interest you could talk about for hours\n* Something you'd like to get from being here\n\nYou don't need to mention a diagnosis, and a one-line hello is just as welcome as a long post.\n\nWe'll start: ND Resources is a small UK website with free guides, worksheets and book lists about autism, ADHD and other neurodivergence. We started this forum so people can hear from others who just *get it*, and we're hoping it becomes that place.\n\nOver to you. 👋"
+    },
+    {
+      "externalId": "seed-autism-wish-understood",
+      "category": "Autism",
+      "title": "What's one thing you wish people understood about being autistic?",
+      "raw": "If you could get one message across to friends, family, colleagues or professionals, what would it be?\n\nIt could be something big, like how tiring masking is, or something small, like why you'd rather text than phone.\n\nThere are no wrong answers, and you're welcome to reply to someone else's post with \"same!\" too."
+    },
+    {
+      "externalId": "seed-autism-sensory-wins",
+      "category": "Autism",
+      "title": "Sensory wins: what has made your days easier?",
+      "raw": "Let's build a list of sensory things that really help. For example:\n\n* noise-cancelling headphones or loop earplugs\n* a weighted blanket or a heavy hoodie\n* sunglasses or a cap for bright shops\n* the clothes and labels you can actually stand\n* safe foods for hard days\n\nWhat works for you? And has anything people recommended *not* worked at all? That's useful to know too.\n\nIf you want to read more, our [five senses guide](https://www.neurodivergentresources.co.uk/families/five-senses-autism-adhd/) covers sound, sight, touch, smell and taste."
+    },
+    {
+      "externalId": "seed-adhd-hacks",
+      "category": "ADHD",
+      "title": "Your best \"it actually works\" ADHD tip",
+      "raw": "We've all seen the lists of ADHD tips that sound great and last about three days. So let's hear the ones that have actually stuck.\n\nIt could be:\n\n* how you remember appointments or bills\n* how you start a boring task\n* body doubling, timers, music, or something else entirely\n* a way you've made your home or desk work for your brain\n\nBonus points for tips that cost nothing. And no shame if your best tip is \"I've accepted I'll always lose my keys\"."
+    },
+    {
+      "externalId": "seed-adhd-waiting",
+      "category": "ADHD",
+      "title": "Waiting for an ADHD assessment? Let's keep each other company",
+      "raw": "Waiting lists for ADHD assessments in the UK can be very long, and the wait itself can be hard.\n\nIf you're waiting, or you've been through it, please share:\n\n* how long you've been waiting, or how long it took\n* whether you used Right to Choose, and how that went\n* what helped you get through the wait\n\nPlease don't share anything that could identify a particular clinic's staff, and remember that nobody here can tell you whether you have ADHD.\n\nOur guides on [waiting for an assessment](https://www.neurodivergentresources.co.uk/families/waiting-for-an-assessment/) and [Right to Choose](https://www.neurodivergentresources.co.uk/families/right-to-choose/) might help too."
+    },
+    {
+      "externalId": "seed-audhd-tug-of-war",
+      "category": "AuDHD",
+      "title": "When your autism and ADHD pull in different directions",
+      "raw": "A lot of AuDHD people describe a tug of war: wanting routine *and* craving novelty, needing quiet *and* needing stimulation, planning everything *and* then not being able to start.\n\nDoes that sound familiar? We'd love to hear:\n\n* where you notice the pull most\n* anything that helps you find a balance\n* what you wish you'd known sooner\n\nOur [AuDHD guide](https://www.neurodivergentresources.co.uk/families/audhd-autism-and-adhd/) has more on how the two can show up together."
+    },
+    {
+      "externalId": "seed-late-diagnosis-feelings",
+      "category": "Late diagnosis",
+      "title": "How did you feel after finding out as an adult?",
+      "raw": "Finding out you're neurodivergent later in life can bring up a lot at once. Some people feel relief, some feel grief for the younger version of themselves, some feel angry that nobody noticed, and many feel all of it.\n\nIf you're comfortable, tell us about the weeks and months afterwards:\n\n* What surprised you?\n* What helped?\n* Is there anything you'd say to someone who has just found out?\n\nThis topic is also for people who are self-identifying or still exploring. You're very welcome here, with or without a formal diagnosis."
+    },
+    {
+      "externalId": "seed-work-adjustments",
+      "category": "Work and study",
+      "title": "Reasonable adjustments that made a real difference",
+      "raw": "Reasonable adjustments can turn a hard job or course into a manageable one, but it can be hard to know what to ask for.\n\nWhat adjustments have helped you at work, university or college? For example:\n\n* written instructions after meetings\n* a quieter desk, or working from home some days\n* flexible start times\n* extra time, or a separate room, for exams\n* Access to Work support\n\nAnd if you asked and it *didn't* go well, sharing that is helpful too (without naming your employer).\n\nOur [work and Access to Work guide](https://www.neurodivergentresources.co.uk/families/work-and-access-to-work/) explains how to ask."
+    },
+    {
+      "externalId": "seed-everyday-christmas",
+      "category": "Everyday life",
+      "title": "Christmas and the holidays: how are you planning for them?",
+      "raw": "The holidays can be lovely and also a lot: busy shops, noise, changed routines, surprise visitors, new foods and present-opening on demand.\n\nHow are you planning to make this year easier for yourself or your family? Things people often mention:\n\n* a quiet room or a time-out plan at family gatherings\n* telling people about the plan in advance\n* safe foods on the table\n* fewer events, or shorter ones\n* saying no, and not explaining why\n\nShare what works for you, or what you're worried about. Our [Christmas and holidays guide](https://www.neurodivergentresources.co.uk/families/christmas-and-holidays/) has more ideas."
+    },
+    {
+      "externalId": "seed-everyday-small-wins",
+      "category": "Everyday life",
+      "title": "Small wins this week",
+      "raw": "A place to share the small wins that nobody else might notice.\n\nGot out of the house? Replied to that email? Ate a proper meal? Made a phone call you'd been avoiding for a month? It all counts.\n\nPost yours, and cheer on everyone else's. 🎉"
+    },
+    {
+      "externalId": "seed-parents-hello",
+      "category": "Parents and carers",
+      "title": "Say hello: introductions for parents and carers",
+      "raw": "Welcome to the parents' and carers' space. This category is just for families, so you can talk about what's going on at home and at school.\n\nIf you'd like to introduce yourself, you could share:\n\n* roughly how old your child or young person is\n* where you are in the journey (wondering, waiting, newly diagnosed, years in)\n* what you're hoping to find here\n\n**To keep children safe, please don't post their name, photo, school, or anything else that could identify them.** Using \"my son\", \"my daughter\" or \"my child\" is perfect.\n\nYou're not on your own with this. 💛"
+    },
+    {
+      "externalId": "seed-parents-school",
+      "category": "Parents and carers",
+      "title": "School, SEND support and EHCPs: where are you up to?",
+      "raw": "School is often the biggest worry for families. Whether you're just starting to talk to the SENCO, waiting on an EHC needs assessment, or appealing a decision, it helps to hear from others on the same road.\n\nWhere are you up to, and what's helped so far? Things others might want to know:\n\n* what made school meetings go better\n* support that actually made a difference in class\n* how you kept track of evidence and emails\n\nPlease don't name schools, staff or local authorities. Our guides on [EHCPs and SEND](https://www.neurodivergentresources.co.uk/families/ehcp-and-send-changes/) and [school distress](https://www.neurodivergentresources.co.uk/families/school-distress/) might help."
+    },
+    {
+      "externalId": "seed-parents-recharge",
+      "category": "Parents and carers",
+      "title": "How do you recharge?",
+      "raw": "Looking after a neurodivergent child can be wonderful and exhausting, sometimes in the same hour. And many parents are neurodivergent themselves.\n\nWhat helps you recharge, even for ten minutes? A walk, a podcast in the car, a group chat, a particular snack hidden at the back of the cupboard?\n\nNo judgement here. Looking after yourself is part of looking after them."
+    },
+    {
+      "externalId": "seed-offtopic-special-interests",
+      "category": "Off-topic",
+      "title": "Tell us about a special interest",
+      "raw": "Trains, Taylor Swift, fungi, Warhammer, the history of the Tudors, a particular TV show you've watched 40 times? We want to hear about it.\n\nTell us what you love and why. Info-dumping is not just allowed, it's encouraged. 😊"
+    },
+    {
+      "externalId": "seed-offtopic-watching",
+      "category": "Off-topic",
+      "title": "What are you watching, reading or playing at the moment?",
+      "raw": "Recommend something! Books, games, TV, films, podcasts, YouTube channels, anything.\n\nComfort rewatches very much count."
+    },
+    {
+      "externalId": "seed-feedback-wishlist",
+      "category": "Site Feedback",
+      "title": "What would you like to see on the forum?",
+      "raw": "The forum is brand new, so you get to help shape it.\n\nIs there a category we're missing? A topic you'd like a clinician to answer? Something that's confusing or hard to use? Tell us here and we'll read every reply.\n\nYou can also email community@neurodivergentresources.co.uk if you'd rather not post."
+    }
+  ],
+  "groupMembers": []
+}
