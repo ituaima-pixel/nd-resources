@@ -23,9 +23,17 @@
         "After the assessment: notes and next steps",
         "Waiting list and contacts log"
       ],
-      "guides": ["waiting-for-an-assessment", "private-autism-assessment", "right-to-choose", "early-signs-of-autism", "adult-autism-adhd-signs", "autistic-girls-and-women"],
+      "guides": [
+        "waiting-for-an-assessment",
+        "private-autism-assessment",
+        "right-to-choose",
+        "early-signs-of-autism",
+        "adult-autism-adhd-signs",
+        "autistic-girls-and-women"
+      ],
       "file": "assessment-ready-pack.pdf",
-      "payLink": ""
+      "payLink": "https://buy.stripe.com/00w7sM1nxc574J67VM57W0e",
+      "stripeMode": "live"
     },
     {
       "id": "school-send",
@@ -49,9 +57,17 @@
         "Evidence log",
         "Moving up: new class or new school plan"
       ],
-      "guides": ["ehcp-and-send-changes", "school-distress", "teenagers-autism-adhd", "executive-functioning-adhd", "dyslexia", "dyspraxia-dcd"],
+      "guides": [
+        "ehcp-and-send-changes",
+        "school-distress",
+        "teenagers-autism-adhd",
+        "executive-functioning-adhd",
+        "dyslexia",
+        "dyspraxia-dcd"
+      ],
       "file": "school-send-pack.pdf",
-      "payLink": ""
+      "payLink": "https://buy.stripe.com/dRmcN6fenc573F22Bs57W0f",
+      "stripeMode": "live"
     },
     {
       "id": "adult-everyday",
@@ -75,9 +91,17 @@
         "Life admin tracker",
         "Start and end of day checklists"
       ],
-      "guides": ["autistic-and-adhd-burnout", "work-and-access-to-work", "adult-autism-adhd-signs", "masking-or-social-skills", "audhd-autism-and-adhd", "inattentive-adhd"],
+      "guides": [
+        "autistic-and-adhd-burnout",
+        "work-and-access-to-work",
+        "adult-autism-adhd-signs",
+        "masking-or-social-skills",
+        "audhd-autism-and-adhd",
+        "inattentive-adhd"
+      ],
       "file": "adult-everyday-pack.pdf",
-      "payLink": ""
+      "payLink": "https://buy.stripe.com/9B63cw7LV5GJ6Re5NE57W0g",
+      "stripeMode": "live"
     },
     {
       "id": "clinician-toolkit",
@@ -101,9 +125,17 @@
         "After-assessment signposting sheet (to give to families and adults)",
         "CPD reflection log"
       ],
-      "guides": ["autism-assessors", "adhd-assessors", "child-assessment", "neurodiversity-affirming-language", "screening-tools", "ados-2-and-online-observations"],
+      "guides": [
+        "autism-assessors",
+        "adhd-assessors",
+        "child-assessment",
+        "neurodiversity-affirming-language",
+        "screening-tools",
+        "ados-2-and-online-observations"
+      ],
       "file": "clinician-toolkit-pack.pdf",
-      "payLink": ""
+      "payLink": "https://buy.stripe.com/fZu14o5DN5GJdfCgsi57W0h",
+      "stripeMode": "live"
     },
     {
       "id": "family-bundle",
@@ -114,7 +146,11 @@
       "price": 1399,
       "pages": 30,
       "colour": "green",
-      "bundle": ["assessment-ready", "school-send", "adult-everyday"],
+      "bundle": [
+        "assessment-ready",
+        "school-send",
+        "adult-everyday"
+      ],
       "blurb": "The assessment, school and SEND, and adult everyday life packs together, for less than buying them separately.",
       "contents": [
         "Getting ready for an autism or ADHD assessment (10 pages)",
@@ -122,7 +158,8 @@
         "Everyday life planner for autistic and ADHD adults (10 pages)"
       ],
       "guides": [],
-      "payLink": ""
+      "payLink": "https://buy.stripe.com/eVqfZi3vFb13a3q6RI57W0i",
+      "stripeMode": "live"
     }
   ],
   "freebies": [

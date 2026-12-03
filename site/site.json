@@ -39,7 +39,7 @@
   },
   "affiliateDisclosure": "Some links on this page are affiliate links. If you buy through them, ND Resources may earn a small commission at no extra cost to you.",
   "members": {
-    "open": false,
+    "open": true,
     "foundingOpen": true,
     "foundingPlaces": 100,
     "note": "Members area. Set open to true once the Stripe payment links are in MEM_PAY_LINKS (site/members-lib.php). Set foundingOpen to false when the founding places are taken (the owner gets an email)."
