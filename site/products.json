@@ -11582,5 +11582,36 @@
         "url": "https://www.amazon.co.uk/dp/B0C4K7LVKW?tag=ndresources-21"
       }
     ]
+  },
+  {
+    "id": "calmigo-handheld-calming-device",
+    "kind": "product",
+    "title": "CalmiGo Handheld Calming Device",
+    "subtitle": "CalmiGo",
+    "brand": "CalmiGo",
+    "type": "Sensory and calm tool",
+    "format": "Sold on Amazon UK",
+    "audience": [
+      "sensory",
+      "calm-corner"
+    ],
+    "topic": "Body signals",
+    "bestFor": "Older children, teens and adults",
+    "tags": [
+      "body signals",
+      "breathing",
+      "vibration",
+      "calm"
+    ],
+    "coverColor": "teal",
+    "tile": "calmdevice",
+    "summary": "A small handheld device you breathe through. Gentle vibration and light guide a slower out-breath, which can help settle the body when stress builds. Handy at the first warning signs.",
+    "note": "A drug-free relaxation aid, not a treatment. If anxiety or panic is frequent, talk to a GP.",
+    "buy": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.co.uk/dp/B0BLSYQ7MV?tag=ndresources-21"
+      }
+    ]
   }
 ]
