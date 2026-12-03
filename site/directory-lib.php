@@ -85,7 +85,9 @@ function dir_mail(string $to, string $subject, string $text, string $replyTo = D
     }
     return @mail($to, $subject, $body . "--$b--\r\n", $headers);
 }
-function dir_page(string $title, string $html): void {
+function dir_page(string $title, string $html, string $section = 'directory'): void {
+    $navHtml = $section === 'members' ? "<a href='/members/'>Members</a>" : "<a href='/find-a-clinician/'>Find a clinician</a>";
+    $footHtml = $section === 'members' ? "<a href='/members/'>Members</a><a href='/members/terms/'>Membership terms</a>" : "<a href='/find-a-clinician/'>Find a clinician</a><a href='/find-a-clinician/terms/'>Directory terms</a>";
     header('Content-Type: text/html; charset=utf-8');
     header('Cache-Control: no-store');
     header('X-Robots-Tag: noindex');
@@ -113,9 +115,9 @@ function dir_page(string $title, string $html): void {
        . "label.c{display:flex;align-items:flex-start;gap:.5rem;line-height:1.35}label.c input{margin:.15rem 0 0;flex:none;width:1.1rem;height:1.1rem;accent-color:var(--accent)}"
        . ".photo{display:flex;align-items:center;gap:1rem;margin:.3rem 0 .6rem}.photo img{border-radius:50%;object-fit:cover}"
        . ".foot{border-top:1px solid var(--line);background:var(--surface);padding:1.4rem 0}.foot .in{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.92rem;color:var(--muted)}"
-       . "</style></head><body><header class=top><div class=in><a class=brand href='/'>$mark<span>ND Resources</span></a><nav aria-label='Directory'><a href='/find-a-clinician/'>Find a clinician</a></nav></div></header>"
+       . "</style></head><body><header class=top><div class=in><a class=brand href='/'>$mark<span>ND Resources</span></a><nav aria-label='Section'>$navHtml</nav></div></header>"
        . "<main class=main id=content>$html</main>"
-       . "<footer class=foot><div class=in><span>&copy; " . date('Y') . " One Medic Ltd. All rights reserved.</span><a href='https://imaelinakreismane.org/'>A One Medic Ltd company</a><a href='/find-a-clinician/'>Find a clinician</a><a href='/find-a-clinician/terms/'>Directory terms</a><a href='/privacy/'>Privacy</a><a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a></div></footer></body></html>";
+       . "<footer class=foot><div class=in><span>&copy; " . date('Y') . " One Medic Ltd. All rights reserved.</span><a href='https://imaelinakreismane.org/'>A One Medic Ltd company</a>$footHtml<a href='/privacy/'>Privacy</a><a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a></div></footer></body></html>";
     exit;
 }
 

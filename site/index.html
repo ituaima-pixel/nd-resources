@@ -769,6 +769,7 @@ footer .news-foot p { margin: 0; }
       <li><a href="/professionals/">For professionals</a></li>
       <li><a href="/find-a-clinician/">Find a clinician</a></li>
       <li><a href="/community/">Community</a></li>
+      <li><a href="/members/">Members</a></li>
       <li><a href="/news/">News</a></li>
       <li><a href="/newsletter/">Newsletter</a></li>
       <li><a href="/about/">About</a></li>
@@ -1101,6 +1102,7 @@ footer .news-foot p { margin: 0; }
         '<section><h2>Spaces in the forum</h2><p class="muted" style="margin-bottom:1rem">Talk in the space that fits, or just read until you feel ready.</p><ul class="spaces">' +
           spaces.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span class="muted">' + esc(x[1]) + '</span></li>'; }).join("") +
           '<li class="sep"><strong>Parents and carers</strong><span class="muted">A separate area for parents and carers of neurodivergent children and teens.</span></li></ul></section>' +
+        '<div class="dir-cta"><div><h2>Want a little more? ND Resources Members</h2><p class="muted">The forum stays free. Members also get a private Members’ lounge, a monthly Q&amp;A and a library of printable templates.</p></div><a class="btn" href="/members/">See membership</a></div>' +
         '<section class="two-col"><div><h2 style="margin-bottom:1rem">Community rules</h2><p class="muted" style="margin-bottom:1rem">Everyone agrees to these when they join.</p><ol class="rules">' +
           rules.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span>' + esc(x[1]) + '</span></li>'; }).join("") + '</ol></div>' +
           '<aside class="aside" aria-label="How we keep the forum safe"><h3>How we keep it safe</h3><ul style="margin:0;padding-left:1.1rem;display:grid;gap:.4rem"><li>Volunteer moderators check reports every day.</li><li>New accounts are approved by a moderator.</li><li>Members can block, mute and report.</li><li>Only signed-in members can read posts.</li><li>Your email address is never shown.</li><li>Only essential cookies, no adverts or tracking.</li></ul></aside></section>' +
@@ -1163,6 +1165,7 @@ footer .news-foot p { margin: 0; }
         '<li><strong>Leaving:</strong> every email has a link to leave the newsletter. You can also email ' + mail + '. We then stop emailing you and remove you from our lists. Brevo keeps a record that you left so you are never emailed again by mistake.</li>' +
         '<li><strong>How long we keep it:</strong> until you leave, or after 2 years without any opened emails, when we remove you.</li></ul>' +
         '<h2>Community forum</h2><p>The community forum is a separate service with its own sign-up. Read the <a href="/community/privacy/">forum privacy notice</a>.</p>' +
+        '<h2 id="members">Members area</h2><p>If you become a paying member, we keep your email address, your plan, the dates you joined and left, and Stripe\'s customer and subscription references, so we can give you access, email you log-in links and handle billing. Stripe (Stripe Payments Europe Ltd) takes your payment under its own privacy notice; we never see your card details. If you join the forum with the same email address, we use it to add you to the forum Members group. Our legal basis is our contract with you. We keep membership records for 6 years after you leave, for tax and accounting. See the <a href="/members/terms/">membership terms</a>.</p>' +
         '<h2>Your rights</h2><p>Under UK GDPR you can ask to see, correct or delete personal information we hold about you, or object to how we use it. Email ' + mail + ' and we will reply within one month. If you are unhappy with how we handle your information, you can complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner\'s Office</a>.</p>' +
         '<h2>Changes</h2><p>We will update this page if anything changes, and show the date at the top.</p></div>';
     },
@@ -1398,7 +1401,7 @@ footer .news-foot p { margin: 0; }
   var sIndex = null;
   function buildIndex() {
     var docs = [], aud = function (p) { return (p.audience || []).map(function (a) { return AUD[a] || a; }).join(", "); };
-    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Shop", "All recommended books and everyday products."], ["/news/", "Neurodiversity news", "Inspiring stories and UK news about autism, ADHD, dyslexia, dyspraxia, Tourette syndrome and all neurodivergence."], ["/community/", "Community forum", "A free, private, moderated forum for neurodivergent adults, with a space for parents and carers."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
+    [["/families/", "For you and your family", "Guides, free trusted links and support for autistic and ADHD people and families."], ["/professionals/", "For professionals", "Career guides, assessment and screening tools, and co-occurring conditions."], ["/shop/", "Shop", "All recommended books and everyday products."], ["/news/", "Neurodiversity news", "Inspiring stories and UK news about autism, ADHD, dyslexia, dyspraxia, Tourette syndrome and all neurodivergence."], ["/community/", "Community forum", "A free, private, moderated forum for neurodivergent adults, with a space for parents and carers."], ["/members/", "ND Resources Members", "Membership: printable templates, a monthly Q&A and a private Members' lounge."], ["/about/", "About ND Resources", "Who we are and how the site works."]].forEach(function (x) { docs.push({ k: "page", url: x[0], title: x[1], sub: x[2], t: norm(x[1]), m: norm(x[2]), b: " " }); });
     SHOP_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Books: " + c[1], sub: n + " recommended books", t: norm("books " + c[1] + " " + (AUD[c[0]] || "")), m: norm("shop category"), b: " " }); });
     ITEM_LIST.forEach(function (c) { var n = productsFor(c[0]).length; if (n) docs.push({ k: "page", url: "/shop/" + c[0] + "/", title: "Products: " + c[1], sub: n + " recommended products", t: norm("products " + c[1]), m: norm("shop category products tools aids"), b: " " }); });
     guides.forEach(function (g) { docs.push({ k: "guide", url: guideUrl(g), title: g.title, sub: clip(g.lede, 150), label: g.label, t: norm(g.title + " " + (g.navTitle || "")), m: norm([g.label, g.lede, g.description].join(" ") + " " + (g.sections || []).map(function (x) { return x.heading; }).join(" ")), b: norm((g.sections || []).map(function (x) { return x.html; }).join(" ")) }); });
@@ -1725,6 +1728,61 @@ footer .news-foot p { margin: 0; }
       dirForm() + '<p class="muted">Already listed? <a href="/account.php">Log in to edit your listing</a>. Questions first? Email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.</p></div>';
   };
 
+  // Paid members area: public page (/members/) and terms (/members/terms/). The members-only part is members.php.
+  pages.members = function () {
+    var m = site.members || {}, open = !!m.open, founding = open && m.foundingOpen !== false;
+    var join = function (plan, label) { return open ? '<a class="btn" href="/members.php?join=' + encodeURIComponent(plan) + '">' + esc(label) + '</a>' : '<span class="btn" aria-disabled="true">Opening soon</span>'; };
+    var price = function (full, now, per) { return '<span class="dir-price">' + (founding ? '<s class="muted" style="font-size:1rem;font-weight:400">£' + full + '</s> £' + now : '£' + full) + ' <small>' + per + '</small></span>'; };
+    var gets = [
+      ["Template library", "Printable templates you can’t get on the free site, ready to fill in. School and EHCP letters, appointment and assessment prep, benefits evidence diaries, visual planners and more. A new pack every month.", "members-library"],
+      ["Monthly Q&A with Elina", "A 45-minute live video Q&A each month. Send questions in advance (anonymously if you like), keep your camera off if you prefer, and watch the recording later if you can’t make it.", "members-qa"],
+      ["Members’ lounge", "A private, calmer space on our forum for members only, a member badge, and first look at new guides before they go public.", "members-lounge"]
+    ];
+    var packs = [["School meetings and EHCP pack", "Meeting prep sheet, one-page profile, letter asking for an EHC needs assessment, and a meeting notes and actions log."], ["Appointment and assessment prep pack", "For adults and parents: what to say to the GP, a traits and examples log, childhood history prompts and questions to ask."], ["Benefits evidence diary pack", "A day-by-day diary and a ‘worst day’ sheet to gather evidence for PIP or DLA, and a checklist of what to send."]];
+    var faq = [
+      ["Is everything else still free?", "Yes. Every guide, the free worksheets, the shop, Find a clinician and the community forum stay free. Membership adds extras and helps keep the site going."],
+      ["Is the Q&A medical advice?", "No. Q&As share general information about autism, ADHD and neurodivergence, assessments, school and everyday life. Elina can’t assess, diagnose or advise on your own treatment in a group session. For that, talk to your GP, prescriber or care team."],
+      ["Do I have to show my face or use my name?", "No. You can join with your camera and microphone off and type a question, or send it before the session. The recording shows only the host and the questions read out, never members’ faces or names."],
+      ["How do I log in?", "With your email address. We email you a log-in link, so there’s no password to remember."],
+      ["How do I get into the Members’ lounge?", "Join the forum with the same email address you paid with. You’re added to the Members group automatically, usually within a minute (or the next morning if you joined the forum later)."],
+      ["Can I cancel?", "Yes, any time, from your Stripe billing page. You keep access until the end of the month or year you’ve paid for. There’s no fee to leave."],
+      ["Can I share the templates?", "Print and use them as much as you like for yourself, your family, your child’s school or your clinic. Please don’t post the files online or resell them."]
+    ];
+    return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/ Members</span></p>' +
+      '<div class="community">' +
+      '<section class="comm-hero"><div class="hero-text"><span class="label">Membership</span><h1>ND Resources Members</h1>' +
+        '<p class="lede" style="font-size:calc(1.15rem * var(--step));color:var(--muted)">Ready-to-use templates, a monthly Q&amp;A and a private members’ space, for neurodivergent adults, parents, carers and professionals. From £' + (founding ? '3.99' : '4.99') + ' a month.</p>' +
+        '<ul class="comm-facts"><li>New pack every month</li><li>Monthly live Q&amp;A</li><li>Private Members’ lounge</li><li>Cancel any time</li></ul>' +
+        '<div class="join-box" style="margin-top:1rem">' + join(founding ? "Founding monthly" : "Monthly", "Join for £" + (founding ? "3.99" : "4.99") + " a month") + '<span class="muted" style="font-size:.9rem">' + (open ? 'Secure payment by Stripe. Already a member? <a href="/members.php">Log in</a>.' : 'We are getting the members area ready. Join the <a href="/newsletter/">free newsletter</a> to hear when it opens.') + '</span></div></div>' +
+        '<figure style="margin:0"><img src="/images/illustrations/members-area.svg" alt="" width="480" height="360"></figure></section>' +
+      '<section aria-labelledby="gets-h"><h2 id="gets-h">What members get</h2><ul class="principles" style="margin-top:1rem">' + gets.map(function (g) { return '<li id="' + g[2] + '"><h3>' + esc(g[0]) + '</h3><p class="muted">' + esc(g[1]) + '</p></li>'; }).join("") + '</ul></section>' +
+      '<section aria-labelledby="packs-h"><h2 id="packs-h">In the library from day one</h2><p class="muted" style="margin-bottom:1rem">Printable A4 PDFs, written in plain UK English, with space to fill in by hand.</p><ul class="principles">' + packs.map(function (p) { return '<li><h3>' + esc(p[0]) + '</h3><p class="muted">' + esc(p[1]) + '</p></li>'; }).join("") + '</ul></section>' +
+      '<section aria-labelledby="price-h"><h2 id="price-h">Price</h2>' + (founding ? '<p class="dir-offer">Founding members: the first ' + (m.foundingPlaces || 100) + ' members pay a lower price for as long as they stay.</p>' : '') +
+        '<ul class="dir-tiers"><li class="dir-tier"><h3>Monthly</h3><p class="dir-price-wrap">' + price("4.99", "3.99", "a month") + '</p><ul class="checklist"><li>Everything in membership</li><li>Cancel any time</li></ul>' + join(founding ? "Founding monthly" : "Monthly", "Join monthly") + '</li>' +
+        '<li class="dir-tier is-highlight"><span class="dir-badge featured">2 months free</span><h3>Yearly</h3><p class="dir-price-wrap">' + price("49", "39", "a year") + '</p><ul class="checklist"><li>Everything in membership</li><li>Pay once a year</li></ul>' + join(founding ? "Founding yearly" : "Yearly", "Join yearly") + '</li></ul>' +
+        '<p class="muted">By joining you agree to the <a href="/members/terms/">membership terms</a>. Prices are what you pay.</p></section>' +
+      '<section class="faq prose"><h2>Questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join("") + '</div>' +
+        '<p class="notice">Membership content is general information, not medical advice. If you need help right now, call Samaritans free on 116 123, text SHOUT to 85258, or call 999 in an emergency.</p></section>' +
+      '</div>';
+  };
+
+  pages.membersTerms = function () {
+    var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
+    return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/members/">Members</a> <span class="muted">/ Membership terms</span></p>' +
+      '<div class="prose"><span class="label">Membership</span><h1>Membership terms</h1><p class="lede muted">The terms for ND Resources Members. Last updated 3 December 2026.</p>' +
+      '<h2>Who we are</h2><p>ND Resources is run by One Medic Ltd, trading as ND Resources. Contact: ' + mail + '.</p>' +
+      '<h2>What you get</h2><p>While your membership is active you can download the members’ template library, join the monthly Q&amp;A and watch recent recordings, and use the Members’ lounge on our community forum. We add a new template pack each month. We may change or improve what is included, and will tell you by email before removing anything major.</p>' +
+      '<h2>Paying</h2><p>Membership is £4.99 a month or £49 a year, or the founding price shown when you joined (£3.99 a month or £39 a year), which stays the same for as long as your membership continues. Payments are taken by Stripe and renew automatically until you cancel. If we ever change the price, we will email you at least 30 days before and you can cancel before it applies.</p>' +
+      '<h2>Cancelling</h2><p>You can cancel any time from your Stripe billing page (linked in the members area and your welcome email). You keep access until the end of the month or year you have paid for, and we do not charge you again.</p>' +
+      '<p><strong>Your 14-day right to cancel:</strong> under UK consumer law you can cancel within 14 days of joining for a full refund. Because the library is digital content you can download straight away, you agree when you join that this right ends once you download a pack. You can still cancel the renewal at any time. If something is wrong with a download, email us and we will put it right or refund you.</p>' +
+      '<h2>Using the templates</h2><p>You may print, fill in and copy the templates for yourself, your family, your child’s school or setting, or your own clinical or professional work. Please don’t share the files publicly, upload them elsewhere or sell them. They remain the copyright of One Medic Ltd.</p>' +
+      '<h2>Q&amp;As</h2><p>Q&amp;As give general information about autism, ADHD and neurodivergence. They are not individual medical, legal or financial advice, and joining does not make anyone your clinician. You can take part anonymously with your camera and microphone off. Please don’t share other members’ details or record the session yourself. We record only the host and the questions as read out, and keep recordings in the members area for 3 months.</p>' +
+      '<h2>The Members’ lounge</h2><p>The forum’s <a href="/community/">community rules</a> and <a href="/community/privacy/">privacy notice</a> apply. Your forum account is added to the Members group using the email address you paid with, and removed when your membership ends.</p>' +
+      '<h2>Your information</h2><p>We keep your email address, your plan, the dates you joined and left, and Stripe’s customer reference, to give you access and handle billing. Stripe processes your card details; we never see them. Our legal basis is our contract with you. We keep membership records for 6 years after you leave, as required for tax and accounting. See our <a href="/privacy/">privacy notice</a>.</p>' +
+      '<h2>Ending a membership</h2><p>We may end a membership, with a refund for any unused time, if someone breaks these terms or the forum rules seriously or repeatedly.</p>' +
+      '<p><a href="/members/">&larr; Back to Members</a></p></div>';
+  };
+
   pages.dirTerms = function () {
     var mail = '<a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>';
     return dirCrumbs("Directory terms", true) + '<div class="prose"><span class="label">For clinicians</span><h1>Directory terms for clinicians</h1><p class="lede muted">The terms for listing in Find a clinician on ND Resources. Last updated 29 November 2026.</p>' +
@@ -1776,6 +1834,7 @@ footer .news-foot p { margin: 0; }
     if (parts[0] === "news" && parts[1]) return { page: "newsPost", id: decodeURIComponent(parts[1]), nav: "news" };
     if (parts[0] === "404" || document.documentElement.hasAttribute("data-not-found")) return { page: "notfound", nav: "" };
     if (parts[0] === "community" && parts[1] === "privacy") return { page: "communityPrivacy", nav: "community" };
+    if (parts[0] === "members" && parts[1] === "terms") return { page: "membersTerms", nav: "members" };
     if (parts.length === 1 && pages[parts[0]] && parts[0] !== "product" && parts[0] !== "guide" && parts[0] !== "newsPost" && parts[0] !== "home") return { page: parts[0], nav: parts[0] };
     return { page: "home", nav: "home" };
   }
@@ -1796,7 +1855,7 @@ footer .news-foot p { margin: 0; }
     if (fresh && dirFocus) { var df = document.getElementById("dir-filters"); if (df && df.elements[dirFocus]) df.elements[dirFocus].focus(); }
     document.querySelectorAll("[data-nav]").forEach(function (a) { if (a.dataset.nav === c.nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     if (!prerendered) {
-      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", community: "Community", news: "News", search: "Search", directory: "Find a clinician" };
+      var titles = { home: "", shop: "Shop", families: "For you and your family", professionals: "For professionals", about: "About", community: "Community", members: "Members", news: "News", search: "Search", directory: "Find a clinician" };
       document.title = (titles[c.nav] ? titles[c.nav] + " · " : "") + "ND Resources";
     }
     setRails();

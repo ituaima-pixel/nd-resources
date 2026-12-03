@@ -137,6 +137,16 @@ const pages = [
     ld: [crumbs([["Home", "/"], ["Community", "/community/"], ["Privacy notice", "/community/privacy/"]])],
   },
   {
+    url: "/members/", title: "ND Resources Members: templates, Q&A and members' lounge",
+    description: "Join ND Resources Members for printable autism and ADHD templates (school, EHCP, assessments, benefits), a monthly live Q&A and a private forum lounge. From £3.99 a month.",
+    ld: [crumbs([["Home", "/"], ["Members", "/members/"]])],
+  },
+  {
+    url: "/members/terms/", title: "Membership terms | ND Resources",
+    description: "The terms for ND Resources Members: what is included, paying, cancelling, your 14-day right to cancel, using the templates and Q&As.",
+    ld: [crumbs([["Home", "/"], ["Members", "/members/"], ["Membership terms", "/members/terms/"]])],
+  },
+  {
     url: "/newsletter/", title: "Free autism and ADHD newsletter | ND Resources",
     description: "Sign up to the free ND Resources newsletter: new autism and ADHD guides, free worksheets, recommended books and community news, about once a month. Families or professionals.",
     ld: [crumbs([["Home", "/"], ["Newsletter", "/newsletter/"]])],
