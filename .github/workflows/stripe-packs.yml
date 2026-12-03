@@ -1,0 +1,39 @@
+name: Stripe printable packs
+
+# Makes the Stripe products, prices and payment links for the paid packs in site/packs.json, then saves the
+# payment links into packs.json on the branch you run it on. Run by hand only (Actions > Stripe printable packs >
+# Run workflow), after Elina has agreed the prices. Needs the GitHub secret STRIPE_SECRET_KEY (a restricted key
+# with write access to Products, Prices and Payment Links).
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: stripe-packs
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Create or update products and payment links
+        env:
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+        run: node scripts/stripe/packs.cjs
+      - name: Save the payment links
+        run: |
+          if [ -n "$(git status --porcelain site/packs.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site/packs.json
+            git commit -m "Add Stripe payment links for printable packs"
+            git push
+          else
+            echo "Payment links unchanged"
+          fi
