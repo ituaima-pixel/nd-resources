@@ -29,3 +29,7 @@ jobs:
         env:
           DISCOURSE_API_KEY: ${{ secrets.DISCOURSE_API_KEY }}
         run: node scripts/forum/seed.cjs
+      - name: Set the NDresources profile picture
+        env:
+          DISCOURSE_API_KEY: ${{ secrets.DISCOURSE_API_KEY }}
+        run: node scripts/forum/avatar.cjs
