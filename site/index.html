@@ -625,7 +625,62 @@ footer .news-foot p { margin: 0; }
   .top .wrap { gap: .5rem; }
   nav.main { order: 3; width: 100%; }
 }
+
+/* Finding things: small search in the top bar, guide finder, shop filters */
+.util-search { position: relative; display: block; }
+.util-search .search-row input { font-size: .85rem; width: 11.5rem; padding: .3rem .55rem .3rem 1.85rem; border: 1px solid var(--muted); border-radius: 6px; background-size: .95rem; background-position: .55rem center; transition: width .15s; }
+.util-search .search-row input:focus { width: 16rem; }
+@media (prefers-reduced-motion: reduce) { .util-search .search-row input { transition: none; } }
+.util-panel { display: none; position: absolute; right: 0; top: calc(100% + .35rem); width: min(27rem, calc(100vw - 2rem)); max-height: min(70vh, 34rem); overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 10px 28px rgba(0,0,0,.16); padding: .7rem .9rem .9rem; z-index: 60; text-align: left; }
+.util-search.open.has-q .util-panel { display: grid; gap: .5rem; }
+.util-panel .search-status { margin: 0; }
+.util-panel .sr-h { font-size: .85rem; }
+@media (max-width: 560px) {
+  .util .wrap, html.festive .util .wrap { flex-wrap: wrap; justify-content: flex-end; row-gap: .25rem; }
+  html.festive .util-right { display: contents; }
+  html.festive .xmas-greet { margin-right: auto; }
+  .util-search { order: 99; flex: 1 1 100%; padding-bottom: .2rem; }
+  .util-search .search-row input, .util-search .search-row input:focus { width: 100%; }
+  .util-panel { left: 0; right: auto; width: 100%; }
+}
+.finder { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.15rem; margin-bottom: 2rem; display: grid; gap: .6rem; }
+.finder-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: .8rem 1.2rem; align-items: end; }
+@media (max-width: 640px) { .finder-row { grid-template-columns: minmax(0, 1fr); } }
+.finder-field { display: grid; gap: .35rem; min-width: 0; position: relative; }
+.finder-field > label, .finder-lab { font-family: var(--font-display); font-weight: 500; font-size: .95rem; }
+.finder input[type="search"], .shop-tools input[type="search"] { font: inherit; width: 100%; box-sizing: border-box; padding: .6rem .8rem .6rem 2.3rem; border: 2px solid var(--muted); border-radius: 10px; color: var(--ink); background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2355626a' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21'/%3E%3C/svg%3E") no-repeat .75rem center / 1.05rem; }
+.finder input[type="search"]:focus-visible, .shop-tools input[type="search"]:focus-visible { border-color: var(--accent); }
+.jump { position: relative; }
+.jump summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .6rem .8rem; border: 2px solid var(--muted); border-radius: 10px; background: var(--surface); color: var(--ink); }
+.jump summary::-webkit-details-marker { display: none; }
+.jump summary::after { content: ""; width: .55rem; height: .55rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-25%) rotate(45deg); flex: none; }
+.jump[open] summary { border-color: var(--accent); }
+.jump[open] summary::after { transform: translateY(25%) rotate(-135deg); }
+.jump-list { list-style: none; margin: .35rem 0 0; padding: .35rem; position: absolute; left: 0; right: 0; z-index: 40; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 10px 28px rgba(0,0,0,.16); max-height: 60vh; overflow: auto; }
+.jump-list a { display: flex; justify-content: space-between; gap: .75rem; padding: .5rem .6rem; border-radius: 6px; color: var(--ink); text-decoration: none; }
+.jump-list a:hover, .jump-list a:focus-visible { background: var(--sunk); color: var(--accent); text-decoration: underline; }
+.jump-list .count { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.find-sec > h2, #free-links { scroll-margin-top: 6.5rem; }
+@media (max-width: 760px) { .find-sec > h2, #free-links { scroll-margin-top: 12rem; } }
+.finder-status { margin: 0; font-size: .92rem; color: var(--muted); min-height: 1.3em; }
+.finder-status:empty { display: none; }
+.linklike { font: inherit; background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; }
+.shop-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .8rem 1.2rem; align-items: end; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.15rem; margin-top: 1rem; }
+.shop-tools .tool { display: grid; gap: .35rem; min-width: 0; }
+.shop-tools label { font-family: var(--font-display); font-weight: 500; font-size: .95rem; }
+.shop-tools select { font: inherit; width: 100%; min-width: 0; padding: .6rem .7rem; border: 2px solid var(--muted); border-radius: 10px; background: var(--surface); color: var(--ink); }
+.shop-tools select:focus-visible { border-color: var(--accent); }
+.cat-jump .pick { display: flex; gap: .5rem; }
+.cat-jump select { flex: 1; }
+@media (min-width: 900px) { .shop-tools { grid-template-columns: 1.1fr 1fr 1.3fr; } .shop-tools:not(:has(#topic-filter)) { grid-template-columns: 1fr 1fr; } }
+.cat-jump .btn { padding: .55rem 1rem; }
+.shop-count { grid-column: 1 / -1; margin: 0; font-size: .92rem; color: var(--muted); }
+.shop-search { margin: 1.25rem 0 0; }
+.shop-results { margin-top: 1rem; }
+.shop-results:empty { display: none; }
+@media print { .util-search, .finder, .shop-tools, .shop-search { display: none; } }
 </style>
+<noscript><style>.needs-js, .util-panel { display: none !important; }</style></noscript>
 <style>html{color-scheme:light}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
 </head>
 <body>
@@ -636,6 +691,7 @@ footer .news-foot p { margin: 0; }
   <div class="wrap">
     <p class="xmas-greet festive-only"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.2 2.6 2.8.3-2.1 1.9.6 2.8L12 8.2 9.5 9.6l.6-2.8L8 4.9l2.8-.3z" fill="var(--ochre)"/><path d="M12 9l-6 8h3l-3 4h12l-3-4h3z" fill="var(--accent)"/><rect x="11" y="21" width="2" height="2" fill="var(--cover-brown)"/></svg><span>Merry Christmas<span class="hide-sm"> from ND Resources</span></span></p>
     <div class="util-right">
+    <form class="site-search util-search" role="search" action="/search/" method="get" data-where="util"><label for="q-util" class="sr-only">Search the site</label><div class="search-row"><input type="search" id="q-util" name="q" placeholder="Search the site" autocomplete="off" aria-describedby="q-util-status" aria-controls="q-util-panel"></div><div class="util-panel" id="q-util-panel"><p class="search-status" id="q-util-status" role="status" aria-live="polite"></p><div class="search-results"></div></div></form>
     <button class="util-btn festive-only" id="snow-toggle" aria-pressed="true">Snow: on</button>
     <button class="util-btn" id="comfort-toggle" aria-expanded="false" aria-controls="comfort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span>Comfort settings<span class="hide-sm">: text size, spacing and colours</span></span></button>
     </div>
@@ -800,7 +856,7 @@ footer .news-foot p { margin: 0; }
   }
   var BUILD = "__BUILD__";
   function card(p) {
-    return '<a class="card" href="' + esc(pUrl(p)) + '">' + cover(p) +
+    return '<a class="card" href="' + esc(pUrl(p)) + '" data-k="' + esc([p.author, p.brand, p.topic, (p.tags || []).join(" ")].join(" ")) + '">' + cover(p) +
       '<div class="card-body"><span class="label">' + esc((p.audience || []).map(function (x) { return AUD[x] || x; }).join(" / ") || p.type) + '</span><h3>' + esc(p.title) + '</h3><p class="muted">' + esc(p.subtitle) + '</p>' +
       (onAmazon(p) ? "" : '<div class="card-foot"><span class="price">' + esc(money(p)) + '</span><span class="muted" style="font-size:.85rem">' + esc(p.format) + '</span></div>') + '</div></a>';
   }
@@ -823,7 +879,8 @@ footer .news-foot p { margin: 0; }
   }
   function shopOverview() {
     var b = SHOP_LIST.filter(function (c) { return productsFor(c[0]).length; }), it = ITEM_LIST.filter(function (c) { return productsFor(c[0]).length; });
-    return '<div class="shop-head"><h1>Shop</h1><p class="muted prose">' + products.filter(isBook).length + ' books and ' + products.filter(isItem).length + ' everyday products we recommend for autism, ADHD, OCD and Tourette syndrome. Choose a category to see what is in it. Links take you to Amazon UK to buy.</p></div>' +
+    return '<div class="shop-head"><h1>Shop</h1><p class="muted prose">' + products.filter(isBook).length + ' books and ' + products.filter(isItem).length + ' everyday products we recommend for autism, ADHD, OCD and Tourette syndrome. Choose a category to see what is in it. Links take you to Amazon UK to buy.</p>' +
+      '<form class="finder shop-search" role="search" action="/search/" method="get"><div class="finder-field"><label for="shop-all-q">Search the shop</label><input type="search" id="shop-all-q" name="q" data-keep autocomplete="off" placeholder="Book title, author, or a product like ear defenders" aria-describedby="shop-all-status"></div><p class="finder-status" id="shop-all-status" role="status" aria-live="polite"></p><div class="shop-results"></div></form></div>' +
       '<section aria-labelledby="shop-books-h" class="shop-sec"><h2 id="shop-books-h">Books</h2><p class="muted">Choose who the book is for, or a topic.</p>' + catTiles(b, "book") + '</section>' +
       (it.length ? '<section aria-labelledby="shop-items-h" class="shop-sec"><h2 id="shop-items-h">Everyday products</h2><p class="muted">Well-reviewed tools and aids chosen for autistic and ADHD people, families and professionals.</p>' + catTiles(it, "product") + '</section>' : "") +
       '<p class="muted" style="font-size:.9rem">' + DISCLOSURE + '</p>';
@@ -982,8 +1039,14 @@ footer .news-foot p { margin: 0; }
       return '<p class="crumbs"><a href="/">Home</a> <span class="muted">/</span> <a href="/shop/">Shop</a> <span class="muted">/ ' + esc(AUD[filter] || filter) + '</span></p>' +
         '<div class="shop-head"><h1>' + esc(CAT_H1[filter] || "Shop") + '</h1><p class="muted prose">' + (itemCat ? esc(CAT_INTRO[filter]) + ' We have chosen well-reviewed products from trusted brands. Links take you to Amazon UK to buy.' : 'Books and everyday products we recommend for autism, ADHD, OCD and Tourette syndrome. Links take you to Amazon UK to buy.') + '</p>' + exampleNotice() +
 
-        (topics.length > 1 ? '<div class="topic-row"><label for="topic-filter">Topic</label><select id="topic-filter"><option value="all">All topics</option>' + topics.map(function (t) { return '<option' + (t === topic ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join("") + '</select><span class="muted" style="font-size:.9rem">' + shown.length + (itemCat ? ' product' : filter === "all" ? ' item' : ' book') + (shown.length === 1 ? '' : 's') + '</span></div>' : "") +
-        '</div><div class="grid">' + shown.map(card).join("") + '</div>' +
+        '<div class="shop-tools" role="group" aria-label="Find in this category">' +
+          '<div class="tool needs-js"><label for="shop-q">Search in ' + esc(AUD[filter] || "this category") + '</label><input type="search" id="shop-q" data-keep autocomplete="off" placeholder="' + (itemCat ? 'For example: timer' : 'Title, author or topic') + '" aria-describedby="shop-count"></div>' +
+          (topics.length > 1 ? '<div class="tool"><label for="topic-filter">Topic</label><select id="topic-filter"><option value="all">All topics</option>' + topics.map(function (t) { return '<option' + (t === topic ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join("") + '</select></div>' : "") +
+          '<form class="tool cat-jump" action="/shop/" method="get"><label for="cat-jump">Browse another category</label><div class="pick"><select id="cat-jump" name="c">' +
+            [["Books", SHOP_LIST], ["Everyday products", ITEM_LIST]].map(function (grp) { var cs = grp[1].filter(function (c) { return productsFor(c[0]).length; }); return cs.length ? '<optgroup label="' + grp[0] + '">' + cs.map(function (c) { return '<option value="' + c[0] + '"' + (c[0] === filter ? " selected" : "") + '>' + esc(c[1]) + '</option>'; }).join("") + '</optgroup>' : ""; }).join("") +
+          '</select><button class="btn btn-alt" type="submit">Go</button></div></form>' +
+          '<p class="shop-count" id="shop-count" role="status" aria-live="polite">' + shopCount(shown.length, itemCat) + '</p></div>' +
+        '</div><div class="grid shop-grid">' + shown.map(card).join("") + '</div>' +
         '<section class="shop-more" aria-labelledby="more-h"><h2 id="more-h">' + (itemCat ? "More product categories" : "More book categories") + '</h2>' + catTiles(others, itemCat ? "product" : "book") + '<p><a class="btn btn-alt" href="/shop/">See all shop categories</a></p></section>' +
         (shown.length ? "" : '<div class="notice prose"><p><strong>Our first downloads are coming soon.</strong> In the meantime, the free resources <a href="/families/">for you and your family</a> and <a href="/professionals/">for professionals</a> are ready to use.</p></div>');
     },
@@ -1236,6 +1299,85 @@ footer .news-foot p { margin: 0; }
   }
   function clip(t, n) { t = String(t || ""); if (t.length <= n) return t; t = t.slice(0, n - 1); return t.slice(0, t.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "…"; }
 
+  // Finding things on long pages: a type-to-filter box and a "Jump to a topic" list above the guide groups.
+  // The jump list is plain links in a <details> box, so it works without JavaScript.
+  function shopCount(n, itemCat) { return n + (itemCat ? " product" : " book") + (n === 1 ? "" : "s"); }
+  function addFinder(html, opts) {
+    var re = /<section aria-labelledby="([\w-]+)"([^>]*)><h2 id="\1"[^>]*>([^<]+)<\/h2><div class="features">([\s\S]*?)<\/div><\/section>/g, secs = [], first = -1, m;
+    while ((m = re.exec(html))) { if (first < 0) first = m.index; secs.push({ id: m[1], h: m[3], n: (m[4].match(/class="feature"/g) || []).length }); }
+    if (!secs.length) return html;
+    html = html.replace(/<section aria-labelledby="([\w-]+)"([^>]*)><h2 id="\1"/g, function (all, id, rest) { return '<section class="find-sec" aria-labelledby="' + id + '"' + rest + '><h2 id="' + id + '"'; });
+    var total = secs.reduce(function (a, x) { return a + x.n; }, 0), extra = opts.extra || [];
+    var box = '<div class="finder" id="finder"><div class="finder-row">' +
+      '<div class="finder-field needs-js"><label for="find-q">' + opts.label + '</label><input type="search" id="find-q" data-keep autocomplete="off" placeholder="' + opts.placeholder + '" aria-describedby="find-status"></div>' +
+      '<div class="finder-field"><span class="finder-lab" id="jump-lab">Jump to a topic</span><details class="jump"><summary aria-describedby="jump-lab">Choose from ' + (secs.length + extra.length) + ' topics</summary><ul class="jump-list">' +
+        secs.map(function (x) { return '<li data-for="' + x.id + '"><a href="#' + x.id + '"><span>' + x.h + '</span><span class="count">' + x.n + ' guide' + (x.n === 1 ? "" : "s") + '</span></a></li>'; }).join("") +
+        extra.map(function (x) { return '<li><a href="#' + x[0] + '"><span>' + x[1] + '</span></a></li>'; }).join("") +
+      '</ul></details></div></div><p class="finder-status" id="find-status" role="status" aria-live="polite" data-total="' + total + '"></p></div>';
+    return first > -1 ? html.slice(0, first) + box + html.slice(first) : html;
+  }
+  ["families", "professionals"].forEach(function (k) {
+    var orig = pages[k];
+    pages[k] = function () { return addFinder(orig(), k === "families"
+      ? { label: "Find a guide", placeholder: "Type a word, like sleep, school or PIP", extra: [["free-links", "Free trusted links"]] }
+      : { label: "Find a guide", placeholder: "Type a word, like ADOS, prescribing or OCD" }); };
+  });
+  function findToks(q) { return norm(q).trim().split(" ").filter(function (t) { return t && STOP.indexOf(" " + t + " ") < 0; }).map(variants); }
+  function matches(text, vs) { var t = norm(text); return vs.every(function (v) { return hit(t, v); }); }
+  function applyFind(input) {
+    var q = input.value.trim(), vs = findToks(q), shown = 0;
+    view.querySelectorAll(".find-sec").forEach(function (sec) {
+      var h = (sec.querySelector("h2") || {}).textContent || "", k = 0;
+      sec.querySelectorAll(".feature").forEach(function (a) { var ok = !vs.length || matches(h + " " + a.textContent, vs); a.hidden = !ok; if (ok) k++; });
+      sec.hidden = !k; shown += k;
+      var li = view.querySelector('.jump-list [data-for="' + sec.getAttribute("aria-labelledby") + '"]'); if (li) li.hidden = !k;
+    });
+    var st = document.getElementById("find-status"); if (!st) return;
+    if (!q || !vs.length) { st.innerHTML = ""; return; }
+    st.innerHTML = (shown ? shown + " guide" + (shown === 1 ? "" : "s") + " match “" + esc(q) + "”. " : "No guides on this page match “" + esc(q) + "”. <a href=\"/search/?q=" + encodeURIComponent(q) + "\">Search the whole site</a>. ") + '<button type="button" class="linklike" data-find-clear>Show all guides</button>';
+  }
+  function applyShopFind(input) {
+    var q = input.value.trim(), vs = findToks(q), n = 0, cards = view.querySelectorAll(".shop-grid .card");
+    cards.forEach(function (c) { var ok = !vs.length || matches(c.textContent + " " + (c.dataset.k || ""), vs); c.hidden = !ok; if (ok) n++; });
+    var st = document.getElementById("shop-count"), itemCat = ITEM_CATS.indexOf(filter) > -1; if (!st) return;
+    st.innerHTML = q && vs.length ? (n ? shopCount(n, itemCat) + " match “" + esc(q) + "”. " : "Nothing in this category matches “" + esc(q) + "”. <a href=\"/search/?q=" + encodeURIComponent(q) + "\">Search the whole site</a>. ") + '<button type="button" class="linklike" data-shop-clear>Show all</button>' : shopCount(cards.length, itemCat);
+  }
+  function applyShopAll(input) {
+    var q = input.value.trim(), out = view.querySelector(".shop-results"), st = document.getElementById("shop-all-status"); if (!out || !st) return;
+    if (!q) { out.innerHTML = ""; st.textContent = ""; return; }
+    if (!products.length) { st.textContent = "Loading…"; loadData(); return; }
+    var byId = {}; products.forEach(function (p) { byId[p.id] = p; });
+    var r = (runSearch(q) || []).filter(function (d) { return d.k === "book" && byId[d.id]; }).map(function (d) { return byId[d.id]; });
+    var nb = r.filter(isBook).length, ni = r.length - nb, max = 24;
+    st.innerHTML = r.length ? r.length + " match" + (r.length === 1 ? "" : "es") + " for “" + esc(q) + "”" + (nb && ni ? " (" + nb + " book" + (nb === 1 ? "" : "s") + ", " + ni + " product" + (ni === 1 ? "" : "s") + ")" : "") + (r.length > max ? ". Showing the best " + max + ". <a href=\"/search/?q=" + encodeURIComponent(q) + "\">See them all</a>" : "") + "." : "Nothing in the shop matches “" + esc(q) + "”. Try a shorter or different word.";
+    out.innerHTML = r.length ? '<div class="grid">' + r.slice(0, max).map(card).join("") + '</div>' : "";
+  }
+  var fTimer = null;
+  document.addEventListener("input", function (e) {
+    var id = e.target.id; if (id !== "find-q" && id !== "shop-q" && id !== "shop-all-q") return;
+    clearTimeout(fTimer); fTimer = setTimeout(function () { (id === "find-q" ? applyFind : id === "shop-q" ? applyShopFind : applyShopAll)(e.target); }, 120);
+  });
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest && e.target.closest("[data-find-clear], [data-shop-clear]");
+    if (c) { var inp = document.getElementById(c.hasAttribute("data-find-clear") ? "find-q" : "shop-q"); inp.value = ""; (c.hasAttribute("data-find-clear") ? applyFind : applyShopFind)(inp); inp.focus(); return; }
+    var j = e.target.closest && e.target.closest(".jump-list a"); if (j) j.closest("details").open = false;
+    document.querySelectorAll(".jump[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var d = e.target.closest && e.target.closest(".jump[open]"); if (d) { d.open = false; d.querySelector("summary").focus(); return; }
+    var u = e.target.closest && e.target.closest(".util-search"); if (u) { u.classList.remove("open"); if (!u.q.value) u.q.blur(); }
+  });
+  document.addEventListener("submit", function (e) {
+    var f = e.target;
+    if (f.classList.contains("cat-jump")) { e.preventDefault(); location.assign("/shop/" + encodeURIComponent(f.c.value) + "/"); }
+    if (f.classList.contains("shop-search")) { e.preventDefault(); applyShopAll(f.q); }
+  });
+  // The top-bar search shows its results in a small panel while it has focus
+  document.addEventListener("focusin", function (e) { var u = e.target.closest && e.target.closest(".util-search"); if (u) u.classList.add("open"); });
+  document.addEventListener("focusout", function (e) { var u = e.target.closest && e.target.closest(".util-search"); if (u && !(e.relatedTarget && u.contains(e.relatedTarget))) u.classList.remove("open"); });
+  document.addEventListener("pointerdown", function (e) { document.querySelectorAll(".util-search.open").forEach(function (u) { if (!u.contains(e.target)) u.classList.remove("open"); }); });
+
   // Site search: guides, books, section pages and free links, all searched in the browser
   function searchBox(where, q, hints) {
     var id = "q-" + where;
@@ -1289,6 +1431,7 @@ footer .news-foot p { margin: 0; }
   }
   function renderSearch(form, showAll) {
     var input = form.querySelector("input"), q = input.value.trim(), out = form.querySelector(".search-results"), st = form.querySelector(".search-status");
+    form.classList.toggle("has-q", !!q);
     if (!q) { out.innerHTML = ""; st.textContent = ""; return; }
     if (!products.length && !guides.length) { st.textContent = "Loading…"; return; }
     var r = runSearch(q) || [];
@@ -1636,7 +1779,14 @@ footer .news-foot p { margin: 0; }
     var fresh = !(firstRoute && prerendered) || c.page === "search" || (c.page === "directory" && !!location.search) || (c.page === "clinician" && !view.querySelector(".dir-profile")) || (c.page === "shop" && filter !== (c.filter || "all"));
     firstRoute = false;
     var dirFocus = document.activeElement && document.activeElement.closest && document.activeElement.closest("#dir-filters") ? document.activeElement.name : null;
+    var keep = {}, ae = document.activeElement, aeId = ae && ae.id && view.contains(ae) ? ae.id : "", caret = null;
+    view.querySelectorAll("[data-keep]").forEach(function (el) { if (el.value) keep[el.id] = el.value; });
+    try { if (aeId && ae.selectionStart != null) caret = ae.selectionStart; } catch (err) {}
     if (fresh) view.innerHTML = c.page === "product" ? pages.product(c.id) : c.page === "guide" ? pages.guide(c.id, c.parent, c.hub) : c.page === "clinician" ? pages.clinician(c.id) : c.page === "newsPost" ? pages.newsPost(c.id) : pages[c.page]();
+    if (fresh) {
+      Object.keys(keep).forEach(function (id) { var el = document.getElementById(id); if (!el) return; el.value = keep[id]; (id === "find-q" ? applyFind : id === "shop-q" ? applyShopFind : applyShopAll)(el); });
+      if (aeId && aeId !== "topic-filter") { var fe = document.getElementById(aeId); if (fe && fe !== document.activeElement) { fe.focus(); try { if (caret != null) fe.setSelectionRange(caret, caret); } catch (err) {} } }
+    }
     if (fresh && dirFocus) { var df = document.getElementById("dir-filters"); if (df && df.elements[dirFocus]) df.elements[dirFocus].focus(); }
     document.querySelectorAll("[data-nav]").forEach(function (a) { if (a.dataset.nav === c.nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     if (!prerendered) {
@@ -1813,7 +1963,7 @@ footer .news-foot p { margin: 0; }
     document.documentElement.setAttribute("data-rendered", "1"); setRails();
     var later = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(function () { loadData(); }, { timeout: 4000 }); };
     if (document.readyState === "complete") later(); else window.addEventListener("load", later);
-    ["focusin", "pointerdown", "keydown"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest(".site-search, [data-filter], #topic-filter, #dir-filters")) loadData(); }, true); });
+    ["focusin", "pointerdown", "keydown"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest(".site-search, .shop-search, [data-filter], #topic-filter, #dir-filters")) loadData(); }, true); });
   }
 })();
 </script>
