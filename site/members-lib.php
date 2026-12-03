@@ -52,7 +52,10 @@ function mem_plan_from_amount(int $pence): ?string {
     return null;
 }
 function mem_pay_link(string $plan, string $email = ''): string {
-    $u = MEM_PAY_LINKS[$plan] ?? '';
+    // Links made by scripts/stripe/members.cjs (in every deploy) are in members-paylinks.json; one pasted above wins
+    static $made = null;
+    if ($made === null) { $made = json_decode((string)@file_get_contents(__DIR__ . '/members-paylinks.json'), true)['links'] ?? []; }
+    $u = MEM_PAY_LINKS[$plan] ?: ($made[$plan] ?? '');
     if ($u === '') return '';
     return $u . (strpos($u, '?') === false ? '?' : '&') . 'client_reference_id=member' . ($email !== '' ? '&prefilled_email=' . rawurlencode($email) : '');
 }
