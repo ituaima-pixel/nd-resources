@@ -582,6 +582,13 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .cpd-free .lesson .box.case { border-left: 5px solid var(--accent); } .cpd-free .lesson .box.key { background: var(--tint-teal); border-color: transparent; } .cpd-free .lesson .box.warn { background: var(--tint-ochre); border-color: transparent; }
 .cpd-next { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: 1.25rem; }
 .cpd-next h3 { margin: 0 0 .3rem; } .cpd-next p { margin: 0; }
+.cpd-offer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.25rem; background: var(--tint-ochre); border-radius: var(--radius); padding: 1rem 1.25rem; margin: 0 0 1.75rem; }
+.cpd-offer h2, .cpd-offer h3 { margin: 0 0 .2rem; font-size: 1.15rem; } .cpd-offer p { margin: 0; }
+.cpd-code { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; letter-spacing: .04em; background: var(--surface); border: 2px dashed var(--ink); border-radius: 8px; padding: .35rem .8rem; white-space: nowrap; }
+.cpd-teams { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 1.5rem 2rem; align-items: start; scroll-margin-top: 6rem; }
+.cpd-tiers { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .6rem; }
+.cpd-tiers li { display: flex; justify-content: space-between; gap: 1rem; background: var(--tint-teal); border-radius: 10px; padding: .7rem 1rem; } .cpd-tiers strong { font-family: var(--font-display); font-size: 1.15rem; }
+@media (max-width: 760px) { .cpd-teams { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) { .cpd-hero, .cpd-head { grid-template-columns: 1fr; } .cpd-hero figure { order: -1; max-width: 22rem; } .cpd-free { padding: 1.2rem 1rem; } }
 .dir-cta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 1.5rem; align-items: center; background: var(--tint-teal); border-radius: var(--radius); padding: 1.6rem 1.75rem; margin: 2.75rem 0 2.5rem; }
 .dir-cta h2 { margin: 0 0 .5rem; font-size: 1.2rem; } .dir-cta p { margin: 0; }
@@ -605,7 +612,7 @@ footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin:
 .dir-form .f > span, .dir-form legend { font-family: var(--font-display); font-size: .95rem; }
 .dir-form em { font-style: normal; color: var(--muted); font-size: .85rem; }
 .dir-form small { font-size: .85rem; }
-.dir-form input[type=text], .dir-form input[type=email], .dir-form input[type=url], .dir-form input[type=tel], .dir-form select, .dir-form textarea { font: inherit; font-size: 1rem; padding: .55rem .65rem; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); width: 100%; box-sizing: border-box; }
+.dir-form input[type=text], .dir-form input[type=email], .dir-form input[type=url], .dir-form input[type=tel], .dir-form input[type=number], .dir-form select, .dir-form textarea { font: inherit; font-size: 1rem; padding: .55rem .65rem; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); width: 100%; box-sizing: border-box; }
 .dir-form input:focus-visible, .dir-form select:focus-visible, .dir-form textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
 .dir-form .f-inline { display: flex; gap: .55rem; align-items: flex-start; }
 .dir-form .f-inline input, .f-checks input { width: 1.15rem; height: 1.15rem; margin: .2rem 0 0; accent-color: var(--accent); flex: none; }
@@ -1995,6 +2002,29 @@ section.quiz-strip h2 { margin: .2rem 0 .3rem; } section.quiz-strip p { margin: 
     if (!item.payLink) return '<span class="btn" aria-disabled="true">Coming soon</span>';
     return '<a class="btn" href="' + esc(item.payLink + (item.payLink.indexOf("?") > -1 ? "&" : "?") + "client_reference_id=cpd-" + item.id) + '" rel="noopener">' + esc(label || "Buy for £" + item.price) + '</a>';
   }
+  // Time-limited offer (courses.json offer: code, starts, ends, heading, text), shown only between its UK dates
+  function cpdOfferOn() { var o = cpd.offer; if (!o || !o.code) return null; var t = dirToday(); return t >= o.starts && t <= o.ends ? o : null; }
+  function cpdOffer(tag) {
+    var o = cpdOfferOn(); if (!o) return "";
+    return '<div class="cpd-offer" role="note"><div><' + tag + '>' + esc(o.heading) + '</' + tag + '><p class="muted">' + esc(o.text) + '</p></div><span class="cpd-code" aria-label="Offer code ' + esc(o.code) + '">' + esc(o.code) + '</span></div>';
+  }
+  function cpdTeams() {
+    var t = cpd.teams; if (!t || !t.tiers) return "";
+    var opts = (cpd.courses || []).map(function (c) { return '<label class="f f-inline"><input type="checkbox" name="courses[]" value="' + esc(c.title) + '"> ' + esc(c.title) + '</label>'; }).join("") +
+      (cpd.bundles || []).map(function (b) { return '<label class="f f-inline"><input type="checkbox" name="courses[]" value="' + esc(b.title) + '"> ' + esc(b.title) + '</label>'; }).join("");
+    var f = function (n, label, type, req, extra) { return '<label class="f"><span>' + esc(label) + (req ? ' <em>(required)</em>' : '') + '</span><input type="' + type + '" name="' + n + '"' + (req ? ' required' : '') + (extra || '') + '></label>'; };
+    return '<section id="teams" class="cpd-teams" aria-labelledby="cpd-t"><div><h2 id="cpd-t">Training for teams</h2><p>Buying for your service, clinic or training group? Team prices apply to any mix of courses and bundles.</p><ul class="cpd-tiers">' +
+      t.tiers.map(function (x) { return '<li><span>' + x.from + (x.to ? ' to ' + x.to : ' or more') + ' learners</span><strong>' + x.percent + '% off</strong></li>'; }).join("") +
+      '</ul><p class="muted">Tell us who needs which course. We send one invoice (card or bank transfer, purchase order numbers welcome) and give each learner their own log-in, certificate and reflective log. Every learner gets 12 months\' access from the day their access starts.</p></div>' +
+      '<div class="dir-form-wrap" style="margin:0"><form class="dir-form" id="team-form" action="/team.php" method="post" novalidate>' +
+      '<div class="hp" aria-hidden="true"><label>Leave this empty <input name="website_url" tabindex="-1" autocomplete="off"></label></div>' +
+      '<div class="f-grid">' + f("name", "Your name", "text", true, ' autocomplete="name"') + f("email", "Work email", "email", true, ' autocomplete="email"') + '</div>' +
+      '<div class="f-grid">' + f("org", "Service or organisation", "text", true, ' autocomplete="organization"') + f("learners", "Number of learners", "number", true, ' min="3" max="500" inputmode="numeric"') + '</div>' +
+      '<fieldset class="f"><legend>Courses you are interested in</legend>' + opts + '</fieldset>' +
+      '<label class="f"><span>Anything else</span><textarea name="notes" rows="3" maxlength="1500" placeholder="For example: purchase order needed, start date, who to invoice"></textarea></label>' +
+      '<p class="dir-form-msg" id="team-form-msg" role="alert"></p><button class="btn" type="submit">Ask for a team quote</button>' +
+      '<p class="muted" style="font-size:.85rem;margin-top:.75rem">We use these details only to reply to you and set up access. See our <a href="/privacy/">privacy notice</a>.</p></form></div></section>';
+  }
   function cpdCard(c) {
     return '<a class="cpd-card" href="/training/' + esc(c.id) + '/">' + (c.image ? '<img src="' + esc(c.image) + '" alt="" width="320" height="180" loading="lazy">' : "") +
       '<span class="cpd-body"><span class="label">' + (c.audience === "prescribers" ? "For prescribers" : "For assessors") + '</span><span class="cpd-title">' + esc(c.title) + '</span><span class="muted">' + esc(c.short) + '</span>' +
@@ -2004,7 +2034,7 @@ section.quiz-strip h2 { margin: .2rem 0 .3rem; } section.quiz-strip p { margin: 
   pages.cpd = function () {
     var list = cpd.courses || [];
     var faq = cpd.faq || [];
-    return '<div class="cpd">' + cpdCrumbs("Training courses") +
+    return '<div class="cpd">' + cpdCrumbs("Training courses") + cpdOffer("h2") +
       '<section class="cpd-hero"><div><span class="label">Training for professionals</span><h1>Training courses for autism and ADHD assessors and prescribers</h1><p class="lede muted">' + esc(cpd.intro || "") + '</p>' +
       '<ul class="cpd-points"><li>Written to NICE guidance</li><li>UK practice</li><li>Certificate of participation</li><li>Reflective log for revalidation</li><li>12 months\' access</li></ul></div>' +
       '<figure><img src="/images/illustrations/cpd-hero.svg" alt="" width="420" height="300"></figure></section>' +
@@ -2013,6 +2043,7 @@ section.quiz-strip h2 { margin: .2rem 0 .3rem; } section.quiz-strip p { margin: 
       ((cpd.bundles || []).length ? '<section aria-labelledby="cpd-b"><h2 id="cpd-b">Save with a bundle</h2><div class="cpd-bundles">' + cpd.bundles.map(function (b) {
         return '<div class="cpd-bundle"><div><h3>' + esc(b.title) + '</h3><p class="muted">' + cpdHours(b.hours) + ' of learning · ' + b.courses.length + ' courses · ' + esc(b.note || "") + '</p></div><div class="cpd-price"><strong>£' + b.price + '</strong>' + cpdBuy(b, "Buy the bundle") + '</div></div>';
       }).join("") + '</div></section>' : "") +
+      cpdTeams() +
       '<section aria-labelledby="cpd-how"><h2 id="cpd-how">How it works</h2><ol class="cpd-how">' + CPD_HOW.map(function (x) { return '<li><strong>' + esc(x[0]) + '</strong><span class="muted">' + esc(x[1]) + '</span></li>'; }).join("") + '</ol>' +
       '<p class="muted">Already bought a course? <a href="/learn.php">Log in to your courses</a>. Need to check a certificate? <a href="/learn.php?verify=">Check it here</a>.</p></section>' +
       '<section class="faq prose" aria-labelledby="cpd-q"><h2 id="cpd-q">Questions</h2><div>' + faq.map(function (x) { return '<details><summary>' + esc(x.q) + '</summary><p>' + esc(x.a) + '</p></details>'; }).join("") + '</div><p class="muted" style="margin-top:1rem">Read the <a href="/training/terms/">course terms</a>.</p></section></div>';
@@ -2026,7 +2057,7 @@ section.quiz-strip h2 { margin: .2rem 0 .3rem; } section.quiz-strip p { margin: 
       '<section class="cpd-head"><div><span class="label">Training course · ' + (c.audience === "prescribers" ? "for prescribers" : "for assessors") + '</span><h1>' + esc(c.title) + '</h1><p class="lede muted">' + esc(c.short) + '</p>' +
       '<p class="cpd-facts big"><span>' + cpdHours(c.hours) + ' of learning</span><span>' + c.lessons.length + ' lessons + quiz</span><span>Certificate of participation and reflective log</span><span>12 months\' access</span></p>' +
       '<div class="cpd-buy"><strong class="cpd-cost">£' + c.price + '</strong>' + cpdBuy(c) + '<a class="btn btn-alt" href="#free-lesson">' + (free.video ? 'Watch and read lesson 1 free' : 'Read lesson 1 free') + '</a></div>' +
-      '<p class="muted" style="font-size:.9rem">Secure payment by Stripe. 14-day refund if you haven\'t taken the quiz. Buying for a team? <a href="mailto:hello@neurodivergentresources.co.uk?subject=Training%20team%20licence">Email us</a>.</p></div>' +
+      '<p class="muted" style="font-size:.9rem">Secure payment by Stripe. 14-day refund if you haven\'t taken the quiz. Buying for 3 or more people? <a href="/training/#teams">Team prices</a> start at 15% off.</p>' + cpdOffer("h3") + '</div>' +
       (c.image ? '<figure><img src="' + esc(c.image) + '" alt="" width="420" height="236"></figure>' : "") + '</section>' +
       '<div class="two-col"><div>' +
       '<section aria-labelledby="cpd-who"><h2 id="cpd-who">Who it is for</h2><p>' + esc(c.for) + '.</p></section>' +
@@ -2086,6 +2117,23 @@ section.quiz-strip h2 { margin: .2rem 0 .3rem; } section.quiz-strip p { margin: 
         else { msg.className = "dir-form-msg err"; msg.textContent = res.message; btn.disabled = false; btn.textContent = "Send application"; }
       })
       .catch(function () { msg.className = "dir-form-msg err"; msg.innerHTML = 'Sorry, the form could not be sent. Please try again, or email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.'; btn.disabled = false; btn.textContent = "Send application"; });
+  });
+  view.addEventListener("submit", function (e) {
+    var f = e.target; if (f.id !== "team-form") return;
+    e.preventDefault();
+    var msg = document.getElementById("team-form-msg"), btn = f.querySelector('button[type="submit"]');
+    var bad = Array.prototype.filter.call(f.querySelectorAll("[required]"), function (x) { return !x.value.trim(); });
+    if (!bad.length && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())) bad = [f.email];
+    if (!bad.length && !(parseInt(f.learners.value, 10) >= 3)) bad = [f.learners];
+    if (bad.length) { msg.className = "dir-form-msg err"; msg.textContent = "Please fill in the required fields, check your email address, and enter 3 or more learners."; bad[0].focus(); return; }
+    btn.disabled = true; btn.textContent = "Sending…"; msg.className = "dir-form-msg"; msg.textContent = "";
+    fetch("/team.php", { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.ok) { f.innerHTML = '<p class="dir-form-msg ok" role="status" tabindex="-1">' + esc(res.message) + '</p>'; f.firstChild.focus(); }
+        else { msg.className = "dir-form-msg err"; msg.textContent = res.message; btn.disabled = false; btn.textContent = "Ask for a team quote"; }
+      })
+      .catch(function () { msg.className = "dir-form-msg err"; msg.innerHTML = 'Sorry, the form could not be sent. Please try again, or email <a href="mailto:hello@neurodivergentresources.co.uk">hello@neurodivergentresources.co.uk</a>.'; btn.disabled = false; btn.textContent = "Ask for a team quote"; });
   });
   view.addEventListener("click", function (e) {
     if (e.target.id !== "dir-clear") return;

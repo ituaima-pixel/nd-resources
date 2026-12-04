@@ -35,9 +35,31 @@
   },
   {
    "q": "Can I buy for my team?",
-   "a": "Yes. Email hello@neurodivergentresources.co.uk with how many people and which courses, and we'll send you an invoice and set up access for each person."
+   "a": "Yes. Services buying for 3 to 9 people get 15% off, and 10 or more get 20% off. Use the team form on this page (or email hello@neurodivergentresources.co.uk) with how many people and which courses. We send one invoice, which you can pay by card or bank transfer, and set up access for each person."
   }
  ],
+ "offer": {
+  "code": "NEWYEAR15",
+  "percent": 15,
+  "starts": "2026-12-26",
+  "ends": "2027-01-31",
+  "heading": "New Year offer: 15% off every training course and bundle",
+  "text": "Start the year with your CPD done. Enter the code at checkout. Ends 31 January 2027."
+ },
+ "teams": {
+  "tiers": [
+   {
+    "from": 3,
+    "to": 9,
+    "percent": 15
+   },
+   {
+    "from": 10,
+    "to": 0,
+    "percent": 20
+   }
+  ]
+ },
  "courses": [
   {
    "id": "autism-assessment-in-practice",

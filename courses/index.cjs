@@ -18,6 +18,12 @@ module.exports = {
     { id: "assessor-bundle", title: "Assessor bundle: all five assessment courses", price: 169, hours: 9.5, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports"], note: "Save £56" },
     { id: "all-courses", title: "All six training courses", price: 199, hours: 12, courses: ["autism-assessment-in-practice", "adult-adhd-assessment", "differential-diagnosis-autism-adhd", "autistic-women-and-girls-assessment", "writing-assessment-reports", "adhd-prescribing-for-nmps"], note: "Save £85" },
   ],
+  // Time-limited offer shown on /training/ and course pages between starts and ends (UK dates, inclusive).
+  // The code is a Stripe promotion code (15% off course products only); the course payment links allow promotion codes.
+  offer: { code: "NEWYEAR15", percent: 15, starts: "2026-12-26", ends: "2027-01-31", heading: "New Year offer: 15% off every training course and bundle", text: "Start the year with your CPD done. Enter the code at checkout. Ends 31 January 2027." },
+  // Team discount for services buying for 3 or more people: enquiry form on /training/#teams posts to site/team.php.
+  // Elina sends a Stripe invoice and gives each learner access at /learn.php?grant=1.
+  teams: { tiers: [{ from: 3, to: 9, percent: 15 }, { from: 10, to: 0, percent: 20 }] },
   payLinks: Object.assign({}, made, {
     // "autism-assessment-in-practice": "https://buy.stripe.com/...",
   }),
@@ -31,6 +37,6 @@ module.exports = {
     { q: "Do the courses train me to use ADOS-2, ADI-R or other tools?", a: "No. Those tools are copyrighted and their training is only available from authorised trainers. The courses explain where each tool fits, what it can and can't tell you, and how to bring the results together. They never reproduce test materials." },
     { q: "How long do I have access?", a: "12 months from when you buy. Log in any time with your email address. We email you a log-in link, so there is no password to remember." },
     { q: "Can I get a refund?", a: "Yes, within 14 days of buying, as long as you have not taken the quiz. Email hello@neurodivergentresources.co.uk." },
-    { q: "Can I buy for my team?", a: "Yes. Email hello@neurodivergentresources.co.uk with how many people and which courses, and we'll send you an invoice and set up access for each person." },
+    { q: "Can I buy for my team?", a: "Yes. Services buying for 3 to 9 people get 15% off, and 10 or more get 20% off. Use the team form on this page (or email hello@neurodivergentresources.co.uk) with how many people and which courses. We send one invoice, which you can pay by card or bank transfer, and set up access for each person." },
   ],
 };
