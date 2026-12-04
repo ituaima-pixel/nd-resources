@@ -4968,10 +4968,10 @@
       }
     ],
     "related": [
+      "christmas-gift-ideas-autism-adhd",
       "meltdown-warning-signs",
       "five-senses-autism-adhd",
-      "school-distress",
-      "emotions-autism-adhd"
+      "school-distress"
     ],
     "faq": [
       {
@@ -4989,6 +4989,202 @@
       {
         "q": "How do I explain my child's needs to relatives?",
         "a": "Send a short message before you visit saying what helps, such as giving them space, not asking lots of questions and not insisting on hugs."
+      }
+    ]
+  },
+  {
+    "id": "christmas-gift-ideas-autism-adhd",
+    "parent": "families",
+    "group": "everyday-life",
+    "label": "Guide for individuals and families",
+    "title": "Christmas gift ideas for autistic and ADHD children and adults",
+    "metaTitle": "Sensory-friendly Christmas gift ideas for autism and ADHD | ND Resources",
+    "description": "Thoughtful, sensory-friendly Christmas present ideas for autistic and ADHD children, teens and adults: calm and cosy gifts, movement toys, fidgets, noise-cancelling headphones, books, plus tips on wrapping and opening presents.",
+    "lede": "A good present for an autistic or ADHD person is one that fits how they feel the world: something that calms, something to move on, something to fiddle with, or more of the thing they love. Here are ideas from the shop, grouped by what they help with, and a few tips for an easier present-opening.",
+    "checked": "4 December 2026",
+    "checkedNote": "Ideas chosen from well-reviewed products and books in the ND Resources shop. Everyone is different, so start from the person, not the list.",
+    "go": "See the gift ideas",
+    "summary": [
+      "Start from the person: their special interests, the senses they seek out and the ones they avoid.",
+      "Calm and cosy gifts, movement toys and fidgets suit many autistic and ADHD children.",
+      "Noise-cancelling headphones, weighted blankets and planners are popular with teens and adults.",
+      "Books that explain autism or ADHD in a kind way make good gifts for children and parents.",
+      "Ask for a wish list with photos, avoid surprises if they cause worry, and let people open presents at their own pace."
+    ],
+    "books": [],
+    "carousel": true,
+    "booksHeading": "Books as gifts",
+    "booksIntro": "Books from the shop that make kind, affirming presents. Open a book to see details and buy it on Amazon UK.",
+    "bookGroups": [
+      {
+        "heading": "Picture books for children",
+        "note": "Stories that help children understand their own brain and feelings.",
+        "ids": [
+          "my-amazing-adhd-brain",
+          "why-does-izzy-cover-her-ears",
+          "sensitive-sam",
+          "all-dogs-have-adhd",
+          "a-volcano-in-my-tummy",
+          "my-whirling-twirling-motor",
+          "listening-to-my-body"
+        ]
+      },
+      {
+        "heading": "For older children and teens",
+        "note": "Novels and survival guides written with autistic and ADHD young people in mind.",
+        "ids": [
+          "a-kind-of-spark",
+          "can-you-see-me",
+          "the-spectrum-girls-survival-guide",
+          "m-is-for-autism",
+          "the-survival-guide-for-kids-with-adhd",
+          "the-adhd-workbook-for-teens"
+        ]
+      },
+      {
+        "heading": "For autistic and ADHD adults",
+        "note": "Popular, affirming books by autistic and ADHD authors and specialists.",
+        "ids": [
+          "how-to-adhd",
+          "unmasking-autism",
+          "strong-female-character",
+          "explaining-audhd",
+          "your-brains-not-broken",
+          "welcome-to-biscuit-land",
+          "too-loud-too-bright-too-fast-too-tight"
+        ]
+      },
+      {
+        "heading": "For parents and carers",
+        "note": "Warm, practical books for the grown-ups doing the supporting.",
+        "ids": [
+          "uniquely-human",
+          "the-explosive-child",
+          "what-your-adhd-child-wishes-you-knew",
+          "low-demand-parenting",
+          "the-out-of-sync-child-has-fun",
+          "sincerely-your-autistic-child"
+        ]
+      }
+    ],
+    "productsHeading": "Gift ideas from the shop",
+    "productsIntro": "Well-reviewed products, grouped by what they help with. Check sizes, ages and safety notes on Amazon before you buy, and think about the person's own sensory likes and dislikes.",
+    "productGroups": [
+      {
+        "heading": "Calm and cosy",
+        "note": "For winding down: slow-moving lights, squishy sand and foam, liquid timers to watch, a den to hide in and a weighted blanket.",
+        "ids": [
+          "astronaut-galaxy-star-projector-with-timer",
+          "the-glowhouse-fibre-optic-lamp-colour-changing",
+          "the-twiddlers-liquid-motion-timers-5-pack",
+          "kinetic-sand-original-906g",
+          "learning-resources-playfoam-starter-4-pack",
+          "pop-up-mini-sensory-tent-blackout",
+          "silentnight-kids-weighted-blanket-3kg"
+        ]
+      },
+      {
+        "heading": "For movers and bouncers",
+        "note": "For children who need to move: bouncing, balancing, stretching and swinging indoors on a wet winter day.",
+        "ids": [
+          "ativafit-kids-mini-trampoline-with-handle",
+          "toyrific-space-hopper-20-inch",
+          "wooden-sensory-balance-board-kids",
+          "national-geographic-stepping-stones",
+          "sensory-body-sock",
+          "ohuhu-portable-indoor-swing-chair"
+        ]
+      },
+      {
+        "heading": "Fidgets and stocking fillers",
+        "note": "Small things for busy hands, plus ear plugs for noisy Christmas days out.",
+        "ids": [
+          "tangle-jr-fidget",
+          "speks-supers-magnetic-fidget-balls-set-of-3",
+          "fidgi-pen-the-original-fidget-pen",
+          "galaxy-fidget-cube",
+          "jfa-therapy-putty-5-strengths",
+          "learning-resources-big-feelings-pineapple",
+          "loop-engage-kids-2-ear-plugs-6-12-yrs"
+        ]
+      },
+      {
+        "heading": "For teens and adults",
+        "note": "Quiet, rest and fewer lost keys: noise-cancelling headphones, ear plugs, a weighted blanket, a sunrise alarm, a planner and trackers.",
+        "ids": [
+          "soundcore-anker-space-one-noise-cancelling-headphones",
+          "loop-experience-2-ear-plugs",
+          "brentfords-weighted-blanket-adult-6kg",
+          "lumie-bodyclock-spark-100-wake-up-light",
+          "adhd-daily-planner-for-neurodivergent-adults",
+          "tile-essentials-bluetooth-trackers-keys-wallet",
+          "musicozy-sleep-headphones-headband-bluetooth"
+        ]
+      },
+      {
+        "heading": "Useful presents for everyday life",
+        "note": "Gifts that quietly make days easier: a visual timer, a day-and-date clock, a sleep trainer clock and volume-limited headphones.",
+        "ids": [
+          "time-timer-mod-home-edition-60-min",
+          "tsitsc-7-inch-digital-day-and-date-clock-with-12-reminders",
+          "tommee-tippee-groclock-sleep-trainer",
+          "jbl-jr310bt-kids-wireless-headphones-volume-limited"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "choose",
+        "heading": "How to choose a present",
+        "html": "<p>The best present is about the person, not their diagnosis. A few questions help:</p><ul><li><strong>What do they love?</strong> Special interests are a source of joy and calm. More of the thing they love (trains, a game, a favourite character, facts about space) is often the best gift of all.</li><li><strong>Which senses do they seek?</strong> Some people love to bounce, spin, squeeze or watch moving lights. Others avoid loud, bright or scratchy things. Choose gifts that fit what they enjoy.</li><li><strong>What would make everyday life easier?</strong> Noise-cancelling headphones, a weighted blanket or a visual timer can be the present that gets used every day.</li><li><strong>Is it the right age, not just the right stage?</strong> A teenager may still love a sensory toy, but would like one that doesn't look babyish.</li></ul><p>If you are not sure, ask. Many autistic and ADHD people, and their parents, are happy to share a wish list.</p>"
+      },
+      {
+        "id": "tips",
+        "heading": "Tips for wrapping and opening presents",
+        "html": "<ul><li><strong>Wish lists with photos</strong> take away the worry of the unknown. Some people prefer to know exactly what they are getting.</li><li><strong>Wrapping</strong>: some love the surprise, others find it stressful. Try see-through cellophane, gift bags, or a photo of what's inside on the tag.</li><li><strong>Open a few at a time</strong>, spread over the day or over several days, with breaks in between.</li><li><strong>Check before the day</strong>: take toys out of hard packaging, put batteries in, and turn the volume down on noisy toys.</li><li><strong>No pressure to perform</strong>: not everyone shows delight in the expected way, and being asked to say thank you on the spot can be hard. A thank-you later, a drawing or a message counts too.</li><li><strong>Clothes</strong>: check fabrics and labels. Soft, seamless and familiar usually beats new and itchy.</li></ul>"
+      },
+      {
+        "id": "free",
+        "heading": "Gifts that cost nothing",
+        "html": "<p>Some of the most valued presents are not things at all: a quiet day with no plans, a trip somewhere calm at a quiet time, an hour of one-to-one time on their special interest, or a promise to skip the busy family party. For an exhausted parent or carer, an offer of a few hours' babysitting by someone the child knows well can mean more than anything wrapped.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society",
+        "url": "https://www.autism.org.uk/"
+      },
+      {
+        "title": "ADHD Foundation",
+        "url": "https://www.adhdfoundation.org.uk/"
+      },
+      {
+        "title": "NHS. Autism",
+        "url": "https://www.nhs.uk/conditions/autism/"
+      }
+    ],
+    "related": [
+      "christmas-and-holidays",
+      "five-senses-autism-adhd",
+      "movement-and-body-senses",
+      "meltdown-warning-signs"
+    ],
+    "faq": [
+      {
+        "q": "What are good Christmas presents for an autistic child?",
+        "a": "Think about their special interests and sensory likes. Many autistic children enjoy calming gifts like light projectors, kinetic sand and weighted blankets, or movement toys like a mini trampoline. More of the thing they love is often the best present."
+      },
+      {
+        "q": "What should I buy an ADHD child or adult?",
+        "a": "Fidgets, movement toys and things that make daily life easier, such as a visual timer, a planner, key trackers or noise-cancelling headphones. Gifts linked to their current interest are usually a hit."
+      },
+      {
+        "q": "Should I wrap presents for an autistic child?",
+        "a": "It depends on the child. Some love the surprise, others find it stressful. You can use see-through wrapping, gift bags, or show a photo of what's inside."
+      },
+      {
+        "q": "Are sensory toys only for young children?",
+        "a": "No. Teens and adults use fidgets, weighted blankets, ear plugs and calming lights too. Choose designs that suit their age."
       }
     ]
   },

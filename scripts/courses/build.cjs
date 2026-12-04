@@ -60,5 +60,5 @@ const courses = order.map((id) => {
 });
 const bundles = (index.bundles || []).filter((b) => b.courses.every((id) => order.includes(id))).map((b) => ({ ...b, payLink: (index.payLinks || {})[b.id] || "" }));
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
-fs.writeFileSync(path.join(ROOT, "site/courses.json"), JSON.stringify({ intro: index.intro, faq: index.faq, courses, bundles }, null, 1) + "\n");
+fs.writeFileSync(path.join(ROOT, "site/courses.json"), JSON.stringify({ intro: index.intro, faq: index.faq, offer: index.offer || null, teams: index.teams || null, courses, bundles }, null, 1) + "\n");
 console.log(`Wrote site/courses.json (${courses.length} courses, ${bundles.length} bundles) and .course-content/`);
