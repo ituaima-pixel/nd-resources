@@ -25,6 +25,9 @@ const CPD_CSS = '.main{max-width:48rem}.crumbs{font-size:.92rem;color:var(--mute
   . '.steps{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;gap:.4rem}.steps li{display:flex;gap:.6rem;align-items:baseline}.steps .tick{flex:none;width:1.4rem;text-align:center;font-weight:700;color:var(--accent)}'
   . '.cards{display:grid;gap:1rem;margin:0 0 1.5rem}.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}.card h2{margin:0 0 .3rem;font-size:1.2rem}.bar{height:.55rem;background:var(--sunk);border-radius:99px;overflow:hidden;margin:.6rem 0}.bar span{display:block;height:100%;background:var(--accent)}'
   . 'fieldset.q{display:block;margin:0 0 1.2rem}fieldset.q legend{font-weight:700;line-height:1.4;padding:0 .3rem}fieldset.q label.c{margin:.45rem 0}.right{color:var(--accent);font-weight:700}.wrong{color:#a4372b;font-weight:700}'
+  . '.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:.15rem;margin:0 0 1.2rem;position:relative}.stars input{position:absolute;opacity:0;width:1px;height:1px}.stars label{font-size:2rem;line-height:1;cursor:pointer;color:var(--line);padding:0 .1rem}'
+  . '.stars input:checked~label,.stars label:hover,.stars label:hover~label{color:#c08a2e}.stars input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}'
+  . '.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.feedback{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;margin:2rem 0 1rem}.feedback h2{margin-top:0}.feedback textarea{min-height:6rem}'
   . 'select{font:inherit;padding:.55rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);max-width:100%}';
 function page(string $title, string $html): void {
     dir_page($title, $html, CPD_CSS . CPD_ACT_CSS, "<a href='/training/'>Training courses</a>", "<a href='/training/'>Training courses</a><a href='/training/terms/'>Course terms</a>");
@@ -115,7 +118,7 @@ if ($cid === '') {
         $n = count($meta['lessons']); $done = count($pr['done'] ?? []);
         $pct = (int)round(100 * min($done, $n) / max(1, $n));
         $until = cpd_is_admin($email) ? 'Admin access' : 'Access until ' . dir_nice_date($me['courses'][$meta['id']]['until']);
-        $status = !empty($pr['passed']) ? "<strong class=right>Passed</strong> · <a href='$self?c={$meta['id']}&cert=1'>Download certificate of participation and reflective log (PDF)</a>" : ($done >= $n ? "<a class=btn href='$self?c={$meta['id']}&quiz=1'>Take the quiz</a>" : "<a class=btn href='$self?c={$meta['id']}&l=" . min($done, $n - 1) . "'>" . ($done ? 'Carry on' : 'Start') . "</a>");
+        $status = !empty($pr['passed']) ? "<strong class=right>Passed</strong> · <a href='$self?c={$meta['id']}&cert=1'>Download certificate of participation and reflective log (PDF)</a>" . (empty($pr['feedback']) ? " · <a href='$self?c={$meta['id']}&feedback=1'>Give feedback</a>" : '') : ($done >= $n ? "<a class=btn href='$self?c={$meta['id']}&quiz=1'>Take the quiz</a>" : "<a class=btn href='$self?c={$meta['id']}&l=" . min($done, $n - 1) . "'>" . ($done ? 'Carry on' : 'Start') . "</a>");
         $cards .= "<div class=card><h2>{$h($meta['title'])}</h2><p class=muted style='margin:0'>" . cpd_hours((float)$meta['hours']) . " of learning · $n lessons · {$h($until)}</p><div class=bar role=img aria-label='$done of $n lessons done'><span style='width:$pct%'></span></div><div class=row>$status</div></div>";
     }
     if ($cards === '') $cards = "<p class=note>No courses on this email address yet. <a href='/training/'>See the training courses</a>, or email <a href='mailto:hello@neurodivergentresources.co.uk'>hello@neurodivergentresources.co.uk</a> if you have paid and nothing shows here.</p>";
@@ -139,6 +142,39 @@ $n = count($course['lessons']);
 $save = function () use (&$me, &$pr, $cid) { $me['progress'][$cid] = $pr; cpd_save($me); };
 $out = "<p class=crumbs><a href='$self'>My courses</a> · {$h($course['title'])}</p>";
 
+// ---- Feedback (after the quiz) ----
+// Saved with the learner's progress and in course-learners/feedback/feedback.jsonl, and emailed to hello@.
+$feedbackForm = function (bool $intro = true) use ($pr, $cid, $self, $hidden, $h): string {
+    $f = $pr['feedback'] ?? [];
+    $stars = '';
+    for ($i = 5; $i >= 1; $i--) $stars .= "<input type=radio id=r$i name=rating value=$i required" . ((int)($f['rating'] ?? 0) === $i ? ' checked' : '') . "><label for=r$i title='$i out of 5'>★<span class=sr-only> $i out of 5</span></label>";
+    return "<form method=post action='$self?c=$cid&feedback=1' class=feedback>$hidden"
+        . ($intro ? "<h2>How was this course?</h2><p>Two minutes of feedback helps us improve the courses for everyone.</p>" : '')
+        . "<p id=rating-label style='font-weight:700;margin:0 0 .3rem'>Your overall rating</p><div class=stars role=radiogroup aria-labelledby=rating-label>$stars</div>"
+        . "<label class=f><span>What helped you most?</span><textarea name=helped maxlength=2000>{$h($f['helped'] ?? '')}</textarea></label>"
+        . "<label class=f><span>What could be better?</span><textarea name=improve maxlength=2000>{$h($f['improve'] ?? '')}</textarea></label>"
+        . "<label class=c style='margin:0 0 .8rem'><input type=checkbox name=quote value=1" . (!empty($f['quote']) ? ' checked' : '') . "> You can quote my comments on the ND Resources website</label>"
+        . "<label class=f><span>If quoted, show me as (optional)</span><input type=text name=quote_as maxlength=80 placeholder='For example: Nurse prescriber, Leeds' value='{$h($f['quote_as'] ?? '')}'></label>"
+        . "<p class=muted>Please don't include anything that could identify a patient. We never show your name or email unless you tell us how to show you above.</p>"
+        . "<button>Send feedback</button></form>";
+};
+if (isset($_GET['feedback'])) {
+    if (empty($pr['passed']) && !cpd_is_admin($email)) page('Not yet', $out . "<h1>Finish the course first</h1><p>You can give feedback once you have passed the quiz. <a href='$self?c=$cid'>Back to the course</a>.</p>");
+    if ($post) {
+        $rating = max(1, min(5, (int)($_POST['rating'] ?? 0)));
+        $fb = ['rating' => $rating, 'helped' => dir_clean((string)($_POST['helped'] ?? ''), 2000), 'improve' => dir_clean((string)($_POST['improve'] ?? ''), 2000),
+               'quote' => !empty($_POST['quote']), 'quote_as' => dir_clean((string)($_POST['quote_as'] ?? ''), 80), 'date' => gmdate('Y-m-d H:i')];
+        $again = !empty($pr['feedback']);
+        $pr['feedback'] = $fb; $save();
+        @file_put_contents(cpd_sub('feedback') . '/feedback.jsonl', json_encode(['course' => $cid, 'email' => $email] + $fb, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n", FILE_APPEND | LOCK_EX);
+        if (!cpd_is_admin($email)) dir_mail(CPD_TO, ($again ? 'Updated course feedback' : 'Course feedback') . ": {$course['title']} (" . str_repeat('★', $rating) . str_repeat('☆', 5 - $rating) . ")",
+            "Course: {$course['title']}\nRating: $rating out of 5\nFrom: $email\n\nWhat helped most:\n" . ($fb['helped'] ?: '(blank)') . "\n\nWhat could be better:\n" . ($fb['improve'] ?: '(blank)')
+            . "\n\nOK to quote on the website: " . ($fb['quote'] ? 'Yes' . ($fb['quote_as'] ? ", shown as: {$fb['quote_as']}" : ', no name given') : 'No') . "\n", $email);
+        page('Thank you', $out . "<h1>Thank you for your feedback</h1><p class=ok>We read every comment and use it to improve the courses.</p><p><a class=btn href='$self'>Back to my courses</a></p>");
+    }
+    page('Feedback', $out . "<h1>Your feedback</h1>" . $feedbackForm(false));
+}
+
 // ---- Certificate PDF ----
 if (isset($_GET['cert'])) {
     if (empty($pr['passed'])) page('Not yet', $out . "<h1>Pass the quiz first</h1><p><a href='$self?c=$cid&quiz=1'>Take the quiz</a>.</p>");
@@ -156,7 +192,8 @@ if (isset($_GET['cert'])) {
     if (!isset($_GET['dl'])) {
         page('Your certificate', $out . "<h1>Your certificate of participation is ready</h1><p class=ok>Certificate number <strong>{$h($c['id'])}</strong></p><p><a class=btn href='$self?c=$cid&cert=1&dl=1'>Download certificate of participation and reflective log (PDF)</a></p>"
             . "<p>Page 1 is your certificate of participation. The pages after it are your reflective log, with your own reflections from each lesson, which you can use as evidence for NMC revalidation, HCPC CPD, GPhC revalidation or appraisal.</p>"
-            . "<p class=muted>Anyone can check it at " . CPD_SITE . "/learn.php?verify={$h($c['id'])}</p>");
+            . "<p class=muted>Anyone can check it at " . CPD_SITE . "/learn.php?verify={$h($c['id'])}</p>"
+            . (empty($pr['feedback']) ? $feedbackForm() : "<p class=muted>Thank you for your feedback. <a href='$self?c=$cid&feedback=1'>Change it</a>.</p>"));
     }
     $pdf = cpd_certificate_pdf($c, $course, $pr['reflections'] ?? []);
     header('Content-Type: application/pdf');
