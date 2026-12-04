@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-04T04:39:32.803Z",
+ "updated": "2026-12-04T07:49:09.922Z",
  "items": [
+  {
+   "id": "8eeea4bb255e",
+   "title": "Centre for Connected and Autonomous Vehicles Accessibility Advisory Panel",
+   "link": "https://www.gov.uk/government/groups/centre-for-connected-and-autonomous-vehicles-accessibility-advisory-panel",
+   "source": "GOV.UK (autism)",
+   "published": "2026-12-04T07:45:49.000Z",
+   "firstSeen": "2026-12-04T07:49:09.922Z",
+   "summary": "Panel to shape guidance, share best practice and help to improve accessibility to Automated Passenger Services.",
+   "score": 3,
+   "alsoIn": [],
+   "status": "new"
+  },
+  {
+   "id": "eff7c62e94f6",
+   "title": "CEREVITY Launches Online Psychological Evaluation for Adults, Including ADHD Testing and Autism Testing - The Columbus Dispatch",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQktmWHVwWTh6ME5aQW8xcERTOUE5dFFvQkpjSFhQRmV0SHJmQTFSb3lrVDNlUVdXcVJWb2VYLWJlWHAzc0dEcW1zX3dSbTBoVllhZkstYWdkOWVTYkRUV3RETVZjbjQxejlSdGl6Y3NxZmctZ3BvOVVMRmdfLXp1Q2J3V1ZRSEhydzdlN09mcHlXbEJraUVrM3Z6WTlOckhDbFVmRUdsRWVRRGMyNzh4UWpVSk1QaHg0Y2xZaTFORXEtc2xRaFdXcXJWWGdldjZfdE9VRkk4WDV6Mm9fUzRWaWlENXVsdDdSX29B?oc=5",
+   "source": "Google News UK: inspiring stories",
+   "outlet": "The Columbus Dispatch",
+   "published": "2026-12-04T06:08:07.000Z",
+   "firstSeen": "2026-12-04T07:49:09.922Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQktmWHVwWTh6ME5aQW8xcERTOUE5dFFvQkpjSFhQRmV0SHJmQTFSb3lrVDNlUVdXcVJWb2VYLWJlWHAzc0dEcW1zX3dSbTBoVllhZkstYWdkOWVTYkRUV3RETVZjbjQxejlSdGl6Y3NxZmctZ3BvOVVMRmdfLXp1Q2J3V1ZRSEhydzdlN09mcHlXbEJraUVrM3Z6WTlOckhDbFVmRUdsRWVRRGMyNzh4UWpVSk1QaHg0Y2xZaTFORXEtc2xRaFdXcXJWWGdldjZfdE9VRkk4WDV6Mm9fUzRWaWlENXVsdDdSX29B?oc=5\" target=\"_blank\">CEREVITY La",
+   "score": 1,
+   "alsoIn": [],
+   "status": "new"
+  },
+  {
+   "id": "c722ee179d17",
+   "title": "VISA Manila unveils four large-scale murals by neurodivergent artist Erin Roleda Tejada - Campaign Brief Asia",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzdEbkRsdl95LW9RVjVrbE5aa1Fhc21TZGgzMXhkd0FuLUwzdFI1N3kwWjFGNmQybDhyTG82dzVvdXZwQnhic3ByM2dfdEMwRTZjUlI0MlRrSHVfNmlWWFEtalBvVXJGdC1Gejk0Vk5TZzlBNUc4ZTVhRUlnUHRHRWhyWmhvYmx0RlM0dUVlZ1ZVcjVYTzJiWHhzYjN5WXZTTF9PYXpNTFA4TVNlWTZlck9VRkw2V3gzaUpJTGxfa0RVQnA3blpwSQ?oc=5",
+   "source": "Google News UK: inspiring stories",
+   "outlet": "Campaign Brief Asia",
+   "published": "2026-12-04T04:48:41.000Z",
+   "firstSeen": "2026-12-04T07:49:09.922Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzdEbkRsdl95LW9RVjVrbE5aa1Fhc21TZGgzMXhkd0FuLUwzdFI1N3kwWjFGNmQybDhyTG82dzVvdXZwQnhic3ByM2dfdEMwRTZjUlI0MlRrSHVfNmlWWFEtalBvVXJGdC1Gejk0Vk5TZzlBNUc4ZTVhRUlnUHRHRWhyWmhvYmx0RlM0dUVlZ1ZVcjVYTzJiWHhzYjN5WXZTTF9PYXpNTFA4TVNlWTZlck9VRkw2V3gzaUpJTGxfa0RVQnA3blpwSQ?oc=5\" target=\"_blank\">VISA Manila unveils four large-scale murals by neurodiver",
+   "score": 1,
+   "alsoIn": [],
+   "status": "new"
+  },
   {
    "id": "ba9700c86dbe",
    "title": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record",
@@ -11,7 +49,9 @@
    "firstSeen": "2026-12-04T04:39:32.803Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2",
    "score": 1,
-   "alsoIn": [],
+   "alsoIn": [
+    "Google News UK: inspiring stories"
+   ],
    "status": "new"
   },
   {
@@ -23,6 +63,19 @@
    "published": "2026-12-03T23:15:40.000Z",
    "firstSeen": "2026-12-04T02:42:52.978Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNakRFY045c2xPNXgxU1NoMUR2bDFRR2lCNnFyeG9BcndjWVdsWFRrT1dOOF9CNk1RY2gtVXRKb3BMVGlTV2lMemZma2ZISVY3MWVzdGdIVXJXZFFId0N0SWo5Vmh6YUJJTTRQSm5hdnhXZmFoRFNFaFNnemJMRGRTdm5KZHFyQzBDVGtXZWFYY2RfWVBQaE9pUm8wUDZsTm1yS1U4VHdxLUlldWo0cFJBNlhR?oc=5\" target=\"_blank\">Health boards told to keep children’s autism and ADHD assessment waits under three year",
+   "score": 2,
+   "alsoIn": [],
+   "status": "new"
+  },
+  {
+   "id": "cd5726c4421a",
+   "title": "Channing Flack, 10, Is Autistic and Does Not Speak. After Learning to Spell, His First Letter to His Family Said, ‘I Have Felt Nothing but Love All These Years’ - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWURnQzNwZ3lDdHM3b1JHWDlsNmlyemZ1dm5fQzMyd3VwZEEzSzk1NGlqRUZrVks3NFFZamxRUXAwMHdtcUM3bkRJOWZPOS1pZXpFMjNhMFQ0cU8yaFVQMlpLTkFLMW9GSExQclFmUzhVSEJCOHJqYnFQNzhSVUM3RA?oc=5",
+   "source": "Google News UK: inspiring stories",
+   "outlet": "AOL.com",
+   "published": "2026-12-03T22:30:00.000Z",
+   "firstSeen": "2026-12-04T07:49:09.922Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPWURnQzNwZ3lDdHM3b1JHWDlsNmlyemZ1dm5fQzMyd3VwZEEzSzk1NGlqRUZrVks3NFFZamxRUXAwMHdtcUM3bkRJOWZPOS1pZXpFMjNhMFQ0cU8yaFVQMlpLTkFLMW9GSExQclFmUzhVSEJCOHJqYnFQNzhSVUM3RA?oc=5\" target=\"_blank\">Channing Flack, 10, Is Autistic and Does Not Speak. After Learning to Spell, His First Letter to His Family Said, ‘I Have Felt Nothing but Love All These",
    "score": 2,
    "alsoIn": [],
    "status": "new"
@@ -417,7 +470,9 @@
    "firstSeen": "2026-12-03T08:59:55.939Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYk1kLWpCVlBXLWdkbVBCMEJ0ZE9PcDkxdmgzVnN0dnZTOFdsRzJPVzRMOUlvTkk3RHBKVDRhUUdvZExCT0Vjcl80eUM4VUFieHhFN0xTYnR2RVJ5dEJDdTB0Tzh4NDlKbDRzb2pvTzktcWFnU3A5SGZvaHVaZ2tBbFRjNHNKdUtXREQ3Zmx3OVViSlhSQVUyZUhOdGp1cGJOeldnNVVwMm9FUU5jRTBtNDZrcTlROFRyR1pOQjlSRGRBcDBZWUFNOWRYaFlkVVozQVhV?oc=5\" target=\"_blank\">Tameside Council insists SEND provision can",
    "score": 3,
-   "alsoIn": [],
+   "alsoIn": [
+    "Google News UK: SEND"
+   ],
    "status": "new"
   },
   {
@@ -579,6 +634,19 @@
    "published": "2026-12-03T05:00:00.000Z",
    "firstSeen": "2026-12-03T05:38:13.478Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGJTMGxzdnpIR1RWa1ZyaG43d21LNDRGdTZPWWJpb1M1ckxTeWd4Z21tOGZDazZlU0kxVDN2R2dOVFVocUdqSDEzdVNSbDJ3anJoOVp0RHdKUXRCeV91VlM5Sk04Q1RpcHhKbTR0aVh4YlU2bDFaZ1E0TkQzeE1nMUFCcW1CdkE1R3czWUtHTFBXdmkyMW84UTBxTWFhWmk2Sjk4M0djcw?oc=5\" target=\"_blank\">Weston CIC marks decade supporting autistic children amid funding crisis</a>&nbsp;&nbsp;<font color=\"",
+   "score": 2,
+   "alsoIn": [],
+   "status": "new"
+  },
+  {
+   "id": "16ecaef0752c",
+   "title": "Exclusive: Experts at Hand will make or break the SEND reforms. But FOI data reveals too few trained specialists to go round—the DfE knows it - Special Needs Jungle",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZy1RZGI3N1NwYzJZa0RGVXFKOE5lSWo5eGhBWlNxZFdud3NmZ3UzX0NCZExNVXBRWnRaSnA1STlqOE5aY24zdlo1RDJ4clk0RmFCX0FQTXJiV0EwQlJ3LTFPN0h1UHJHdHpkU1ZwUEV3T2dhVjJWOV9adTV6NGFQcGUyc3pHZE81cUQ4alBZUkFkeE9HSFp0T09XdThVOHBZcl8tamdBRQ?oc=5",
+   "source": "Google News UK: SEND",
+   "outlet": "Special Needs Jungle",
+   "published": "2026-12-03T05:00:00.000Z",
+   "firstSeen": "2026-12-04T07:49:09.922Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNZy1RZGI3N1NwYzJZa0RGVXFKOE5lSWo5eGhBWlNxZFdud3NmZ3UzX0NCZExNVXBRWnRaSnA1STlqOE5aY24zdlo1RDJ4clk0RmFCX0FQTXJiV0EwQlJ3LTFPN0h1UHJHdHpkU1ZwUEV3T2dhVjJWOV9adTV6NGFQcGUyc3pHZE81cUQ4alBZUkFkeE9HSFp0T09XdThVOHBZcl8tamdBRQ?oc=5\" target=\"_blank\">Exclusive: Experts at Hand will make or break the SEND reforms. But FOI data reveals too few trained ",
    "score": 2,
    "alsoIn": [],
    "status": "new"
@@ -805,7 +873,9 @@
    "firstSeen": "2026-12-03T11:43:49.374Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vNmdrNzdoU2RCNVQwSGhIRjZqUmw4OWhBLVFHX2tTTkFhU2tkb1NGcmNQWWxuenprYlFOUmwxN3R1TmdKbVFqRVoyZWFIQ0xFaklJZVByWE5OZ3M?oc=5\" target=\"_blank\">Bilston school's £3.8m expansion to boost SEND places</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
    "score": 2,
-   "alsoIn": [],
+   "alsoIn": [
+    "Google News UK: SEND"
+   ],
    "status": "new"
   },
   {
@@ -3544,29 +3614,29 @@
   }
  ],
  "lastRun": [
-  "GOV.UK (autism): 10 items, 0 new",
+  "GOV.UK (autism): 10 items, 1 new",
   "GOV.UK (ADHD): 10 items, 0 new",
   "GOV.UK (SEND): 10 items, 0 new",
   "GOV.UK (neurodivergent): 10 items, 0 new",
   "NHS England: 10 items, 0 new",
   "BBC News Health: 57 items, 0 new",
   "BBC News Education: 23 items, 0 new",
-  "BBC News UK: 21 items, 0 new",
+  "BBC News UK: 24 items, 0 new",
   "The Guardian (society): FAILED (HTTP 403)",
   "The Guardian (ADHD): 20 items, 0 new",
   "The Guardian (education): 16 items, 0 new",
   "ADHD UK: 10 items, 0 new",
-  "Google News UK: autism: 53 items, 0 new",
+  "Google News UK: autism: 26 items, 0 new",
   "Google News UK: ADHD: 36 items, 0 new",
   "Google News UK: NHS assessments: 6 items, 0 new",
-  "Google News UK: NICE: 5 items, 1 new",
+  "Google News UK: NICE: 5 items, 0 new",
   "Google News UK: charities: 0 items, 0 new",
-  "Google News UK: SEND: 24 items, 0 new",
+  "Google News UK: SEND: 30 items, 1 new",
   "Google News UK: dyslexia: 5 items, 0 new",
   "Google News UK: dyspraxia and DCD: 3 items, 0 new",
-  "Google News UK: Tourette: 6 items, 1 new",
-  "Google News UK: neurodivergent: 26 items, 0 new",
-  "Google News UK: inspiring stories: 30 items, 1 new",
+  "Google News UK: Tourette: 5 items, 0 new",
+  "Google News UK: neurodivergent: 25 items, 0 new",
+  "Google News UK: inspiring stories: 60 items, 3 new",
   "Google News UK: diagnosed: 12 items, 0 new"
  ]
 }
