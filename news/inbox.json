@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-05T07:38:41.700Z",
+ "updated": "2026-12-05T10:15:38.034Z",
  "items": [
+  {
+   "id": "b1179263faf3",
+   "title": "How a North East charity is making it easier for autistic children to meet Santa - The Northern Echo",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYktZano0UWt1RzFTOUtHSzJkbGZJZVVTbHZUcWtOWnJTYnQtSTNtSVNKdmpLTE1GMjI3M053TzZIck54ODF0cWJBbjdOeGlVWWNILWxXVEsyS2lTbjU0V2QtOUd3Q3E0SExfTHFnQmRDYVdtaUwyRjNqNGNkNUZ5MkFpSmZyT2hSOS1LcFUxMW5rM2ZkWWM3TFhEc25ndw?oc=5",
+   "source": "Google News UK: autism",
+   "outlet": "The Northern Echo",
+   "published": "2026-12-05T07:55:00.000Z",
+   "firstSeen": "2026-12-05T10:15:38.034Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOYktZano0UWt1RzFTOUtHSzJkbGZJZVVTbHZUcWtOWnJTYnQtSTNtSVNKdmpLTE1GMjI3M053TzZIck54ODF0cWJBbjdOeGlVWWNILWxXVEsyS2lTbjU0V2QtOUd3Q3E0SExfTHFnQmRDYVdtaUwyRjNqNGNkNUZ5MkFpSmZyT2hSOS1LcFUxMW5rM2ZkWWM3TFhEc25ndw?oc=5\" target=\"_blank\">How a North East charity is making it easier for autistic children to meet Santa</a>&nbsp;&nbsp;<font color=\"#6f6",
+   "score": 0,
+   "alsoIn": [],
+   "status": "new"
+  },
   {
    "id": "08d000656e5a",
    "title": "Autistic People Might Watch Movies Differently, Brain Scan Study Suggests - HuffPost UK",
@@ -11,7 +24,10 @@
    "firstSeen": "2026-12-05T07:38:41.700Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVpXVzdLQ2FZNUJjQVJTRFE5Wk9wQ3VmV1Q4d0M3bnB4ZzdYc1EyU2p5MUlNZEdxMzNIb2gwajNJR0s5NnlBY3E1c3pUOGdxU3FIbHZVRDBPZ3JkMlFJT1FjMGFGUm5pTm1tWlN3QzFvcVBWLU9YOVhhZ0lGSUxpbHVEX01DR0F5dGVvT0lHcnJIV2VSTzdLX0ozY0tycE5CY2JzSi1ibjd0TFpIWlQ1UVBXckdSZHRCN3k4eFJaQm1zZw?oc=5\" target=\"_blank\">Autistic People Might Watch Movies Differently, Brain Scan Study ",
    "score": 2,
-   "alsoIn": [],
+   "alsoIn": [
+    "Google News UK: autism",
+    "Google News UK: diagnosed"
+   ],
    "status": "new"
   },
   {
@@ -4190,22 +4206,22 @@
   "NHS England: 10 items, 0 new",
   "BBC News Health: 57 items, 0 new",
   "BBC News Education: 23 items, 0 new",
-  "BBC News UK: 29 items, 0 new",
+  "BBC News UK: 31 items, 0 new",
   "The Guardian (society): FAILED (HTTP 403)",
   "The Guardian (ADHD): 20 items, 0 new",
   "The Guardian (education): 16 items, 0 new",
   "ADHD UK: 10 items, 0 new",
-  "Google News UK: autism: 25 items, 1 new",
-  "Google News UK: ADHD: 21 items, 1 new",
+  "Google News UK: autism: 23 items, 1 new",
+  "Google News UK: ADHD: 20 items, 0 new",
   "Google News UK: NHS assessments: 2 items, 0 new",
-  "Google News UK: NICE: 4 items, 0 new",
+  "Google News UK: NICE: 3 items, 0 new",
   "Google News UK: charities: 1 items, 0 new",
-  "Google News UK: SEND: 25 items, 1 new",
+  "Google News UK: SEND: 25 items, 0 new",
   "Google News UK: dyslexia: 2 items, 0 new",
   "Google News UK: dyspraxia and DCD: 4 items, 0 new",
   "Google News UK: Tourette: 6 items, 0 new",
-  "Google News UK: neurodivergent: 17 items, 0 new",
-  "Google News UK: inspiring stories: 57 items, 1 new",
-  "Google News UK: diagnosed: 10 items, 0 new"
+  "Google News UK: neurodivergent: 16 items, 0 new",
+  "Google News UK: inspiring stories: 55 items, 0 new",
+  "Google News UK: diagnosed: 9 items, 0 new"
  ]
 }
