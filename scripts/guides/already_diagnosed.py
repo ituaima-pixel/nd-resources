@@ -82,7 +82,7 @@ guide = {
  "label": "Guide for individuals and families",
  "title": "Already diagnosed privately? Do you need an NHS assessment too?",
  "metaTitle": "Private autism or ADHD diagnosis: do I need an NHS one too? | ND Resources",
- "description": "A plain-language UK guide for parents whose child already has a private, insurance-funded or Right to Choose autism or ADHD diagnosis: whether an NHS diagnosis carries more weight, whether you need one for an EHCP, when a second assessment makes sense, and how to make your report count.",
+ "description": "Your child has a private or Right to Choose autism or ADHD diagnosis. Do you need an NHS one for an EHCP? When a second assessment helps, and when not.",
  "lede": "Your child already has an autism or ADHD diagnosis from a private or Right to Choose provider, and now an NHS assessment is offered, or someone has told you an NHS diagnosis carries more weight. This guide helps you decide whether a second assessment would really help, and what usually makes the difference for school support.",
  "checked": "5 December 2026",
  "checkedNote": "Based on the Children and Families Act 2014, the SEND code of practice, NICE guidance, and published NHS and council policies on private and Right to Choose diagnoses, summarised in plain language. Policies differ between areas, and in Scotland, Wales and Northern Ireland. The example is a composite and does not describe a real family. We do not recommend individual assessors or clinics. Not legal or medical advice.",
