@@ -407,5 +407,70 @@
       "adhd-medication-uk",
       "combined-adhd"
     ]
+  },
+  {
+    "id": "disabled-persons-railcard-neurodivergent-people",
+    "status": "published",
+    "date": "2026-12-05",
+    "category": "work",
+    "audience": [
+      "families"
+    ],
+    "title": "Disabled Persons Railcard: who can get a third off train fares",
+    "metaTitle": "Disabled Persons Railcard for autism and ADHD",
+    "summary": "Anyone on PIP at any rate can get a Disabled Persons Railcard, and since September neurodivergent people can also qualify with a professional's letter.",
+    "lede": "Many people who get PIP because of ADHD or autism may not know they can also get a third off train fares. And since 30 September 2026, neurodivergent people who don't get PIP can apply too, with evidence from a health professional.",
+    "points": [
+      "The Disabled Persons Railcard gives a third off most rail fares in Great Britain, for you and one adult companion.",
+      "It costs £20 a year or £54 for three years.",
+      "Anyone getting PIP (or Adult Disability Payment in Scotland) at any rate qualifies, whatever the condition.",
+      "Since 30 September 2026, neurodivergence that makes rail travel significantly harder can also qualify, with a letter or form from a health professional.",
+      "A diagnosis letter on its own may not be enough. The evidence needs to explain how it affects your travel."
+    ],
+    "sections": [
+      {
+        "id": "what-changed",
+        "heading": "What has changed",
+        "html": "<p>The Disabled Persons Railcard has always been open to people who get PIP at any rate. In 2026 the rules were widened in two steps. The second step, from 30 September 2026, added conditions that need evidence from a health professional, including neurodivergence that has lasted, or is likely to last, at least 12 months and causes significant barriers when using trains.</p><p>The railcard pages talk about neurodivergence in general. They do not list autism, ADHD or dyslexia by name, and what counts is the impact on your travel, not the label.</p>"
+      },
+      {
+        "id": "who-qualifies",
+        "heading": "Who can apply",
+        "html": "<ul><li><strong>If you get PIP or Adult Disability Payment at any rate:</strong> you qualify. Your award letter is your evidence. This includes the many people who get PIP because of ADHD or autism.</li><li><strong>If you don't get PIP:</strong> you may qualify if your neurodivergence makes using the railway significantly harder, for example busy stations, sudden changes, announcements or crowds. You need either a letter or report from a health professional explaining your access needs, or an impact declaration form they have signed.</li></ul><p>The official site lists doctors, nurses, occupational therapists, physiotherapists, psychologists, registered social workers and other regulated health or social care professionals as people who can provide evidence. MoneySavingExpert reports that letters should be signed and dated within the last two years, and that refused applications are refunded and can be appealed.</p>"
+      },
+      {
+        "id": "what-it-costs",
+        "heading": "What it costs and what you save",
+        "html": "<p>The railcard costs £20 for one year or £54 for three years. It takes a third off most Standard and First Class fares, including Anytime, Off-Peak and Advance tickets, for you and one adult travelling with you. The companion can be a different person each time. The official site says holders save around £132 a year on average.</p><p>You can apply online with a passport-style photo and your evidence, or by post. Checks can take up to five working days.</p>"
+      },
+      {
+        "id": "what-it-means",
+        "heading": "What it means for you",
+        "html": "<h3>If you or your child gets PIP</h3><p>It is worth checking whether you already have a railcard. If not, your PIP letter is all the proof you need. Children under 16 cannot get this railcard because they already pay child fares, but young people aged 16 and over who get PIP can.</p><h3>If you don't get PIP</h3><p>If trains are hard for you because of autism, ADHD or another neurodivergent condition, ask a professional who knows you to write about how it affects your travel. Our guide to <a href=\"/families/benefits-dla-pip-carers/\">benefits for autism and ADHD</a> explains PIP, and our <a href=\"/families/work-and-access-to-work/\">work and Access to Work guide</a> covers help with travel to work.</p>"
+      },
+      {
+        "id": "what-happens-next",
+        "heading": "What happens next",
+        "html": "<p>Nothing else has been announced. The new rules are already in place, so you can apply now.</p>"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Railcard (official site). Disabled Persons Railcard eligibility",
+        "url": "https://www.railcard.co.uk/disabled-persons-railcard/eligibility/"
+      },
+      {
+        "title": "Railcard (official site). Disabled Persons Railcard",
+        "url": "https://www.railcard.co.uk/disabled-persons-railcard/"
+      },
+      {
+        "title": "MoneySavingExpert. More people now eligible for the Disabled Persons Railcard, 12 October 2026",
+        "url": "https://www.moneysavingexpert.com/news/2026/10/more-disabled-persons-railcard-eligibility-changes/"
+      }
+    ],
+    "related": [
+      "benefits-dla-pip-carers",
+      "work-and-access-to-work"
+    ]
   }
 ]
