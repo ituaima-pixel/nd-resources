@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d"><title id="t">One good report, many uses</title><desc id="d">A diagnostic report sits in the middle. Four arrows go from it to four places it can be used: the GP, who adds it to the medical record; the school, which uses its recommendations for SEN support; the council, which looks at the needs it describes for an EHC needs assessment; and other NHS services, which may review it before offering support. A note underneath says: what matters is the quality of the assessment and the needs it describes, not who paid for it.</desc>
+<rect width="480" height="300" rx="24" fill="#eae8df"/>
+<text x="24" y="34" font-family="Lexend, sans-serif" font-size="15" font-weight="600" fill="#2c6a66">One good report, many uses</text>
+<g stroke="#2c6a66" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="6 7">
+<path d="M206 128 L150 96"/><path d="M274 128 L330 96"/><path d="M206 182 L150 212"/><path d="M274 182 L330 212"/>
+</g>
+<g transform="translate(209 108)"><rect width="62" height="88" rx="6" fill="#fffefa" stroke="#2c6a66" stroke-width="2.5"/><rect x="10" y="14" width="42" height="5" rx="2" fill="#2c6a66"/><rect x="10" y="28" width="36" height="4" rx="2" fill="#c9c5b7"/><rect x="10" y="38" width="40" height="4" rx="2" fill="#c9c5b7"/><rect x="10" y="48" width="30" height="4" rx="2" fill="#c9c5b7"/><path d="M14 66 l6 6 l12 -12" fill="none" stroke="#b9852c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g font-family="Atkinson Hyperlegible, sans-serif" text-anchor="middle" fill="#1f2b33">
+<g transform="translate(92 64)"><rect x="-74" y="-4" width="148" height="50" rx="10" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/><text y="15" font-size="13" font-weight="700">GP</text><text y="33" font-size="12">Adds it to the record</text></g>
+<g transform="translate(388 64)"><rect x="-74" y="-4" width="148" height="50" rx="10" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/><text y="15" font-size="13" font-weight="700">School</text><text y="33" font-size="12">Uses the advice</text></g>
+<g transform="translate(92 206)"><rect x="-74" y="-4" width="148" height="50" rx="10" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/><text y="15" font-size="13" font-weight="700">Council</text><text y="33" font-size="12">Looks at the needs</text></g>
+<g transform="translate(388 206)"><rect x="-74" y="-4" width="148" height="50" rx="10" fill="#fffefa" stroke="#2c6a66" stroke-width="2"/><text y="15" font-size="13" font-weight="700">NHS services</text><text y="33" font-size="12">May review it first</text></g>
+<rect x="60" y="266" width="360" height="24" rx="12" fill="#f3e6c9"/>
+<text x="240" y="283" font-size="12" font-weight="700">Quality and needs matter, not who paid</text>
+</g>
+</svg>
